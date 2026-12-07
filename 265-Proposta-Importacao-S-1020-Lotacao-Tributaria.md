@@ -1,5 +1,7 @@
 # Proposta: importar o S-1020 (tabela de lotações tributárias) para cadastrar as lotações — Documento 265 (versão 3)
 
+*Versão 4 (07/12/2026): você escreveu **«consolidar»** e a **revisão 72** aplicou a **RL7** (Q274-1: as Tabelas 12 e 22 do eSocial em duas entidades com vigência) e a **RM10** do documento 270 (`tpAmb`). Documento 290.*
+
 *Versão 3 (02/12/2026): você escreveu **«consolidar»** e a **revisão 65** aplicou ao dicionário o desenho da versão 2: **7 valores de enumeração** (`xml_s1020` e seis ocorrências) e as descrições do lote, da ocorrência e das duas entidades de lotação; **nenhuma entidade, campo ou Carga** (**1.289 entidades, 15.168 campos e 3.846 referências**, sem mudança; documento 266, D-N730). Sem pergunta nova e sem mudança de desenho.*
 
 *Versão 2 (02/12/2026): você respondeu **«Q265-1 a Q265-6, seguir recomendações»**. **Decidido (D-N729): as seis recomendações estão aprovadas**, **para o próximo «consolidar»**: o **S-1030 fica fora** (Q265-1); **S-1020 pelo lote da folha externa**, com as regras do documento 263 (Q265-2); **terceiros suspensos sem a linha e com aviso** (Q265-3); **operador portuário barra e proprietário da obra avisa** (Q265-4); **lote misto recusado** (Q265-5); **ordem S-1005, S-1070 e S-1000** (Q265-6). **Efeito:** **7 valores de enumeração**, nenhuma entidade, campo ou Carga (1.289 / 15.168 / 3.846); **nenhuma pergunta aberta**. **Nada aplicado.***
@@ -66,6 +68,7 @@ Sem mudança: ordem pelo `Id` e dobra de eventos do mesmo início (RS2 d e e); i
 - **RL4.** **Terceiros suspensos não viram linha (Q265-3).** Ver 3.4: aviso, sem criar a linha suspensa.
 - **RL5.** **Campos sem destino (Q265-4).** **Operador portuário** (`dadosOpPort`) **barra** o lote (`campo_sem_destino`: a alíquota RAT e o FAP não têm campo e a lotação ficaria **incompleta sem o usuário saber**); a **inscrição do proprietário da obra** (`tpInscProp` e `nrInscProp`) gera **aviso** e segue.
 - **RL6.** **A lotação não é contábil.** Nenhuma pendência de classificação, nenhum valor de criação, nenhuma pergunta ao contador; **o contador não participa**.
+- **RL7.** **Conferências das Tabelas 12 e 22 (documento 274, Q274-1; D-N777; aplicada na revisão 72).** A **classificação** vem da versão do empregador (`Cad_Rh_Empregador_Esocial`) vigente no `iniValid` da lotação. **(1)** O par tipo de lotação × classificação tem de estar em `Cad_Rh_Lotacao_Classificacao_Permitida`; **(2)** o par FPAS × classificação, em `Cad_Rh_Fpas_Classificacao_Permitida`; **(3)** na lotação tipo 08 o FPAS é 680 e os terceiros 0131 (parâmetro `esocial_lotacao_08_fpas_terceiros`). Quem falha **barra** (`xml_fora_do_esquema`). **Sem versão do empregador:** avisa e não confere. **Aviso**, sem barrar, para terceiros 0067, 0071 e 0075 com vigência de 05/2026 em diante (parâmetro `esocial_terceiros_convenio_encerrado`). **A carga das duas tabelas (124 e 269 pares) ainda não entrou.** Vale também **RM10** (`tpAmb` diferente de 1 barra; documento 270).
 
 # 5. O que fica fora
 
@@ -111,4 +114,4 @@ Sem mudança: ordem pelo `Id` e dobra de eventos do mesmo início (RS2 d e e); i
 
 - **Correção (02/12/2026, documento 267):** na seção 5 deste documento escrevi que o **S-1005 «mexe em `Cad_Filial`»**; ele só **lê** `Cad_Filial` (acha a filial pela inscrição) e **grava** `Cad_Rh_Estabelecimento_Esocial`. O S-1000 é que mexe em `Cad_Empresa`.
 
-Próximos números: D-N731, contador C377, RL7 e Q265-7 (deste documento), R28 e Q259-17 (do documento 259), RS9 e Q263-11 (do documento 263).
+Próximos números: D-N731, contador C377, RL8 e Q265-7 (deste documento), R28 e Q259-17 (do documento 259), RS9 e Q263-11 (do documento 263).

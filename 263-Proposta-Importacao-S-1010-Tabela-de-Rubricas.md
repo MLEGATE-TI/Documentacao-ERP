@@ -1,5 +1,7 @@
 # Proposta: importar o S-1010 (tabela de rubricas) para cadastrar as verbas — Documento 263 (versão 5)
 
+*Revisão 72 (07/12/2026; documento 290, D-N786): a regra **RM10** do documento 270 (Q270-8) vale também para este documento: evento com `tpAmb` diferente de 1 (2, 7, 8 ou 9) é **barrado** como `xml_fora_do_esquema`. Não se importa nada da produção restrita.*
+
 *Na **Q259-8 (c)** você aprovou que o **S-1010** ficasse como **proposta minha, depois**, e no **«próximo passo»** pedi para começar por ela. Este documento é essa **proposta**: **foi aplicado ao dicionário na revisão 64** (01/12/2026, depois do seu «consolidar»; documento 264). Li o esquema XSD do evento S-1010 (`evtTabRubrica`, S-1.3) **nos três pacotes** e o `Cad_Rh_Verba`. **Resumo:** o S-1010 entra pelo **mesmo lote da folha externa**, **sem entidade nova e sem campo novo** (só **8 valores de enumeração**); ele **cadastra e atualiza as verbas** com os campos do eSocial **já prontos**, e **a parte contábil continua do contador** (`Contabilizavel` vazio até ele classificar). **Nenhuma pergunta aberta** (as dez foram aprovadas na versão 4).*
 
 *Versão 5 (01/12/2026): você escreveu **«consolidar»** e a **revisão 64** aplicou ao dicionário o desenho da versão 4: **8 valores de enumeração** (`xml_s1010`, `sem_apuracao`, `cadastro_aplicado` e cinco ocorrências) e as descrições do lote e de `Cad_Rh_Verba`; **nenhuma entidade, campo ou Carga** (**1.289 entidades, 15.168 campos e 3.846 referências**, sem mudança; documento 264, D-N724). Sem pergunta nova e sem mudança de desenho.*

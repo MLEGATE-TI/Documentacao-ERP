@@ -4,6 +4,10 @@
 
 *Conta bancária, extrato, conciliação, remessa/retorno bancário (CNAB, API, Open Finance), painel de gestão de caixa, aging, devedores duvidosos e régua de cobrança*
 
+*Revisão 17 --- consolidação da revisão 72 do dicionário (documento 288 e D-N777, D-N783 a D-N785): **8 entidades novas** do motor de pagamento de loja (anexo, seção 17: canal, taxa, regra de titularidade da comissão, apuração da comissão, cobrança, aviso, estorno e códigos de retorno). Nenhuma entidade existente muda; a Celcoin segue como canal do motor bancário e o canal de loja aponta o mesmo (Fase 0, seção 45).*
+
+*Revisão 16 --- consolidação da revisão 71 do dicionário (documento 285 e D-N773: Q285-1): 3 campos de texto trocados por referência ao cofre de segredos cifrado (`Cad_Conta_Bancaria_Canal`: `ID_Segredo_Client` e `ID_Segredo_Chave_Aplicacao`; `Cad_Conta_Bancaria_Canal_Webhook`: `ID_Segredo_Callback`); nenhuma entidade nova (Fase 0, seção 44.4).*
+
 *Revisão 15 --- consolidação da revisão 59 do dicionário (documento 250, versão 44 (D-N680, D-N688 e D-N689: meio de transmissão no canal, layout por carteira e convênio de folha em parâmetro, aprovados por Alberto)): 2 entidades existentes alteradas; o campo Meio_Transmissao no canal da conta (portal_manual, host_a_host, api, van) e o campo Layout_Cnab na carteira, que troca o layout padrão da conta (documento 250, Q250-67 e Q250-63).*
 
 *Revisão 14 --- consolidação da revisão 58 do dicionário (documento 250, versão 34 (D-N666 e D-N675: boleto com ou sem Pix em parâmetro global e débito veicular do Bradesco)): 1 entidade nova (anexo, seção 16); 2 entidades existentes alteradas; o parâmetro global do boleto com ou sem Pix (`Cad_Cobranca_Parametro`, com vigência) e o valor `debito_veicular` em `Produto` da matriz de capacidades e do canal da conta (documento 250, D-N666 e D-N675).*
@@ -683,14 +687,14 @@ Revisão 56 (documento 250; D-N639 a D-N658): **O canal da conta: credencial, am
 | **Tipo_Autenticacao** | *enumeração {nenhuma, oauth_client_credentials, oauth_mtls, jwt_bearer, oauth_senha_internet_banking, consentimento_open_finance, hash_na_mensagem}* | Os sete modos vistos nas fontes (seção 3.5 do documento 250); `nenhuma` é o CNAB por arquivo; `hash_na_mensagem` (versão 8 do documento 250) é o da cobrança da Caixa, em que o ERP calcula um hash SHA-256 que vai dentro do XML e **não há segredo nem token** (R63) |
 | **ID_Certificado** | *referência (Cad_Certificado_Digital), opcional* | Certificado (`Cad_Certificado_Digital`) quando o banco exige mTLS. O Itaú pede, no portal oficial, um **certificado dinâmico** ativo para todas as APIs e um certificado mTLS no webhook de Pix (uma fonte secundária diz que o de NF-e não serve); o Santander aceita o A1 da NF-e; o Inter gera o certificado junto com a credencial |
 | **Client_Id** | *texto, opcional* | Identificador público da aplicação no banco |
-| **Referencia_Cofre_Segredo** | *texto, opcional* | Onde está o segredo (client secret, senha); o ERP não o grava |
+| **ID_Segredo_Client** | *referência (Cad_Cofre_Segredo), opcional* | Revisão 71 (documento 285, Q285-1; D-N773): o segredo (client secret, senha) **cifrado** no cofre (tipo `client_secret`); o ERP não o grava em claro e ele nunca volta em consulta. **Substitui** `Referencia_Cofre_Segredo` (texto). |
 | **Escopos** | *texto, opcional* | Escopos pedidos ao banco (o BB recusa o token se o escopo tiver API não habilitada) |
 | **Url_Base_Api** | *texto, opcional* | Endereço base da API no ambiente do canal. O Itaú usa endereços diferentes para boleto, Pix e Pix Automático e já avisou que os do Pix mudam; por isso o endereço é dado do canal, não do código |
 | **Url_Token_Autenticacao** | *texto, opcional* | Endereço de quem emite o token do banco (o Itaú usa um endereço por produto, por exemplo emissão de boleto e SISPAG, e outro, do portal, no sandbox). O webhook que o banco chama no ERP fica na entidade da seção 4.16 do documento 250 |
 | **Codigo_Convenio** | *texto, opcional* | Convênio do canal; vazio = vale o `Convenio_Cobranca` da conta **D-N655:** com carteiras cadastradas (`Cad_Conta_Bancaria_Carteira`), vale a da carteira do título; este campo serve só à conta que não cadastrou carteira. |
 | **Data_Expiracao_Credencial** | *data, opcional* | Vencimento da credencial ou do certificado (o do Inter vale 1 ano); alimenta o aviso |
 | **Dias_Aviso_Vencimento** | *número, opcional* | Quantos dias antes avisar (mesmo padrão de `Cad_Certificado_Digital`) |
-| **Referencia_Cofre_Chave_Aplicacao** | *texto, opcional* | Onde está a **chave da aplicação** que o BB exige em toda chamada (`gw-dev-app-key`, **na URL**; R53). Não é o segredo do token, mas identifica a aplicação e **não pode aparecer em log**; o ERP só guarda a referência ao cofre. Versão 8 do documento 250: na Caixa é o `apikey` do Pix Automático, que vai em **cabeçalho** de toda chamada, ao lado do token (R71) |
+| **ID_Segredo_Chave_Aplicacao** | *referência (Cad_Cofre_Segredo), opcional* | Revisão 71 (documento 285, Q285-1; D-N773; **substitui** `Referencia_Cofre_Chave_Aplicacao`, texto): a **chave da aplicação** que o BB exige em toda chamada (`gw-dev-app-key`, **na URL**; R53). Não é o segredo do token, mas identifica a aplicação e **não pode aparecer em log**; a chave fica **cifrada** no cofre (tipo `chave_aplicacao`) e o ERP só guarda a referência a ele. Versão 8 do documento 250: na Caixa é o `apikey` do Pix Automático, que vai em **cabeçalho** de toda chamada, ao lado do token (R71) |
 | **Codigo_Variacao_Carteira** | *texto, opcional* | A variação da carteira de cobrança (BB: obrigatória no registro, na consulta e no retorno por API; vazio = vale a da conta, que **não tem** esse campo). Convênio e carteira já existem (`Codigo_Convenio` e `Carteira_Cobranca`) **D-N655:** com carteiras cadastradas (`Cad_Conta_Bancaria_Carteira`), vale a da carteira do título; este campo serve só à conta que não cadastrou carteira. |
 | **Modalidade_Cobranca** | *enumeração {simples_com_registro, simples_sem_registro, vinculada, descontada, financiada_vendor}, opcional* | A modalidade do convênio no BB: {simples_com_registro, simples_sem_registro, vinculada, descontada, financiada_vendor} (códigos 1, 2, 4, 6 e 8 do BB; o registro pela API só aceita simples e vinculada). Define quais comandos o banco aceita no convênio **D-N655:** com carteiras cadastradas (`Cad_Conta_Bancaria_Carteira`), vale a da carteira do título; este campo serve só à conta que não cadastrou carteira. |
 | **Identificacao_Cliente_Http** | *texto, opcional* | O texto que o ERP envia no cabeçalho `User-Agent`. O manual do Pix Automático da Caixa avisa que um `User-Agent` genérico pode ser tratado como robô e bloqueado; o ERP envia um nome próprio e fixo, por canal (R72) |
@@ -786,7 +790,7 @@ Revisão 56 (documento 250; D-N639 a D-N658): **O webhook do canal: onde e como 
 | **Url_Autenticacao_Callback** | *texto, opcional* | Endereço do ERP onde o banco pega o token antes de chamar (só HTTPS) |
 | **Escopo_Callback** | *texto, opcional* | Escopo que o banco pede ao pegar o token |
 | **Client_Id_Callback** | *texto, opcional* | O identificador que o ERP deu ao banco para pegar o token |
-| **Referencia_Cofre_Callback** | *texto, opcional* | Onde está o segredo que o ERP deu ao banco; o ERP não o grava |
+| **ID_Segredo_Callback** | *referência (Cad_Cofre_Segredo), opcional* | Revisão 71 (documento 285, Q285-1; D-N773): o segredo que o ERP deu ao banco, **cifrado** no cofre (tipo `segredo_callback`). **Substitui** `Referencia_Cofre_Callback` (texto). |
 | **Valor_Minimo_Notificacao** | *número, opcional* | Valor abaixo do qual o banco não avisa (no Itaú, o padrão é R$ 0,10; liquidação de valor menor não gera aviso, e a consulta continua sendo a rede de segurança, R24) |
 | **Chave_Pix** | *texto, opcional* | A chave Pix a que o webhook de Pix pertence (até 77 posições): no Itaú o cadastro é **por chave**, e só o Pix recebido por chave é avisado |
 | **Id_Registro_Banco** | *texto, opcional* | O identificador do cadastro no banco (no Itaú: agência, conta, DAC e o código do tipo de aviso) |
@@ -1060,3 +1064,246 @@ Revisão 58 (documento 250; D-N666 e D-N675): **O parâmetro global do boleto co
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+17\. Anexo --- Documento 288: motor de pagamento de loja (nº 63), entidades novas da revisão 72
+
+Revisão 72 do dicionário (consolidação de 07/12/2026, «consolidar» de Alberto): o **motor de pagamento de loja** do documento 288, versão 6, hoje no destino MO-04: **PicPay** (4 APIs) e **Celcoin** (mesmo canal do motor bancário), com taxa e **comissão por contrato** e **apuração da comissão** conferida **operação por operação** pelo extrato da Celcoin (PL18). **8 entidades e 126 campos.** Só `Cad_Pgto_Loja_Canal` é mestre com versão. Os números de seção citados nas regras são os do documento 288.
+
+17.1. Regras (documento 288, seção 4.4)
+
+| **Regra** | **Efeito** |
+|---|---|
+| **PL1 (cartão nunca entra no ERP)** | O ERP **nunca recebe nem grava** número de cartão, validade ou código de segurança. Cartão só pelo **lightbox ou redirecionamento** do provedor (o checkout transparente colocaria a loja no escopo de segurança dos dados de cartão; Q288-7). |
+| **PL2 (a cobrança nasce do pedido)** | A cobrança só nasce de um **pedido de venda confirmado** (ou de um título). **Valor, pagador e origem** vêm do pedido; a loja não escolhe. |
+| **PL3 (idempotência)** | Pedir de novo a mesma cobrança devolve a existente (`Chave_Idempotencia` única). O ERP **cria a chave**, já que o PicPay não mostra idempotência (R118). |
+| **PL4 (aviso mais consulta)** | O pagamento vale por **aviso** (com o token do cofre conferido) **ou por consulta**. Cobrança `aguardando_pagamento` é **consultada** até a expiração; **nunca se baixa título só pelo que a loja diz**. |
+| **PL5 (o título fica em aberto até o repasse; v2, Q288-11)** | **Cobrança `paga` não baixa o título**: o provedor **confirmou**, mas o dinheiro **ainda não chegou**. O título **continua a receber** até o **repasse**. Quando o repasse chega (aviso do provedor, como o `charge-in` da Celcoin, ou lançamento no extrato conferido pelo `End_To_End_Id`), a cobrança vira `repassada` e **baixa o título** (`Mov_Titulo_Baixa`). **A taxa entra como despesa nesse momento** e, se houver, **a comissão como receita** (Q288-12). Pagamento **diferente do cobrado** (maior ou menor) **não baixa sozinho**: vai para análise. *Como a despesa é lançada na baixa (a baixa tem `Valor_Baixado`, desconto, juros e `Valor_Financeiro`, mas nenhum campo de tarifa) eu confiro na consolidação, sem campo novo se for possível.* |
+| **PL6 (expiração)** | Cobrança **expirada** não recebe pagamento; pagamento tardio que chegar vira **análise** (devolver ou nova cobrança). |
+| **PL7 (estorno)** | Estorno **total ou parcial** só **depois de paga**, passa pela **régua de aprovação** (motor nº 6) acima de um valor (parâmetro). **Antes do repasse** (v2) o estorno só cancela a cobrança, **sem baixa a reverter**; **depois do repasse** ele **reverte a baixa** do título. A soma dos estornos **não passa** do valor pago. |
+| **PL8 (repasse; v2)** | O repasse esperado é calculado pela taxa vigente (`Data_Repasse_Prevista`) e **conferido contra o extrato** da conta que recebe: no Pix, pelo **`End_To_End_Id`**. O PicPay **não tem extrato pela API** (R118): a conferência é **pelo banco que recebe** ou manual. **Cobrança `paga` há mais tempo que o prazo da taxa e sem repasse** entra na **lista de pendências** da Tesouraria. |
+| **PL9 (credencial)** | A credencial gira **sem parar a loja**: a nova entra em vigência e a antiga vale até o fim da vigência (o PicPay revoga a antiga 7 dias depois da nova). Segredo **só no cofre**. |
+| **PL11 (molde comum dos provedores; v2, Q288-9)** | Os cinco provedores lidos (PicPay, Celcoin, Asaas, Mercado Pago, Pagar.me, mais a Stripe) **concordam em quatro pontos**, e o desenho os usa: **(a)** **nenhum documenta idempotência de forma geral**, então a chave é **nossa** (PL3); **(b)** o **aviso pode chegar duplicado ou não chegar**, então **toda cobrança tem consulta de status** depois do aviso (PL4) e o aviso é processado **uma vez por identificador de evento**; **(c)** a **validação do aviso varia** (token, lista de IPs, nada documentado), então ela é **do plug-in**, não do motor; **(d)** o **estorno** existe, mas as regras variam (parcial, prazo, saldo), então o motor **pergunta ao plug-in** o que o provedor aceita. |
+| **PL12 (nova tentativa de cartão; v2)** | Cartão **recusado** só tenta de novo se a **`Cad_Pgto_Loja_Retorno`** do provedor, para aquele meio, código e mensagem, tiver `Permite_Nova_Tentativa` verdadeiro. |
+| **PL13 (sem sandbox; v2)** | A **Carteira do PicPay não tem ambiente de teste**: o teste é em produção. O canal da Carteira só é ativado **com o usuário ciente** (o cadastro mostra o aviso) e o teste usa **valor mínimo**, estornado em seguida. Os outros produtos testam em `sandbox`. |
+| **PL14 (comissão só vale quando entra; v4, Q288-12)** | A comissão **prevista** (`Valor_Comissao_Prevista`) é **controle**, **não lançamento**. A **receita** da comissão (a **parte da Mlegate**, PL17) só é **reconhecida quando o crédito chega** (`creditada`), como você fez com a taxa (que entra no recebimento): como **não há data para o crédito**, o regime é de **caixa**. O crédito é identificado no **extrato de comissão** do provedor, **linha a linha** (PL18); **valor diferente do previsto** vira `divergente`; previsão **sem crédito** há mais que o prazo do parâmetro `comissao_prazo_alerta_dias` (valor inicial 60, provisório) vira **alerta** para a Tesouraria, **sem lançamento**. |
+| **PL15 (qualquer caminho; v4, Q288-16)** | A apuração **não depende do caminho**: loja do cliente do ERP que escolheu a Celcoin, pagamento de contas e recarga, ou operação financeira de cliente de BPO. **Todas gravam** `Mov_Comissao_Parceria`; o **tipo de parceria** (indicação, integrador, solution partner) **é do contrato**, que a Mlegate **ainda não tem**, por isso **não há campo para ele** (se o contrato pedir, entra depois). **Incentivar o uso da Celcoin** é decisão comercial: o ERP **só registra**. |
+| **PL16 (dado do cliente; v4)** | A operação de **cliente de BPO** ou de **cliente do ERP** só chega à apuração **se o contrato com o cliente permitir** (a Mlegate vê, daquele cliente, o tipo, o valor e a data da operação, para conferir a comissão). Q288-17 (c). |
+| **PL17 (de quem é a comissão; v5, Q288-17)** | **A titularidade é regra, não código.** A comissão pode ser **da Mlegate, do cliente ou dividida**, por cliente, tipo de operação e canal, **com vigência** (`Cad_Comissao_Titularidade`); a regra vigente na data da operação é **copiada** para `Mov_Comissao_Parceria` (`Titular_Aplicado` e as duas colunas seguintes). Como cada caso é tratado quando o crédito chega: **(1) `empresa`**: o valor todo é **receita da Mlegate** (PL14); **(2) `cliente`, crédito na conta do cliente**: o dinheiro **não passa pela Mlegate**, e a apuração **só registra**, para conferência, **sem receita e sem título**; **(3) `cliente`, crédito na conta da Mlegate**: o valor **não é receita** da Mlegate, é **valor a repassar**, e o ERP gera um **título a pagar** ao cliente (`Mov_Titulo`, pelo Contas a pagar) por `Valor_Parte_Cliente`, gravado em `ID_Titulo_Repasse_Cliente`; **(4) `dividida`**: o crédito cai na Mlegate, **só a parte da Mlegate é receita** e a parte do cliente segue o caso (3). **Mudar a regra** vale **daí para a frente** (nova vigência) e **não reescreve** a apuração já feita. A regra usa a permissão `gerir_pagamento_loja`, sem permissão nova. A **contabilidade do cliente** (a receita dele, se ele também usa o ERP) **não é do motor**: segue o fluxo financeiro dele. |
+| **PL18 (extrato de comissão; v6, Q288-17 (b))** | A Celcoin **envia um extrato com as operações e os valores da comissão**. **Cada linha do extrato** é ligada à operação da apuração pelo `ID_Operacao_Externo` ou, **na falta dele**, pelo **tipo, data e valor da operação**. **Resultado de cada linha:** valor igual ao previsto → `creditada`; **valor diferente** → `divergente` (o valor do extrato vai para `Valor_Comissao_Creditada` e a diferença fica à vista); **valor menor que o previsto sem outra explicação** → `creditada_parcial`; **linha sem operação correspondente** → **nova linha** de apuração com `Origem_Tipo` = `relatorio_provedor` e `Origem_Valor` = `informado_pelo_provedor` (é o caso de operação de cliente de fora do ERP); **operação prevista sem linha no extrato** segue como `prevista` até o prazo do parâmetro `comissao_prazo_alerta_dias` e depois vira `sem_credito` com alerta (PL14). **Como o extrato chega** (arquivo por e-mail, portal ou API) **fica para quando houver contrato**: o desenho só exige que cada linha traga **operação, tipo e valor**. O extrato recebido é **guardado inteiro no GED** (motor nº 9) como prova da conferência. |
+| **PL10 (fiscal)** | O meio de pagamento da **nota fiscal** (grupo de pagamento da NF-e) sai da cobrança **paga**. **Leitura minha, a conferir** nos documentos 232 e 241 antes de aplicar (Q288-10). |
+
+17.2. Entidades (documento 288, seção 4.3)
+
+Cad_Pgto_Loja_Canal
+
+Seção 17.2. **O canal de pagamento de loja** da empresa; segue o molde de `Cad_Conta_Bancaria_Canal`. **Cada API do provedor é um canal** (o PicPay tem quatro; a Celcoin tem cobrança com boleto e Pix e cobrança no cartão). A Celcoin já é canal do motor bancário: `ID_Conta_Bancaria_Canal` **aponta o mesmo canal**, para **não duplicar segredo** (Q288-13).
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pgto_Loja_Canal** | *identificador* | --- |
+| **ID_Pgto_Loja_Canal_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Pgto_Loja_Canal_Versao). ID_Pgto_Loja_Canal é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | A empresa que recebe. |
+| **ID_Provedor** | *referência (Cad_Classe_Sistema, domínio = provedor_pagamento_loja) --- identidade* | Define o plug-in: `picpay` ou `celcoin`. Domínio aberto e provisório. |
+| **Produto** | *enumeração {pix, checkout, link_pagamento, carteira, boleto_pix, cartao_avulso} --- identidade* | A API do provedor que este canal usa. |
+| **ID_Conta_Bancaria_Canal** | *referência (Cad_Conta_Bancaria_Canal), opcional* | O canal do motor bancário que serve de credencial (a Celcoin). |
+| **Ambiente** | *enumeração {homologacao, sandbox, producao} --- identidade* | O ambiente. **A Carteira do PicPay não tem sandbox**: o teste é em produção, com o usuário ciente e valor mínimo estornado em seguida (PL13). |
+| **Client_Id** | *texto (100)* | Identificador público da aplicação. |
+| **ID_Segredo_Client** | *referência (Cad_Cofre_Segredo)* | O segredo do cliente (OAuth), **cifrado** no cofre (tipo `client_secret`). |
+| **ID_Segredo_Callback** | *referência (Cad_Cofre_Segredo)* | O token do aviso de pagamento (exibido uma vez), **cifrado** no cofre (tipo `segredo_callback`). |
+| **ID_Segredo_Vendedor** | *referência (Cad_Cofre_Segredo), opcional* | O `x-seller-token` da Carteira, **cifrado** no cofre. |
+| **Url_Base_Api** | *texto, opcional* | Endereço base da API. |
+| **Url_Token_Autenticacao** | *texto, opcional* | Endereço de quem emite o token. |
+| **Url_Webhook_Erp** | *texto, opcional* | O endereço do aviso, **sem parâmetros** (regra do PicPay). |
+| **ID_Conta_Bancaria** | *referência (Cad_Conta_Bancaria), opcional* | A conta onde o repasse cai. |
+| **Expiracao_Minutos** | *inteiro* | A validade da cobrança; o padrão é o parâmetro `pgto_loja_expiracao_minutos` (10). |
+| **Situacao** | *enumeração {ativo, suspenso, encerrado}* | Situação do canal. |
+| **Data_Expiracao_Credencial** | *data, opcional* | Alimenta o aviso de vencimento (parâmetro do documento 285). A credencial gira sem parar a loja (PL9). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 72 --- entidade nova: Cad_Pgto_Loja_Canal.*
+
+Cad_Pgto_Loja_Taxa
+
+Seção 17.2. **Taxa e comissão por tipo de operação**, com prazo de repasse, **parâmetro e não código** (D-N752). **Os valores são do contrato de cada empresa com cada provedor** (Q288-15: não existe padrão): **o ERP não traz valor inicial**, a carga é vazia e o usuário cadastra o contrato dele, com `Situacao_Valor` `provisorio` até conferir. Na Celcoin a comissão fica numa linha de `Natureza` = `comissao_recebida`, uma por tipo de operação.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pgto_Loja_Taxa** | *identificador* | --- |
+| **ID_Pgto_Loja_Canal** | *referência (Cad_Pgto_Loja_Canal)* | O canal. |
+| **ID_Tipo_Operacao** | *referência (Cad_Classe_Sistema, domínio = tipo_operacao_provedor)* | O tipo de operação. Domínio aberto; valores iniciais `pix_cobranca`, `boleto_pix`, `cartao_credito`, `cartao_debito`, `carteira`, `pagamento_conta` e `recarga`. |
+| **Natureza** | *enumeração {taxa_cobrada, comissao_recebida}* | Se a linha é taxa que o provedor cobra ou comissão que ele paga. |
+| **Percentual_Taxa** | *número (15,8), opcional* | O percentual. **Percentual, valor fixo ou os dois** (Q288-12); vale para as duas naturezas. |
+| **Valor_Fixo_Taxa** | *número (19,4), opcional* | O valor fixo por operação. |
+| **Prazo_Repasse_Dias** | *inteiro* | O prazo do repasse, em dias; é o que calcula `Data_Repasse_Prevista`. |
+| **Parcelas_Maximas** | *inteiro, opcional* | O máximo de parcelas, no cartão. |
+| **Situacao_Valor** | *enumeração {provisorio, confirmado}* | `provisorio` até o usuário conferir o contrato. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 72 --- entidade nova: Cad_Pgto_Loja_Taxa.*
+
+Cad_Comissao_Titularidade
+
+Seção 17.2. **De quem é a comissão**, por **regra**, **nunca fixo no código** (D-N752; Q288-17). A comissão pode ficar com a Mlegate **ou** com o cliente, e a regra diz, **para cada cliente, tipo de operação e canal**, quem fica com ela. **Precedência:** vence a regra **mais específica**: o cliente pesa mais, depois o tipo de operação, depois o canal; duas regras com a mesma combinação **não podem ter vigências que se cruzam**. **Sem nenhuma regra** vale o parâmetro `comissao_titular_padrao` (valor inicial `empresa`, provisório), que é a **regra de reserva**, não uma trava.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comissao_Titularidade** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa que apura (a Mlegate, em regra). |
+| **ID_Empresa_Origem** | *referência (Cad_Empresa), opcional* | O **cliente** a que a regra se aplica; **vazio = vale para todos**. |
+| **ID_Pgto_Loja_Canal** | *referência (Cad_Pgto_Loja_Canal), opcional* | O canal; vazio = todos os canais. |
+| **ID_Tipo_Operacao** | *referência (Cad_Classe_Sistema, domínio = tipo_operacao_provedor), opcional* | O tipo de operação (o mesmo domínio da taxa); vazio = todos. |
+| **Titular** | *enumeração {empresa, cliente, dividida}* | **Quem fica com a comissão.** |
+| **Percentual_Parte_Cliente** | *número (5,2), opcional* | De 0 a 100; **obrigatório quando `dividida`**; vale 100 quando `cliente` e 0 quando `empresa`. |
+| **Credito_Cai_Em** | *enumeração {empresa, cliente}, opcional* | **Em que conta o provedor credita**; só vale com `Titular` = `cliente` (nos outros casos o crédito cai na Mlegate). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 72 --- entidade nova: Cad_Comissao_Titularidade.*
+
+Mov_Comissao_Parceria
+
+Seção 17.2. **A apuração da comissão**, uma linha por operação que gera comissão. Serve aos três caminhos de Alberto: a **loja** do cliente do ERP, o **pagamento de contas e a recarga** feitos pela Celcoin e as **operações financeiras dos clientes de BPO** (PL15). A comissão **prevista é controle, não lançamento**: a **receita** (a parte da Mlegate) só é reconhecida **quando o crédito chega** (PL14). **Cada linha do extrato de comissão** da Celcoin é conferida com a operação (PL18). `Valor_Comissao` da cobrança passa a ser **calculado** a partir desta entidade.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comissao_Parceria** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa que **apura** a comissão (a Mlegate, em regra); **de quem é** a comissão diz o `Titular_Aplicado`. |
+| **ID_Empresa_Origem** | *referência (Cad_Empresa), opcional* | A empresa **cliente** que gerou a operação; vazio quando a operação veio de cliente de fora, por importação do relatório do provedor. |
+| **ID_Pgto_Loja_Canal** | *referência (Cad_Pgto_Loja_Canal)* | O canal (provedor e conta). |
+| **Origem_Tipo** | *enumeração {cobranca_loja, mensagem_banco, pagamento_conta, recarga, relatorio_provedor, outro}* | De onde veio a operação: a cobrança (`Mov_Pgto_Loja_Cobranca`), a mensagem do banco (`Mov_Banco_Mensagem`, do motor bancário) ou o item importado do extrato. |
+| **ID_Origem** | *referência genérica, opcional* | O registro de origem, conforme `Origem_Tipo`. |
+| **ID_Tipo_Operacao** | *referência (Cad_Classe_Sistema, domínio = tipo_operacao_provedor)* | O tipo de operação (o mesmo domínio da taxa). |
+| **Competencia** | *competência* | O mês de apuração. |
+| **Data_Operacao** | *data* | Quando a operação aconteceu. |
+| **Valor_Base** | *número (19,4)* | O valor da operação. |
+| **Percentual_Aplicado** | *número (15,8), opcional* | O que valia na data da operação, **copiado da taxa vigente**: o histórico não muda se a tabela mudar. |
+| **Valor_Fixo_Aplicado** | *número (19,4), opcional* | O valor fixo que valia na data da operação, copiado da taxa vigente. |
+| **Valor_Comissao_Prevista** | *número (19,4)* | **Calculado**: base vezes o percentual, mais o valor fixo. |
+| **Situacao** | *enumeração {prevista, creditada, creditada_parcial, divergente, sem_credito, cancelada}* | A situação da comissão. Sem crédito até o parâmetro `comissao_prazo_alerta_dias` (60) vira `sem_credito`, com alerta. |
+| **Valor_Comissao_Creditada** | *número (19,4), opcional* | O que **entrou de fato**. |
+| **Data_Credito** | *data, opcional* | Quando entrou; **a data não tem prazo conhecido** (Q288-12). |
+| **Origem_Valor** | *enumeração {tabela_do_contrato, informado_pelo_provedor}* | Se a previsão veio da tabela cadastrada ou do próprio extrato da Celcoin. |
+| **ID_Operacao_Externo** | *texto (80), opcional* | O identificador da operação **no extrato do provedor**: é o que liga a linha do extrato à operação (PL18). |
+| **Titular_Aplicado** | *enumeração {empresa, cliente, dividida}* | **Copiado de `Cad_Comissao_Titularidade` na data da operação** (PL17); o histórico não muda se a regra mudar. |
+| **Credito_Cai_Em_Aplicado** | *enumeração {empresa, cliente}* | A conta em que o crédito cai (copiada da regra). |
+| **Percentual_Parte_Cliente_Aplicado** | *número (5,2), opcional* | A parte do cliente na data da operação (copiada da regra). |
+| **Valor_Parte_Cliente** | *número (19,4), opcional* | **Calculado:** a parte do cliente, sobre o valor creditado quando houver e sobre o previsto antes disso. **A parte da Mlegate é a diferença** e não é guardada. |
+| **ID_Titulo_Repasse_Cliente** | *referência (Mov_Titulo), opcional* | O **título a pagar** gerado para o cliente quando o crédito cai na conta da Mlegate (PL17); segue a régua de aprovação do Contas a pagar. |
+
+*Revisão 72 --- entidade nova: Mov_Comissao_Parceria.*
+
+Mov_Pgto_Loja_Cobranca
+
+Seção 17.2. **A cobrança de loja.** Nasce de um **pedido de venda confirmado** (ou de um título) e o pedido dá **valor, pagador e origem** (PL2). **Cartão nunca entra no ERP** (PL1). **`paga` = o provedor confirmou; `repassada` = o dinheiro chegou** (PL5): o título só baixa no repasse, e a taxa entra como despesa nesse momento. Pedir de novo a mesma cobrança devolve a existente (PL3).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pgto_Loja_Cobranca** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa que recebe. |
+| **ID_Pgto_Loja_Canal** | *referência (Cad_Pgto_Loja_Canal)* | O canal. |
+| **Origem_Tipo** | *enumeração {pedido_venda, titulo, outro}* | De onde nasceu a cobrança. |
+| **ID_Origem** | *referência genérica, opcional* | O registro de origem, conforme `Origem_Tipo`. |
+| **ID_Pedido_Venda** | *referência (Mov_Pedido_Venda), opcional* | O pedido de venda. |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | O título. |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | O pagador. |
+| **Meio** | *enumeração {pix, cartao_credito, cartao_debito, carteira, boleto_pix}* | O meio de pagamento. |
+| **Valor_Cobranca** | *número (19,4)* | O valor cobrado. |
+| **Chave_Idempotencia** | *texto (80) --- identidade* | **Única. É o identificador do lojista** que vai ao provedor (PicPay `merchantChargeId` ou `referenceId`, Celcoin `ClientCode`); o ERP cria a chave, já que o PicPay não documenta idempotência (PL3). |
+| **ID_Cobranca_Externo** | *texto (100), opcional* | O identificador da cobrança no provedor. |
+| **Situacao** | *enumeração {criada, aguardando_pagamento, paga, repassada, expirada, cancelada, estornada_parcial, estornada, falhou}* | `paga` = o provedor confirmou; `repassada` = o dinheiro chegou e baixa o título (PL5). Cobrança expirada não recebe pagamento; o tardio vira análise (PL6). |
+| **Situacao_Provedor** | *texto (60), opcional* | O texto que o provedor devolveu. |
+| **Data_Criacao** | *data/hora* | Quando a cobrança foi criada. |
+| **Data_Expiracao** | *data/hora* | Quando a cobrança expira. |
+| **Data_Pagamento** | *data/hora, opcional* | Quando o provedor confirmou o pagamento. |
+| **Valor_Pago** | *número (19,4), opcional* | O que o provedor informou como pago. |
+| **Valor_Taxa** | *número (19,4), opcional* | A taxa informada pelo provedor. |
+| **Valor_Liquido** | *número (19,4), opcional* | O líquido informado pelo provedor. |
+| **Valor_Estornado** | *número (19,4), opcional* | O acumulado estornado (o aviso do PicPay traz `refundedAmount`); a soma dos estornos não passa do valor pago (PL7). |
+| **Valor_Comissao** | *número (19,4), opcional* | A comissão recebida (Celcoin; Q288-12): **campo calculado** a partir de `Mov_Comissao_Parceria`. |
+| **End_To_End_Id** | *texto (60), opcional* | O código do Pix (`endToEndId`): é a **chave para conferir o repasse** no extrato do banco (PL8). |
+| **Pix_Copia_Cola** | *texto longo, opcional* | **Devolvido pelo provedor, nunca recalculado.** |
+| **Url_Pagamento** | *texto, opcional* | **Devolvida pelo provedor, nunca recalculada.** |
+| **ID_Titulo_Baixa** | *referência (Mov_Titulo_Baixa), opcional* | A baixa feita no título, **no repasse** (PL5). |
+| **Data_Repasse_Prevista** | *data, opcional* | A prevista, pela taxa vigente (PL8); a cobrança `paga` há mais tempo que o prazo e sem repasse entra na lista de pendências da Tesouraria. |
+| **Data_Repasse** | *data, opcional* | A real. |
+
+*Revisão 72 --- entidade nova: Mov_Pgto_Loja_Cobranca.*
+
+Mov_Pgto_Loja_Evento
+
+Seção 17.2. **Cada aviso e cada consulta** ligado à cobrança. **Imutável, com trilha `nenhum`.** O pagamento vale por **aviso (com o token do cofre conferido) ou por consulta**; nunca se baixa título só pelo que a loja diz (PL4), e o aviso é processado **uma vez por identificador de evento** (PL11).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pgto_Loja_Evento** | *identificador* | --- |
+| **ID_Pgto_Loja_Cobranca** | *referência (Mov_Pgto_Loja_Cobranca)* | A cobrança. |
+| **Tipo_Evento** | *enumeração {aviso, consulta}* | Se o evento é um aviso do provedor ou uma consulta do ERP. |
+| **Situacao_Recebida** | *texto (60)* | A situação como o provedor a escreveu. |
+| **Data_Evento** | *data/hora* | Quando o provedor diz que aconteceu. |
+| **Data_Recebimento** | *data/hora* | Quando o ERP recebeu. |
+| **Corpo_Bruto** | *texto longo* | O corpo, como chegou. |
+| **Token_Valido** | *booleano* | Se o token do aviso conferiu com o do cofre. |
+| **Processado** | *booleano* | Se o evento já produziu efeito na cobrança. |
+
+*Revisão 72 --- entidade nova: Mov_Pgto_Loja_Evento.*
+
+Mov_Pgto_Loja_Estorno
+
+Seção 17.2. **O estorno**, total ou parcial, **só depois de paga** (PL7). Passa pela **régua de aprovação** acima de um valor (parâmetro `pgto_loja_estorno_aprovacao_valor`). **Antes do repasse** só cancela a cobrança, sem baixa a reverter; **depois do repasse** reverte a baixa do título.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pgto_Loja_Estorno** | *identificador* | --- |
+| **ID_Pgto_Loja_Cobranca** | *referência (Mov_Pgto_Loja_Cobranca)* | A cobrança estornada. |
+| **Valor_Estorno** | *número (19,4)* | O valor estornado. |
+| **Motivo** | *texto* | O motivo do estorno. |
+| **Situacao** | *enumeração {solicitado, concluido, recusado}* | A situação do estorno. |
+| **ID_Estorno_Externo** | *texto (100), opcional* | O identificador do estorno no provedor. |
+| **Chave_Idempotencia** | *texto (80) --- identidade* | **Única**: o estorno repetido não duplica. |
+| **Data_Solicitacao** | *data/hora* | Quando foi pedido. |
+| **Data_Conclusao** | *data/hora, opcional* | Quando o provedor concluiu. |
+| **ID_Usuario_Solicitante** | *referência (Cad_Usuario)* | Quem pediu. |
+| **Codigo_Retorno** | *texto (20), opcional* | O motivo de recusa do provedor, como prazo vencido ou limite. |
+| **ID_Titulo_Baixa_Estorno** | *referência (Mov_Titulo_Baixa), opcional* | A reversão da baixa do título, quando o estorno veio depois do repasse. |
+
+*Revisão 72 --- entidade nova: Mov_Pgto_Loja_Estorno.*
+
+Cad_Pgto_Loja_Retorno
+
+Seção 17.2. **A tabela de códigos de retorno** que o provedor devolve (cartão por bandeira, Pix, devolução). **A chave é provedor, meio, código e mensagem**, porque o mesmo código repete com outra regra. **Carga provisória a partir das tabelas do provedor**, não valores digitados no código (D-N752). Cartão recusado só tenta de novo se `Permite_Nova_Tentativa` for verdadeiro (PL12).
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pgto_Loja_Retorno** | *identificador* | --- |
+| **ID_Provedor** | *referência (Cad_Classe_Sistema, domínio = provedor_pagamento_loja)* | O provedor. |
+| **Meio** | *enumeração {pix, cartao_credito, cartao_debito, carteira, boleto_pix}* | O meio de pagamento. |
+| **Codigo** | *texto (20)* | O código que o provedor devolve. |
+| **Mensagem** | *texto (200)* | A mensagem que o provedor devolve. |
+| **Tipo** | *enumeração {aprovado, recusado, erro, devolucao}* | O que o código quer dizer. |
+| **Permite_Nova_Tentativa** | *booleano, opcional* | Se o cartão recusado com este código pode tentar de novo. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 72 --- entidade nova: Cad_Pgto_Loja_Retorno.*

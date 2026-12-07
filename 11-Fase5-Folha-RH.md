@@ -9,6 +9,14 @@ risco e segurança do trabalho, compliance eSocial (envio de eventos e
 caixa de mensagens), transparência salarial (Lei 14.611/2023), categoria
 sindical e benefícios, portal do colaborador e tabela salarial*
 
+*Revisão 41 --- consolidação da revisão 72 do dicionário (documentos 270, 274 e 265 e D-N777: Q270-8, Q270-9, Q270-10 e Q274-1): **2 entidades novas** (anexo, seção 36: as Tabelas 12 e 22 do eSocial, com vigência) e as regras de importação RM3, RM10, RM11 e RL7 aplicadas (sem campo novo).*
+
+*Revisão 40 --- consolidação da revisão 68 do dicionário (documentos 275, 276 e 277 (D-N752 a D-N761): tudo que tem validade vira parâmetro com vigência; EC 141/2026 e NT 07/2026; perda do DSR decidida pelo RH; cota de abono; histórico e ambiente de envio do eSocial): 3 entidades novas (anexo, seção 35: `Cad_Rh_Parametro_Abono`, `Mov_Esocial_Historico_Pedido` e `Mov_Esocial_Historico_Evento`); 7 entidades existentes alteradas (`Cad_Vinculo_Emprego` com `Novo_Cpf` e `Cpf_Desvinculado` e o valor `ec141_art8` em `Motivo_Exclusao_Jornada`; `Cad_Vinculo_Horario_Contratual` com `ID_Tipo_Jornada` e `ID_Tempo_Parcial` no lugar das enumerações; `Cad_Rh_Parametro_Dsr` com os critérios de atraso, a tolerância, o máximo de DSR perdidos e o regime; `Cad_Rh_Parametro_Jornada` com `ID_Cargo` e `Horas_Semanais_Padrao`; `Mov_Rh_Ponto_Abono` com `ID_Ficha_Evento`; `Mov_Rh_Dsr_Perda_Confirmacao` com os atrasos, a quantidade e a justificativa; `Mov_Esocial_Evento` com `ID_Ambiente_Envio`; as datas e listas escritas em regra passam a citar parâmetro de `Cad_Parametro_Vigente`, documento 01, seção 42); 9 domínios novos de `Cad_Classe_Sistema` (anexo, seção 35.4). A regra permanente: a validade se compara com a data de referência do fato (admissão, alteração, competência), nunca com a de hoje; sem parâmetro vigente a validação falha com ocorrência, nunca com padrão escondido.*
+
+*Revisão 39 --- consolidação da revisão 67 do dicionário (documento 270 (versão 4) (D-N741 a D-N745: importação do S-1000, o cadastro do empregador no eSocial; Q270-1 a Q270-7 respondidas)): 4 entidades existentes alteradas; importação do S-1000 pelo lote da folha externa: Formato_Arquivo xml_s1000 e 5 ocorrências novas; o S-1000 importado cadastra Cad_Rh_Empregador_Esocial e Cad_Rh_Empregador_Esocial_Isencao, confere com o participante da matriz e guarda o XML transmitido em Mov_Esocial_Evento; nenhum campo, entidade ou Carga novos (documento 270).*
+
+*Revisão 38 --- consolidação da revisão 66 do dicionário (documentos 267 (versão 6) e 268 (versão 2) (D-N731 a D-N735, D-N739, D-N736 e D-N737: importação do S-1005 e do S-1070; Q267-1 a Q267-7 e Q268-1 a Q268-8 respondidas)): 3 entidades existentes alteradas; importação do S-1005 (estabelecimento) e do S-1070 (processo) pelo lote da folha externa: Formato_Arquivo xml_s1005 e xml_s1070 e 8 ocorrências novas; os 5 campos do estabelecimento do eSocial que o S-1.3 não traz passam a opcionais (documentos 267 e 268).*
+
 *Revisão 37 --- consolidação da revisão 65 do dicionário (documento 265, versão 2 (D-N728 e D-N729: importação do S-1020; Q265-1 a Q265-6 respondidas)): 4 entidades existentes alteradas; importação do S-1020 (lotação tributária) pelo lote da folha externa: Formato_Arquivo xml_s1020 e 6 ocorrências novas; descrições das duas entidades de lotação (documento 265).*
 
 *Revisão 36 --- consolidação da revisão 64 do dicionário (documento 263, versão 4 (D-N720 a D-N723: importação do S-1010; Q263-1 a Q263-10 respondidas)): 3 entidades existentes alteradas; importação do S-1010 (tabela de rubricas) pelo lote da folha externa: Formato_Arquivo xml_s1010, Indicador_Apuracao sem_apuracao, Situacao cadastro_aplicado e 5 ocorrências novas; Cad_Rh_Verba criada com Contabilizavel vazio (documento 263).*
@@ -407,8 +415,8 @@ genérico, extensível, com status de envio/protocolo, e caixa de mensagem
 independente) e da migração (bases acumuladas e histórico trazido de
 sistema anterior), mas NÃO modela o layout XML de cada evento eSocial
 nem a integração técnica de transmissão em si (protocolo, certificado
-digital, ambiente de homologação/produção) --- isso é responsabilidade
-de uma camada de aplicação que consome Mov_Esocial_Evento, mesma
+digital) --- isso é responsabilidade
+de uma camada de aplicação que consome Mov_Esocial_Evento (o ambiente de envio, produção ou produção restrita, é dado do evento desde a revisão 68: ID_Ambiente_Envio), mesma
 filosofia já usada para CNAB/API bancária em Tesouraria. Também não
 modela as tabelas de parâmetro legal em si (alíquotas de INSS por faixa,
 tabela de IRRF, teto de FGTS) --- ficam como parametrização
@@ -976,7 +984,7 @@ a data de admissão e de desligamento originais.*
 | **ID_Endereco_Trabalho** | *referência (Cad_Participante_Endereco, opcional)* | Revisão 13 (D-N219): localTempDom do S-2200: endereço de trabalho do doméstico e do temporário. Obrigatório nas categorias 104 e 106 (mesmo padrão do processo trabalhista). |
 | **Numero_Processo_Alvara_Judicial** | *código (20), opcional* | Revisão 13 (D-N219): alvaraJudicial/nrProcJud do S-2200: alvará para menor de 14 anos em qualquer categoria, e de 14 a 16 anos em categoria diferente de aprendiz. |
 | **Sujeito_Controle_Jornada** | *booleano* | Adicionado nesta revisão (4): falso quando este vínculo está fora do capítulo de duração do trabalho da CLT --- sem ponto obrigatório, sem hora extra, sem banco de horas (seção 7). Quando falso, Motivo_Exclusao_Jornada, abaixo, é preenchido. |
-| **Motivo_Exclusao_Jornada** | *enumeração {cargo_confianca, atividade_externa, teletrabalho_tarefa}, opcional* | Preenchido só quando Sujeito_Controle_Jornada=falso: cargo_confianca (art. 62, II --- gestão, gratificação ≥40% do salário do cargo efetivo); atividade_externa (art. 62, I --- incompatibilidade ontológica de fixar horário, ex. vendedor externo); teletrabalho_tarefa (art. 62, III, Lei 14.442/2022 --- só teletrabalho POR PRODUÇÃO OU TAREFA exclui; teletrabalho por jornada, com controle remoto de horário, continua sujeito a ponto/hora extra normalmente, por isso este campo é independente de Local_Regime_Trabalho=teletrabalho). |
+| **Motivo_Exclusao_Jornada** | *enumeração {cargo_confianca, atividade_externa, teletrabalho_tarefa, ec141_art8}, opcional* | Preenchido só quando Sujeito_Controle_Jornada=falso: ec141_art8 (revisão 68, documento 277, seção 3.2; art. 8º da EC 141/2026 --- empregado com diploma de nível superior e remuneração mensal igual ou superior ao múltiplo do teto do RGPS do parâmetro `ec141_art8_multiplo_teto_rgps`, salvo liberalidade do empregador ou norma coletiva; não vale para empregado público; no eSocial vira `tpRegJor` 3 pelo parâmetro `esocial_regime_jornada_por_motivo`; **o ERP só avisa, não bloqueia, quando o cadastro não mostra o grau de instrução superior ou a remuneração; quem decide é o RH**); cargo_confianca (art. 62, II --- gestão, gratificação ≥40% do salário do cargo efetivo); atividade_externa (art. 62, I --- incompatibilidade ontológica de fixar horário, ex. vendedor externo); teletrabalho_tarefa (art. 62, III, Lei 14.442/2022 --- só teletrabalho POR PRODUÇÃO OU TAREFA exclui; teletrabalho por jornada, com controle remoto de horário, continua sujeito a ponto/hora extra normalmente, por isso este campo é independente de Local_Regime_Trabalho=teletrabalho). |
 | **ID_Agente_Integracao** | *referência (Cad_Participante, opcional)* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista: a instituição intermediária (ex.: CIEE) prevista pela Lei do Estágio (11.788/2008) e pela legislação de aprendizagem --- preenchido só quando Tipo_Categoria_Esocial/contexto indica estágio ou aprendiz. |
 | **ID_Categoria_Esocial** | *referência (Cad_Classe_Sistema, domínio = categoria_trabalhador_esocial)* | A categoria do trabalhador exigida pelo evento de admissão do eSocial (S-2200) --- ex.: empregado CLT geral, aprendiz, doméstico, dirigente sindical, entre as demais categorias da tabela oficial. Domínio aberto, mesmo padrão já usado para os demais cadastros oficiais externos deste dicionário. |
 | **ID_Regime_Previdenciario** | *referência (Cad_Classe_Sistema, domínio = regime_previdenciario), opcional* | Revisão 13 (D-N219): tpRegPrev do S-2200: rgps (1), rpps (2: RPPS, parlamentares e proteção social dos militares dos Estados e do DF), exterior (3: previdência no exterior) e spsmfa (4: sistema de proteção social dos militares das Forças Armadas). Obrigatório. O regime trabalhista (tpRegTrab) sai da categoria e do tipo de vínculo, sem campo próprio. Revisão 17 (D-N305): vira domínio de Cad_Classe_Sistema (regime_previdenciario: rgps 1, rpps 2, exterior 3, spsmfa 4, cada valor com o código do eSocial), para o eSocial poder ampliar a lista por nota técnica sem mudar o dicionário. |
@@ -986,6 +994,8 @@ a data de admissão e de desligamento originais.*
 | **Tipo_Aviso_Previo** | *enumeração {trabalhado, indenizado, descontado, dispensado_cumprimento}, opcional* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista (Lei 12.506/2011): preenchido só quando Data_Desligamento é preenchida. trabalhado/indenizado/dispensado_cumprimento no desligamento por iniciativa da empresa; descontado quando o colaborador pede demissão sem cumprir o aviso --- descontado dele, não pago pela empresa. |
 | **Dias_Aviso_Previo** | *número, opcional* | Proporcional ao tempo de serviço (30 dias + 3 por ano completo, até 90), conforme a Lei 12.506/2011 --- preenchido junto de Tipo_Aviso_Previo. |
 | **Data_Projecao_Termino** | *data, opcional* | A data de projeção do término do aviso prévio, para fins de contagem de estabilidade/prazo --- preenchida junto de Tipo_Aviso_Previo. |
+| **Novo_Cpf** | *CPF, opcional* | Revisão 68 (documento 277, lacuna L2): novoCPF do S-2299. Preenchido só quando o motivo de desligamento é o 36 da Tabela 19 do eSocial (mudança de CPF do trabalhador). O S-2200 seguinte, no dia seguinte ao S-2299, leva `tpAdmissao` 6 e o grupo `mudancaCPF` (CPF e matrícula anteriores e data, já em `Cad_Vinculo_Transferencia`); matrícula nova obrigatória, categoria, regime e data de admissão iguais ao contrato anterior. |
+| **Cpf_Desvinculado** | *booleano, opcional* | Revisão 68 (documento 277, lacuna L2): indCPFDesvinc do S-2299. Verdadeiro quando o CPF novo e o antigo **não estão vinculados na Receita**: nesse caso não há efeito automático no CNIS e na CTPS Digital. Só com `Novo_Cpf` preenchido. |
 | **ID_Gestor** | *referência (Cad_Vinculo_Emprego, autorreferência, opcional)* | O vínculo do gestor direto deste colaborador --- vazio quando não há gestor formal mapeado (ex.: o próprio topo da hierarquia). Adicionado para viabilizar a visão de banco de horas do gestor sobre sua equipe (seção 7), mas serve de base para qualquer necessidade futura de hierarquia organizacional, sem entidade própria de organograma nesta revisão. |
 | **ID_Evento_Ficha_Origem_Obito** | *referência (Mov_Rh_Ficha_Evento, opcional)* | Adicionado nesta revisão (5), pedido por Alberto: preenchido só quando ID_Motivo_Desligamento aponta para um motivo de óbito --- aponta para o evento de acidente de trabalho (Mov_Rh_Ficha_Evento com Tipo_Cat preenchido, seção 12) que originou a morte, quando aplicável. Vazio para óbito de causa não relacionada ao trabalho; também vazio para qualquer desligamento que não seja por óbito. |
 | **ID_Participante_Beneficiario_Obito** | *referência (Cad_Participante, opcional)* | Adicionado nesta revisão (5), pedido por Alberto para modelar o recebedor das verbas rescisórias em caso de óbito do colaborador --- cadastro único, reaproveitando Cad_Participante em vez de uma tabela própria de beneficiário, mesmo princípio \"cadastro único, papéis por contexto\" já usado no resto do dicionário. Preenchido só quando ID_Motivo_Desligamento aponta para um motivo de óbito; é este participante, não o colaborador falecido, que vira o ID_Participante do Mov_Titulo gerado pela rescisão (Contas a Pagar/Receber, seção 18) e do item de remessa bancária correspondente (Tesouraria). |
@@ -1001,6 +1011,8 @@ a data de admissão e de desligamento originais.*
 
 *Revisão 17 --- campos que saem: Conta_Cota_Pcd; campos renomeados: Regime_Previdenciario para ID_Regime_Previdenciario.*
 
+*Revisão 68 --- campos novos: Novo_Cpf, Cpf_Desvinculado; campos alterados: Motivo_Exclusao_Jornada (valor ec141_art8).*
+
 Regra do leiaute de importação de vínculos (revisão 13, documento 75, D-N215 a D-N224). Obrigatório na importação é o que o S-2200 exige para a categoria do trabalhador, com a mesma condição. A unidade de pagamento e a matrícula do eSocial são obrigatórias, e o indicador de admissão já enviada ao eSocial também (o recibo do S-2200 original é opcional). Condições principais, aplicadas na importação e no cadastro:
 
 | Condição | Campos exigidos |
@@ -1008,13 +1020,13 @@ Regra do leiaute de importação de vínculos (revisão 13, documento 75, D-N215
 | Categoria 104 (doméstico) | Regime trabalhista CLT, regime previdenciário RGPS, natureza urbana, endereço de trabalho; tempo parcial, se houver, só no código de 25 horas |
 | Categoria 102 (trabalhador rural) | Natureza da atividade rural |
 | Categorias 101, 102, 103, 105, 106, 107, 108 e 111 | Regime previdenciário não pode ser RPPS nem SPSMFA |
-| Categoria 103 (aprendiz) com admissão a partir de 22/04/2024 | Contrato por prazo determinado em dias |
+| Categoria 103 (aprendiz) com admissão a partir da data do parâmetro `esocial_vinculo_regra_2024_inicio` | Contrato por prazo determinado em dias |
 | Categoria 106 (temporário) | Grupo do temporário (Cad_Vinculo_Temporario), com hipótese legal, justificativa, estabelecimento do tomador e endereço de trabalho |
 | Contrato por prazo determinado (em dias ou por fato) | Cláusula assecuratória; em dias, data de término; por fato, objeto do contrato |
 | Regime previdenciário RPPS | Para o estatutário: tipo de plano, teto do RGPS e abono permanência; para o dependente: sexo, se a admissão não é cadastramento inicial |
 | Admissão por decisão judicial | Número do processo; matrícula nova criada para o evento quando o vínculo veio de S-2500 ou S-8200 |
-| Admissão anterior a 26/10/2026, celetista | infoCota derivado do cadastro de deficiência e de Reabilitado_Inss, sem campo no vínculo (revisão 17, D-N300) |
-| Estrangeiro com admissão a partir de 19/07/2021 | Tempo de residência |
+| Admissão anterior à data do parâmetro `esocial_infocota_fim_admissao`, celetista | infoCota derivado do cadastro de deficiência e de Reabilitado_Inss, sem campo no vínculo (revisão 17, D-N300) |
+| Estrangeiro com admissão a partir da data do parâmetro `esocial_estrangeiro_tmpresid_inicio` | Tempo de residência |
 | Categoria diferente de 111 | Horas semanais e horário noturno |
 
 Derivados, sem campo próprio: o regime trabalhista (tpRegTrab: 1 celetista, 2 estatutário e legislações específicas) vem da categoria e do tipo de vínculo; o cadIni vem da Data_Admissao contra Cad_Rh_Empregador_Esocial.Data_Inicio_Eventos_Nao_Periodicos; o tpRegJor vem de Sujeito_Controle_Jornada, Motivo_Exclusao_Jornada e Local_Regime_Trabalho; a data-base (dtBase) vem de Cad_Rh_Categoria_Sindical.Data_Base; o CNPJ do sindicato vem da categoria sindical e, sem sindicato representativo, é o do Ministério do Trabalho e Emprego (MOS, item 29.1, 37.115.367/0035-00), por carga de uma categoria "sem sindicato representativo" por empresa, sem campo novo (D-N224, Q75-6); a matrícula anotada por decisão judicial vem de Mov_Rh_Processo_Trabalhista_Contrato.
@@ -1624,7 +1636,7 @@ em períodos anteriores.*
 | **ID_Incidencia_Rpps** | *referência (Cad_Rh_Codigo_Incidencia, tributo = contribuicao_rpps, opcional)* | Adicionado na revisão 16 (Bloco 3). codIncCPRP. Só para vínculo estatutário. |
 | **ID_Incidencia_Pis_Pasep** | *referência (Cad_Rh_Codigo_Incidencia, tributo = pis_pasep, opcional)* | Adicionado na revisão 19 (NT 07/2026). codIncPisPasep do S-1010. Obrigatório, de forma explícita, quando o empregador vigente tem Tributa_Folha_Pis_Pasep verdadeiro (Cad_Rh_Empregador_Esocial), para a rubrica nunca assumir 00 por omissão (o leiaute presume 00 quando o campo não é informado, e a rubrica esquecida entraria com base zero, sem aviso). Vazio nos demais casos. |
 | **Sujeita_Teto_Remuneratorio** | *booleano* | Adicionado na revisão 16 (Bloco 3). tetoRemun: a rubrica entra no cálculo do teto constitucional do setor público. |
-| **Observacao_Esocial** | *texto, opcional* | Adicionado na revisão 16 (Bloco 3). Obrigatório para a rubrica informativa dedutora a partir de 23/11/2026 (NT 07/2026). |
+| **Observacao_Esocial** | *texto, opcional* | Adicionado na revisão 16 (Bloco 3). Obrigatório para a rubrica informativa dedutora a partir da data do parâmetro `esocial_rubrica_dedutora_obs_inicio` (NT 07/2026; revisão 68, D-N752). |
 | **Compoe_Media_Ferias** | *booleano* | Verdadeiro quando esta verba é variável e deve entrar na média usada para calcular férias (ex.: hora extra, comissão); falso para verbas fixas. Desmembrado nesta revisão (4) do antigo campo único Compoe_Media_Ferias_13 --- Alberto observou que pode existir verba que compõe a base de um dos dois cálculos (férias OU 13º) sem compor o outro, caso raro mas não descartado. A média em si nunca é armazenada --- é sempre uma consulta sobre Mov_Rh_Folha_Item de competências anteriores, filtrando pelas verbas com este campo verdadeiro (seção 9, migração). |
 | **Compoe_Media_Decimo_Terceiro** | *booleano* | Mesma lógica de Compoe_Media_Ferias, acima, agora para a base de 13º salário --- independente: uma verba pode ter um dos dois verdadeiro e o outro falso. |
 | **Reflete_Dsr** | *booleano* | Adicionado na revisão 21 (P-42). Verdadeiro quando o total desta verba no mês gera DSR (horas extras habituais, comissão, adicional noturno --- art. 7º da Lei 605, com a Lei 7.415/1985 e a Súmula 172 do TST). Falso nas verbas de salário fixo do mensalista (que já inclui o repouso) e nas verbas de DSR, para não calcular DSR sobre DSR. |
@@ -2529,6 +2541,14 @@ preservando a trilha de quem abonou o quê.*
                                                  entregue fora do prazo do ponto\",
                                                  \"falha do relógio de ponto reportada
                                                  pelo colaborador\".
+
+  **ID_Ficha_Evento**   *referência              Revisão 68 (documento 277, seção 3.5): o
+                        (Mov_Rh_Ficha_Evento,    comprovante do abono (o atestado ou
+                        opcional)*               documento no GED, com acesso restrito do
+                                                 RH). Vazio: o abono é sem comprovante,
+                                                 derivado e nunca gravado; só o abono sem
+                                                 comprovante consome a cota de
+                                                 Cad_Rh_Parametro_Abono.
   --------------------- ------------------------ ----------------------------------------
 
 *Efeito na apuração: um dia com Mov_Rh_Ponto_Abono correspondente deixa
@@ -2543,7 +2563,7 @@ documento, só referencia o dia; quando o abono se apoia num atestado, o
 atestado é anexado como Mov_Rh_Ficha_Evento (tipo \"Atestado Médico\",
 já dentro do catálogo genérico de ausência legal justificada citado na
 seção 12), e Mov_Rh_Ponto_Abono.Motivo descreve a ligação em texto
-livre, sem campo estruturado de referência cruzada nesta revisão.*
+livre, sem campo estruturado de referência cruzada nesta revisão. Revisão 68: o campo ID_Ficha_Evento passou a ser a referência estruturada, e o texto livre do Motivo fica só como descrição.*
 
 *Revisão 21: o abono continua sendo a decisão do gestor, e Mov_Rh_Ausencia classifica as faltas que não foram abonadas (Cad_Rh_Tipo_Ausencia define se descontam o dia e se fazem perder o DSR). O abono prevalece sobre a classificação.*
 
@@ -2655,6 +2675,11 @@ Nova na revisão 21 (P-42). Os parâmetros do descanso semanal remunerado por em
 | **Minimo_Faltas_Semana_Perde_Dsr** | *inteiro* | Quantas faltas da semana, com tipo Perde_Dsr e sem abono, fazem perder o DSR. Perde-se um DSR por semana, nunca um por falta. Decisão de Alberto (05/10/2026): 2 ou mais faltas na semana anterior. O valor 1 reproduz o art. 6º da Lei 605 (a lei não devolve a remuneração a quem não trabalhou "durante toda a semana anterior", ou seja, uma só falta injustificada já basta). Valor inicial 2, reafirmado por Alberto em 19/10/2026 (revisão 12, D-N208), alterável por empresa e por versão nova com vigência. A fonte do limite de 2 ("regra da Receita") não foi localizada; o 1 continua descrito como leitura do art. 6º da Lei 605. Revisão 15 (D-N234, Q74-6): texto de confirmação que o operador vê antes de descontar o DSR: "Nesta semana o colaborador tem {n} faltas sem abono do tipo perde DSR. Pela regra da empresa (mínimo de {limite} na semana), o descanso remunerado de {data} será descontado: {valor}. Confirmar o desconto?", com as opções confirmar o desconto e abonar as faltas. O texto não cita artigo de lei, porque a fonte do limite de 2 não foi localizada. |
 | **Falta_Faz_Perder_Feriado_Da_Semana** | ** | Decisão de Alberto: parâmetro por empresa. Verdadeiro quando a semana com perda de DSR perde também os feriados que caem nela. |
 | **Feriado_Trabalhado_Forma** | *enumeração {pagamento_em_dobro, folga_em_outro_dia}* | Forma padrão de compensar o feriado trabalhado (art. 9º da Lei 605: remuneração em dobro, salvo se o empregador determinar outro dia de folga). |
+| **Minimo_Atrasos_Semana_Perde_Dsr** | *inteiro, opcional* | Revisão 68 (documento 277, seção 3.5; D-N758): quantos atrasos na semana (acima da tolerância) contam como motivo para perder o DSR. **Vazio: o atraso nunca faz perder o DSR** (valor inicial, sem padrão escondido). Se este e `Minutos_Atraso_Semana_Perde_Dsr` estão preenchidos, qualquer um dispara. |
+| **Minutos_Atraso_Semana_Perde_Dsr** | *inteiro, opcional* | Revisão 68: total de minutos de atraso na semana que faz perder o DSR. Vazio: não conta por minutos. |
+| **Tolerancia_Atraso_Minutos** | *inteiro, opcional* | Revisão 68: atraso até este limite não conta como atraso. Vazio: sem tolerância. Os limites legais (CLT art. 58, § 1º) ficam nos parâmetros `clt_tolerancia_atraso_minutos` e `clt_tolerancia_atraso_maxima_dia_minutos`; este campo só pode **ampliar** a tolerância por norma coletiva, nunca ficar abaixo do que a lei desconsidera. |
+| **Maximo_Dsr_Perdidos_Semana** | *inteiro* | Revisão 68 (D-N760): quantos DSR a empresa pode perder por semana. **Valor inicial 1** (a regra de hoje, “nunca mais de um por semana”); com 2 repousos semanais a partir da EC 141/2026, quem muda é o RH, por linha nova com vigência. O ERP não deixa confirmar mais DSR do que o máximo vigente em Mov_Rh_Dsr_Perda_Confirmacao. |
+| **Regime_Trabalhista** | *enumeração {clt, estatutario, servidor_nulo}, opcional* | Revisão 68 (D-N758): nível opcional do parâmetro pelo regime do vínculo (Cad_Vinculo_Emprego.Regime_Trabalhista), porque no órgão público o estatutário segue o estatuto do ente e o celetista a CLT e a norma coletiva. Precedência: a linha mais específica vence (regime com categoria sindical, categoria, regime, empresa). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -2662,6 +2687,8 @@ Nova na revisão 21 (P-42). Os parâmetros do descanso semanal remunerado por em
 *Revisão 12 --- campos alterados: Minimo_Faltas_Semana_Perde_Dsr.*
 
 *Revisão 15 --- campos alterados: Minimo_Faltas_Semana_Perde_Dsr.*
+
+*Revisão 68 --- campos novos: Minimo_Atrasos_Semana_Perde_Dsr, Minutos_Atraso_Semana_Perde_Dsr, Tolerancia_Atraso_Minutos, Maximo_Dsr_Perdidos_Semana, Regime_Trabalhista.*
 
 Cad_Rh_Feriado_Ponte
 
@@ -2704,13 +2731,13 @@ Nova na revisão 21 (P-42), pedida por Alberto (05/10/2026). O feriado ponte: o 
 
 *Município de trabalho e feriados: o município de trabalho do vínculo no dia é Cad_Vinculo_Lotacao.ID_Municipio_Trabalho, quando preenchido, ou o município do estabelecimento da lotação; vale também para trabalho externo, teletrabalho e híbrido, que seguem o município em que o vínculo está registrado na empresa (decisão de Alberto). Um dia de Cad_Feriado conta para o vínculo quando Vale_Descanso_Trabalhista é verdadeiro e: a abrangência é nacional; ou é estadual e o estado é o do município de trabalho; ou é municipal e o município é o de trabalho. A Lei 9.093/1995 define os feriados civis (lei federal, data magna do estado, centenário do município) e limita os religiosos a quatro por município, incluída a Sexta-Feira da Paixão; passar de quatro gera aviso, sem bloqueio.*
 
-*Dias de repouso e dias úteis: os dias de repouso do mês vêm da escala do vínculo (Cad_Rh_Escala e Cad_Vinculo_Horario_Contratual.Tipo_Jornada), não necessariamente o domingo (a lei diz "preferentemente aos domingos"); feriado que cai em dia de repouso conta uma vez. Os dias úteis seguem Cad_Rh_Parametro_Dsr.Criterio_Dias_Uteis. A fórmula de uma verba pode usar as variáveis de calendário DIAS_UTEIS_MES, DIAS_REPOUSO_MES e DSR_PERDIDOS_MES, e as semanais TAREFAS_SEMANA e DIAS_TRABALHADOS_SEMANA, todas calculadas pelo motor e nunca armazenadas.*
+*Dias de repouso e dias úteis: os dias de repouso do mês vêm da escala do vínculo (Cad_Rh_Escala e Cad_Vinculo_Horario_Contratual.ID_Tipo_Jornada), não necessariamente o domingo (a lei diz "preferentemente aos domingos"); feriado que cai em dia de repouso conta uma vez. Os dias úteis seguem Cad_Rh_Parametro_Dsr.Criterio_Dias_Uteis. A fórmula de uma verba pode usar as variáveis de calendário DIAS_UTEIS_MES, DIAS_REPOUSO_MES e DSR_PERDIDOS_MES, e as semanais TAREFAS_SEMANA e DIAS_TRABALHADOS_SEMANA, todas calculadas pelo motor e nunca armazenadas.*
 
 *Perda do DSR: a semana é a que antecede cada dia de repouso, contada do repouso anterior (de domingo a sábado no caso comum). Perde-se um DSR na semana em que o vínculo tem, sem abono, ao menos Minimo_Faltas_Semana_Perde_Dsr ausências cujo tipo tem Perde_Dsr; nunca mais de um por semana. Se Falta_Faz_Perder_Feriado_Da_Semana é verdadeiro, a semana com perda também perde os feriados que caem nela. Na jornada reduzida, a frequência exigida é a dos dias em que o vínculo tem de trabalhar (art. 6º, §3º), lidos da escala. O abono (Mov_Rh_Ponto_Abono) e o dia de ponte nunca contam como ausência.*
 
 *Horista: DSR = horas normais pagas do mês ÷ dias úteis × (dias de repouso − DSR perdidos) × valor da hora normal, em verba própria (Cad_Rh_Parametro_Dsr.ID_Verba_Dsr_Horista). O bruto do horista já sai com as faltas e os DSR perdidos descontados, então não há desconto adicional na base de INSS, FGTS e IRRF. Com Dsr_Incorporado_Hora verdadeiro, o motor não gera a verba. Um conjunto de exemplos com faltas e sem faltas foi conferido com o guia "DSR - Horista" (Guia Trabalhista) e reproduz seus valores.*
 
-*Reflexo sobre variáveis: cada Cad_Rh_Verba com Reflete_Dsr (horas extras habituais, comissão, adicional noturno) gera o DSR sobre ela, em cálculo separado do salário fixo: total da verba no mês ÷ dias úteis × dias de repouso, na verba indicada em ID_Verba_Dsr_Reflexo (art. 7º, alíneas a e b, da Lei 605, com a redação da Lei 7.415/1985). Evita-se o cálculo de DSR sobre DSR (a verba de reflexo não pode ter Reflete_Dsr). Quanto à média de férias, 13º, aviso prévio e FGTS: pelo Tema 9 do TST (OJ 394 da SBDI-1), a majoração do DSR pelas horas extras habituais trabalhadas a partir de 20/03/2023 repercute nessas parcelas; antes dessa data não repercutia (bis in idem). A inclusão é controlada por Compoe_Media_Ferias e Compoe_Media_Decimo_Terceiro da verba de reflexo, que têm vigência, e o Mov_Rh_Processo_Trabalhista_Apuracao respeita a data.*
+*Reflexo sobre variáveis: cada Cad_Rh_Verba com Reflete_Dsr (horas extras habituais, comissão, adicional noturno) gera o DSR sobre ela, em cálculo separado do salário fixo: total da verba no mês ÷ dias úteis × dias de repouso, na verba indicada em ID_Verba_Dsr_Reflexo (art. 7º, alíneas a e b, da Lei 605, com a redação da Lei 7.415/1985). Evita-se o cálculo de DSR sobre DSR (a verba de reflexo não pode ter Reflete_Dsr). Quanto à média de férias, 13º, aviso prévio e FGTS: pelo Tema 9 do TST (OJ 394 da SBDI-1), a majoração do DSR pelas horas extras habituais trabalhadas a partir da data do parâmetro `tst_tema9_inicio` repercute nessas parcelas; antes dessa data não repercutia (bis in idem). A inclusão é controlada por Compoe_Media_Ferias e Compoe_Media_Decimo_Terceiro da verba de reflexo, que têm vigência, e o Mov_Rh_Processo_Trabalhista_Apuracao respeita a data.*
 
 *Mensalista e quinzenalista: o repouso já está embutido no salário (art. 7º, §2º) quando o cálculo do salário e dos descontos usa 30 ou 15 diárias; não há verba de DSR sobre o salário fixo. A falta cujo tipo tem Desconta_Dia desconta o dia e, se tem Perde_Dsr e a regra de perda se cumpre, desconta também o repouso, pela Formula da verba de desconto. Tarefeiro e trabalho em domicílio (art. 7º, alíneas c e d): o motor entrega as variáveis semanais (tarefas e dias trabalhados) à Formula; o em domicílio usa a produção da semana dividida por 6.*
 
@@ -3115,9 +3142,9 @@ de fato transmitido.*
 | **ID_Tipo_Evento** | *referência (Cad_Classe_Sistema, domínio = tipo_evento_esocial)* | O código/nome do evento (ex.: S-2200, S-1200, S-2299) --- domínio aberto: a Receita Federal publica um novo evento e a Mlegate só cadastra um novo valor aqui, nunca uma nova tabela. |
 | **Origem_Tipo** | *enumeração {cad_vinculo_emprego, mov_rh_folha_apuracao, mov_rh_ficha_evento, condicao_risco, mov_rh_processo_trabalhista, mov_rh_processo_trabalhista_apuracao, cad_rh_empregador_esocial, outro}* | Referência genérica de qual registro deste módulo originou o evento --- mesmo padrão Origem_Tipo/ID_Origem já usado em todo o dicionário (Mov_Aprovacao_Instancia, Mov_Lote_Lancamento, Mov_Estoque_Condicao, entre outros). condicao_risco: adicionado para o evento S-2240 (condições ambientais do trabalho), originado da combinação de condições de cargo/área vigentes para o vínculo (seção 13), não de um evento pontual como os demais. Revisão 16: mov_rh_processo_trabalhista (S-2500) e mov_rh_processo_trabalhista_apuracao (S-2501) acrescentados, para que o envio dos eventos do processo trabalhista fique rastreado como os demais. cad_rh_empregador_esocial: adicionado na revisão 17 (Bloco 4) para o evento S-1000. |
 | **ID_Origem** | *identificador do registro de origem, opcional* | Conforme Origem_Tipo: ID_Vinculo (admissão/desligamento/alteração contratual), ID_Apuracao (remuneração/pagamentos, inclusive pagamento_autonomo), ID_Evento_Ficha (afastamento/exame/acidente --- seção 12) ou ID_Vinculo também para condicao_risco (a combinação de condições vigentes é resolvida por consulta a partir do vínculo, seção 13, não por um único registro de origem); vazio para um evento sem origem estruturada neste módulo (Origem_Tipo=outro). |
-| **Xml_Evento** | *texto, opcional* | O XML efetivamente montado para envio, quando já gerado --- guardado como registro do que foi de fato transmitido, fidelidade ao valor real, mesmo critério já usado em Mov_Remessa_Bancaria_Item (Tesouraria). |
+| **Xml_Evento** | *texto, opcional* | O XML efetivamente montado para envio, quando já gerado --- guardado como registro do que foi de fato transmitido, fidelidade ao valor real, mesmo critério já usado em Mov_Remessa_Bancaria_Item (Tesouraria). Revisão 67 (documento 270; Q270-5, D-N743): o **S-1000 importado também guarda o XML**, como veio no arquivo (diferente do S-2200 importado, D-N218, que não guarda). |
 | **Status** | *enumeração {pendente, enviado, processando, aceito, rejeitado, retificado}* | --- |
-| **Evento_Importado** | *booleano* | Revisão 13 (D-N219): Verdadeiro quando o evento foi enviado ao eSocial antes do ERP e entrou por importação: sem XML e sem data de envio do ERP (D-N218). Revisão 15 (D-N234, Q75-4 e Q75-5): divergência entre a unidade de pagamento ou as horas importadas e o eSocial gera aviso ao RH, e o S-2206 só sai com a confirmação dele; o vínculo importado que nunca foi enviado vai por envio direto, sem a confirmação do lote pelo RH (Revisão 19, D-N301): o retorno do eSocial é tratado pelo catálogo Cad_Esocial_Ocorrencia (ocorrência "já existe": o evento passa a aceito como importado e o RH é avisado; os demais erros são corrigidos e reenviados). Antes do primeiro S-2200 de vínculo importado, o ERP consulta o eSocial pelo trabalhador, se o serviço de consulta permitir; achando vínculo com outra matrícula, não envia e manda o caso ao RH com as duas matrículas (D-N303). A conferir no manual do eSocial: o código de "registro já existe", a existência do serviço de consulta e o caminho de correção da matrícula. |
+| **Evento_Importado** | *booleano* | Revisão 13 (D-N219): Verdadeiro quando o evento foi enviado ao eSocial antes do ERP e entrou por importação: sem XML e sem data de envio do ERP (D-N218). Revisão 15 (D-N234, Q75-4 e Q75-5): divergência entre a unidade de pagamento ou as horas importadas e o eSocial gera aviso ao RH, e o S-2206 só sai com a confirmação dele; o vínculo importado que nunca foi enviado vai por envio direto, sem a confirmação do lote pelo RH (Revisão 19, D-N301): o retorno do eSocial é tratado pelo catálogo Cad_Esocial_Ocorrencia (ocorrência "já existe": o evento passa a aceito como importado e o RH é avisado; os demais erros são corrigidos e reenviados). Antes do primeiro S-2200 de vínculo importado, o ERP consulta o eSocial pelo trabalhador, se o serviço de consulta permitir; achando vínculo com outra matrícula, não envia e manda o caso ao RH com as duas matrículas (D-N303). A conferir no manual do eSocial: o código de "registro já existe", a existência do serviço de consulta e o caminho de correção da matrícula. Revisão 67 (documento 270; Q270-5, D-N743 e D-N745): **cada evento `evtInfoEmpregador` lido na importação do S-1000** (inclusão, alteração e exclusão; a exclusão não é aplicada, mas foi transmitida) gera um evento com `Origem_Tipo` = `cad_rh_empregador_esocial`, `ID_Origem` = a versão do empregador criada (a exclusão aponta para a versão que alvejou), `Status` = `aceito`, `Evento_Importado` verdadeiro, **`Xml_Evento` = o XML do evento**, sem `Numero_Recibo` e sem `Data_Hora_Envio`. Cada transmissão é um evento, e a última versão enviada é a da versão com o evento aceito mais recente; o ERP não gera S-1000 para versão que veio do eSocial. |
 | **Numero_Recibo** | *código (até 40), opcional* | Preenchido quando Status=aceito --- o protocolo devolvido pelo eSocial. Revisão 13 (D-N218): fica vazio quando o evento é importado sem recibo (o recibo do S-2200 original é opcional na importação; sem ele o ERP não retifica o original, mas o S-2206 e os eventos periódicos funcionam, porque se identificam por CPF e matrícula). |
 | **Data_Hora_Envio** | *data/hora, opcional* | --- |
 | **ID_Evento_Retificado** | *referência (Mov_Esocial_Evento, opcional)* | Autorreferência: preenchida quando este evento é uma RETIFICAÇÃO de um evento anterior --- aponta para o evento original, nunca o sobrescrevendo. |
@@ -3126,12 +3153,17 @@ de fato transmitido.*
 | **Mensagem_Validacao_Esquema** | *texto, opcional* | Erros do esquema, campo a campo, para o usuário corrigir. |
 | **Data_Hora_Validacao** | *data/hora, opcional* | Adicionado na revisão 16 (Bloco 3). |
 | **ID_Certificado** | *referência (Cad_Certificado_Digital, opcional)* | Certificado que assinou o envio (Fase 8 --- Jurídico, seção 12). |
+| **ID_Ambiente_Envio** | *referência (Cad_Classe_Sistema, domínio = ambiente_envio)* | Revisão 68 (documento 277, seção 5.3; D-N759): **obrigatório**. O ambiente em que o evento nasce e é enviado: `producao` (tpAmb 1, **o padrão sempre**, sem preferência gravada por usuário nem por empresa) ou `producao_restrita` (tpAmb 2). O XML leva o mesmo `tpAmb`. Os valores 7, 8 e 9 do tpAmb são de uso interno do governo e **não são oferecidos**. **Isolamento do teste:** o evento de `producao_restrita` não marca o fato de origem como enviado; o recibo de teste não é recibo oficial (só o evento aceito em `producao` vale como `Numero_Recibo` para retificar, excluir, guia, FGTS e DCTFWeb); os totalizadores devolvidos em teste não alimentam a folha, a guia, o FGTS nem a conferência; retificação e exclusão só apontam para evento do mesmo ambiente; a precedência (erro 407) vale dentro de cada ambiente. Enviar em `producao_restrita` exige a permissão `enviar_em_producao_restrita` (anexo 35.5). |
 
 *Revisão 13 --- campos novos: Evento_Importado; campos alterados: Numero_Recibo.*
 
 *Revisão 15 --- campos alterados: Evento_Importado.*
 
 *Revisão 19 --- campos alterados: Evento_Importado.*
+
+*Revisão 67 --- campos alterados: Xml_Evento, Evento_Importado (descrições; S-1000 importado guarda o XML, documento 270).*
+
+*Revisão 68 --- campos novos: ID_Ambiente_Envio.*
 
 Envio único do S-2200 (revisão 13, documento 75, D-N217 e D-N218). A matrícula é a chave do contrato e o eSocial recusa o evento se já existir, para o mesmo empregador, trabalhador com a mesma matrícula. O ERP aplica a mesma regra: para cada empregador e matrícula, no máximo um S-2200 original (sem ID_Evento_Retificado) com status pendente, enviado, em processamento ou aceito; o ERP rejeita a geração de um segundo, sem esperar o eSocial recusar. O rejeitado não conta como enviado: fica no histórico e pode ser corrigido e reenviado como novo S-2200 original. Depois do aceite, a mudança do contrato vai por S-2206, e a correção do próprio S-2200 por retificação ou, no caso da categoria errada, por exclusão e novo envio; nunca por novo S-2200 com a mesma matrícula. Vínculo importado já admitido no eSocial: o importador grava uma linha de tipo S-2200, status aceito e Evento_Importado verdadeiro, sem XML e sem data de envio do ERP; o indicador de admissão já enviada é obrigatório e o recibo é opcional. Vínculo importado que nunca foi enviado: o evento fica pendente e o ERP gera o S-2200 uma única vez, com o cadIni pela data de início do empregador. Se a unidade de pagamento ou as horas importadas divergirem do que o eSocial já tem, o ERP avisa o RH, e o S-2206 só sai com a confirmação dele (Q75-4 e Q75-5).
 
@@ -3158,7 +3190,7 @@ transformados no trio de vigência. Ele não existia no dicionário. As
 regras de "só vale se" do leiaute entram na descrição de cada campo e
 são validadas pelo motor de regras antes do envio, junto com a validação
 de esquema. O indicador indOptRegEletron deixa de ser enviado a partir
-de 02/2026; o campo fica só para o histórico. O indicador indSiafi está
+da data do parâmetro `esocial_campo_proibido_desde`; o campo fica só para o histórico. O indicador indSiafi está
 no leiaute S-1.3 consolidado até a NT 07/2026, mas ainda não no pacote
 XSD de 26/10/2026; o campo existe e só é enviado quando o esquema
 vigente o aceitar. O ente federativo responsável é
@@ -3170,7 +3202,8 @@ Cad_Rh_Empregador_Esocial
 Nova na revisão 17 (Bloco 4). O S-1000: dados do empregador no eSocial, um por empresa e por
 vigência. A inscrição enviada vem do participante da matriz e tem 8
 posições (raiz do CNPJ), ou 14 para a administração direta federal
-(101-5, 104-0, 107-4, 116-3 e 134-1).
+(as naturezas da lista do parâmetro `s1000_natureza_inscricao_completa`).
+ Revisão 67 (documento 270; D-N741 a D-N745): **o S-1000 importado cadastra este empregador** (lote `xml_s1000`, `Mov_Rh_Folha_Externa_Lote`), **sem criar empresa nem filial**. **Os dados do bloco vêm do participante da matriz da empresa** (`Cad_Filial.ID_Participante` da filial com `Indicador_Matriz`): a inscrição, a natureza jurídica (`Cad_Participante.ID_Natureza_Juridica`, versão vigente no `iniValid`; `Cad_Empresa.ID_Natureza_Juridica` como segunda fonte) e o ente federativo responsável; **esta entidade guarda só as escolhas do empregador** que o participante não tem. **A importação confere o evento com o participante** (raiz do CNPJ, ente federativo, natureza) e **nunca grava no participante nem em `Cad_Empresa`**. **A alteração cria nova vigência**: a versão anterior encerra no dia anterior e **nada é sobrescrito**. O evento **não traz** a data de início dos eventos não periódicos nem a forma de envio do órgão público: a inclusão os deixa vazios e **avisa o RH**, e a alteração **copia** o valor da versão anterior; todos os outros campos são **substituídos** pelo que o evento traz (**ausente = falso ou vazio**). Só **pessoa jurídica**: CPF e as classificações 21 e 22 são barrados. **O S-1000 transmitido é guardado**: cada evento lido vira um `Mov_Esocial_Evento` aceito e importado com o XML (ver `Mov_Esocial_Evento`), e a última versão enviada é a da versão com o evento aceito mais recente.
 
 *Vigência: sim --- a classificação tributária, as opções e o EFR mudam
 por decisão da empresa ou da lei; o histórico serve à retificação de
@@ -3179,21 +3212,21 @@ períodos passados.*
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Empregador_Esocial** | *identificador* | --- |
-| **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | --- |
-| **Data_Inicio_Eventos_Nao_Periodicos** | *data, opcional* | Revisão 13 (D-N219): A data a partir da qual o empregador deve enviar os eventos não periódicos ao eSocial. Define o cadIni do S-2200: vínculo cujo ingresso é anterior a essa data é cadastramento inicial; igual ou posterior é admissão (D-N223). Obrigatória para quem envia S-2200; quem informa é o contador, por empregador, na implantação (Q75-2). |
-| **ID_Classificacao_Tributaria** | *referência (Cad_Classe_Sistema, domínio = classificacao_tributaria_contribuinte)* | classTrib, Tabela 08. Os códigos 21 e 22 exigem inscrição por CPF (não modelado). Para administração pública só valem 80, 85 e 99. |
-| **Indicador_Cooperativa** | *enumeração {nao_e, de_trabalho, de_producao, outras}* | indCoop, valores 0 a 3. Só pode ser diferente de 0 se a natureza jurídica for 214-3. |
+| **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | Revisão 67 (documento 270; Q270-1): no S-1000 importado é a **empresa do lote**; a raiz do CNPJ do evento tem de ser a do participante da matriz (`empresa_divergente`). |
+| **Data_Inicio_Eventos_Nao_Periodicos** | *data, opcional* | Revisão 13 (D-N219): A data a partir da qual o empregador deve enviar os eventos não periódicos ao eSocial. Define o cadIni do S-2200: vínculo cujo ingresso é anterior a essa data é cadastramento inicial; igual ou posterior é admissão (D-N223). Obrigatória para quem envia S-2200; quem informa é o contador, por empregador, na implantação (Q75-2). Revisão 67 (documento 270; Q270-3): o S-1000 **não traz** este dado; a inclusão importada o deixa **vazio e avisa o RH**, e a alteração importada **copia** o da versão anterior. |
+| **ID_Classificacao_Tributaria** | *referência (Cad_Classe_Sistema, domínio = classificacao_tributaria_contribuinte)* | classTrib, Tabela 08. Os códigos 21 e 22 exigem inscrição por CPF (não modelado). Para administração pública só valem 80, 85 e 99. Revisão 67 (documento 270; Q270-1 e Q270-2): código que o domínio não tem = `classificacao_desconhecida`; **21 e 22** são barrados na importação (`inscricao_nao_suportada`). O R-1000 da Reinf continua alertando, sem bloquear, quando a classificação dele difere da desta versão. |
+| **Indicador_Cooperativa** | *enumeração {nao_e, de_trabalho, de_producao, outras}* | indCoop, valores 0 a 3. Só pode ser diferente de 0 se a natureza jurídica estiver na lista do parâmetro `s1000_natureza_indcoop` (revisão 68). |
 | **Indicador_Construtora** | *booleano* | indConstr, obrigatório para pessoa jurídica. |
-| **Indicador_Desoneracao_Folha** | *enumeração {nao_aplicavel, empresa_enquadrada, municipio_enquadrado}* | indDesFolha, valores 0 a 2. O valor 1 exige classTrib 02, 03 ou 99. O valor 2 só vale para as naturezas 103-1, 106-6, 124-4 e 133-3. |
+| **Indicador_Desoneracao_Folha** | *enumeração {nao_aplicavel, empresa_enquadrada, municipio_enquadrado}* | indDesFolha, valores 0 a 2. O valor 1 exige classTrib da lista do parâmetro `s1000_classtrib_inddesfolha_1`. O valor 2 só vale para as naturezas da lista do parâmetro `s1000_natureza_inddesfolha_2` (revisão 68). |
 | **Opcao_Contribuicao_Produtor_Rural** | *enumeração {comercializacao, folha}, opcional* | indOpcCP, só para classTrib 07 ou 21. Vazio significa comercialização. |
-| **Micro_Pequena_Empresa** | *booleano* | indPorte. Não vale para classTrib 21 e 22. |
-| **Opcao_Registro_Eletronico** | *booleano, opcional* | indOptRegEletron. Não é mais enviado a partir de 02/2026; guardado só para o histórico. |
-| **ID_Ente_Federativo_Responsavel** | *referência (Cad_Ente_Federativo_Responsavel, opcional)* | cnpjEFR. Obrigatório e exclusivo quando a natureza jurídica é do grupo 1 (administração pública) da tabela CONCLA (campo Grupo de Cad_Natureza_Juridica). |
-| **Forma_Envio_Orgao_Publico** | *enumeração {unificada, nao_unificada}, opcional* | Vem do MOS, item 7.3, e não existe no XSD. Na unificada, o S-1000 de um órgão traz outros CNPJs no S-1005; na não unificada, cada raiz envia o seu S-1000 e o seu fechamento. |
+| **Micro_Pequena_Empresa** | *booleano* | indPorte. Não vale para classTrib 21 e 22. Revisão 67 (documento 270; D-N742): **não deriva** de `Cad_Participante.Regime_Tributario` (ME e EPP são porte, não regime); vem do evento, ausente = falso. |
+| **Opcao_Registro_Eletronico** | *booleano, opcional* | indOptRegEletron. Não é mais enviado a partir da data do parâmetro `esocial_campo_proibido_desde` (chave `S-1000.indOptRegEletron`); guardado só para o histórico. Revisão 67 (documento 270): o S-1000 importado só o traz se `iniValid` for anterior à data desse parâmetro; ausente = vazio. |
+| **ID_Ente_Federativo_Responsavel** | *referência (Cad_Ente_Federativo_Responsavel, opcional)* | cnpjEFR. Obrigatório e exclusivo quando a natureza jurídica é do grupo 1 (administração pública) da tabela CONCLA (campo Grupo de Cad_Natureza_Juridica). Revisão 67 (documento 270; Q270-7, D-N742): **a fonte é o participante da matriz** (`Cad_Participante.ID_Ente_Federativo`, versão vigente no `iniValid`) e **este campo guarda o valor que foi enviado** (como o R-1000 guarda a sua cópia). Na importação, `cnpjEFR` que o cadastro de entes não tem = `ente_desconhecido`; **diferente do ente do participante** = `participante_divergente` (barra o lote); participante sem ente = aviso. |
+| **Forma_Envio_Orgao_Publico** | *enumeração {unificada, nao_unificada}, opcional* | Vem do MOS, item 7.3, e não existe no XSD. Na unificada, o S-1000 de um órgão traz outros CNPJs no S-1005; na não unificada, cada raiz envia o seu S-1000 e o seu fechamento. Revisão 67 (documento 270; Q270-3): o S-1000 importado **não traz** este dado; a inclusão o deixa vazio e a alteração **copia** o da versão anterior. |
 | **Data_Transformacao_Lei_11096** | *data, opcional* | dtTrans11096. Tem de ser posterior a 21/11/2005 e não pode ser futura; não vale para classTrib 21 e 22. |
 | **Tributa_Folha_Pis_Pasep** | *booleano* | indTribFolhaPisPasep. |
-| **Pertence_Irrf** | *booleano, opcional* | indPertIRRF. Só para as naturezas 126-0, 127-9, 129-5 e 130-9. |
-| **Usa_Siafi** | *booleano, opcional* | indSiafi. Só para órgãos federais com as naturezas 101-5, 104-0, 107-4, 110-4, 113-9, 116-3, 125-2, 128-7, 131-7, 134-1, 201-1 e 203-8. |
+| **Pertence_Irrf** | *booleano, opcional* | indPertIRRF. Só para as naturezas da lista do parâmetro `s1000_natureza_indpertirrf` (revisão 68). |
+| **Usa_Siafi** | *booleano, opcional* | indSiafi. Só para órgãos federais com as naturezas da lista do parâmetro `s1000_natureza_indsiafi` (revisão 68, D-N752: a lista deixou de ficar no texto). Revisão 67 (documento 270): `indSiafi` só existe no esquema a partir da data do parâmetro `esocial_campo_disponivel_desde` (chave `S-1000.indSiafi`); arquivo anterior com ele dá `xml_fora_do_esquema`; ausente = vazio. |
 | **Acordo_Isencao_Multa** | *booleano, opcional* | infoOrgInternacional/indAcordoIsenMulta, só para organismos internacionais. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente). |
@@ -3201,11 +3234,14 @@ períodos passados.*
 
 *Revisão 13 --- campos novos: Data_Inicio_Eventos_Nao_Periodicos.*
 
+*Revisão 67 --- campos alterados: ID_Empresa, Data_Inicio_Eventos_Nao_Periodicos, ID_Classificacao_Tributaria, Micro_Pequena_Empresa, Opcao_Registro_Eletronico, ID_Ente_Federativo_Responsavel, Forma_Envio_Orgao_Publico, Usa_Siafi (descrições; documento 270).*
+
 Cad_Rh_Empregador_Esocial_Isencao
 
 Nova na revisão 17 (Bloco 4). Os dadosIsencao do S-1000 (certificado de entidade beneficente,
 como o CEBAS, e similares), um por empresa e por vigência, opcional. A
 vigência precisa estar contida na do S-1000.
+ Revisão 67 (documento 270; Q270-6, D-N741 a D-N745): o S-1000 importado cria **uma linha de isenção por versão do empregador que traz o `dadosIsencao`, com a mesma `Vigencia_Inicio` e a mesma `Vigencia_Fim` da versão** (o esquema não dá período próprio ao grupo); a alteração do empregador cria a nova linha junto com a nova versão. A classificação 80 exige o grupo e as demais o proíbem; `dtVencCertif` não pode ser anterior a `dtEmisCertif`; `pagDou` de 1 a 5 dígitos; o vencimento do certificado continua gerando o alerta do mecanismo de notificações. Inclusão com conteúdo diferente no mesmo período = `empregador_divergente` (a diferença da isenção entra na mensagem).
 
 *Vigência: sim --- o certificado é renovado periodicamente; cada
 renovação é uma versão.*
@@ -3248,6 +3284,8 @@ renovação é uma versão.*
   **Motivo_Vigencia**               *texto, opcional* Por que esta versão foi criada.
   --------------------------------- ----------------- ----------------------------------------
 
+*Revisão 67 --- descrição da entidade alterada: janela da isenção igual à da versão do empregador no S-1000 importado (documento 270; Q270-6).*
+
 
 Cad_Rh_Estabelecimento_Esocial
 
@@ -3261,6 +3299,7 @@ enviar o S-1000 e o evento sem movimento; fundos especiais sem
 personalidade jurídica que sejam unidade pagadora entram aqui. A
 classificação tributária 21 e 22 (pessoa física como empregadora) não é
 modelada, porque Cad_Empresa é pessoa jurídica.
+ Revisão 66 (documento 267; Q267-1 a Q267-7, D-N732 a D-N734 e D-N739): **o S-1005 importado cadastra este estabelecimento** (lote `xml_s1005`, `Mov_Rh_Folha_Externa_Lote`), **sem criar filial nem obra**. O estabelecimento por **CNPJ** acha a filial pela inscrição; o por **CNO** liga a filial do `cnpjResp` a uma obra de `Cad_Cno_Obra` que já existe, **só como vínculo** (endereço e local continuam os da obra). **CAEPF não é importado.** O S-1.3 **não traz** o regime de ponto, a obrigação de aprendiz e a de PCD, e só traz RAT e FAP quando **diferem do valor oficial**: por isso **esses cinco campos passam a opcionais**; a inclusão cria com eles vazios e **avisa o RH**, e a alteração **copia** o que o evento não traz. Processos (RAT, FAP, aprendiz e PCD) e entidades educativas **ficam no arquivo do lote**, com aviso.
 
 *Vigência: sim --- RAT, FAP e CNAE mudam por ano ou por decisão; o
 histórico serve à DCTFWeb de períodos passados.*
@@ -3268,20 +3307,20 @@ histórico serve à DCTFWeb de períodos passados.*
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Estabelecimento_Esocial** | *identificador* | --- |
-| **ID_Filial** | *referência (Cad_Filial)* | --- |
-| **Tipo_Inscricao_Esocial** | *enumeração {cnpj, caepf, cno}* | tpInsc: 1 CNPJ, 3 CAEPF, 4 CNO. O número sai de Cad_Participante_Inscricao ou do documento principal do participante. |
+| **ID_Filial** | *referência (Cad_Filial)* | Revisão 66 (documento 267): no S-1005 importado, a filial é a achada pela inscrição (CNPJ) ou a do `cnpjResp` (CNO, só vínculo). O S-1005 não cria filial. |
+| **Tipo_Inscricao_Esocial** | *enumeração {cnpj, caepf, cno}* | tpInsc: 1 CNPJ, 3 CAEPF, 4 CNO. O número sai de Cad_Participante_Inscricao ou do documento principal do participante. Revisão 66: a importação do S-1005 lê `cnpj` e `cno`; `caepf` é barrado (`inscricao_nao_suportada`). |
 | **ID_Cnae_Preponderante** | *referência (Cad_CNAE)* | cnaePrep, 7 posições. |
-| **Aliquota_Rat** | *enumeração {1, 2, 3}* | Alíquota do RAT do estabelecimento, em percentual. |
-| **Fap** | *número* | Fator Acidentário de Prevenção, de 0,5000 a 2,0000. |
+| **Aliquota_Rat** | *enumeração {1, 2, 3}, opcional* | Alíquota do RAT do estabelecimento, em percentual. Revisão 66 (documento 267; Q267-3, D-N733): **opcional**; o S-1.3 só traz `aliqRat` quando diverge do oficial para o CNAE; vazio = vale o valor oficial. |
+| **Fap** | *número, opcional* | Fator Acidentário de Prevenção, de 0,5000 a 2,0000. Revisão 66 (documento 267; Q267-3, D-N733): **opcional**; o S-1.3 só traz `fap` quando o estabelecimento não está na tabela do FAP ou o fator difere do governo; vazio = vale o valor oficial. |
 | **ID_Processo_Suspensao_Rat** | *referência (Mov_Processo_Suspensao, opcional)* | Processo que suspende a exigibilidade do RAT (procAdmJudRat). Ver Fase 8 --- Jurídico, seção 5. |
 | **ID_Processo_Suspensao_Fap** | *referência (Mov_Processo_Suspensao, opcional)* | Processo que suspende a exigibilidade do FAP (procAdmJudFap). |
-| **ID_Regime_Ponto** | *referência (Cad_Classe_Sistema, domínio = regime_ponto_esocial)* | regPt: não utiliza, manual, mecânico, eletrônico ou outros. Casa com Mov_Rh_Ponto. |
-| **Obrigatoriedade_Aprendiz** | *enumeração {dispensado, obrigado, dispensado_por_decisao}* | contApr. Quando por decisão, aponta o processo em ID_Processo_Suspensao_Aprendiz. |
+| **ID_Regime_Ponto** | *referência (Cad_Classe_Sistema, domínio = regime_ponto_esocial), opcional* | regPt: não utiliza, manual, mecânico, eletrônico ou outros. Casa com Mov_Rh_Ponto. Revisão 66 (documento 267; Q267-3, D-N733): **opcional**; o S-1.3 não traz `regPt`; o RH completa no cadastro. |
+| **Obrigatoriedade_Aprendiz** | *enumeração {dispensado, obrigado, dispensado_por_decisao}, opcional* | contApr. Quando por decisão, aponta o processo em ID_Processo_Suspensao_Aprendiz. Revisão 66 (documento 267; Q267-3 e Q267-4, D-N733): **opcional**; o S-1.3 não traz `contApr` (só `infoApr` em caso de processo ou entidade educativa, que a importação **não lê**: aviso); a inclusão cria vazio e a alteração copia. |
 | **ID_Processo_Suspensao_Aprendiz** | *referência (Mov_Processo_Suspensao, opcional)* | --- |
-| **Obrigatoriedade_Pcd** | *enumeração {dispensado, obrigado, dispensado_por_decisao}* | contPCD, cota do art. 93 da Lei 8.213/1991. O campo infoCota do S-2200 só vale para admissão anterior a 26/10/2026 (NT 07/2026) e é derivado, sem campo próprio, do cadastro de deficiência (Cad_Participante_Deficiencia) e do Reabilitado_Inss de Cad_Participante_Dados_Pessoa_Fisica: verdadeiro quando há deficiência cadastrada ou reabilitação pelo INSS, sem confirmação do RH (revisão 17, D-N300); depois dessa data não se informa. O ERP não controla a cota, só identifica a deficiência e qual é. |
+| **Obrigatoriedade_Pcd** | *enumeração {dispensado, obrigado, dispensado_por_decisao}, opcional* | contPCD, cota do art. 93 da Lei 8.213/1991. O campo infoCota do S-2200 só vale para admissão anterior à data do parâmetro `esocial_infocota_fim_admissao` (NT 07/2026) e é derivado, sem campo próprio, do cadastro de deficiência (Cad_Participante_Deficiencia) e do Reabilitado_Inss de Cad_Participante_Dados_Pessoa_Fisica: verdadeiro quando há deficiência cadastrada ou reabilitação pelo INSS, sem confirmação do RH (revisão 17, D-N300); depois dessa data não se informa. O ERP não controla a cota, só identifica a deficiência e qual é. Revisão 66 (documento 267; Q267-3 e Q267-4, D-N733): **opcional**; o S-1.3 não traz `contPCD` (só `infoPCD` em caso de processo, que a importação **não lê**: aviso); a inclusão cria vazio e a alteração copia. |
 | **ID_Processo_Suspensao_Pcd** | *referência (Mov_Processo_Suspensao, opcional)* | --- |
 | **Substituicao_Patronal_Obra** | *booleano, opcional* | Só para inscrição por CNO. |
-| **ID_Cno_Obra** | *referência (Cad_Cno_Obra, opcional)* | Novo na revisão 3 (documento 37). Obra do CNO quando Tipo_Inscricao_Esocial = cno; o número vem de Cad_Cno_Obra. |
+| **ID_Cno_Obra** | *referência (Cad_Cno_Obra, opcional)* | Novo na revisão 3 (documento 37). Obra do CNO quando Tipo_Inscricao_Esocial = cno; o número vem de Cad_Cno_Obra. Revisão 66 (documento 267; Q267-2 e Q267-6, D-N732 e D-N734): a obra **tem de existir** (`obra_nao_cadastrada`); o S-1005 **nunca cria nem altera** `Cad_Cno_Obra`; o CNO **não é filial** e o vínculo com a filial é só o CNPJ responsável. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -3291,6 +3330,8 @@ histórico serve à DCTFWeb de períodos passados.*
 *Revisão 13 --- campos alterados: Obrigatoriedade_Pcd.*
 
 *Revisão 17 --- campos alterados: Obrigatoriedade_Pcd.*
+
+*Revisão 66 --- campos alterados: Aliquota_Rat, Fap, ID_Regime_Ponto, Obrigatoriedade_Aprendiz, Obrigatoriedade_Pcd (passam a opcionais); ID_Filial, Tipo_Inscricao_Esocial, ID_Cno_Obra (descrições).*
 
 Cad_Rh_Lotacao_Tributaria
 
@@ -3394,66 +3435,22 @@ mesmo padrão de Cad_Vinculo_Lotacao.
 
 *Vigência: sim --- janela sem sobreposição por vínculo.*
 
-  ------------------------ -------------------------------------- ----------------------------------------------
-  **Campo**                **Tipo lógico**                        **Descrição / regra**
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Vinculo_Horario** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Horas_Semanais** | *número, opcional* | qtdHrsSem: quantidade média de horas da jornada semanal (até 4 dígitos, 2 decimais). Obrigatório quando a categoria é diferente de 111 (intermitente); se informado, maior que zero. Pode ser sugerido pela soma da escala (Cad_Rh_Escala e Cad_Rh_Turno), mas o valor contratual é o que vale; se a soma da escala diferir, o sistema avisa, mas não impede. **Revisão 68 (documento 277, seção 2): o significado do qtdHrsSem muda para a data de referência a partir da vigência da regra de transição da EC 141 (regra do Motor com vigência, sem data escrita aqui).** |
+| **ID_Tipo_Jornada** | *referência (Cad_Classe_Sistema, domínio = tipo_jornada_esocial)* | tpJornada. Obrigatório. Revisão 68 (D-N752 e D-N754): **deixou de ser enumeração** e passou a ser **domínio com vigência por valor** (o antigo campo `Tipo_Jornada` guardava o nome do código; os valores do domínio têm o mesmo `Codigo` e a descrição com o código do eSocial). A vigência do valor é comparada com a **data de referência da linha**, nunca com a de hoje: linha gravada antes do fim da vigência do valor continua válida depois dela. |
+| **ID_Tempo_Parcial** | *referência (Cad_Classe_Sistema, domínio = tempo_parcial_esocial)* | tmpParc, valores 0 a 3, como em Mov_Rh_Processo_Trabalhista_Contrato (que continua enumeração até a próxima onda). O código 1 só vale na categoria 104; os códigos 2 e 3 não valem na 104. Revisão 68: **domínio com vigência** no lugar da enumeração; os limites de horas de cada código ficam no parâmetro `esocial_tempo_parcial_limite_horas`. |
+| **Horario_Noturno** | *booleano, opcional* | horNoturno: a jornada semanal tem horário noturno, no todo ou em parte. Obrigatório quando a categoria é diferente de 111. |
+| **Descricao_Jornada** | *texto (999)* | dscJorn: os dias da semana e os horários contratuais (entrada, saída e intervalos). Obrigatório. Pode ser gerado a partir da escala. Revisão 68: no S-2206 de transição da EC 141 o texto padrão é o do parâmetro `esocial_dscjorn_texto_padrao_transicao`. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
-  **ID_Vinculo_Horario**   *identificador*                        ---
+*Revisão 68 --- campos alterados: Tipo_Jornada passa a ID_Tipo_Jornada e Tempo_Parcial passa a ID_Tempo_Parcial (enumeração para domínio com vigência), Horas_Semanais e Descricao_Jornada (descrições).*
 
-  **ID_Vinculo**           *referência (Cad_Vinculo_Emprego)*     ---
-
-  **Horas_Semanais**       *número, opcional*                     qtdHrsSem: quantidade média de horas da
-                                                                  jornada semanal (até 4 dígitos, 2 decimais).
-                                                                  Obrigatório quando a categoria é diferente de
-                                                                  111 (intermitente); se informado, maior que
-                                                                  zero. Pode ser sugerido pela soma da escala
-                                                                  (Cad_Rh_Escala e Cad_Rh_Turno), mas o valor
-                                                                  contratual é o que vale; se a soma da escala
-                                                                  diferir, o sistema avisa, mas não impede.
-
-  **Tipo_Jornada**         *enumeração {doze_por_trinta_e_seis,   tpJornada, valores 2 a 7 e 9. Obrigatório.
-                           folga_variavel, folga_fixa_domingo,
-                           folga_fixa_exceto_domingo,
-                           folga_fixa_outro_dia_com_domingo_periodico,
-                           turno_ininterrupto_revezamento,
-                           demais}*
-
-  **Tempo_Parcial**        *enumeração {nao_e_tempo_parcial,      tmpParc, valores 0 a 3, como em
-                           ate_25_horas, ate_30_horas,            Mov_Rh_Processo_Trabalhista_Contrato. O código
-                           ate_26_horas}*                         1 só vale na categoria 104; os códigos 2 e 3
-                                                                  não valem na 104.
-
-  **Horario_Noturno**      *booleano, opcional*                   horNoturno: a jornada semanal tem horário
-                                                                  noturno, no todo ou em parte. Obrigatório
-                                                                  quando a categoria é diferente de 111.
-
-  **Descricao_Jornada**    *texto (999)*                          dscJorn: os dias da semana e os horários
-                                                                  contratuais (entrada, saída e intervalos).
-                                                                  Obrigatório. Pode ser gerado a partir da
-                                                                  escala.
-
-  **Vigencia_Inicio**      *data*                                 Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**         *data*                                 Último dia em que esta versão vale
-                                                                  (inclusive). Sempre preenchida: 31/12/9999
-                                                                  quando o fim é indefinido (versão vigente) ---
-                                                                  convenção da Fase 0, seção 2.
-
-  **Motivo_Vigencia**      *texto, opcional*                      Por que esta versão foi criada.
-  ------------------------ -------------------------------------- ----------------------------------------------
-
-*Regras datadas, validadas pelo motor de regras antes do envio (a data de
-cada uma é parâmetro, e não código). A data de referência é a maior entre
-a admissão e a transferência (S-2200), ou a data da alteração (S-2206),
-que é o Vigencia_Inicio da linha. A partir de 23/11/2026, se
-Tempo_Parcial = ate_25_horas, Horas_Semanais não passa de 25; se
-ate_30_horas, não passa de 30; se ate_26_horas, não passa de 26. A
-partir de 23/11/2026, se Tipo_Jornada = doze_por_trinta_e_seis (12 x 36),
-Tempo_Parcial tem de ser nao_e_tempo_parcial. Antes de 23/11/2026, valem
-só as regras que já existiam (o código 1 só na categoria 104, os códigos
-2 e 3 nunca na 104). O Tempo_Parcial do S-2500
-(Mov_Rh_Processo_Trabalhista_Contrato) não muda: o S-2500 não leva horas
-semanais. As regras de horas acima não se aplicam à categoria
-intermitente (111), cujas regras do S-2200 não foram conferidas.*
+*Regras com vigência, validadas pelo Motor de Regras antes do envio. **Os valores, as datas e os limites ficam em `Cad_Parametro_Vigente` e nos valores de domínio com vigência, nunca neste texto** (revisão 68, D-N752). A data de referência é a maior entre a admissão, a transferência e a mudança de CPF (S-2200), ou a data da alteração (S-2206), que é o Vigencia_Inicio da linha. (1) Se Tempo_Parcial é ate_25_horas, ate_30_horas ou ate_26_horas, Horas_Semanais não passa do limite do parâmetro `esocial_tempo_parcial_limite_horas` (chave 1, 2 ou 3) vigente na data de referência. (2) Se Tipo_Jornada é doze_por_trinta_e_seis (12 x 36), Tempo_Parcial tem de ser nao_e_tempo_parcial (regra do Motor com vigência própria, a da NT 07/2026). (3) O código 1 só na categoria 104 e os códigos 2 e 3 nunca na 104 (regras antigas, sem data). (4) Os códigos 13 a 19 só valem na data de referência dentro da vigência do valor do domínio; os códigos 3 a 6 **continuam válidos para o contrato existente** e só saem quando uma alteração (S-2206) com data de efeito dentro da vigência nova grava a linha. (5) O contrato admitido na janela de transição com código 3, 4, 5 ou 6 e **sem S-2206** de mudança para 2 DSR até a data do parâmetro `esocial_s2206_transicao_jornada_prazo` gera **ocorrência (não bloqueio)**; a regra tem vigência e some depois do prazo. (6) O horário contratual (`horContratual`) só vai para `tpRegJor` 1 (MS0728; para o estatutário é opcional) e **vem do cadastro**, nunca do ponto, mesmo para quem não adota registro de ponto. Sem linha vigente em qualquer parâmetro: ocorrência “parâmetro sem valor na data”. O Tempo_Parcial do S-2500 (Mov_Rh_Processo_Trabalhista_Contrato) não muda: o S-2500 não leva horas semanais. As regras de horas acima não se aplicam à categoria intermitente (111), cujas regras do S-2200 não foram conferidas.*
 
 Processo trabalhista --- S-2500 e S-2501 (revisão 16)
 
@@ -3602,7 +3599,7 @@ evtContProc).
 | **Muda_Natureza_Atividade** | *booleano* | indNatAtiv: a decisão reconheceu natureza da atividade diferente da cadastrada. |
 | **Muda_Motivo_Desligamento** | *booleano* | indMotDeslig: a decisão reconheceu motivo de desligamento diferente do informado (por exemplo rescisão indireta). |
 | **ID_Cargo** | *referência (Cad_Rh_Cargo, opcional)* | Cargo do cadastro, quando existe; nome e CBO saem dele. Sem ele, valem Nome_Cargo e ID_Cbo. |
-| **Nome_Cargo** | *texto, opcional* | nmCargo (até 100 caracteres), no infoCompl. Obrigatório quando a categoria é diferente de 901, 903, 904 e 906 e Data_Sentenca_Acordo (origem judicial e Justiça Comum) ou a data do acordo (CCP e Ninter) é igual ou posterior a 26/10/2026 (revisão 19, NT 07/2026). |
+| **Nome_Cargo** | *texto, opcional* | nmCargo (até 100 caracteres), no infoCompl. Obrigatório quando a categoria é diferente de 901, 903, 904 e 906 e Data_Sentenca_Acordo (origem judicial e Justiça Comum) ou a data do acordo (CCP e Ninter) é igual ou posterior à data do parâmetro `esocial_s2500_cargo_inicio` (revisão 19, NT 07/2026; revisão 68, D-N752). |
 | **ID_Cbo** | *referência (Cad_Classe_Sistema, domínio = cbo, opcional)* | codCBO (6 posições) do cargo. Revisão 19: obrigatório quando a categoria é diferente de 901, 903, 904 e 906, sem limite de data. |
 | **Nome_Funcao** | *texto, opcional* | nmFuncao (até 100): função de confiança ou cargo em comissão. |
 | **ID_Cbo_Funcao** | *referência (Cad_Classe_Sistema, domínio = cbo, opcional)* | CBOFuncao: CBO da função de confiança. |
@@ -4596,7 +4593,7 @@ afastamento emendada) é um novo registro, nunca a edição do original.*
 | **Tipo_Cat** | *enumeração {original, reabertura, comunicacao_obito}, opcional* | Adicionado nesta revisão (5), pesquisado a pedido de Alberto (\"pode verificar se tem algo diferente no eSocial e na legislação\"): preenchido só para eventos de acidente de trabalho --- reproduz o tipo de CAT da estrutura do eSocial (S-2210). original: a primeira comunicação do acidente. reabertura: agravamento ou reinício de tratamento de um acidente já comunicado. comunicacao_obito: comunicação específica de óbito decorrente de um acidente já comunicado anteriormente --- o eSocial exige que este tipo referencie o evento de CAT original (ID_Evento_Ficha_Origem, abaixo), regra de validação equivalente à REGRA_EVENTO_POSTERIOR_CAT_OBITO do Manual de Orientação do eSocial, que impede comunicar óbito sem uma CAT original ou reabertura prévia. |
 | **ID_Evento_Ficha_Origem** | *referência (Mov_Rh_Ficha_Evento, autorreferência, opcional)* | Preenchido só quando Tipo_Cat=reabertura ou comunicacao_obito --- aponta para a CAT original (Tipo_Cat=original) da mesma cadeia de acidente, mesmo princípio de autorreferência já usado em Mov_Esocial_Evento.ID_Evento_Retificado (seção 10) e em Cad_Vinculo_Emprego.ID_Gestor (seção 3). |
 | **ID_Motivo_Afastamento_Esocial** | *referência (Cad_Classe_Sistema, domínio = motivo_afastamento_esocial, opcional)* | Adicionado na revisão 19 (NT 07/2026). codMotAfast, Tabela 18 do eSocial. Obrigatório quando o tipo do evento aponta para o S-2230. A ficha continua aceitando eventos sem motivo para os tipos que não vão ao eSocial. |
-| **Mesma_Doenca_Afastamento_Anterior** | *booleano, opcional* | Adicionado na revisão 19 (NT 07/2026). infoMesmoMtv do S-2230: o afastamento decorre da mesma doença que gerou o afastamento anterior. Se Data_Evento é igual ou posterior a 26/10/2026, o campo é obrigatório e exclusivo quando o motivo é 01 ou 03 e existe, no mesmo vínculo, outro afastamento anterior com o mesmo motivo dentro de 60 dias; em qualquer outro caso, não é informado. A busca é feita na própria ficha: mesmo vínculo, mesmo motivo e Data_Evento do anterior até 60 dias antes do Data_Evento do novo, ou seja, os 60 dias contam do início do afastamento anterior ao início do novo (leitura B). O leiaute não diz de onde os 60 dias são contados; respostas de Alberto: em 14/10/2026 o início do afastamento é sempre obrigatório e vem do RH, e em 19/10/2026 os 60 dias contam "da data do início do afastamento que o RH deve incluir na base de dados" (revisão 12, D-N207, que encerra a P-38c). Vale para eventos de 26/10/2026 em diante. É declaração do RH: o sistema só cobra o preenchimento e acusa o excesso. |
+| **Mesma_Doenca_Afastamento_Anterior** | *booleano, opcional* | Adicionado na revisão 19 (NT 07/2026). infoMesmoMtv do S-2230: o afastamento decorre da mesma doença que gerou o afastamento anterior. Se Data_Evento é igual ou posterior à data do parâmetro `esocial_infomesmomtv_inicio`, o campo é obrigatório e exclusivo quando o motivo é 01 ou 03 e existe, no mesmo vínculo, outro afastamento anterior com o mesmo motivo dentro de 60 dias; em qualquer outro caso, não é informado. A busca é feita na própria ficha: mesmo vínculo, mesmo motivo e Data_Evento do anterior até 60 dias antes do Data_Evento do novo, ou seja, os 60 dias contam do início do afastamento anterior ao início do novo (leitura B). O leiaute não diz de onde os 60 dias são contados; respostas de Alberto: em 14/10/2026 o início do afastamento é sempre obrigatório e vem do RH, e em 19/10/2026 os 60 dias contam "da data do início do afastamento que o RH deve incluir na base de dados" (revisão 12, D-N207, que encerra a P-38c). Vale para eventos da data desse parâmetro em diante. É declaração do RH: o sistema só cobra o preenchimento e acusa o excesso. |
 
 *Revisão 10 --- campos alterados: Mesma_Doenca_Afastamento_Anterior.*
 
@@ -7438,9 +7435,11 @@ Parâmetros da jornada por empresa, com refinamento opcional por categoria sindi
 | **Prazo_Compensacao_Meses** | *número, opcional* | Prazo do banco de horas em meses. Vazio: a empresa não definiu; o sistema não vence créditos. A CLT admite até 6 meses por acordo individual e até 1 ano por norma coletiva. |
 | **Hora_Inicio_Noturno** | *hora, opcional* | Revisão 12 (D-N214): A hora em que começa a hora noturna da empresa (ou da categoria sindical, quando a linha tem categoria). O período pode passar da meia-noite. Preenchido junto com Hora_Fim_Noturno. |
 | **Hora_Fim_Noturno** | *hora, opcional* | Revisão 12 (D-N214): A hora em que termina a hora noturna. Os dois campos se preenchem juntos. Vazios, o ponto não classifica hora noturna e grava pendência de parâmetro. O valor é de quem cadastra o parâmetro, sem valor fixo no código: o horário legal varia por atividade e a convenção coletiva pode alterá-lo (a confirmar com o contador). Revisão 15 (D-N234, Q74-12): a janela de início e fim não cobre a prorrogação da jornada noturna depois do fim (Súmula 60, II, do TST); a hora noturna reduzida entra pelo campo Duracao_Hora_Noturna_Minutos (revisão 17, D-N298). A prorrogação entra pelo campo Aplica_Hora_Noturna_Na_Prorrogacao (revisão 19, D-N339, Q87-13). |
-| **Duracao_Hora_Noturna_Minutos** | *número, opcional* | Revisão 17 (D-N298): duração, em minutos, da hora noturna computada (padrão 52,5, isto é, 52 min 30 s): cada hora real no período noturno vale 60 / 52,5 = 1,142857 hora computada, e o ponto majora as horas pelo fator. Vazio: sem redução. Não se aplica quando Tipo_Jornada é doze_por_trinta_e_seis (fonte secundária, art. 59-A, parágrafo único). |
+| **Duracao_Hora_Noturna_Minutos** | *número, opcional* | Revisão 17 (D-N298): duração, em minutos, da hora noturna computada (padrão 52,5, isto é, 52 min 30 s): cada hora real no período noturno vale 60 / 52,5 = 1,142857 hora computada, e o ponto majora as horas pelo fator. Vazio: sem redução. Não se aplica quando ID_Tipo_Jornada é doze_por_trinta_e_seis (fonte secundária, art. 59-A, parágrafo único). |
 | **Minutos_Hora_Aula** | *número, opcional* | Revisão 17 (D-N298): duração, em minutos, da hora-aula do professor (45, 40 ou outra), para converter o tempo de aula em horas-aula. Fica numa linha por filial (D-N299), porque a filial tem a UF, e por categoria sindical quando preciso; sem padrão por UF. Quem tem várias filiais no mesmo estado usa a ação de copiar a linha entre filiais. |
-| **Aplica_Hora_Noturna_Na_Prorrogacao** | *booleano* | Revisão 19 (D-N339): verdadeiro quando a jornada noturna que passa do fim do período noturno (depois das 5h, por exemplo) continua sendo computada como noturna nas horas prorrogadas: adicional noturno e hora reduzida valem também nessas horas (Súmula 60, II, do TST). Alberto confirmou em 21/10/2026 que há cliente com jornada noturna prorrogada depois das 5h (Q87-13). Padrão falso, por linha do parâmetro (empresa, filial ou categoria sindical, com vigência). Não se aplica quando Tipo_Jornada é doze_por_trinta_e_seis (fonte secundária, art. 59-A, parágrafo único). |
+| **Aplica_Hora_Noturna_Na_Prorrogacao** | *booleano* | Revisão 19 (D-N339): verdadeiro quando a jornada noturna que passa do fim do período noturno (depois das 5h, por exemplo) continua sendo computada como noturna nas horas prorrogadas: adicional noturno e hora reduzida valem também nessas horas (Súmula 60, II, do TST). Alberto confirmou em 21/10/2026 que há cliente com jornada noturna prorrogada depois das 5h (Q87-13). Padrão falso, por linha do parâmetro (empresa, filial ou categoria sindical, com vigência). Não se aplica quando ID_Tipo_Jornada é doze_por_trinta_e_seis (fonte secundária, art. 59-A, parágrafo único). |
+| **ID_Cargo** | *referência (Cad_Rh_Cargo, opcional)* | Revisão 68 (documento 277, seção 3.4; D-N757): vazio: a linha vale sem distinguir cargo; preenchido: só para o cargo. **O cargo é o nível mais específico** (cargo, categoria sindical, filial, empresa; a linha mais específica vence). Serve para o cargo que fica com 44 horas enquanto os outros passam a 42 ou 40. |
+| **Horas_Semanais_Padrao** | *número, opcional* | Revisão 68: a jornada semanal que a empresa adota para o nível da linha, por vigência. Serve para sugerir as horas do contrato novo, listar os contratos a ajustar quando uma linha nova começa e conferir o contrato contra o parâmetro; **o divisor do valor-hora continua saindo das horas do contrato** (Horas_Semanais x Multiplicador). O limite legal é outro parâmetro (`jornada_semanal_maxima_horas`): cargo acima do limite gera **aviso**, nunca bloqueio, salvo as exceções que o ERP já distingue (art. 8º, 12x36, intermitente, tempo parcial, regime compensatório por convenção). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -7452,6 +7451,8 @@ Parâmetros da jornada por empresa, com refinamento opcional por categoria sindi
 *Revisão 17 --- campos novos: ID_Filial, ID_Modo_Composicao_Noturna, Duracao_Hora_Noturna_Minutos, Minutos_Hora_Aula; campos alterados: Hora_Fim_Noturno.*
 
 *Revisão 19 --- campos novos: Aplica_Hora_Noturna_Na_Prorrogacao; campos que saem: ID_Modo_Composicao_Noturna; campos alterados: ID_Filial, Hora_Fim_Noturno.*
+
+*Revisão 68 --- campos novos: ID_Cargo, Horas_Semanais_Padrao.*
 
 Cad_Rh_Regra_Hora_Extra
 
@@ -7531,10 +7532,14 @@ Confirmação do operador, por colaborador e semana, de que o colaborador perde 
 | **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | O colaborador. |
 | **ID_Parametro_Dsr** | *referência (Cad_Rh_Parametro_Dsr)* | O parâmetro (a versão vigente na semana é a que vale). |
 | **Data_Inicio_Semana** | *data* | Primeiro dia da semana do DSR. |
-| **Faltas_Consideradas** | *número* | Faltas com tipo que perde o DSR e sem abono, apuradas na semana. |
+| **Faltas_Consideradas** | *número* | Faltas com tipo que perde o DSR e sem abono, apuradas na semana. (Revisão 68: o critério de perda passou a incluir os atrasos, em `Atrasos_Considerados` e `Minutos_Atraso_Considerados`.) |
 | **Confirmou** | *booleano* | Verdadeiro: o operador confirmou a perda; falso: recusou, e o DSR não é descontado. |
 | **ID_Usuario** | *referência (Cad_Usuario)* | O operador. |
 | **Data_Hora** | *data/hora* | Quando confirmou. |
+| **Atrasos_Considerados** | *inteiro, opcional* | Revisão 68 (D-N758 e D-N760): atrasos da semana, acima da tolerância e sem abono, que a apuração sugeriu como motivo para perder o DSR. |
+| **Minutos_Atraso_Considerados** | *inteiro, opcional* | Revisão 68: total de minutos de atraso da semana, acima da tolerância e sem abono. |
+| **Qtd_Dsr_Perdidos** | *inteiro, opcional* | Revisão 68 (D-N760): **quantos DSR o RH confirma perder na semana** (mínimo 1 quando `Confirmou` é verdadeiro); não passa de `Cad_Rh_Parametro_Dsr.Maximo_Dsr_Perdidos_Semana` vigente. |
+| **Justificativa** | *texto, opcional* | Revisão 68: por que o RH confirmou ou recusou. **Quem decide a perda do DSR é o RH** (D-N760): a apuração só sugere, nada é descontado sozinho, e a confirmação exige a permissão `confirmar_perda_dsr` (anexo 35.5). |
 
 
 
@@ -7620,7 +7625,7 @@ O grupo trabTemporario do S-2200, só para a categoria 106 (1:1 com o vínculo).
 | **ID_Vinculo** | *referência (Cad_Vinculo_Emprego), chave primária compartilhada* | Extensão 1:1. |
 | **ID_Hipotese_Legal** | *referência (Cad_Classe_Sistema, domínio = hipotese_legal_temporario)* | hipLeg: 1 necessidade de substituição transitória de pessoal permanente; 2 demanda complementar de serviços. Revisão 17 (D-N305): vira domínio de Cad_Classe_Sistema (hipotese_legal_temporario: substituicao_transitoria 1 e demanda_complementar 2, com o código do eSocial), para o eSocial poder ampliar a lista por nota técnica. |
 | **Justificativa_Contratacao** | *texto (999)* | justContr: o fato que justifica a hipótese legal. O prazo precisa ser compatível. |
-| **ID_Participante_Tomador** | *referência (Cad_Participante)* | ideEstabVinc: o estabelecimento do tomador (CNPJ ou CPF). Com admissão a partir de 22/04/2024, a raiz do CNPJ difere da do empregador e o CPF difere do empregado. |
+| **ID_Participante_Tomador** | *referência (Cad_Participante)* | ideEstabVinc: o estabelecimento do tomador (CNPJ ou CPF). Com admissão a partir da data do parâmetro `esocial_vinculo_regra_2024_inicio`, a raiz do CNPJ difere da do empregador e o CPF difere do empregado. |
 
 *Revisão 17 --- campos renomeados: Hipotese_Legal para ID_Hipotese_Legal.*
 
@@ -7662,7 +7667,7 @@ O empregador ou a matrícula anteriores, para os três casos do leiaute (sucessa
 | **ID_Participante_Anterior** | *referência (Cad_Participante, opcional)* | O empregador anterior (sucessão) ou o representante anterior da unidade familiar (doméstico), quando é cadastrado. |
 | **Tipo_Inscricao_Anterior** | *enumeração {cnpj, cpf, cgc, cei}, opcional* | sucessaoVinc/tpInsc. CGC só vale para transferência até 30/06/1999. |
 | **Numero_Inscricao_Anterior** | *código (14), opcional* | Número do empregador anterior (CNPJ ou CNPJ alfanumérico, CPF, CGC ou CEI), do CPF do representante anterior (cpfSubstituido) ou do CPF antigo do trabalhador (cpfAnt), quando não há participante. |
-| **Matricula_Anterior** | *código (30), opcional* | matricAnt. Obrigatória na sucessão quando não é cadastramento inicial, e sempre na mudança de CPF; a partir de 22/04/2024 deve ser idêntica à matrícula no empregador anterior. |
+| **Matricula_Anterior** | *código (30), opcional* | matricAnt. Obrigatória na sucessão quando não é cadastramento inicial, e sempre na mudança de CPF; a partir da data do parâmetro `esocial_vinculo_regra_2024_inicio` deve ser idêntica à matrícula no empregador anterior. |
 | **Data_Transferencia** | *data* | sucessaoVinc/dtTransf, transfDom/dtTransf ou mudancaCPF/dtAltCPF. |
 | **Observacao** | *texto (255), opcional* | observacao. |
 
@@ -7965,7 +7970,7 @@ Revisão 60 (documento 252; Q252-7; D-N697; R16 e R18): **Os débitos que a guia
 
 Mov_Rh_Fgts_Historico_Remuneracao
 
-Revisão 60 (documento 252; Q252-3; D-N697, D-N703; R9 e R19): **O histórico de remunerações do FGTS por competência.** Para os admitidos **antes de 03/2024** com desligamento, o FGTS Digital só calcula a multa se o empregador informar **todas as remunerações** (Método 1, o padrão) ou a base rescisória (Método 2, exceção). Esta tabela guarda a remuneração de cada competência de cada vínculo, vinda da folha do ERP (`folha_erp`), da **migração do sistema anterior** (`migracao`, desde a contratação, R19) ou de digitação. Só competências anteriores a 03/2024 vão ao Anexo I; a conferência da migração (sem buraco de competência) acontece antes do primeiro envio.
+Revisão 60 (documento 252; Q252-3; D-N697, D-N703; R9 e R19): **O histórico de remunerações do FGTS por competência.** Para os admitidos **antes da competência do parâmetro `fgts_historico_competencia_corte`** com desligamento, o FGTS Digital só calcula a multa se o empregador informar **todas as remunerações** (Método 1, o padrão) ou a base rescisória (Método 2, exceção). Esta tabela guarda a remuneração de cada competência de cada vínculo, vinda da folha do ERP (`folha_erp`), da **migração do sistema anterior** (`migracao`, desde a contratação, R19) ou de digitação. Só competências anteriores à do parâmetro `fgts_historico_competencia_corte` vão ao Anexo I; a conferência da migração (sem buraco de competência) acontece antes do primeiro envio.
 
 *Vigência: não.*
 
@@ -8001,7 +8006,7 @@ Revisão 60 (documento 252; Q252-3 e Q252-6; D-N697; R9 e R13): **O arquivo do A
 
 Mov_Rh_Fgts_Rescisao
 
-Revisão 60 (documento 252; Q252-3 e Q252-4; D-N697 e D-N703; R9, R10, R11 e R19): **A rescisão do FGTS.** Um registro por **desligamento**: junta o **método da multa** (automático, histórico ou base pedida à Caixa), o que o RH pediu à Caixa, a **multa estimada pelo ERP** (`Percentual_Multa_Fgts` do motivo do desligamento, sempre rotulada **estimativa**, R11) e a **multa oficial** do FGTS Digital, trazida pela guia, com a conferência entre as duas. Para os admitidos a partir de 03/2024 o método é automático; para os anteriores, o Método 1 (histórico) é o padrão e o Método 2 só entra se faltar competência (R19).
+Revisão 60 (documento 252; Q252-3 e Q252-4; D-N697 e D-N703; R9, R10, R11 e R19): **A rescisão do FGTS.** Um registro por **desligamento**: junta o **método da multa** (automático, histórico ou base pedida à Caixa), o que o RH pediu à Caixa, a **multa estimada pelo ERP** (`Percentual_Multa_Fgts` do motivo do desligamento, sempre rotulada **estimativa**, R11) e a **multa oficial** do FGTS Digital, trazida pela guia, com a conferência entre as duas. Para os admitidos a partir da competência do parâmetro `fgts_historico_competencia_corte` o método é automático; para os anteriores, o Método 1 (histórico) é o padrão e o Método 2 só entra se faltar competência (R19).
 
 *Vigência: não.*
 
@@ -8034,15 +8039,15 @@ Revisão 60 (documento 252; Q252-2, Q252-8 e Q252-10; D-N696, D-N704 e D-N705; R
 | **ID_Lote_Folha_Externa** | *identificador* | --- |
 | **ID_Empresa** | *referência (Cad_Empresa)* | O empregador (matriz), achado pela raiz do CNPJ do arquivo. |
 | **Competencia** | *competência, opcional* | A competência escolhida na importação; o arquivo tem de bater com ela (R20). Revisão 61 (documento 259): passa a opcional, porque o lote do 13º anual traz o ano (`Ano_Referencia`) e não a competência; exatamente um dos dois é preenchido. Revisão 64 (documento 263; D-N723): **vazia também** no lote de cadastro do S-1010 (`Indicador_Apuracao` = `sem_apuracao`). |
-| **Indicador_Apuracao** | *enumeração {mensal, anual_13o, sem_apuracao}* | Revisão 61 (documento 259; D-N710): Igual ao `Mov_Esocial_Retorno`: `mensal` (competência AAAA-MM) ou `anual_13o` (ano AAAA, apuração anual do 13º). Nos lotes de pagamento (CSV) e no S-5002 é sempre `mensal`. Corrige a lacuna do 13º anual do FGTS da revisão 60. Revisão 64 (documento 263; Q263-1, D-N723): `sem_apuracao` é o lote de **cadastro** (S-1010), que não tem competência nem ano: `Competencia` e `Ano_Referencia` ficam **vazios**. Revisão 65 (documento 265; D-N729): `sem_apuracao` vale também para o lote do **S-1020** (`xml_s1020`). |
+| **Indicador_Apuracao** | *enumeração {mensal, anual_13o, sem_apuracao}* | Revisão 61 (documento 259; D-N710): Igual ao `Mov_Esocial_Retorno`: `mensal` (competência AAAA-MM) ou `anual_13o` (ano AAAA, apuração anual do 13º). Nos lotes de pagamento (CSV) e no S-5002 é sempre `mensal`. Corrige a lacuna do 13º anual do FGTS da revisão 60. Revisão 64 (documento 263; Q263-1, D-N723): `sem_apuracao` é o lote de **cadastro** (S-1010), que não tem competência nem ano: `Competencia` e `Ano_Referencia` ficam **vazios**. Revisão 65 (documento 265; D-N729): `sem_apuracao` vale também para o lote do **S-1020** (`xml_s1020`). Revisão 66 (documentos 267 e 268; Q267-1 e Q268-1, D-N732 e D-N737): `sem_apuracao` vale também para o lote do **S-1005** (`xml_s1005`) e do **S-1070** (`xml_s1070`). Revisão 67 (documento 270; Q270-1, D-N741): `sem_apuracao` vale também para o lote do **S-1000** (`xml_s1000`). |
 | **Ano_Referencia** | *número, opcional* | Revisão 61 (documento 259; D-N710): O ano (AAAA) do lote quando `Indicador_Apuracao` = `anual_13o`. Exatamente um entre `Competencia` e `Ano_Referencia` é preenchido. Revisão 64 (documento 263; D-N723): **vazio também** no lote de cadastro do S-1010 (`Indicador_Apuracao` = `sem_apuracao`): nesse lote **nenhum** dos dois é preenchido. |
-| **Formato_Arquivo** | *enumeração {xml_s5003, csv_leiaute_s5003, xml_s5001, xml_s5002, xml_s5011, xml_s5012, csv_pagamentos, xml_s1200, csv_verbas, xml_s1010, xml_s1020}* | `xml_s5003`: XML do eSocial (um por trabalhador, ou pasta compactada); `csv_leiaute_s5003`: CSV de 14 colunas derivado do esquema do S-5003 (seção 3.8 do documento 252). Revisão 61 (documento 259; D-N710): `xml_s5001` e `xml_s5002` (retorno por trabalhador, só conferência), `xml_s5011` e `xml_s5012` (consolidados que geram o título de INSS e de IRRF) e `csv_pagamentos` (CSV de 11 colunas: líquido, pensão alimentícia, consignado e outro). Revisão 62 (documento 259; D-N712): `xml_s1200` (XML do evento de remuneração, com `codRubr` e `vrRubr`) e `csv_verbas` (arquivo de colunas de verbas; delimitado ou posicional vem do layout, `ID_Layout`). Revisão 64 (documento 263; Q263-1, D-N723): `xml_s1010` é o XML do evento S-1010 (`evtTabRubrica`, esquema S-1.3): um por rubrica, o **envio de lote** (`envioLoteEventos`, vários eventos; Q263-8) ou uma pasta compactada com os dois. O lote **cadastra as verbas** (`Cad_Rh_Verba`) e **não gera título, lançamento nem retorno**. Valida-se **só o conteúdo do evento** (sem exigir assinatura nem o espaço de nomes oficial; Q263-7); leiaute 2.x (2017) é barrado (Q263-9). Revisão 65 (documento 265; Q265-2, D-N729): `xml_s1020` é o XML do evento S-1020 (`evtTabLotacao`, esquema S-1.3): um por lotação, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra as lotações tributárias** (`Cad_Rh_Lotacao_Tributaria` e `Cad_Rh_Lotacao_Terceiros`) com as **mesmas regras do `xml_s1010`**: inclusão cria, alteração cria nova versão, exclusão só avisa; **um tipo de evento por lote** (evento de outro tipo, inclusive S-1010, é `xml_fora_do_esquema`; Q265-5); o leiaute 2.x (2017) é barrado. |
+| **Formato_Arquivo** | *enumeração {xml_s5003, csv_leiaute_s5003, xml_s5001, xml_s5002, xml_s5011, xml_s5012, csv_pagamentos, xml_s1200, csv_verbas, xml_s1010, xml_s1020, xml_s1005, xml_s1070, xml_s1000}* | `xml_s5003`: XML do eSocial (um por trabalhador, ou pasta compactada); `csv_leiaute_s5003`: CSV de 14 colunas derivado do esquema do S-5003 (seção 3.8 do documento 252). Revisão 61 (documento 259; D-N710): `xml_s5001` e `xml_s5002` (retorno por trabalhador, só conferência), `xml_s5011` e `xml_s5012` (consolidados que geram o título de INSS e de IRRF) e `csv_pagamentos` (CSV de 11 colunas: líquido, pensão alimentícia, consignado e outro). Revisão 62 (documento 259; D-N712): `xml_s1200` (XML do evento de remuneração, com `codRubr` e `vrRubr`) e `csv_verbas` (arquivo de colunas de verbas; delimitado ou posicional vem do layout, `ID_Layout`). Revisão 64 (documento 263; Q263-1, D-N723): `xml_s1010` é o XML do evento S-1010 (`evtTabRubrica`, esquema S-1.3): um por rubrica, o **envio de lote** (`envioLoteEventos`, vários eventos; Q263-8) ou uma pasta compactada com os dois. O lote **cadastra as verbas** (`Cad_Rh_Verba`) e **não gera título, lançamento nem retorno**. Valida-se **só o conteúdo do evento** (sem exigir assinatura nem o espaço de nomes oficial; Q263-7); leiaute 2.x (2017) é barrado (Q263-9). Revisão 65 (documento 265; Q265-2, D-N729): `xml_s1020` é o XML do evento S-1020 (`evtTabLotacao`, esquema S-1.3): um por lotação, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra as lotações tributárias** (`Cad_Rh_Lotacao_Tributaria` e `Cad_Rh_Lotacao_Terceiros`) com as **mesmas regras do `xml_s1010`**: inclusão cria, alteração cria nova versão, exclusão só avisa; **um tipo de evento por lote** (evento de outro tipo, inclusive S-1010, é `xml_fora_do_esquema`; Q265-5); o leiaute 2.x (2017) é barrado. Revisão 66 (documento 267; Q267-1, D-N732): `xml_s1005` é o XML do evento S-1005 (`evtTabEstab`, esquema S-1.3): um por estabelecimento, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra os dados do eSocial da filial** (`Cad_Rh_Estabelecimento_Esocial`) e **não cria filial** nem obra (CNPJ e CNO entram; **CAEPF é barrado**), com as **mesmas regras do `xml_s1010`**. Revisão 66 (documento 268; Q268-1, D-N737): `xml_s1070` é o XML do evento S-1070 (`evtTabProcesso`, esquema S-1.3): um por processo, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra o processo** (`Cad_Processo`), o juízo inicial (`Mov_Processo_Juizo`, só na inclusão) e as **suspensões** (`Mov_Processo_Suspensao`), com as **mesmas regras do `xml_s1010`**; processo que já existe só é **comparado** nos campos do evento. Em ambos: **um tipo de evento por lote**, leiaute 2.x barrado, **não gera título, lançamento nem retorno**. Revisão 67 (documento 270; Q270-1, D-N741): `xml_s1000` é o XML do evento S-1000 (`evtInfoEmpregador`, esquema S-1.3): um por empregador, o **envio de lote** ou uma pasta compactada com os dois (o pacote pode trazer inclusão e alterações do mesmo empregador). O lote **cadastra o empregador no eSocial** (`Cad_Rh_Empregador_Esocial`) e a isenção (`Cad_Rh_Empregador_Esocial_Isencao`) e **não cria empresa** nem filial: a empresa é a do lote e a raiz do CNPJ do evento tem de ser a do participante da matriz. **Só pessoa jurídica** (CPF e classificações 21 e 22 são barrados), com as **mesmas regras do `xml_s1010`**. Um tipo de evento por lote, leiaute 2.x barrado, **não gera título, lançamento nem retorno**. |
 | **Nome_Arquivo** | *texto (200)* | O nome do arquivo (ou da pasta compactada) importado. |
 | **Hash_Arquivo** | *texto (64)* | O SHA-256 do arquivo; o mesmo hash já importado e não cancelado **barra** a importação (R20 a). |
-| **Quantidade_Registros** | *número* | Linhas do CSV ou eventos do XML lidos. Revisão 64 (documento 263; D-N723): no lote do S-1010, os **eventos** `evtTabRubrica` lidos (um por rubrica, também dentro do envio de lote). Revisão 65 (documento 265; D-N729): no lote do S-1020, os **eventos** `evtTabLotacao` lidos (um por lotação, também dentro do envio de lote). |
+| **Quantidade_Registros** | *número* | Linhas do CSV ou eventos do XML lidos. Revisão 64 (documento 263; D-N723): no lote do S-1010, os **eventos** `evtTabRubrica` lidos (um por rubrica, também dentro do envio de lote). Revisão 65 (documento 265; D-N729): no lote do S-1020, os **eventos** `evtTabLotacao` lidos (um por lotação, também dentro do envio de lote). Revisão 66 (documentos 267 e 268; D-N732 e D-N737): nos lotes do S-1005 e do S-1070, os **eventos** `evtTabEstab` e `evtTabProcesso` lidos (um por estabelecimento ou processo, também dentro do envio de lote). Revisão 67 (documento 270; D-N741): no lote do S-1000, os **eventos** `evtInfoEmpregador` lidos (também dentro do envio de lote). |
 | **Valor_Total_Base** | *número* | Soma de `Valor_Base` do lote. |
 | **Valor_Total_Deposito** | *número* | Soma de `Valor_Deposito` do lote: o valor do título do FGTS (R20 d). |
-| **Situacao** | *enumeração {importado, com_ocorrencia, conferido, titulo_gerado, cancelado, retorno_gravado, aguardando_classificacao, cadastro_aplicado}* | `com_ocorrencia`: nada vira retorno nem título (tudo ou nada, R20 c); `conferido`: sem ocorrência, esperando a confirmação do usuário; `titulo_gerado`: o título nasceu e o `ID_Titulo` está preenchido. Revisão 61 (documento 259): `retorno_gravado` é o lote de retorno que não gera título (S-5001 e S-5002): confirmado, o retorno foi gravado e o lote encerra aí. Revisão 62 (documento 259; D-N713, R17): `aguardando_classificacao` é o lote com verba nova pendente: o contador ainda não disse se contabiliza e como; nenhum título e nenhum lançamento do lote nasce, e o lote volta a `importado` quando todas as pendências são classificadas, sem reenviar o arquivo. Revisão 64 (documento 263; Q263-1, D-N723): `cadastro_aplicado` é o lote do S-1010 **confirmado**: as verbas foram criadas ou ganharam nova versão, tudo numa transação. **Não se cancela** depois disso (as versões já existem e se mudam pelo cadastro); antes da confirmação (`importado`, `com_ocorrencia` ou `conferido`) o cancelamento vale. Revisão 65 (documento 265; D-N729): `cadastro_aplicado` vale também para o lote do **S-1020**: as lotações foram criadas ou ganharam nova versão, tudo numa transação. |
+| **Situacao** | *enumeração {importado, com_ocorrencia, conferido, titulo_gerado, cancelado, retorno_gravado, aguardando_classificacao, cadastro_aplicado}* | `com_ocorrencia`: nada vira retorno nem título (tudo ou nada, R20 c); `conferido`: sem ocorrência, esperando a confirmação do usuário; `titulo_gerado`: o título nasceu e o `ID_Titulo` está preenchido. Revisão 61 (documento 259): `retorno_gravado` é o lote de retorno que não gera título (S-5001 e S-5002): confirmado, o retorno foi gravado e o lote encerra aí. Revisão 62 (documento 259; D-N713, R17): `aguardando_classificacao` é o lote com verba nova pendente: o contador ainda não disse se contabiliza e como; nenhum título e nenhum lançamento do lote nasce, e o lote volta a `importado` quando todas as pendências são classificadas, sem reenviar o arquivo. Revisão 64 (documento 263; Q263-1, D-N723): `cadastro_aplicado` é o lote do S-1010 **confirmado**: as verbas foram criadas ou ganharam nova versão, tudo numa transação. **Não se cancela** depois disso (as versões já existem e se mudam pelo cadastro); antes da confirmação (`importado`, `com_ocorrencia` ou `conferido`) o cancelamento vale. Revisão 65 (documento 265; D-N729): `cadastro_aplicado` vale também para o lote do **S-1020**: as lotações foram criadas ou ganharam nova versão, tudo numa transação. Revisão 66 (documentos 267 e 268; D-N732 e D-N737): `cadastro_aplicado` vale também para o lote do **S-1005** (os dados do eSocial da filial foram criados ou ganharam nova versão) e do **S-1070** (processos e suspensões criados ou com nova versão), tudo numa transação. Revisão 67 (documento 270; D-N741): `cadastro_aplicado` vale também para o lote do **S-1000** (versões do empregador e da isenção criadas, e um evento aceito e importado, com o XML, por evento lido), tudo numa transação. |
 | **ID_Titulo** | *referência (Mov_Titulo), opcional* | O título do FGTS que nasceu do lote (`Origem_Tipo` = `folha_externa`). Vazio até o lote ser confirmado. Revisão 61 (documento 259): **só o lote de FGTS tem um título único**; nos lotes de INSS, IRRF e pagamentos o título é achado pelas linhas (`Mov_Esocial_Retorno_Cr.ID_Titulo` e `Mov_Rh_Folha_Externa_Pagamento.ID_Titulo`) e este campo fica vazio. |
 | **ID_Usuario_Importacao** | *referência (Cad_Usuario)* | Quem importou o arquivo (perfil do Financeiro, R13). |
 | **Data_Hora_Importacao** | *data/hora* | Quando o arquivo entrou no ERP. |
@@ -8059,6 +8064,10 @@ Revisão 60 (documento 252; Q252-2, Q252-8 e Q252-10; D-N696, D-N704 e D-N705; R
 
 *Revisão 65 --- campos alterados: Indicador_Apuracao, Situacao, Quantidade_Registros; valores de enumeração novos: Formato_Arquivo (+xml_s1020).*
 
+*Revisão 66 --- campos alterados: Indicador_Apuracao, Formato_Arquivo, Situacao, Quantidade_Registros; valores de enumeração novos: Formato_Arquivo (+xml_s1005, xml_s1070).*
+
+*Revisão 67 --- campos alterados: Indicador_Apuracao, Formato_Arquivo, Situacao, Quantidade_Registros; valores de enumeração novos: Formato_Arquivo (+xml_s1000).*
+
 Mov_Rh_Folha_Externa_Lote_Ocorrencia
 
 Revisão 60 (documento 252; Q252-10; D-N705; R20): **As ocorrências da conferência do lote importado.** Uma linha por problema (hash já importado, empresa ou competência divergentes, CPF sem vínculo, vínculo ambíguo, `tpValor` inválido, valor inválido, chave repetida, estabelecimento desconhecido ou XML fora do esquema), com a linha e o campo, para o usuário corrigir o arquivo e importar de novo, ou tratar a ocorrência pela R7 (nunca ajuste silencioso).
@@ -8070,7 +8079,7 @@ Revisão 60 (documento 252; Q252-10; D-N705; R20): **As ocorrências da conferê
 | **ID_Lote_Ocorrencia** | *identificador* | --- |
 | **ID_Lote_Folha_Externa** | *referência (Mov_Rh_Folha_Externa_Lote)* | O lote em que o problema foi achado. |
 | **Numero_Linha** | *número, opcional* | A linha do CSV; no XML, a ordem do arquivo dentro do lote. |
-| **Codigo_Ocorrencia** | *enumeração {arquivo_duplicado, empresa_divergente, competencia_divergente, cpf_nao_encontrado, vinculo_ambiguo, tipo_valor_invalido, valor_invalido, chave_repetida, estabelecimento_nao_encontrado, xml_fora_do_esquema, favorecido_nao_encontrado, natureza_invalida, tipo_folha_invalido, data_pagamento_invalida, coluna_ausente, filial_nao_encontrada, dimensao_nao_encontrada, dimensao_obrigatoria_ausente, valor_nao_mapeado, conta_nao_resolvida, rubrica_divergente, rubrica_nao_cadastrada, versao_mesmo_inicio, natureza_rubrica_desconhecida, codigo_incidencia_invalido, lotacao_divergente, lotacao_nao_cadastrada, tipo_lotacao_desconhecido, fpas_desconhecido, codigo_terceiros_desconhecido, campo_sem_destino}* | O tipo do problema (R20 b): hash já importado, empresa ou competência diferentes da escolhida, CPF sem vínculo na competência, mais de um vínculo sem matrícula, `tpValor` fora da lista, valor negativo ou ausente, chave repetida no arquivo, estabelecimento desconhecido ou XML que não confere com o esquema S-1.3. Revisão 61 (documento 259; R6): cinco valores novos para as conferências do CSV de pagamentos: favorecido sem cadastro, natureza fora da lista, tipo de folha fora da lista, data de pagamento inválida e coluna obrigatória ausente. Revisão 62 (documento 259; R21 e R22): quatro valores novos: filial da folha sem de-para e sem código igual no ERP, valor de dimensão (centro de custo, unidade de negócio ou outra) idem, dimensão que a conta exige e o arquivo não traz, e valor (tipo de folha, natureza…) sem de-para e fora da lista. Revisão 63 (documento 259; Q259-16 f, D-N718, R25): `conta_nao_resolvida` é a verba contabilizável em que alguma perna de algum lançamento não achou conta no Motor de Regras: o lote não confirma (tudo ou nada). Revisão 64 (documento 263; Q263-2 a Q263-4, D-N723): conferências do S-1010. `rubrica_divergente`: inclusão de verba que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `rubrica_nao_cadastrada`: alteração de rubrica que o ERP não tem; `versao_mesmo_inicio`: alteração com o **mesmo início** de uma versão que já existe no ERP (a Fase 0 exige início único por registro; dentro do pacote os eventos da mesma rubrica e do mesmo início se dobram numa versão só); `natureza_rubrica_desconhecida`: `natRubr` que o domínio `natureza_rubrica_esocial` não tem; `codigo_incidencia_invalido`: código de incidência que não existe, não vigora no mês de `iniValid` ou é restrito a outro tipo de rubrica (`Restrito_Ao_Tipo_Rubrica`). Erro de estrutura, tipo, tamanho ou valor do XML, leiaute antigo e evento de outro tipo no lote continuam `xml_fora_do_esquema`, com a mensagem própria. Revisão 65 (documento 265; Q265-2 a Q265-4, D-N729): conferências do S-1020. `lotacao_divergente`: inclusão de lotação que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `lotacao_nao_cadastrada`: alteração de lotação que o ERP não tem; `tipo_lotacao_desconhecido`, `fpas_desconhecido` e `codigo_terceiros_desconhecido`: código de `tpLotacao`, `fpas` ou `codTercs` que o domínio (`tipo_lotacao_esocial`, `fpas_esocial` ou `codigo_terceiros_esocial`) não tem; `campo_sem_destino`: o evento traz **operador portuário** (`dadosOpPort`, com a alíquota RAT e o FAP), que o dicionário não tem onde guardar. `versao_mesmo_inicio` (revisão 64) vale também para a lotação. O **proprietário da obra** (`tpInscProp`) e a **suspensão de terceiros** (`codTercsSusp`) geram **aviso**, não ocorrência. |
+| **Codigo_Ocorrencia** | *enumeração {arquivo_duplicado, empresa_divergente, competencia_divergente, cpf_nao_encontrado, vinculo_ambiguo, tipo_valor_invalido, valor_invalido, chave_repetida, estabelecimento_nao_encontrado, xml_fora_do_esquema, favorecido_nao_encontrado, natureza_invalida, tipo_folha_invalido, data_pagamento_invalida, coluna_ausente, filial_nao_encontrada, dimensao_nao_encontrada, dimensao_obrigatoria_ausente, valor_nao_mapeado, conta_nao_resolvida, rubrica_divergente, rubrica_nao_cadastrada, versao_mesmo_inicio, natureza_rubrica_desconhecida, codigo_incidencia_invalido, lotacao_divergente, lotacao_nao_cadastrada, tipo_lotacao_desconhecido, fpas_desconhecido, codigo_terceiros_desconhecido, campo_sem_destino, estabelecimento_divergente, cnae_desconhecido, inscricao_nao_suportada, obra_nao_cadastrada, processo_divergente, processo_nao_cadastrado, numero_processo_invalido, municipio_desconhecido, empregador_divergente, empregador_nao_cadastrado, classificacao_desconhecida, ente_desconhecido, participante_divergente}* | O tipo do problema (R20 b): hash já importado, empresa ou competência diferentes da escolhida, CPF sem vínculo na competência, mais de um vínculo sem matrícula, `tpValor` fora da lista, valor negativo ou ausente, chave repetida no arquivo, estabelecimento desconhecido ou XML que não confere com o esquema S-1.3. Revisão 61 (documento 259; R6): cinco valores novos para as conferências do CSV de pagamentos: favorecido sem cadastro, natureza fora da lista, tipo de folha fora da lista, data de pagamento inválida e coluna obrigatória ausente. Revisão 62 (documento 259; R21 e R22): quatro valores novos: filial da folha sem de-para e sem código igual no ERP, valor de dimensão (centro de custo, unidade de negócio ou outra) idem, dimensão que a conta exige e o arquivo não traz, e valor (tipo de folha, natureza…) sem de-para e fora da lista. Revisão 63 (documento 259; Q259-16 f, D-N718, R25): `conta_nao_resolvida` é a verba contabilizável em que alguma perna de algum lançamento não achou conta no Motor de Regras: o lote não confirma (tudo ou nada). Revisão 64 (documento 263; Q263-2 a Q263-4, D-N723): conferências do S-1010. `rubrica_divergente`: inclusão de verba que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `rubrica_nao_cadastrada`: alteração de rubrica que o ERP não tem; `versao_mesmo_inicio`: alteração com o **mesmo início** de uma versão que já existe no ERP (a Fase 0 exige início único por registro; dentro do pacote os eventos da mesma rubrica e do mesmo início se dobram numa versão só); `natureza_rubrica_desconhecida`: `natRubr` que o domínio `natureza_rubrica_esocial` não tem; `codigo_incidencia_invalido`: código de incidência que não existe, não vigora no mês de `iniValid` ou é restrito a outro tipo de rubrica (`Restrito_Ao_Tipo_Rubrica`). Erro de estrutura, tipo, tamanho ou valor do XML, leiaute antigo e evento de outro tipo no lote continuam `xml_fora_do_esquema`, com a mensagem própria. Revisão 65 (documento 265; Q265-2 a Q265-4, D-N729): conferências do S-1020. `lotacao_divergente`: inclusão de lotação que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `lotacao_nao_cadastrada`: alteração de lotação que o ERP não tem; `tipo_lotacao_desconhecido`, `fpas_desconhecido` e `codigo_terceiros_desconhecido`: código de `tpLotacao`, `fpas` ou `codTercs` que o domínio (`tipo_lotacao_esocial`, `fpas_esocial` ou `codigo_terceiros_esocial`) não tem; `campo_sem_destino`: o evento traz **operador portuário** (`dadosOpPort`, com a alíquota RAT e o FAP), que o dicionário não tem onde guardar. `versao_mesmo_inicio` (revisão 64) vale também para a lotação. O **proprietário da obra** (`tpInscProp`) e a **suspensão de terceiros** (`codTercsSusp`) geram **aviso**, não ocorrência. Revisão 66 (documento 267; Q267-1 a Q267-4, D-N732 e D-N733): conferências do S-1005. `estabelecimento_divergente`: inclusão de estabelecimento que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `cnae_desconhecido`: `cnaePrep` que `Cad_CNAE` não tem; `inscricao_nao_suportada`: estabelecimento por **CAEPF** (`tpInsc` 3); `obra_nao_cadastrada`: estabelecimento por **CNO** de obra que `Cad_Cno_Obra` não tem (o S-1005 **nunca cria nem altera a obra**). `estabelecimento_nao_encontrado` (revisão 60) vale também para a **filial** que não existe (ou do `cnpjResp` sem filial) e para a alteração de estabelecimento que o ERP não tem; `versao_mesmo_inicio` e `arquivo_duplicado` valem também para o S-1005. Os **processos** (RAT, FAP, aprendiz e PCD) e as **entidades educativas** geram **aviso**, não ocorrência. Revisão 66 (documento 268; Q268-1 a Q268-8, D-N737): conferências do S-1070. `processo_divergente`: inclusão de processo que já existe **com conteúdo diferente** nos campos do evento (tipo, autoria, área, vara, suspensões por `codSusp`); o ERP não sobrescreve e mostra a diferença campo a campo; `processo_nao_cadastrado`: alteração de processo que o ERP não tem; `numero_processo_invalido`: número do CNJ (20 dígitos) com dígito verificador (módulo 97) errado; `municipio_desconhecido`: `codMunic` que `Cad_Municipio` não tem. As regras do leiaute que o esquema não impõe (dígitos do `nrProc` por tipo, `indAutoria` obrigatório no judicial, `dadosProcJud` e `infoSusp` obrigatórios ou proibidos conforme a matéria, `indSusp` na lista do tipo, `indDeposito`, `dtDecisao` e `codSusp` repetido) dão `xml_fora_do_esquema` com a mensagem da regra. Vara diferente da do juízo vigente, suspensão que sumiu de uma alteração, exclusão e depósito integral informado geram **aviso**, não ocorrência. Revisão 67 (documento 270; Q270-1, Q270-3 e Q270-7, D-N741 a D-N745): conferências do S-1000. `empregador_divergente`: inclusão de empregador que já existe **com conteúdo diferente** no mesmo período, ou com período que se **sobrepõe** a versão de outro início (o ERP não sobrescreve e não grava versões sobrepostas; mostra a diferença campo a campo, a da isenção inclusive); `empregador_nao_cadastrado`: alteração de empregador que o ERP não tem em nenhuma versão; `classificacao_desconhecida`: `classTrib` que o domínio `classificacao_tributaria_contribuinte` não tem; `ente_desconhecido`: `cnpjEFR` que `Cad_Ente_Federativo_Responsavel` não tem; `participante_divergente`: `cnpjEFR` **diferente do ente federativo do participante da matriz** na versão vigente no `iniValid` (barra o lote; o participante sem ente gera **aviso**, não ocorrência). `empresa_divergente` (raiz do CNPJ diferente da do participante da matriz), `versao_mesmo_inicio`, `arquivo_duplicado` e `xml_fora_do_esquema` valem também para o S-1000; `inscricao_nao_suportada` vale para o **CPF** (`tpInsc` 2) e para as classificações **21 e 22**. As doze conferências do leiaute que o esquema não impõe (`infoCadastro`, `indCoop` e `indConstr`, `indDesFolha`, `indOpcCP`, `indOptRegEletron`, `cnpjEFR` por natureza, `dtTrans11096`, `indPertIRRF`, `dadosIsencao`, `infoOrgInternacional`, `nrInsc` e `indSiafi`) dão `xml_fora_do_esquema` com a mensagem da regra; a natureza jurídica vem do participante da matriz (`Cad_Participante.ID_Natureza_Juridica`, versão vigente no `iniValid`) ou, se vazia, de `Cad_Empresa`; **sem natureza** nos dois, as conferências que dependem dela não rodam e o lote **avisa**. Exclusão, natureza diferente entre o participante e `Cad_Empresa` e a data de início dos eventos não periódicos em branco geram **aviso**, não ocorrência. |
 | **Nome_Campo** | *texto (60), opcional* | A coluna do CSV (ou a tag do XML) em que o problema está. |
 | **Valor_Informado** | *texto (100), opcional* | O valor que veio no arquivo. |
 | **Mensagem** | *texto (255)* | O texto da ocorrência, para o usuário corrigir o arquivo. |
@@ -8085,6 +8094,10 @@ Revisão 60 (documento 252; Q252-10; D-N705; R20): **As ocorrências da conferê
 *Revisão 64 --- valores de enumeração novos: Codigo_Ocorrencia (+rubrica_divergente, rubrica_nao_cadastrada, versao_mesmo_inicio, natureza_rubrica_desconhecida, codigo_incidencia_invalido).*
 
 *Revisão 65 --- valores de enumeração novos: Codigo_Ocorrencia (+lotacao_divergente, lotacao_nao_cadastrada, tipo_lotacao_desconhecido, fpas_desconhecido, codigo_terceiros_desconhecido, campo_sem_destino).*
+
+*Revisão 66 --- valores de enumeração novos: Codigo_Ocorrencia (+estabelecimento_divergente, cnae_desconhecido, inscricao_nao_suportada, obra_nao_cadastrada, processo_divergente, processo_nao_cadastrado, numero_processo_invalido, municipio_desconhecido).*
+
+*Revisão 67 --- valores de enumeração novos: Codigo_Ocorrencia (+empregador_divergente, empregador_nao_cadastrado, classificacao_desconhecida, ente_desconhecido, participante_divergente).*
 
 
 
@@ -8291,3 +8304,248 @@ Revisão 62 (documento 259; Q259-8 a, Q259-9, Q259-12 e Q259-14; D-N712, D-N713 
 | **ID_Filial** | *referência (Cad_Filial), opcional* | A filial do ERP, quando Campo_Erp = filial |
 | **ID_Valor** | *referência (Cad_Dimensao_Contabil_Valor), opcional* | O valor da dimensão do ERP, quando Campo_Erp = dimensao_contabil |
 | **Valor_Erp** | *texto (60), opcional* | O valor do ERP da lista, quando Campo_Erp = tipo_folha ou natureza (mensal, pensao_alimenticia…) |
+
+
+35\. Anexo --- Documentos 275, 276 e 277: parâmetros, EC 141/2026, abono, histórico e ambiente do eSocial (entidades novas da revisão 68)
+
+Revisão 68 do dicionário (consolidação de 04/12/2026, «consolidar» de Alberto): 3 entidades novas neste módulo, dos documentos 275, 276 e 277 (D-N752 a D-N761), e 9 domínios novos de `Cad_Classe_Sistema`. **A regra permanente (D-N752): tudo que tem validade é parâmetro com vigência; nada fica travado no texto da regra, no código ou em enumeração fixa; a vigência se compara com a data de referência do fato, nunca com a de hoje; sem linha vigente, a validação falha com ocorrência, nunca com padrão escondido.** As datas e listas que estavam escritas nas regras deste documento passaram a citar o parâmetro correspondente (documento 01, seção 42.3). As demais mudanças estão nas entidades alteradas (`Cad_Vinculo_Emprego`, `Cad_Vinculo_Horario_Contratual`, `Cad_Rh_Parametro_Dsr`, `Cad_Rh_Parametro_Jornada`, `Mov_Rh_Ponto_Abono`, `Mov_Rh_Dsr_Perda_Confirmacao`, `Mov_Esocial_Evento`) e na nota de revisão do módulo. CNPJ alfanumérico (D-N751): nenhum campo novo guarda CNPJ.
+
+35.1. Cota de abono sem comprovante (documento 277, seção 3.5; D-N758)
+
+Cad_Rh_Parametro_Abono
+
+Revisão 68 (documento 277, seção 3.5; D-N758): **a cota de faltas e atrasos que o gestor pode abonar sem comprovante**, a regra do ramo público (o estatuto ou a lei do ente diz quantas faltas por período se abonam sem atestado). **Uma entidade própria porque o abono é mais amplo que o DSR**: a cota vale também para o desconto do dia. O ERP guarda o número e o fundamento que o cliente informa; **não foi lida nenhuma norma de órgão público** (o desenho é neutro). **Sem linha vigente para o nível, o abono sem comprovante não tem limite**; o aviso “sem parâmetro” aparece na tela (nunca um padrão escondido). Mudar qualquer limite só cria linha nova com vigência; a folha fechada não é recalculada.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Parametro_Abono** | *identificador* | --- |
+| **ID_Parametro_Abono_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Rh_Parametro_Abono_Versao). ID_Parametro_Abono é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa a que a regra se aplica. |
+| **ID_Categoria_Sindical** | *referência (Cad_Rh_Categoria_Sindical, opcional)* | Vazio: vale para a empresa toda. Preenchido: só para os vínculos dessa categoria sindical; a linha mais específica vence. |
+| **Regime_Trabalhista** | *enumeração {clt, estatutario, servidor_nulo}, opcional* | Nível opcional pelo regime do vínculo (como em Cad_Rh_Parametro_Dsr): no órgão público o estatutário segue o estatuto do ente e o celetista a CLT e a norma coletiva. Precedência: regime com categoria, categoria, regime, empresa. |
+| **Qtd_Faltas_Abonadas_Sem_Comprovante** | *inteiro, opcional* | Quantas faltas o gestor abona sem comprovante no período da cota. **Vazio: sem limite.** |
+| **Qtd_Atrasos_Abonados_Sem_Comprovante** | *inteiro, opcional* | Quantos atrasos o gestor abona sem comprovante no período da cota. **Vazio: sem limite.** |
+| **ID_Periodo_Cota** | *referência (Cad_Classe_Sistema, domínio = periodo_cota_abono)* | O período em que a cota é contada: mes, ano_civil ou ano_de_admissao. |
+| **ID_Acao_Excesso** | *referência (Cad_Classe_Sistema, domínio = acao_excesso_cota_abono)* | O que o ERP faz acima da cota: `bloquear` (valor inicial; o gestor só abona se anexar o comprovante) ou `avisar_e_exigir_confirmacao` (mesmo padrão da rescisão com FGTS não recolhido, D-N738). |
+| **Fundamento_Legal** | *texto* | A lei, o estatuto ou a cláusula do ente que fundamenta a cota. Obrigatório. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 68 --- entidade nova: Cad_Rh_Parametro_Abono.*
+
+**Como a cota funciona (derivada, sem contador gravado).** Ao registrar um `Mov_Rh_Ponto_Abono` sem comprovante (`ID_Ficha_Evento` vazio), o ERP conta os abonos sem comprovante do vínculo no período da cota (abonos estornados não contam) e compara com o limite vigente **na data do dia abonado**. Dentro da cota: o abono vale. Acima: a ação do parâmetro. **Abono com comprovante nunca consome a cota**, e a cota não vale para o tipo de ausência que já exige comprovante (por exemplo, “doença comprovada”). A tela de abono mostra “faltas abonadas sem comprovante neste período: X de Y”, calculado do parâmetro vigente.
+
+35.2. Histórico do eSocial: consulta e download dos eventos já transmitidos (documento 277, seção 5; D-N759)
+
+Mov_Esocial_Historico_Pedido
+
+Revisão 68 (documento 277, seção 5.2; Q277-3): **cada pedido de leitura do que o eSocial já tem do empregador**, pelo webservice de consulta e download (Manual do Desenvolvedor 7.7 e 7.8) ou pelo ZIP da tela web (manual Web de 2023). Serve à carga inicial (o ZIP) e à conferência entre o ERP e o ambiente nacional (o webservice). **A consulta é assinada pelo assinador** (perfil ESOCIAL_XMLDSIG; documento 21, seção 20) e vale **em cada ambiente**: o pedido leva o `ID_Ambiente_Envio`, e o lido em `producao_restrita` **nunca é aplicado ao cadastro**. O XML baixado vai ao armazenamento de documentos, **não ao banco**. Os limites, as janelas e os dias bloqueados são parâmetros (`esocial_hist_*`, documento 01, seção 42.3): fila única por empresa, sem pedido nos dias bloqueados, e ao receber o código 405 o ERP para e reprograma para o dia seguinte.
+
+*Vigência: não (imutável por pedido).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Historico_Pedido** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | O empregador consultado. |
+| **ID_Ambiente_Envio** | *referência (Cad_Classe_Sistema, domínio = ambiente_envio)* | Em qual ambiente o pedido foi feito. |
+| **ID_Canal_Historico** | *referência (Cad_Classe_Sistema, domínio = canal_historico_esocial)* | webservice ou download_web. |
+| **ID_Tipo_Consulta** | *referência (Cad_Classe_Sistema, domínio = tipo_consulta_historico)* | empregador, tabela, trabalhador, download_por_id, download_por_recibo ou zip_web. |
+| **Tp_Evt** | *código (até 10), opcional* | tpEvt, no filtro por empregador (com Per_Apur). |
+| **Per_Apur** | *texto (7), opcional* | perApur, no filtro por empregador (AAAA-MM ou AAAA). |
+| **Cpf_Trabalhador** | *CPF, opcional* | No filtro por trabalhador. |
+| **Chave_Tabela** | *texto (60), opcional* | No filtro por tabela: o tipo e a chave da tabela de empregador (S-1005, S-1010, S-1020, S-1070). |
+| **Data_Inicio** | *data e hora, opcional* | Início da janela consultada. |
+| **Data_Fim** | *data e hora, opcional* | Fim da janela; no webservice, até 1 hora antes de agora; na tela web, até hoje menos 2 dias (parâmetros). |
+| **Situacao** | *enumeração {solicitado, disponivel, excedido, erro, baixado}* | Estado do pedido (de comportamento interno). |
+| **Codigo_Resposta** | *código (até 10), opcional* | O código devolvido pelo eSocial (201, 301, 307 a 310, 402 a 411, 417). 404: já existe pedido; 403: dia bloqueado; 405: limite diário. |
+| **Qtd_Total_Eventos** | *inteiro, opcional* | Quantos eventos o pedido devolveu ou o ZIP contém. |
+| **Dh_Ultimo_Evt_Retornado** | *data e hora, opcional* | dhUltimoEvtRetornado, para pedir a página seguinte. |
+| **Disponivel_Ate** | *data e hora, opcional* | Até quando o arquivo fica disponível para baixar (7 dias na tela web; parâmetro). |
+| **Hash_Zip** | *código (até 64), opcional* | SHA-256 do ZIP baixado. |
+| **Data_Hora_Solicitacao** | *data e hora* | Quando o pedido foi feito. |
+
+*Revisão 68 --- entidade nova: Mov_Esocial_Historico_Pedido.*
+
+Mov_Esocial_Historico_Evento
+
+Revisão 68 (documento 277, seção 5.2): **cada evento que o pedido devolveu**, com o resumo do XML e a conferência contra o ERP. **O que existe só no eSocial vira ocorrência; nunca é aplicado sozinho ao cadastro.**
+
+*Vigência: não (imutável).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Historico_Evento** | *identificador* | --- |
+| **ID_Historico_Pedido** | *referência (Mov_Esocial_Historico_Pedido)* | O pedido de origem. |
+| **Id_Evento** | *código (36)* | O `Id` do evento no eSocial. |
+| **Nr_Recibo** | *código (até 40), opcional* | O recibo. |
+| **Tp_Evt** | *código (até 10)* | O tipo do evento. |
+| **Cpf_Trabalhador** | *CPF, opcional* | O trabalhador, quando o evento tem. |
+| **Per_Apur** | *texto (7), opcional* | O período de apuração, quando o evento tem. |
+| **Data_Recepcao** | *data e hora* | Quando o eSocial recebeu o evento. |
+| **Hash_Xml** | *código (até 64)* | SHA-256 do XML baixado. |
+| **ID_Documento** | *referência (Cad_Documento)* | O XML guardado no armazenamento de documentos, nunca no banco. |
+| **Situacao_Conferencia** | *enumeração {igual, diferente, so_no_esocial, so_no_erp}* | O resultado da conferência contra `Mov_Esocial_Evento` (de comportamento interno). |
+
+*Revisão 68 --- entidade nova: Mov_Esocial_Historico_Evento.*
+
+35.3. Regras de texto da revisão 68 (sem campo novo)
+
+| **Regra** | **Conteúdo** |
+|---|---|
+| EC 141/2026: limites e repouso | Parâmetros `jornada_semanal_maxima_horas`, `jornada_diaria_maxima_horas`, `repouso_semanal_dias`, `repouso_compensatorio_media_dias_mes`, `repouso_compensatorio_maximo_dias_semana_sem_gozo` (documento 01, seção 42.3). Cargo mantido acima do limite vigente gera **aviso** (nunca bloqueio), salvo as exceções que o ERP já distingue; quem decide é o RH e o contador. **Regra do Motor bloqueante:** nenhum evento de alteração de jornada reduz o salário-base (art. 2º da Emenda). O divisor do valor-hora sai das horas do contrato: o mesmo salário dividido por menos horas faz o valor-hora subir, e o ERP calcula, não decide. |
+| Regime de jornada do eSocial (`tpRegJor`) | Domínio `regime_jornada_esocial` (1 a 4) e parâmetro `esocial_regime_jornada_por_motivo` (chave = `Motivo_Exclusao_Jornada`): sujeito a controle = 1; atividade_externa = 2; cargo_confianca e ec141_art8 = 3; teletrabalho_tarefa = 4. Os nomes do mapeamento são leitura minha (`provisorio`), os códigos são do MOS. |
+| Art. 8º da EC 141 | Elegibilidade **conferida, não decidida**: aviso (ocorrência, não bloqueio) quando o motivo é `ec141_art8` e o cadastro não tem grau de instrução superior ou a remuneração mensal é menor que o múltiplo do parâmetro `ec141_art8_multiplo_teto_rgps` vezes o teto do RGPS. Não dispara para empregado público nem para servidor. Quem decide é o RH, porque a Emenda deixa a empresa manter o controle por liberalidade ou norma coletiva (então o vínculo fica sujeito a controle, `tpRegJor` 1). |
+| Transição de jornada no eSocial | A regra depende da **data de referência** (admissão, transferência ou mudança de CPF no S-2200; data da alteração no S-2206), não do fim da vigência do código: contrato existente continua com os códigos 3 a 6. Só o admitido na janela de transição com 3 a 6 envia S-2206 até a data do parâmetro `esocial_s2206_transicao_jornada_prazo` (ocorrência, não bloqueio). O `qtdHrsSem` muda de significado a partir da vigência da regra do Motor; o `dscJorn` do S-2206 de transição usa o texto do parâmetro `esocial_dscjorn_texto_padrao_transicao`. |
+| Mudança de CPF | Desligamento com o motivo 36 da Tabela 19 e `Novo_Cpf`; `Cpf_Desvinculado` quando os CPFs não estão vinculados na Receita. S-2200 no dia seguinte, com `tpAdmissao` 6 e o grupo `mudancaCPF`; matrícula nova obrigatória; categoria, regime e data de admissão iguais ao contrato anterior. **O motivo 36 vem da carga da Tabela 19** (tabelas oficiais): **a conferir** que a carga o traz. |
+| Perda do DSR é decisão do RH (D-N760) | A apuração de ponto **só sugere** (faltas e atrasos acima da tolerância e sem abono); **a confirmação do RH** (`Mov_Rh_Dsr_Perda_Confirmacao`, com a quantidade e a justificativa) é o que desconta; recusada, o DSR não é descontado. O gestor do ponto continua só abonando; o contador não confirma nem altera. A quantidade confirmada não passa do máximo vigente. |
+| Mudança de limite | Mudar o multiplicador, as horas-padrão, a tolerância, o máximo de DSR ou a cota só cria linha nova com vigência, nunca altera a linha em vigor; o cálculo usa a linha vigente na data do fato e a folha fechada não é recalculada. |
+| Ambiente de teste e oficial (D-N759) | O sistema está **sempre** preparado para os dois: o oficial é o padrão, sem preferência gravada; a tela de envio mostra a faixa “AMBIENTE DE TESTE: nada disto vale perante o eSocial” ao trocar para teste. O teste guarda o XML enviado, o resultado do esquema, o retorno (recibo, ocorrências, mensagens MS) e a data, e o mesmo fato pode ser reenviado em `producao` depois. Pré-requisito do eSocial: o empregador precisa ter o S-1000 aceito naquele ambiente (aviso, não bloqueio). O S-1000 com `classTrib` 00 (remover empregador da base de testes) só é aceito em `producao_restrita`; em `producao` o ERP barra. Regra do Motor: **só evento aceito em `producao` conta para o ERP**. Importação de arquivo com `tpAmb` diferente de 1: **barrada** quando alimenta o cadastro (Q277-6 c); pode ser registrada como evento de `producao_restrita`, sem aplicar ao cadastro. |
+| Datas e listas fora do texto (D-N752) | Os textos deste documento que traziam datas (22/04/2024, 26/10/2026, 19/07/2021, 23/11/2026, 14/12/2026, 02/2026, 20/03/2023 e 03/2024) e listas de naturezas e classificações do S-1000 passaram a citar o parâmetro correspondente. **O que ficou de fora:** o histórico das notas de revisão (datas de decisão, que não são regra), e as enumerações de código oficial que ainda não foram convertidas (**onda posterior**, Q276-1 b). |
+
+35.4. Domínios novos de `Cad_Classe_Sistema` (Carga68)
+
+**Domínio `tipo_jornada_esocial`.** O `tpJornada` do S-2200 e do S-2206. Substitui a enumeração `Tipo_Jornada`. **A vigência do valor é comparada com a data de referência da linha** (documento 277, seção 2). Os nomes dos códigos 13 a 19 são **meus** (`provisorio`); o código e o texto são do MOS (documento 275, seção 3).
+
+| **Codigo** | **tpJornada** | **Descrição** | **Vigência** | **Situação** |
+|---|---|---|---|---|
+| doze_por_trinta_e_seis | 2 | Jornada 12 x 36 (12 horas de trabalho por 36 de descanso) | sempre | validado |
+| folga_variavel | 3 | Jornada com folga variável | até 15/12/2026 | validado |
+| folga_fixa_domingo | 4 | Jornada com folga fixa no domingo | até 15/12/2026 | validado |
+| folga_fixa_exceto_domingo | 5 | Jornada com folga fixa em outro dia que não o domingo | até 15/12/2026 | validado |
+| folga_fixa_outro_dia_com_domingo_periodico | 6 | Folga fixa em outro dia com domingo periódico | até 15/12/2026 | validado |
+| turno_ininterrupto_revezamento | 7 | Turno ininterrupto de revezamento | sempre | validado |
+| demais | 9 | Demais tipos de jornada | sempre | validado |
+| um_dsr_domingo_e_outro_fixo | 13 | Um DSR sempre no domingo e o outro em dia fixo | a partir de 01/12/2026 | validado (nome provisorio) |
+| um_dsr_domingo_e_outro_variavel | 14 | Um DSR no domingo e o outro variável | a partir de 01/12/2026 | validado (nome provisorio) |
+| dois_dsr_variaveis_com_domingo_periodico | 15 | Dois DSR variáveis, com coincidência periódica com o domingo | a partir de 01/12/2026 | validado (nome provisorio) |
+| dois_dsr_fixos_nao_domingo_com_folga_extra_domingo_periodica | 16 | Dois DSR fixos distintos do domingo, com folga extra periódica no domingo | a partir de 01/12/2026 | validado (nome provisorio) |
+| dois_dsr_variaveis_nunca_domingo | 17 | Dois DSR variáveis, nunca no domingo | a partir de 01/12/2026 | validado (nome provisorio) |
+| dois_dsr_fixos_nunca_domingo | 18 | Dois DSR fixos, nunca no domingo | a partir de 01/12/2026 | validado (nome provisorio) |
+| regime_compensatorio_diferente_de_5x2 | 19 | Regime compensatório diferente do 5x2 (convenção, acordo ou portaria), com média mínima de duas folgas semanais | a partir de 01/12/2026 | validado (nome provisorio) |
+
+**Domínio `tempo_parcial_esocial`.** O `tmpParc` do S-2200 e do S-2206 (0 a 3). Substitui a enumeração `Tempo_Parcial` do horário contratual; o do S-2500 continua enumeração até a próxima onda. Os limites de horas ficam no parâmetro `esocial_tempo_parcial_limite_horas`.
+
+| **Codigo** | **tmpParc** | **Descrição** | **Situação** |
+|---|---|---|---|
+| nao_e_tempo_parcial | 0 | Não é tempo parcial | validado |
+| ate_25_horas | 1 | Até 25 horas semanais (só na categoria 104) | validado |
+| ate_30_horas | 2 | Até 30 horas semanais (não vale na 104) | validado |
+| ate_26_horas | 3 | Até 26 horas semanais (não vale na 104) | validado |
+
+**Domínio `regime_jornada_esocial`.** O `tpRegJor` (MOS S-2200, item 10.10). Os nomes são meus (`provisorio`); os códigos são do MOS. O mapeamento do motivo de exclusão está no parâmetro `esocial_regime_jornada_por_motivo`.
+
+| **Codigo** | **tpRegJor** | **Descrição** | **Situação** |
+|---|---|---|---|
+| sujeito_horario | 1 | Submetido a horário de trabalho (a regra de duração da CLT; leva `horContratual`) | validado (nome provisorio) |
+| atividade_externa | 2 | Atividade externa incompatível com horário (art. 62, I da CLT) | validado (nome provisorio) |
+| cargo_confianca_ou_art8 | 3 | Cargo de confiança (art. 62, II da CLT) e empregado do art. 8º da EC 141 | validado (nome provisorio) |
+| teletrabalho_tarefa | 4 | Teletrabalho por produção ou tarefa (art. 62, III da CLT) | validado (nome provisorio) |
+
+**Domínio `ambiente_envio`.** O ambiente de envio e consulta (D-N759). Atende o eSocial, a Reinf, os documentos fiscais e o Integra Contador; o `homologacao` do Serpro entra como sinônimo de `producao_restrita`. Os campos `Ambiente` que já existem trocam a enumeração por este domínio na onda do módulo. **Os valores 7, 8 e 9 do `tpAmb` são de uso interno do governo e não são oferecidos.**
+
+| **Codigo** | **tpAmb** | **Descrição** | **Situação** |
+|---|---|---|---|
+| producao | 1 | Produção, o ambiente oficial (**o padrão sempre**) | validado |
+| producao_restrita | 2 | Produção restrita, o ambiente de teste do eSocial | validado |
+
+**Domínio `periodo_cota_abono`.** O período em que a cota de abono sem comprovante é contada.
+
+| **Codigo** | **Descrição** |
+|---|---|
+| mes | Cada mês civil |
+| ano_civil | Cada ano civil |
+| ano_de_admissao | Cada ano contado da data de admissão |
+
+**Domínio `acao_excesso_cota_abono`.** O que o ERP faz acima da cota.
+
+| **Codigo** | **Descrição** |
+|---|---|
+| bloquear | O gestor só abona se anexar o comprovante (valor inicial) |
+| avisar_e_exigir_confirmacao | Avisa, e o gestor confirma a exceção (D-N738) |
+
+**Domínio `canal_historico_esocial`.** Por onde o histórico do eSocial é lido.
+
+| **Codigo** | **Descrição** |
+|---|---|
+| webservice | Consulta e download pelo webservice do eSocial |
+| download_web | ZIP baixado na tela web e enviado ao ERP |
+
+**Domínio `tipo_consulta_historico`.** O tipo de consulta ou download do histórico.
+
+| **Codigo** | **Descrição** |
+|---|---|
+| empregador | Identificadores por empregador (tpEvt e perApur) |
+| tabela | Identificadores por tabela (tipo e chave) |
+| trabalhador | Identificadores por trabalhador (CPF e período) |
+| download_por_id | Download dos eventos pelos identificadores |
+| download_por_recibo | Download dos eventos pelos recibos |
+| zip_web | ZIP da tela web |
+
+**Domínio `origem_reembolso_saude`.** O `indOrgReemb` do reembolso de despesa de saúde no S-1210 (`infoReembMed`). **O domínio entra agora; os campos de reembolso no pagamento da folha ainda não foram aplicados** (não há entidade do S-1210 no dicionário: lacuna L1 do documento 277). Situação `provisorio` até o desenho do S-1210.
+
+| **Codigo** | **indOrgReemb** | **Descrição** |
+|---|---|---|
+| reembolso_operadora | 1 | Empregador reembolsado pela operadora de plano de saúde |
+| beneficio_empregador | 2 | Benefício do próprio empregador |
+| ressarcimento_plano_trabalhador | 3 | Ressarcimento de despesa com plano de saúde do trabalhador |
+
+35.5. Permissões novas (leitura minha)
+
+O dicionário tem permissão por **módulo e ação** (`Cad_Permissao`: visualizar, criar, editar, aprovar, excluir, ver_dado_sensivel). **Não criei estrutura nova:** as três permissões que o desenho pede se expressam assim, e a **carga do perfil de acesso é do RH**: `confirmar_perda_dsr` = módulo “Folha & RH --- Perda do DSR”, ação aprovar; `manter_parametro_dsr` = módulo “Folha & RH --- Parâmetros de jornada, DSR e abono”, ação editar; `enviar_em_producao_restrita` = módulo “eSocial --- Produção Restrita”, ação criar. **É uma leitura minha**; um modelo mais fino de permissão (por empresa, por valor) não existe e fica como limite.
+
+*Revisão 68 --- carga: 9 domínios novos (Cad_Classe_Sistema): tipo_jornada_esocial (14 valores), tempo_parcial_esocial (4), regime_jornada_esocial (4), ambiente_envio (2), periodo_cota_abono (3), acao_excesso_cota_abono (2), canal_historico_esocial (2), tipo_consulta_historico (6), origem_reembolso_saude (3).*
+
+36\. Anexo --- Documentos 270, 274 e 265: as Tabelas 12 e 22 do eSocial e as conferências novas da importação (revisão 72)
+
+Revisão 72 do dicionário (consolidação de 07/12/2026, «consolidar» de Alberto, depois da D-N777): a **Q274-1** (as matrizes das Tabelas 12 e 22 em **duas entidades de consulta com vigência**, não no código) e as **Q270-8, Q270-9 e Q270-10** (regras de importação, sem campo novo).
+
+36.1. Tabelas 12 e 22 (documento 274, seção 5; Q274-1)
+
+Cad_Rh_Lotacao_Classificacao_Permitida
+
+Seção 36.1. **A Tabela 12 do eSocial**: o tipo de lotação (Tabela 10) que **cabe em cada classificação tributária** (Tabela 08) do S-1000. **Uma linha por par permitido** (a carga, que **não entrou na revisão 72**, sai do Anexo I do MOS: **124 pares**, 15 tipos de lotação); o que não está na tabela **barra** a lotação do S-1020 (`xml_fora_do_esquema`). **Com vigência** porque o eSocial muda a tabela por nota técnica; as matrizes **não ficam fixas no código**.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lotacao_Classificacao_Permitida** | *identificador* | --- |
+| **ID_Tipo_Lotacao** | *referência (Cad_Classe_Sistema, domínio = tipo_lotacao_esocial)* | O tipo de lotação (Tabela 10). |
+| **ID_Classificacao_Tributaria** | *referência (Cad_Classe_Sistema, domínio = classificacao_tributaria_contribuinte)* | A classificação tributária do empregador (Tabela 08), a do S-1000 vigente no `iniValid` da lotação. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 72 --- entidade nova: Cad_Rh_Lotacao_Classificacao_Permitida.*
+
+Cad_Rh_Fpas_Classificacao_Permitida
+
+Seção 36.1. **A Tabela 22 do eSocial**: o **FPAS** que cabe em cada classificação tributária (regra `REGRA_TABLOTACAO_VALIDA_FPASTERCEIROS`). **Uma linha por par permitido** (a carga, que **não entrou na revisão 72**, sai do Anexo I do MOS: **269 pares**, 26 FPAS); o que não está na tabela **barra** a lotação (`xml_fora_do_esquema`). **Com vigência**, pelo mesmo motivo.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fpas_Classificacao_Permitida** | *identificador* | --- |
+| **ID_Fpas** | *referência (Cad_Classe_Sistema, domínio = fpas_esocial)* | O código do FPAS. |
+| **ID_Classificacao_Tributaria** | *referência (Cad_Classe_Sistema, domínio = classificacao_tributaria_contribuinte)* | A classificação tributária do empregador (Tabela 08). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 72 --- entidade nova: Cad_Rh_Fpas_Classificacao_Permitida.*
+
+**Como a conferência usa as entidades (RL7).** Na importação do S-1020, a **classificação** vem da versão do empregador (`Cad_Rh_Empregador_Esocial`) **vigente no `iniValid` da lotação**. **(1)** O par tipo de lotação × classificação tem de existir em `Cad_Rh_Lotacao_Classificacao_Permitida`; **(2)** o par FPAS × classificação tem de existir em `Cad_Rh_Fpas_Classificacao_Permitida`; **(3)** na lotação tipo 08 o FPAS é 680 e os terceiros 0131 (parâmetro `esocial_lotacao_08_fpas_terceiros`). Quem falha **barra** (`xml_fora_do_esquema`). **Sem versão do empregador** a importação **avisa e não confere**. **Aviso** (não barra) para terceiros 0067, 0071 e 0075 com vigência de 05/2026 em diante (parâmetro `esocial_terceiros_convenio_encerrado`). **A carga** das duas tabelas **não entrou na revisão 72**: ela sai do Anexo I do MOS (124 pares na Tabela 12 e 269 na Tabela 22, contados por script); **a Tabela 04 (FPAS e terceiros) também muda por nota** e a carga atual de `fpas_esocial` e `codigo_terceiros_esocial` **não foi conferida com ela**.
+
+36.2. Regras de importação aplicadas (sem campo novo)
+
+| **Regra** | **Efeito** |
+|---|---|
+| **RM10 (Q270-8, D-N777)** | **Evento com `tpAmb` diferente de 1** (2 produção restrita; 7, 8 ou 9, de uso interno do eSocial) é **barrado** como `xml_fora_do_esquema` («evento de ambiente de teste (tpAmb diferente de 1): não é o eSocial real»), nas **cinco tabelas** (S-1000, S-1005, S-1010, S-1020 e S-1070). Não importar nada da produção restrita. |
+| **RM3, alterada (Q270-9, D-N777)** | **Alteração de S-1000 sem nenhuma versão do empregador no ERP** é aceita como **primeira versão, com aviso** (a Justiça do Trabalho pode ter enviado o primeiro S-1000, incompleto, ou a empresa entra no ERP já com histórico). O bloqueio `empregador_nao_cadastrado` deixa de valer para a alteração. |
+| **RM11 (Q270-10, D-N777)** | **Conferências do Anexo II no S-1000:** natureza que **não pode ser empregador** (13 códigos), `classTrib` **70** só com a raiz 07752497, **85** só com natureza do grupo 1, administração pública só **80, 85 e 99** (**barram**); validade posterior à data de geração do evento, que está no `Id` (**aviso**). |
+
+*Revisão 72 --- entidades novas: Cad_Rh_Lotacao_Classificacao_Permitida e Cad_Rh_Fpas_Classificacao_Permitida; regras RM3, RM10, RM11 e RL7 aplicadas ao texto dos documentos 265 e 270.*
