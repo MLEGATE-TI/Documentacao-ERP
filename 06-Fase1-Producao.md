@@ -4,6 +4,8 @@
 
 *Estrutura de produto, ordem de produção, áreas e drivers de custo, apuração de custo por rateio, terceirização/industrialização por encomenda e assistência técnica sobre máquinas próprias*
 
+*Revisão 18 --- consolidação da revisão 78 do dicionário (documento 300 e D-N831, D-N834, D-N835 e D-N836: gestão de projetos, motor nº 47): **3 entidades novas** (anexo, seção 15: `Mov_Projeto_Linha_Base`, `Mov_Projeto_Linha_Base_Fase` e `Mov_Ordem_Producao_Fase_Alocacao`) e **9 campos novos em 4 entidades existentes**: `Tipo_Vinculo` e `Defasagem_Horas` nas duas entidades de precedência de fase, `Percentual_Concluido` e `Base_Tempo` em `Mov_Ordem_Producao_Fase`, e `ID_Lote_Conclusao`, `ID_Ativo` e `Valor_Capitalizado` em `Mov_Ordem_Producao_Entregavel`. O cálculo (prazo esperado, folga, caminho crítico, simulação de Monte Carlo) **não é guardado**: são as regras PJ1 a PJ14 da seção 15.*
+
 *Revisão 17 --- consolidação da revisão 57 do dicionário (documento 251, versão 5 (D-N640, D-N661 e D-N662: estoque proativo, com a fila de produção, aprovado por Alberto)): 1 entidades novas (anexo, seção 14); 1 entidades existentes alteradas; a fila de produção (`Mov_Ordem_Producao_Fila`) e 2 campos de substituição de componente em `Mov_Ordem_Producao_Item` (documento 251).*
 
 *Revisão 16 --- consolidação da revisão 30 do dicionário (documentos 156, 161, 164 e 168 e a Q138-3, com as respostas de Alberto de 03/11/2026): 1 entidades existentes alteradas; o texto da seção 8.2 sobre o material de terceiros corrigido e a saída física do componente do encomendante no item da ordem (documento 168, G10).*
@@ -335,6 +337,8 @@ NOVO na Revisão 3 — o grafo de precedência entre fases: cada linha diz "esta
 | **ID_Precedencia**       | *identificador*                            | —                                                                                                                                                                    |
 | **ID_Fase_Predecessora** | *referência (Cad_Estrutura_Producao_Fase)* | A fase que precisa terminar primeiro.                                                                                                                                |
 | **ID_Fase_Sucessora**    | *referência (Cad_Estrutura_Producao_Fase)* | A fase que depende da predecessora — as duas devem pertencer à mesma ID_Estrutura (regra de negócio, não travada estruturalmente por este campo sozinho, ver Notas). |
+| **Tipo_Vinculo**         | *enumeração {fim_inicio, inicio_inicio, fim_fim, inicio_fim}, opcional* | Revisão 78 (documento 300; Q300-2): como a sucessora depende da predecessora. Vazio vale `fim_inicio` (o comportamento de sempre). |
+| **Defasagem_Horas**      | *número, opcional*                         | Revisão 78 (documento 300; Q300-2): atraso (positivo) ou antecipação (negativo) em horas do vínculo; segue a base de tempo da fase sucessora (PJ2). Vazio vale zero. |
 | **Vigencia_Inicio**      | *data*                                     | Primeiro dia em que esta versão vale.                                                                                                                                |
 | **Vigencia_Fim**         | *data*                                     | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) — convenção da Fase 0, seção 2.             |
 | **Motivo_Vigencia**      | *texto, opcional*                          | Por que esta versão foi criada.                                                                                                                                      |
@@ -416,6 +420,8 @@ A instância real de uma fase dentro de uma ordem específica — quando começo
 | **Duracao_Estimada_Realista**   | *número, opcional*                                             | Idem.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Duracao_Estimada_Pessimista** | *número, opcional*                                             | Idem.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Status**                      | *enumeração {planejada, em_andamento, concluida, cancelada}*   | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Percentual_Concluido**        | *número, opcional*                                             | Revisão 78 (documento 300; Q300-5): de 0 a 100, digitado pelo responsável. Fase `concluida` vale 100. O avanço da ordem e do entregável é **derivado** dele (PJ7). |
+| **Base_Tempo**                  | *enumeração {corrido, util}, opcional*                         | Revisão 78 (documento 300; Q300-1 e Q300-10, D-N834 e D-N836): **corrido** = tempo, as horas correm no relógio, 24 horas por dia, sem fim de semana nem feriado; **util** = período, as horas correm só no expediente, nos dias úteis e descontando os feriados da filial (PJ2). Vazio vale `util` quando a ordem é projeto (`Eh_Projeto`) e `corrido` quando não é. |
 
 Mov_Ordem_Producao_Entregavel
 
@@ -434,6 +440,9 @@ NOVO na Revisão 9 — o entregável de um projeto: um resultado do projeto mape
 | **Data_Entrega_Estimada** | *data*                                            | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **Data_Entrega_Real**     | *data, opcional*                                  | Preenchida na conclusão do entregável (Status=concluido, abaixo).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **Status**                | *enumeração {em_andamento, concluido, cancelado}* | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **ID_Lote_Conclusao**     | *referência (Mov_Lote_Lancamento), opcional*      | Revisão 78 (documento 300; Q300-7): o lote contábil da transferência do custo do entregável. Só é preenchido depois que o contador responder a C385 (PJ10). |
+| **ID_Ativo**              | *referência (Cad_Ativo_Imobilizado), opcional*    | Revisão 78 (documento 300; Q300-7): o ativo criado na conclusão, quando a rota da destinação é imobilizado (PJ10). |
+| **Valor_Capitalizado**    | *número (19,4), opcional*                         | Revisão 78 (documento 300; Q300-7): o custo do entregável **na conclusão**, retrato imutável (PJ9 e PJ10). |
 
 Mov_Ordem_Producao_Fase_Precedencia
 
@@ -447,6 +456,8 @@ NOVO na Revisão 3 — o grafo de precedência real desta ordem, espelhando Cad_
 | **ID_Precedencia_OP**       | *identificador*                        | —                     |
 | **ID_Fase_OP_Predecessora** | *referência (Mov_Ordem_Producao_Fase)* | —                     |
 | **ID_Fase_OP_Sucessora**    | *referência (Mov_Ordem_Producao_Fase)* | —                     |
+| **Tipo_Vinculo**            | *enumeração {fim_inicio, inicio_inicio, fim_fim, inicio_fim}, opcional* | Revisão 78 (documento 300; Q300-2): como a sucessora depende da predecessora. Vazio vale `fim_inicio`. |
+| **Defasagem_Horas**         | *número, opcional*                     | Revisão 78 (documento 300; Q300-2): atraso (positivo) ou antecipação (negativo), em horas; segue a base de tempo da fase sucessora (PJ2). Vazio vale zero. |
 
 Mov_Ordem_Producao_Item
 
@@ -919,3 +930,102 @@ Revisão 57 (documento 251; D-N640, D-N661 e D-N662): **A fila de produção.** 
 | **ID_Usuario_Ultima_Reordenacao** | *referência (Cad_Usuario), opcional* | Quem trocou a ordem por último. |
 | **Data_Hora_Ultima_Reordenacao** | *data/hora, opcional* | Quando. |
 | **Motivo_Reordenacao** | *texto, opcional* | Por que o operador trocou (opcional, Q251-8 c). |
+
+15\. Anexo --- Documento 300: gestão de projetos (revisão 78)
+
+Revisão 78 do dicionário (consolidação de 08/12/2026, «consolidar» de Alberto, depois das D-N831, D-N834, D-N835 e D-N836): o desenho do motor nº 47 do inventário (documento 246), **gestão de projetos**. O motor de fase é o **mesmo** da produção (revisão 3): a mesma fase, a mesma precedência, as mesmas três estimativas; o que muda é que a rede passa a ser **calculada** (prazo esperado, folga, caminho crítico, simulação) e a ter **linha de base**, avanço, alocação de recursos e custo por entregável. **Três entidades novas**, **nove campos** em quatro entidades existentes, **três valores de enumeração** (seção 49 da Fase 0) e **cinco parâmetros com vigência** (idem). Nada do que se deriva é guardado, exceto o retrato da linha de base. As referências a «seção 3.6», «seção 4» e às perguntas Q300-n são do documento 300.
+
+15.1. Regras (PJ1 a PJ14)
+
+| **Nº** | **Regra** |
+|---|---|
+| PJ1 | **Duração esperada e variância (derivadas, em horas).** `E = (O + 4R + P) ÷ 6` e `V = ((P − O) ÷ 6)²`. Fase de recurso com capacidade por passada: as três estimativas são o tempo de **uma** passada, e a duração é o número de passadas vezes a estimativa (a regra do arquivo 06 continua). |
+| PJ2 | **Tempo e período: duas bases de duração no mesmo motor (versão 5; aprovada na D-N836).** As estimativas continuam **em horas** (arquivo 06) e as datas já são **data/hora**. Cada fase tem uma **base de tempo**: **`corrido` (tempo):** o fim é o início mais as horas no **relógio**, 24 horas por dia, **sem fim de semana nem feriado**; é o jeito da produção e do processo contínuo (cura, forno, fermentação). **`util` (período):** as horas só correm dentro do **expediente** (a partir de `projeto_hora_inicio_expediente`, inicial 08:00, por `projeto_horas_uteis_dia` horas, inicial 8), nos **dias úteis** (`projeto_dias_uteis_semana`, inicial 5, segunda a sexta), **descontando os feriados de `Cad_Feriado` da filial da ordem**. A base vem de `Base_Tempo` na fase; **vazio = `util` quando a ordem é projeto (`Eh_Projeto`) e `corrido` quando não é**, então a produção comum **não precisa preencher nada**. **Mistura na mesma rede:** o motor trabalha numa **linha do tempo única de data/hora**, e cada fase soma a sua duração pela **sua** base (a `util` pula noites, fins de semana e feriados; a `corrido` não). A ida e a volta do PJ3 usam as duas operações (somar e subtrair), e a **folga total** é medida em horas de relógio. A **defasagem** (`Defasagem_Horas`, Q300-2) segue a **base da fase sucessora** (**leitura minha, a confirmar**). **Tela:** fase `util` mostra a duração em **dias úteis** (horas ÷ `projeto_horas_uteis_dia`) e fase `corrido`, em **horas**; o que se grava continua **horas**. **Dois limites, leituras minhas:** início ou fim de fase `util` que caia fora do expediente é **empurrado** para o próximo início de expediente; e **turno por área de produção não existe** no dicionário e não é desenhado (ver 4). |
+| PJ3 | **Caminho crítico.** Ida (início e fim mais cedo) e volta (início e fim mais tarde) sobre a rede, com os quatro tipos de vínculo e a defasagem. **Folga total = início mais tarde − início mais cedo**; fase **crítica = folga total ≤ 0**. Fase `concluida` ou `em_andamento` entra com as datas **reais**; o resto é recalculado a partir delas. Essa **previsão é derivada, nunca gravada**. |
+| PJ4 | **Prazo do projeto e probabilidade (PERT, a referência rápida).** Prazo esperado = soma de `E` ao longo do caminho crítico. Desvio padrão = raiz da soma das `V` das fases críticas. **Probabilidade de cumprir uma data** = distribuição normal com esses dois números; se o desvio é zero, é 100% ou 0%. **Limite conhecido e agora medido:** o PERT só enxerga o caminho crítico e **ignora os paralelos que se encontram** (viés de convergência, em inglês *merge bias*); o padrão de cronograma do PMI diz que é complexo demais para analisar sem simulação, que mede a **grandeza** do viés (seção 3.4.5 do padrão). **No exemplo da seção 3.6, o PERT dá 50% de chance de terminar no prazo esperado de 21 dias e a simulação dá 30%.** Por isso o relatório mostra **sempre** a probabilidade do PERT **marcada como otimista** e, quando a simulação (PJ13) existe, mostra a dela em primeiro lugar. O relatório lista também as fases com folga total até o valor do parâmetro `projeto_folga_quase_critica_dias` (inicial 1 dia). |
+| PJ5 | **Ciclo e coerência da rede.** Ao gravar uma precedência, o sistema **recusa** a que fecha ciclo (inclusive uma fase predecessora dela mesma) e a que liga fases de **ordens ou estruturas diferentes**. Sem campo novo. **Muda a nota do arquivo 06**, que deixava isso para depois. **Relatório de coerência (não trava), do padrão de cronograma do PMI:** (a) **fase sem predecessora ou sem sucessora**, exceto a primeira e a última, porque cria **folga falsa** e esconde risco (seção 3.4.7 do padrão); (b) **fase iniciada antes de a predecessora terminar** (*out of sequence*, seção 3.4.8), que o padrão manda corrigir ou desfazer antes de analisar risco; (c) **vínculo início-fim**, que o padrão diz ser raramente intencional e manda **revisar** para ver se não é erro de cronograma (seção 3.4.10). O dicionário **não tem restrição de data** (início não antes de, fim não depois de), de propósito: o padrão a desaconselha porque trava o cálculo (seção 3.4.6). |
+| PJ6 | **Linha de base.** A primeira versão nasce quando o projeto é liberado (primeira fase `em_andamento`) ou quando alguém pede. Um replanejamento gera uma **proposta**; ao ser **aprovada pela régua** (origem nova `projeto_replanejamento`), a anterior vira `substituida` e as `Data_Inicio/Fim_Planejada` das fases passam a ser **as da versão aprovada**. **Desvio = previsão (PJ3) menos a linha de base aprovada**, derivado. **Com a Q300-9**, a aprovação da versão grava também o retrato da simulação (PJ13): `Data_Fim_P50`, `Data_Fim_P80`, `Iteracoes_Simulacao`, `Semente_Simulacao` e o `Indice_Criticidade` de cada fase. |
+| PJ7 | **Avanço.** `Percentual_Concluido` por fase (digitado). Avanço do entregável e da ordem = **média das fases ponderada pela duração esperada** (derivado). Informativo: horas apontadas ÷ duração esperada. |
+| PJ8 | **Carga e conflito de recurso.** A soma de `Horas_Planejadas` por recurso e por dia, **entre todos os projetos e ordens**, acima da capacidade do dia (PJ2) é **relatório de conflito, nunca trava** (é o princípio do 06). Realocar = deslocar fase **não crítica** dentro da folga total, sugestão de tela. |
+| PJ9 | **Custo do entregável (derivado).** Soma, sobre as fases do entregável, de: **materiais** (`Mov_Ordem_Producao_Item.ID_Fase_OP`), **terceiros** e **mão de obra e indiretos** do mês, estes **alocados às fases pelas horas efetivas apontadas na fase** (o apontamento já traz `ID_Fase_OP`) dentro do rateio por driver que já existe. Fase **sem entregável** fica na ordem e segue a regra atual (entrada do produto principal). |
+| PJ10 | **Capitalização e destino.** Conforme `Rota_Operacional` da destinação do entregável: **imobilizado** (transferência mensal para a conta de imobilizado em andamento; na conclusão cria o **`Cad_Ativo_Imobilizado`** com `Valor_Aquisicao = Valor_Capitalizado` e `Data_Inicio_Depreciacao` na entrada em uso), **custo de produção diferido** (conta própria, apropriada à despesa pelo prazo que o contador definir) e **serviço em elaboração** (fica em estoque em elaboração até o **faturamento** do entregável, quando vira custo; o faturamento é o de Gestão de Contratos, que não muda). |
+| PJ11 | **Marco.** Fase com as **três estimativas iguais a zero**; sem campo. |
+| PJ12 | **Fechamento de período.** O gate do bloco `producao` (arquivo 06) já alcança as fases e os apontamentos; a transferência mensal de PJ10 usa o mesmo gate. |
+| PJ13 | **Simulação de Monte Carlo do prazo (aprovada, D-N835).** Calculada **no aplicativo, sob demanda**, não guardada (exceto o retrato do PJ6). Passos: (1) para cada fase, sortear a duração numa **distribuição beta-PERT** com as mesmas três estimativas (`O`, `R`, `P`), que tem **média exatamente igual ao PJ1** `(O + 4R + P) ÷ 6`; fase com as três iguais é constante. (2) Em cada iteração, fazer a **ida e a volta do PJ3** com os quatro tipos de vínculo e a defasagem (fixa, ver 4), anotando a **data de fim do projeto** e as fases com **folga total ≤ 0**. (3) Repetir `projeto_simulacao_iteracoes` vezes (inicial **10.000**) com **semente fixa** gravada, para o resultado ser repetível. (4) Saídas **derivadas**: **P50, P80 e P95** do fim do projeto; **probabilidade de cumprir uma data** (fração das iterações com fim até a data); **índice de criticidade** de cada fase (iterações em que ela ficou no caminho crítico ÷ iterações; é a definição do padrão do PMI); **sensibilidade** (correlação de postos de Spearman entre a duração da fase e o fim do projeto), para o gráfico de barras ordenado; **reserva de prazo** = P80 menos o prazo esperado do PJ3 (é a **reserva para contingências** do PMBOK 6ª edição, dentro da linha de base; a **reserva gerencial**, fora da linha de base, **não é modelada**); e o **erro da estimativa** `3σ ÷ √N`, que o relatório mostra. (5) Fase `concluida` entra com a duração real; fase `em_andamento` entra com a duração sorteada **vezes (1 − `Percentual_Concluido` ÷ 100)**, **leitura minha, a confirmar** (ver 4). (6) Datas pela base de cada fase (PJ2). **Escolha da distribuição:** a **triangular**, que dois dos textos usam, tem média `(O + R + P) ÷ 3`, **diferente** do PJ1 (no exemplo A da seção 3.6, 6,0 contra 5,5 dias); usar as duas daria dois prazos esperados para a mesma fase. O PMBOK 6ª edição usa a triangular como fórmula de exemplo e o de 2008 aceita também a média simples dos três pontos; **mantenho a beta-PERT** porque o PJ1 já está aprovado com `(O + 4R + P) ÷ 6`. **A escolha tem efeito medido** (3.6): na rede do exemplo da Verri Veritatis, a triangular dá P80 de 18,7 dias e a beta-PERT, 17,6 dias. **Repetir a simulação periodicamente** (o padrão de risco do PMI, seção 7.3.6): cada nova versão da linha de base (PJ6) roda de novo. |
+| PJ14 | **Alerta de data prometida (relatório, nunca trava).** Se a `Data_Entrega_Estimada` de um entregável for **anterior ao P80** do fim das fases dele, o relatório marca **«prometido abaixo do P80»**, com a probabilidade de cumprir. A fonte (Wallace, Palisade) recomenda **não comprometer prazo abaixo do P80** e usar o P50 como meta interna; **é recomendação de fabricante de software, não regra**, e o limite fica como está até você decidir. |
+
+15.2. Entidades novas
+
+Mov_Projeto_Linha_Base
+
+Seção 15.2. **Uma versão do plano** de uma ordem de projeto: o que foi prometido naquele momento. A primeira nasce na liberação do projeto; cada replanejamento é uma versão nova (PJ6). Única por ordem e número de versão. O prazo previsto **não é guardado** (é derivado, PJ3); só o retrato da versão e o da simulação (PJ13).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Linha_Base** | *identificador* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao)* | A ordem de projeto (`Eh_Projeto`). |
+| **Numero_Versao** | *número* | 1, 2, 3...; **única por ordem**. |
+| **Data_Hora_Versao** | *data/hora* | Quando a versão foi criada. |
+| **ID_Usuario** | *referência (Cad_Usuario)* | O autor da versão. |
+| **Motivo** | *texto, opcional* | Por que o plano foi refeito (obrigatório a partir da segunda versão, por regra da aplicação). |
+| **Data_Fim_Projeto** | *data/hora* | O fim do projeto **naquela versão**, calculado pelo PJ3 e gravado como retrato. |
+| **Situacao** | *enumeração {proposta, aprovada, substituida, rejeitada}* | Só a versão `aprovada` vale; ao aprovar uma nova, a anterior vira `substituida` (PJ6). |
+| **ID_Aprovacao_Instancia** | *referência (Mov_Aprovacao_Instancia), opcional* | A aprovação pela régua (origem `projeto_replanejamento`). |
+| **Data_Fim_P50** | *data/hora, opcional* | Retrato da simulação (PJ13): a data de fim com 50% de chance. |
+| **Data_Fim_P80** | *data/hora, opcional* | Retrato da simulação: a data de fim com 80% de chance. |
+| **Iteracoes_Simulacao** | *número, opcional* | Quantas iterações a simulação rodou (parâmetro `projeto_simulacao_iteracoes`). |
+| **Semente_Simulacao** | *número, opcional* | A semente fixa, para o resultado ser repetível e auditável. |
+
+*Revisão 78 --- entidade nova: Mov_Projeto_Linha_Base.*
+
+Mov_Projeto_Linha_Base_Fase
+
+Seção 15.2. **O retrato de cada fase** numa versão da linha de base: datas planejadas, duração esperada, variância, folga e se era crítica. Única por versão e fase. É o que permite medir o desvio depois (PJ6).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Linha_Base_Fase** | *identificador* | --- |
+| **ID_Linha_Base** | *referência (Mov_Projeto_Linha_Base)* | A versão. |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase)* | A fase. **Única por versão e fase**. |
+| **Data_Inicio_Planejada** | *data/hora* | O início naquela versão. |
+| **Data_Fim_Planejada** | *data/hora* | O fim naquela versão. |
+| **Duracao_Esperada_Horas** | *número* | `(O + 4R + P) ÷ 6`, em horas (PJ1). |
+| **Variancia_Horas** | *número* | `((P − O) ÷ 6)²`, em horas ao quadrado (PJ1). |
+| **Folga_Total_Horas** | *número* | A folga total na versão, em horas de relógio (PJ3). |
+| **Eh_Critica** | *booleano* | Folga total menor ou igual a zero (PJ3). |
+| **Indice_Criticidade** | *número, opcional* | De 0 a 100: o percentual das iterações da simulação em que a fase ficou no caminho crítico (PJ13). |
+
+*Revisão 78 --- entidade nova: Mov_Projeto_Linha_Base_Fase.*
+
+Mov_Ordem_Producao_Fase_Alocacao
+
+Seção 15.2. **As horas planejadas** de um recurso numa fase: a área **ou** o participante (um dos dois), as horas e o custo por hora planejado (opcional). Sustenta o relatório de conflito entre projetos e ordens (PJ8), que **nunca trava**.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Alocacao** | *identificador* | --- |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase)* | A fase. |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao), opcional* | A área, quando o recurso é uma área. **Um dos dois**, `ID_Area_Producao` ou `ID_Participante`. |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | A pessoa, quando o recurso é uma pessoa. |
+| **Horas_Planejadas** | *número* | As horas planejadas do recurso na fase. |
+| **Custo_Hora_Planejado** | *número (19,4), opcional* | O custo por hora planejado. **Não sei de onde viria** (folha, área, cadastro): fica como valor digitado. |
+
+*Revisão 78 --- entidade nova: Mov_Ordem_Producao_Fase_Alocacao.*
+
+15.3. Campos novos em entidades que existem
+
+| **Entidade** | **Campo** | **O que é** |
+|---|---|---|
+| `Cad_Estrutura_Producao_Fase_Precedencia` e `Mov_Ordem_Producao_Fase_Precedencia` | `Tipo_Vinculo` | `fim_inicio` (padrão), `inicio_inicio`, `fim_fim`, `inicio_fim` |
+| as duas acima | `Defasagem_Horas` | Número, opcional; negativo = antecipação |
+| `Mov_Ordem_Producao_Fase` | `Percentual_Concluido` | 0 a 100, opcional; `Status = concluida` vale 100 |
+| `Mov_Ordem_Producao_Fase` | `Base_Tempo` | `corrido` (tempo) ou `util` (período); vazio = `util` se a ordem é projeto, `corrido` se não |
+| `Mov_Ordem_Producao_Entregavel` | `ID_Lote_Conclusao`, `ID_Ativo`, `Valor_Capitalizado` | Lote contábil da transferência, ativo criado e custo na conclusão (opcionais) |
+
+*Revisão 78 --- campos novos: `Cad_Estrutura_Producao_Fase_Precedencia` (+Tipo_Vinculo, +Defasagem_Horas), `Mov_Ordem_Producao_Fase_Precedencia` (+Tipo_Vinculo, +Defasagem_Horas), `Mov_Ordem_Producao_Fase` (+Percentual_Concluido, +Base_Tempo) e `Mov_Ordem_Producao_Entregavel` (+ID_Lote_Conclusao, +ID_Ativo, +Valor_Capitalizado).* **Não entraram nesta revisão (ficam para a conferência):** a **resposta do contador** (C385 do documento 188) sobre capitalização, entrada em uso, custo diferido, serviço em elaboração e reflexos fiscais: **por leitura minha, a transferência mensal do custo e a criação do ativo só são ligadas, por conta, depois dela**; as duas leituras minhas do PJ2 (a defasagem segue a base da fase sucessora; início ou fim de fase `util` fora do expediente vai para o próximo expediente); o turno por área de produção, que **não existe** no dicionário; a correlação entre fases e os riscos discretos na simulação (o P80 do PJ13 é otimista nesse ponto); a compressão do cronograma e o nivelamento de recursos; e a origem do `Custo_Hora_Planejado`.

@@ -50,7 +50,13 @@ Mlegate · Alberto Beyeler · Novembro de 2026
 | 30    | Documento 248: Anexo III da IN 1.700 (vigência da tabela de vidas úteis e as notas (1) a (3)) | 2         | C372 e C373 |
 | 31    | Documento 250: FGTS Digital (vencimento do dia 20 e multa de 40% da rescisão) | 1         | C374        |
 | 32    | Documento 259: folha processada fora do ERP (contas por verba, lançamentos, chaves e dimensões, INSS, IRRF e FGTS, verba nova) | 1         | C376        |
-|       | **Total**                                                                                                                           | **375**   | C1 a C374 e C376 (a C375 está reservada: é a proposta do documento 252, ainda não escrita aqui) |
+| 33    | Documento 46: código do modelo (COD_MOD 03 e 98) na EFD-Contribuições e blocos X, Y e W da ECF | 2         | C380 e C381 |
+| 34    | MO-05 (Q-N5-1): quais dos 32 eventos da NT 2026.011 (IBS e CBS) a Mlegate e os clientes têm de registrar | 1         | C382        |
+| 35    | Documento 296 (Q296-1): «receita líquida» e tributos sobre a venda no BI de ganho ou perda (frete cobrado, IPI, ICMS-ST, Imposto Seletivo, CBS e IBS, créditos) | 1         | C383        |
+| 36    | Documento 298 (Q298-3): migração do sistema anterior no meio do ano: razão do ano corrente, ECD, ECF e saldos fiscais de abertura | 1         | C384        |
+| 37    | Documento 300 (Q300-7): custo de projeto por entregável: imobilizado em andamento, custo diferido, serviço em elaboração e reflexos fiscais | 1         | C385        |
+| 38    | Documento 302 (Q302-11 e Q302-12): gestão de caixa: datas de pagamento da folha, do 13º, das férias e da rescisão; retenção, split payment e apuração prévia dos tributos sobre vendas | 2         | C386 e C387 |
+|       | **Total**                                                                                                                           | **383**   | C1 a C374, C376 e C380 a C387 (a C375, a C377, a C378 e a C379 estão reservadas a propostas dos documentos 252, 274, 276 e 292, ainda não escritas aqui) |
 
 **Respondidas por Alberto em 18/11/2026 (D-N634, D-N635 e D-N637):** C365 a C371 (documento 247, depreciação do ativo) e C372 e C373 (documento 248, Anexo III), com a confirmação do contador aberta.
 
@@ -5791,6 +5797,144 @@ Pergunta: (a) Para cada **verba contabilizável**, quais são os **lançamentos*
 **O que o ERP faz enquanto isso:** a folha processada fora do ERP **só confirma o lote** quando todas as verbas contabilizáveis têm **ao menos um lançamento completo** (as duas pernas com conta): perna sem conta deixa o lote com ocorrência (`conta_nao_resolvida`), tudo ou nada. Verba nova **espera a classificação do contador** (nenhum título e nenhum lançamento nasce antes). **Leitura minha, provisória:** a verba lança o descontado do colaborador e o lançamento do título lança só a diferença (patronal, terceiros, RAT e FGTS); a dimensão **só abre** o lançamento (não escolhe a conta, salvo regra do contador); o colaborador **não** é dimensão (fica no detalhe da linha de verba). Aprovado por Alberto em 30/11/2026 («seguir com as recomendações», Q259-15 e Q259-16, D-N718); o desenho (n lançamentos, chave por perna, dimensões por conta, lote por filial) entra no dicionário no próximo «consolidar».
 
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+# Parte 33. Documento 46: código do modelo na EFD-Contribuições e blocos X, Y e W da ECF
+
+### C380 · Documento 46 (P46-01), documento 44, seção 8 · Código do modelo (COD_MOD) da nota fiscal de serviço na EFD-Contribuições: o 03 e o 98
+
+**De onde vem:** Documento 46, seção 5.4 e seção 11 (P46-01); documento 44, seção 8 (ampliação do domínio de modelos). Pergunta que o MO-11 trouxe do 38 e do 14 por não estar em nenhum dos dois nem aqui (Q-N11-1, resposta de Alberto em 07/12/2026).
+
+**Contexto e pergunta:**
+
+Alberto respondeu em 12/10/2026 que o código de modelo da nota de serviço na EFD é **03**, mas que outros podem surgir, e por isso o modelo virou cadastro com o código de cada obrigação como parâmetro. **A tabela 4.1.1 que o projeto carregou (`GLOBAL_MODELOS`, versão 7, 39 modelos) não traz o 03 nem um código de NFS-e.** O documento 44 cita, por sua vez, o **98 (NFS-e municipal)** e o **99 (outros documentos)**, só para os registros F500, F550 e 1900.
+
+Pergunta: (a) **qual tabela ou registro da EFD-Contribuições usa o COD_MOD 03** para a nota fiscal de serviço? (b) o **98** continua valendo para o F500, o F550 e o 1900, para os documentos que o 03 não cobre? (c) há **outro código** para a NFS-e Nacional, a NFTS ou a NFS-e Via nos registros em que o COD_MOD é exigido? (d) o código muda conforme o registro (A100, C100, F500, F550, 1900)?
+
+**O que o ERP faz enquanto isso:** O 03 entra **provisório**, «informado por Alberto em 12/10/2026», como uma linha de `Cad_Modelo_Documento_Fiscal_Codigo` (campo de destino COD_MOD, tipo de modelo «nota de serviço», `Situacao_Dado` provisório); o 98 e o 99 ficam como o documento 44 os traz. Nada é bloqueado. Nada aplicado ao dicionário.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C381 · Documento 46 (P46-09), documento 32 · Blocos X, Y e W da ECF: quais o perfil da Mlegate e dos clientes exige
+
+**De onde vem:** Documento 46, seção 8.3 e seção 11 (P46-09); documento 32 (G-11, segunda metade). Pergunta que o MO-11 trouxe do 38 e do 14 por não estar em nenhum dos dois nem aqui (Q-N11-1, resposta de Alberto em 07/12/2026). O assunto tem o motor de IRPJ, CSLL, ECD e ECF (MO-09) como destino.
+
+**Contexto e pergunta:**
+
+Alberto respondeu em 12/10/2026 sobre o recibo e o hash das escriturações SPED (guardar o recibo e salvar o hash para a retificação) e **não respondeu sobre os blocos X, Y e W da ECF**. O documento 32 anotou: o **Y600** existe no dicionário; o **bloco X** (informações econômicas e participações no exterior), o **bloco Y** (outras informações) e o **bloco W** (país a país) dependem do **perfil da empresa e do leiaute da ECF** (a conferência do perfil de ECF continua em aberto; leiaute 12.1.0 a conferir).
+
+Pergunta: (a) **quais registros dos blocos X, Y e W** a ECF da Mlegate e a dos clientes exige, por perfil (lucro real, presumido, arbitrado, imune ou isenta)? (b) há **cliente com participação no exterior, operação com o exterior ou grupo multinacional** que obrigue o bloco X ou o W? (c) o que o ERP **deve gerar** a partir dos dados que já tem, e o que fica **informado à mão**?
+
+**O que o ERP faz enquanto isso:** Os blocos X, Y e W **ficam fora da revisão 3**; o Y600 existe; o ERP **não gera** os outros registros até haver resposta e decisão de Alberto. Nada é bloqueado. Nada aplicado ao dicionário.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C382 · MO-05 (Q-N5-1), NT 2026.011 v1.00 · Eventos do IBS e da CBS nos documentos fiscais: quais a Mlegate e os clientes têm de registrar
+
+**De onde vem:** MO-05 (motor de documentos fiscais eletrônicos), versão 2, seção 2.9 e pergunta Q-N5-1; NT 2026.011 v1.00; D-N622 (o ERP não emite os eventos do Fisco e emite os de terceiros). Levada para cá por Alberto em 07/12/2026 («itens novos no 188»).
+
+**Contexto e pergunta:**
+
+A NT 2026.011 v1.00 lista **32 eventos** do IBS e da CBS (todos autorizados na SVRS, exceto o 211122, no Ambiente Nacional) e diz que as datas são as da **disponibilização do serviço**, **não** as da obrigatoriedade: **o registro de cada evento só é obrigatório quando a legislação mandar**. A NT dá o autor de cada um: **Emitente** nos 112xxx e no 110300; **Emitente ou Destinatário** em 112110, 211110, 211114, 211118 e 211122; **Destinatário** nos demais 2111xx; **Sucessora** nos 212110 e 212120; **Fisco** nos 412xxx; o 110001 segue o autor do evento cancelado. As datas de disponibilização são: lote 1, teste em 11/01/2027 e produção em 18/01/2027; lote 2, teste em 08/03/2027 e produção em 05/04/2027.
+
+Pergunta: (a) **quais dos 32 eventos** a Mlegate e os clientes **têm de registrar** (como emitente, como destinatário ou como sucessora) e **a partir de que data**, segundo a legislação? (b) algum deles **já é obrigatório** na produção do lote 1 (18/01/2027)? (c) para os eventos em que o **destinatário** age, o ERP deve **emitir** ou apenas **receber e registrar**?
+
+**O que o ERP faz enquanto isso:** guarda **só o catálogo** (`Cad_Dfe_Evento_Tipo`) e **não emite** nenhum dos eventos novos; mantém a regra da D-N622 (não emite os do Fisco; emite os de terceiros). Nada é bloqueado. **Nada aplicado ao dicionário** (revisão 74).
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+# Parte 34. Documento 296: receita líquida e tributos sobre a venda no BI de ganho ou perda
+
+### C383 · Documento 296 (Q296-1), documento 294 (Q294-9) · Receita líquida do item vendido: o que entra e o que se deduz
+
+**De onde vem:** Documento 294 (desenho do BI de ganho ou perda, revisão 75), seção 3.6 e Q294-9; documento 296 (conferência da carga), Q296-1. Levada para cá por Alberto em 08/12/2026 («Q296-1 a 7 seguir com a recomendação», D-N825).
+
+**Contexto e pergunta:**
+
+O BI da Mlegate mostra o **ganho ou perda de cada item vendido** como **margem de contribuição**: **receita líquida** menos o custo do produto e as despesas da venda (comissão, royalty, frete, taxa de transação). O dicionário guarda **cada parcela** em linha própria e **nunca soma por antecipação**. A parcela de **receita líquida** parte do **valor do item na nota** e a de **tributos sobre a venda** parte da **apuração por tributo e por item** (uma linha por tributo, que só recebe linha nova de ajuste). O desenho usa hoje esta definição, que é **leitura nossa, não conferida**:
+
+- **Entram na receita:** o valor do item na nota, **menos o desconto incondicional**, **mais o frete, o seguro e as outras despesas cobrados do cliente na própria nota**.
+- **Saem como tributo sobre a venda:** **ICMS, PIS, Cofins, ISS, CBS e IBS** do item. **Ficam fora** o **IPI**, o **ICMS-ST** e o **Imposto Seletivo** (até a resposta), e **não se deduzem** os **créditos** de PIS, Cofins, CBS e IBS.
+- **Devolução** gera um resultado próprio, negativo, na data dela; a nota cancelada estorna os componentes.
+
+Pergunta: (a) **o que se deduz da receita bruta** para chegar à receita líquida (tributos sobre a venda, devoluções, abatimentos e descontos) e **o que não se deduz**? (b) o **frete, o seguro e as outras despesas cobrados do cliente na nota** integram a receita? (c) o **IPI**, o **ICMS-ST** (recolhido por conta de terceiro) e o **Imposto Seletivo** entram ou não na conta, **e como a CBS e o IBS entram na transição** (2026 a 2033)? (d) o **crédito** de PIS, Cofins, CBS e IBS das compras reduz a receita líquida do item, ou só aparece no custo?
+
+**O que o ERP faz enquanto isso:** o BI usa a definição acima e **marca o resultado como provisório**; o razão guarda cada parcela em linha própria, e **trocar a definição depois é incluir ou excluir tributos da soma**, sem apagar o passado. Nada é bloqueado. **A definição provisória está escrita no dicionário** (revisão 76, documento 297: R15 e seção 47.4 do anexo 47); a resposta do contador só muda esse texto e a carga, **sem campo novo**.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+# Parte 35. Documento 298: migração do sistema anterior (ano da virada e saldos de abertura)
+
+### C384 · Documento 298 (Q298-3) · Trazer os dados de outro sistema no meio do ano: razão, ECD, ECF e saldos fiscais de abertura
+
+**De onde vem:** Documento 298 (desenho da migração do sistema anterior, motor nº 61), seção 3.3 (regras M1, M4, M7 e M8) e Q298-3. Levada para cá por Alberto em 08/12/2026 («Q298-1 a 6 seguir com a recomendação», D-N828).
+
+**Contexto e pergunta:**
+
+O desenho da migração traz, na **data de corte** (o último dia de um mês), os **saldos**: o balancete da contabilidade como **lote de abertura**, os títulos em aberto, o estoque, o ativo imobilizado com a depreciação acumulada e os **saldos fiscais** (crédito de PIS e Cofins, de ICMS e de CIAP, a parte B do LALUR e o prejuízo fiscal). **Não recria** os lançamentos e as notas anteriores ao corte. Isso é simples quando o corte cai no **fim do ano fiscal**; **a dúvida é o corte no meio do ano.** O que o desenho supõe hoje é **conceito geral, não conferido na norma**.
+
+Pergunta: (a) **ECD:** quando a empresa troca de sistema contábil **no meio do ano**, o arquivo da ECD do ano deve conter **o razão do ano inteiro** (os lançamentos do sistema anterior, de janeiro até o corte, mais os do ERP)? O **balancete de abertura** na data de corte basta como saldo inicial, ou o ERP precisa **guardar os lançamentos anteriores**? (b) **ECF:** a **parte B do LALUR**, o prejuízo fiscal e os saldos referenciais da abertura podem ser **trazidos como saldo na data de corte**, ou a ECF do ano precisa dos eventos anteriores? (c) **Saldos fiscais de abertura:** o **crédito de PIS e Cofins**, o **saldo credor de ICMS**, o **CIAP** e o **saldo do ativo imobilizado** podem entrar **como saldo** com a origem «migração», ou cada um exige **memória de cálculo** do período anterior? (d) o **recibo e o hash da escrituração entregue** pelo sistema anterior (ECD e ECF) precisam ser guardados para a ECF seguinte?
+
+**O que o ERP faz enquanto isso:** a regra M1 do documento 298 fixa o corte no **último dia de um mês** e recomenda o **fim do ano fiscal**; a migração de um caso real **no meio do ano** fica **sem aprovação** até esta resposta. Os saldos de abertura entram **com a origem «migração»**, identificáveis nos relatórios. **A estrutura está no dicionário** (revisão 77, documento 299: anexo 48, regras M1 a M12); a resposta do contador só muda a regra do corte e os saldos fiscais de abertura, **sem campo novo**.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C385 · Documento 300 (Q300-7) · Custo de um projeto por entregável: imobilizado em andamento, custo diferido, serviço em elaboração e reflexos fiscais
+
+**De onde vem:** Documento 300 (desenho da gestão de projetos, motor nº 47), regras PJ9 e PJ10 e Q300-7. Levada para cá por Alberto em 08/12/2026 («Q300-2 a 9 seguir com as recomendacoes», D-N835).
+
+**Contexto e pergunta:**
+
+Na Mlegate um **projeto** é uma ordem de produção com **entregáveis**, e **cada entregável tem um destino contábil próprio**: imobilizado, custo de produção diferido ou serviço em elaboração (o dicionário já tem essa classificação desde o arquivo 06). O que faltava era **o custo chegar ao destino**. O desenho propõe: **todo mês**, transferir o custo apurado do entregável (materiais, terceiros, mão de obra e indiretos rateados pelas horas apontadas na fase) para a conta de destino; **na conclusão**, criar o **ativo imobilizado** pelo valor acumulado; e deixar o **serviço em elaboração** em estoque até o **faturamento** do entregável, quando vira custo. **Nada disso foi conferido na norma contábil; são conceitos gerais.**
+
+Pergunta: (a) **Imobilizado em andamento:** para o entregável que vira bem próprio (uma máquina ou uma edificação feita pela Mlegate), **quais custos podem ser capitalizados** (materiais, serviços de terceiros, mão de obra direta, **indiretos rateados**, juros de financiamento) e **quais não**? A transferência **mensal** para a conta de imobilizado em andamento está certa, ou o custo deve ficar em outra conta até a conclusão? (b) **Entrada em uso:** a **depreciação** começa na entrada em uso do bem, e não na conclusão do entregável? Quem **declara** a entrada em uso e com que documento? (c) **Custo de produção diferido:** que tratamento dar a esse destino hoje (intangível, despesa antecipada ou outro) e **em quanto tempo** ele vai à despesa? O dicionário usa o nome «custo diferido» e a minha leitura é que o **ativo diferido como grupo do balanço deixou de existir**; **só o contador confirma**. (d) **Serviço em elaboração:** o custo fica no **estoque em elaboração (ativo circulante)** até o faturamento do entregável? Num projeto **longo** isso distorce o balanço; **transferir só na conclusão** seria aceitável, ou a receita deve ser reconhecida **conforme o avanço**? (e) **Reflexos fiscais** do ativo criado a partir do projeto: o ativo entra no **CIAP** e gera **crédito de PIS, Cofins e ICMS** sobre o valor capitalizado? A **depreciação fiscal** (parte B do LALUR) segue a regra de sempre? **Materiais e serviços** do projeto que já tiveram crédito na compra **não podem** ser contados de novo: como separar?
+
+**O que o ERP faz enquanto isso:** a **estrutura** (campos do entregável para o lote contábil, o ativo e o valor capitalizado) entra no dicionário na consolidação do documento 300, mas, **por leitura minha, a transferência mensal e a criação do ativo só são ligadas, por conta, depois da sua resposta**. Enquanto isso o custo do entregável é **apurado e mostrado** (PJ9), **sem lançamento automático** para o destino. As respostas mudam **contas, prazos e regras**, **sem campo novo**.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C386 · Documento 302 (Q302-11) · Gestão de caixa: datas de pagamento da folha, do 13º, das férias e da rescisão
+
+**De onde vem:** Documento 302 (gestão de caixa, motor nº 37), regra CX11 e Q302-11. Levada para cá por Alberto em 09/12/2026 («Q302-11 a 13 seguir com recomendacoes», D-N847).
+
+**Contexto e pergunta:**
+
+A projeção de caixa precisa **enxergar a saída de pessoal antes de o título existir**. Para isso o desenho usa **datas por parâmetro** (não fixas no texto) e uma **estimativa** quando a folha ainda não foi apurada. **Escrevi as datas legais de memória, sem reler a norma.**
+
+Pergunta: (a) **Folha mensal:** o pagamento até o **quinto dia útil do mês seguinte** está certo para a Mlegate? O **sábado conta como dia útil** nessa contagem? (b) **13º salário:** a **primeira parcela até 30/11** e a **segunda até 20/12** estão certas? Quando a data cai em dia não útil, **antecipa** para o dia útil anterior ou pode ser paga no seguinte? (c) **Férias:** o pagamento **até dois dias antes do início do gozo** está certo, e o **terço constitucional** vai junto na mesma data? (d) **Rescisão:** o prazo de **dez dias corridos** depois do desligamento vale para todos os tipos de aviso prévio? (e) **Estimativa do 13º** quando ainda não há apuração: usar **50% do bruto de salário fixo** da última mensal fechada, **sem descontos**, é um bom critério conservador, ou o contador prefere outro (por exemplo, incluir a média das variáveis)? (f) **Encargos** (INSS, FGTS, IRRF) da folha e do 13º: vencem nas datas da tabela de vencimentos que o dicionário já tem, ou há exceção no 13º que a tabela não cobre?
+
+**O que o ERP faz enquanto isso:** a projeção usa os **valores iniciais** acima, todos como **parâmetro provisório**; a **provisão contábil** de férias e 13º **não entra** no caixa (é competência). A resposta muda **datas e critérios**, **sem campo novo**.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C387 · Documento 302 (Q302-12) · Gestão de caixa: tributos sobre vendas, retenção do cliente, split payment e apuração prévia
+
+**De onde vem:** Documento 302 (gestão de caixa, motor nº 37), regra CX12 e Q302-12. Levada para cá por Alberto em 09/12/2026 («Q302-11 a 13 seguir com recomendacoes», D-N847).
+
+**Contexto e pergunta:**
+
+O título a receber é **bruto**, mas o dinheiro que **entra** é menor quando há **split payment do IBS e da CBS** (Pix, boleto, TED e TEF) ou **retenção do cliente**; e o imposto da venda do mês só aparece como saída **depois da apuração**. O desenho estima os dois efeitos na projeção e **evita contar o mesmo valor duas vezes**. **Não fixo datas nem alíquotas**: o calendário de transição e o motor fiscal decidem quais tributos existem em cada data.
+
+Pergunta: (a) **Retenção por cliente privado:** em que casos o cliente privado **retém** (imposto de renda, PIS, Cofins, CSLL, INSS, ISS), por tipo de serviço e por porte? Hoje o desenho só estima para quem a tabela de retenção federal conhece (órgão público e os casos listados) e, para o resto, a retenção só aparece **na baixa**. (b) **Split payment:** na fase de transição em que a Mlegate estiver, a liquidação por **Pix, boleto, TED e TEF** segrega mesmo o IBS e a CBS da entrada, e **cartão e voucher** ficam de fora? (c) **Sem dupla contagem:** o IBS e a CBS **segregados no split** não são recolhidos de novo na apuração, e a **retenção do cliente** é **crédito compensável** que reduz o imposto a pagar adiante: está certo? (d) **Apuração prévia:** nos regimes não cumulativos o imposto a pagar é **débitos menos créditos**; para estimar o mês aberto, é aceitável rodar o mesmo cálculo da apuração sobre os documentos fiscais **já emitidos e recebidos** da competência, **líquido de créditos**, ou o contador prefere o valor do **último mês fechado**? (e) **IRPJ e CSLL** só entram quando apurados (dependem do resultado do período): correto?
+
+**O que o ERP faz enquanto isso:** a projeção usa a **apuração prévia líquida de créditos** quando o motor fiscal puder rodá-la sobre a competência aberta, e o **último mês fechado** quando não puder; a entrada líquida usa os parâmetros `caixa_split_estimar` e `caixa_retencao_cliente_estimar`, ambos provisórios. A resposta muda **critérios e parâmetros**, **sem campo novo**.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
 > **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
 

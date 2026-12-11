@@ -4,6 +4,10 @@
 
 *Conta bancária, extrato, conciliação, remessa/retorno bancário (CNAB, API, Open Finance), painel de gestão de caixa, aging, devedores duvidosos e régua de cobrança*
 
+*Revisão 19 --- consolidação da revisão 80 do dicionário (documento 314; D-N863, «consolidar» de 10/12/2026, com a leitura do manual CNAB 400 de retorno e da API Pagamentos em Lote do Banco do Brasil, documento 313; **nenhuma entidade nova e 7 campos novos**): `Mov_Remessa_Bancaria_Item_Tributo` (+4 campos, `Valor_Desconto_Tributo`, `Valor_Outras_Deducoes_Tributo`, `Valor_Outros_Acrescimos_Tributo` e `Codigo_Identificador_Tributo`, e o valor `gru` em `Tipo_Tributo`), `Mov_Remessa_Bancaria` (+2, `Forma_Debito_Lote` e `Aceita_Tarifa_Float`) e `Mov_Remessa_Bancaria_Item` (+1, `Numero_Documento_Debito`). Os mapas de ocorrências do Santander, do Itaú, do Bradesco e do Banco do Brasil (400) vão na **Carga**, não no dicionário.*
+
+*Revisão 18 --- consolidação da revisão 79 do dicionário (documento 302 e D-N844 e D-N847: gestão de caixa, motor nº 37, aprovado em 09/12/2026): **4 entidades novas** (anexo, seção 18: `Cad_Conta_Aplicacao_Condicao`, `Mov_Caixa_Movimento_Proprio`, `Cad_Caixa_Previsao_Avulsa` e `Mov_Caixa_Projecao_Retrato`, 54 campos), **1 campo novo** em `Cad_Conta_Bancaria` (`Eh_Saldo_Restrito`) e **1 valor de enumeração** em `Mov_Conciliacao_Bancaria.Origem_Tipo` (`mov_caixa_movimento_proprio`). A projeção do caixa é **consulta, nunca dado guardado**; só o retrato diário é gravado, para medir a precisão (CX1 a CX13). **Três valores de enumeração do lote contábil e 17 parâmetros** estão no arquivo 01, anexo 51.*
+
 *Revisão 17 --- consolidação da revisão 72 do dicionário (documento 288 e D-N777, D-N783 a D-N785): **8 entidades novas** do motor de pagamento de loja (anexo, seção 17: canal, taxa, regra de titularidade da comissão, apuração da comissão, cobrança, aviso, estorno e códigos de retorno). Nenhuma entidade existente muda; a Celcoin segue como canal do motor bancário e o canal de loja aponta o mesmo (Fase 0, seção 45).*
 
 *Revisão 16 --- consolidação da revisão 71 do dicionário (documento 285 e D-N773: Q285-1): 3 campos de texto trocados por referência ao cofre de segredos cifrado (`Cad_Conta_Bancaria_Canal`: `ID_Segredo_Client` e `ID_Segredo_Chave_Aplicacao`; `Cad_Conta_Bancaria_Canal_Webhook`: `ID_Segredo_Callback`); nenhuma entidade nova (Fase 0, seção 44.4).*
@@ -108,6 +112,7 @@ Os dados bancários operacionais de uma conta — agência, número, banco, e os
 | **Layout_Cnab** | *enumeração {240, 400}, opcional* | O layout usado nos arquivos de remessa/retorno desta conta quando Canal_Transmissao=arquivo_cnab (seção 5) — vazio quando a conta só opera por API/Open Finance. |
 | **Chave_Pix** | *código (até 77), opcional* | — |
 | **Data_Encerramento** | *data, opcional* | Quando preenchida, a conta está encerrada para novas baixas/remessas, mas seu histórico (extrato, conciliação, remessas/retornos já processados) permanece consultável — nenhum Status separado, mesma filosofia de "nunca armazenar o que é derivável": conta ativa é, simplesmente, Data_Encerramento nula ou futura. |
+| **Eh_Saldo_Restrito** | *booleano, opcional* | Revisão 79 (documento 302; Q302-8): conta **vinculada, bloqueada ou de terceiros**. Fica **fora do caixa livre** e da sobra sugerida (CX6). Vazio vale falso. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) — convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -174,7 +179,7 @@ O casamento entre uma linha de extrato e um evento interno, total ou parcial.
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Conciliacao** | *identificador* | — |
 | **ID_Extrato** | *referência (Mov_Extrato_Bancario)* | — |
-| **Origem_Tipo** | *enumeração {mov_titulo_baixa, mov_titulo_encontro_contas, mov_conta_contabil_evento, mov_lancamento}* | A que tipo de evento interno esta conciliação está ligando o extrato. mov_titulo_encontro_contas cobre o caso de um recebimento único que na prática liquidou parte por baixa e parte por encontro de contas do mesmo participante — a conciliação passa a poder referenciar também o evento de encontro de contas envolvido, não só a baixa residual que de fato tocou o banco. Revisão 22 (D-N353, documento 111): na diferença em dinheiro de um encontro de contas, a linha do extrato é conciliada contra o encontro (Mov_Titulo_Encontro_Contas, que guarda Valor_Diferenca e a conta de banco ou caixa); as baixas de tipo encontro não tocam o banco (Valor_Financeiro zero). |
+| **Origem_Tipo** | *enumeração {mov_titulo_baixa, mov_titulo_encontro_contas, mov_conta_contabil_evento, mov_lancamento, mov_caixa_movimento_proprio}* | A que tipo de evento interno esta conciliação está ligando o extrato. mov_titulo_encontro_contas cobre o caso de um recebimento único que na prática liquidou parte por baixa e parte por encontro de contas do mesmo participante — a conciliação passa a poder referenciar também o evento de encontro de contas envolvido, não só a baixa residual que de fato tocou o banco. Revisão 22 (D-N353, documento 111): na diferença em dinheiro de um encontro de contas, a linha do extrato é conciliada contra o encontro (Mov_Titulo_Encontro_Contas, que guarda Valor_Diferenca e a conta de banco ou caixa); as baixas de tipo encontro não tocam o banco (Valor_Financeiro zero). Revisão 79 (documento 302; Q302-7): valor novo `mov_caixa_movimento_proprio`, a aplicação, o resgate ou a transferência entre contas próprias (`Mov_Caixa_Movimento_Proprio`); a conciliação casa **as duas linhas** do extrato (saída e entrada) com o mesmo movimento (CX9). |
 | **ID_Origem** | *referência genérica* | Conforme Origem_Tipo: ID_Baixa de Mov_Titulo_Baixa (Contas a Pagar/Receber, seção 3); ID_Encontro de Mov_Titulo_Encontro_Contas (Contas a Pagar/Receber, seção 5); ID_Evento de Mov_Conta_Contabil_Evento (Contas a Pagar/Receber, seção 9); ou ID_Lancamento de Mov_Lancamento (Fase 0), para um lançamento manual sem evento financeiro estruturado por trás. |
 | **Valor_Conciliado** | *número* | A parte do valor da linha de extrato coberta por este casamento especificamente — permite ratear uma única linha de extrato entre vários eventos internos, ou o inverso. |
 | **Data_Conciliacao** | *data* | — |
@@ -216,8 +221,12 @@ O cabeçalho de um envio ao banco — um arquivo CNAB (lote) ou um agrupador ló
 | **Hash_Arquivo** | *texto, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): Impressão do arquivo, para detectar reenvio |
 | **ID_Documento_Arquivo** | *referência (Cad_Documento), opcional* | Revisão 56 (documento 250; D-N639 a D-N658): O arquivo gerado (`Cad_Documento`) |
 | **Id_Lote_Banco** | *texto, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): BB, PagBB: o identificador do lote como o **cliente** o escolhe e o banco usa em toda consulta e no cancelamento (`idLote`, inteiro). O banco debita **o valor total do lote** de uma vez, por isso é a chave para conciliar essa linha do extrato (R58) |
+| **Forma_Debito_Lote** | *enumeração {uma_linha_por_lote, uma_linha_por_pagamento}, opcional* | Revisão 80 (documento 313; D-N863): BB, Pagamentos em Lote: como o banco lança o **débito no extrato**. No BB isso **não é fixo**: o `numeroDocumentoDebito` decide (sem número, ou o mesmo em todos os lançamentos, o extrato mostra **uma linha só** com o total dos válidos; com um número por lançamento, mostra **cada débito**). Fica **gravada na remessa** para a conciliação do extrato saber qual foi usada (R58 e R172). O padrão recomendado para o BB é `uma_linha_por_pagamento` (leitura minha, aprovada como recomendação na Q250-86 (d)); vazio nos bancos em que o débito é do lote inteiro. |
+| **Aceita_Tarifa_Float** | *booleano, opcional* | Revisão 80 (documento 313; D-N863): BB, Pagamentos em Lote: o `indicadorFloat` da liberação (`S` ou `N`), a concordância em pagar a **tarifa de antecipação de float**, cobrada só se a liberação for depois da data de cobrança de float do contrato. O mesmo lote pode ser liberado mais de uma vez (R172), então este campo guarda o **valor da última liberação**; o histórico de cada liberação fica na trilha da remessa. Vazio fora do BB. |
 
 *Revisão 56 --- campos novos: ID_Conta_Bancaria_Canal, Status, Quantidade_Itens, Valor_Total_Remessa, Data_Hora_Envio, Hash_Arquivo, ID_Documento_Arquivo, Id_Lote_Banco.*
+
+*Revisão 80 --- campos novos: Forma_Debito_Lote, Aceita_Tarifa_Float.*
 
 Mov_Remessa_Bancaria_Item
 
@@ -277,12 +286,15 @@ Cada título incluído no envio — de cobrança ou de pagamento, conforme Mov_R
 | **Codigo_Camara_Ted** | *texto, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): Multipag: a câmara centralizadora da TED e do DOC (018, 700 ou 888, como o banco manda); vem de regra do driver, não de digitação |
 | **Valor_Atualizado_Banco** | *número, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): O valor total que o banco **calculou na consulta antes de pagar**, já com juros, multa e descontos até a data (Santander: `totalValue`; é o `paymentValue` que a confirmação manda de volta). Fica separado do valor do título: a diferença entre os dois é o que o ERP trata antes de confirmar (R87 e R11) |
 | **Tipo_Destino_Ted** | *enumeração {entre_clientes, para_instituicao_financeira}, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): Santander, TED por API: {entre_clientes, para_instituicao_financeira}: os dois destinos do banco, `STR0008` (entre contas de clientes) e `STR0006` (para conta de instituição financeira; a mesma escolha que o CNAB faz pela finalidade). O banco exige o campo (R90) |
+| **Numero_Documento_Debito** | *código (15), opcional* | Revisão 80 (documento 313; D-N863): BB, Pagamentos em Lote: o `numeroDocumentoDebito` do lançamento, que decide como o débito aparece no extrato (`Forma_Debito_Lote` na remessa). Mesmo número em todos os itens ou nenhum: uma linha por lote; um número por item: uma linha por pagamento. |
 
 *Revisão 23 --- valores de enumeração novos: Forma_Lancamento (+boleto).*
 
 *Revisão 25 --- campos alterados: Valor_Principal_Remessa, Codigo_Banco_Favorecido; valores de enumeração novos: Forma_Lancamento (+transferencia_internacional).*
 
 *Revisão 56 --- campos novos: Status_Item, ID_Codigo_Movimento_Remessa, Seu_Numero, Txid_Pix, Id_Externo_Banco, Id_Location_Pix, Codigo_Finalidade_Ted, Motivo_Baixa_Pedida, Numero_Lista_Debito, Horario_Debito, Codigo_Lancamento_Especifico_Banco, Codigo_Mensagem_Segunda_Linha_Extrato, Codigo_Camara_Ted, Valor_Atualizado_Banco, Tipo_Destino_Ted.*
+
+*Revisão 80 --- campos novos: Numero_Documento_Debito.*
 
 6\. Retorno Bancário e Baixa Automática
 
@@ -943,7 +955,7 @@ Revisão 56 (documento 250; D-N639 a D-N658): **Item de pagamento de tributo (gu
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Item_Remessa_Tributo** | *identificador* | --- |
 | **ID_Item_Remessa** | *referência (Mov_Remessa_Bancaria_Item)* | O item de remessa a que pertence |
-| **Tipo_Tributo** | *enumeração {gps, darf, darf_simples, gare, fgts, dae, outro_com_codigo_de_barras}* | {gps, darf, darf_simples, gare, fgts, dae, outro_com_codigo_de_barras} |
+| **Tipo_Tributo** | *enumeração {gps, darf, darf_simples, gare, fgts, dae, outro_com_codigo_de_barras, gru}* | {gps, darf, darf_simples, gare, fgts, dae, outro_com_codigo_de_barras, gru} |
 | **Codigo_Receita** | *texto, opcional* | Código da receita |
 | **Tipo_Identificacao_Contribuinte** | *enumeração {cnpj, cpf, pis, cei, numero_beneficio, titulo, debcad, referencia}, opcional* | A lista de identificações vista no layout |
 | **Identificacao_Contribuinte** | *texto, opcional* | O número do contribuinte |
@@ -964,6 +976,12 @@ Revisão 56 (documento 250; D-N639 a D-N658): **Item de pagamento de tributo (gu
 | **Observacao_Tributo** | *texto, opcional* | Santander: o texto livre da guia (até 30 posições na GARE) |
 | **Valor_Outras_Entidades** | *número, opcional* | Valor de outras entidades (GPS) |
 | **Identificador_Fgts** | *texto, opcional* | Identificador do recolhimento do FGTS |
+| **Valor_Desconto_Tributo** | *número, opcional* | Revisão 80 (documento 313; D-N863): BB, Pagamentos em Lote, GRU: o **desconto** da guia. |
+| **Valor_Outras_Deducoes_Tributo** | *número, opcional* | Revisão 80 (documento 313; D-N863): BB, Pagamentos em Lote, GRU: **outras deduções**. |
+| **Valor_Outros_Acrescimos_Tributo** | *número, opcional* | Revisão 80 (documento 313; D-N863): BB, Pagamentos em Lote, GRU: **outros acréscimos** (não é juros nem multa). |
+| **Codigo_Identificador_Tributo** | *texto (2), opcional* | Revisão 80 (documento 313; D-N863): BB, Pagamentos em Lote, DARF e GPS: o **código identificador do tributo**, de 2 posições. **O arquivo do banco não explica o sentido**; o campo guarda o que o banco pede e o sentido fica na Q250-86 (b). |
+
+*Revisão 80 --- campos novos: Valor_Desconto_Tributo, Valor_Outras_Deducoes_Tributo, Valor_Outros_Acrescimos_Tributo, Codigo_Identificador_Tributo; valores de enumeração novos: Tipo_Tributo (+gru).*
 
 Mov_Remessa_Bancaria_Item_Cobranca
 
@@ -1307,3 +1325,134 @@ Seção 17.2. **A tabela de códigos de retorno** que o provedor devolve (cartã
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 *Revisão 72 --- entidade nova: Cad_Pgto_Loja_Retorno.*
+
+18\. Anexo --- Documento 302: gestão de caixa (motor nº 37), entidades novas da revisão 79
+
+Revisão 79 do dicionário (consolidação de 09/12/2026, «consolidar» de Alberto, depois das D-N844 e D-N847: as treze perguntas do documento 302 aprovadas). O painel de caixa continua sendo **consulta** sobre dados que já existem (seção 7); a projeção tem **duas camadas** (firme e provável), **o orçado fica fora do cálculo** (Q302-1: «orçamento não entra») e **nunca se gravam** as entradas e saídas projetadas: só o **retrato diário**. A sobra sugerida é cálculo de tela, sem caixa mínimo e com decisão manual, como já estava decidido. **Não entraram:** limite de crédito e linhas de crédito bancário, desconto e antecipação de recebíveis, contrato recorrente (faturamento previsto do arquivo 12, não lido), cenários, alerta por e-mail ou mensagem e o cálculo do imposto de renda do resgate. **Respostas do contador:** a **C386** (datas da folha, do 13º, das férias e da rescisão) e a **C387** (retenção, split payment e apuração prévia) estão no documento 188; mudam datas e critérios, sem campo novo. Os **17 parâmetros** e os **três valores de enumeração** do lote contábil estão no arquivo 01, anexo 51.
+
+18.1. Regras (CX1 a CX13)
+
+| **Nº** | **Regra** |
+|---|---|
+| CX1 | **Duas camadas da projeção, orçado fora (derivadas, nunca gravadas; Q302-1 aprovada).** **Camada 1, firme:** título em aberto (grupo A) e **parcela de pedido ainda sem título** (venda e compra). **Camada 2, provável:** compromisso orçamentário aberto (grupo B) que **não** tenha parcela de pedido contada na camada 1 e, se a Q302-11 e a Q302-12 forem aprovadas, as estimativas de folha e de tributos (CX11 e CX12). **O orçado (grupo C) não entra** na projeção diária, na sobra, no aviso de saldo (CX10) nem no prazo de contratação (CX13). A faixa C do painel do arquivo 09 é decisão anterior sua e **eu não a alterei**: continua como informação ao lado, sem somar a nada. Cada camada aparece na sua faixa; **a sobra usa por padrão as camadas 1 e 2** (parâmetro `caixa_camadas_sobra`, valores `1` ou `1+2`). O orçamento só tem desembolso: **não existe previsão de venda**, então a entrada projetada é sempre **só o que já está firme** (e as previsões avulsas de entrada, CX4), o que deixa a sobra **conservadora** pelo lado das entradas. |
+| CX2 | **Parcela de pedido sem título.** Entra a parcela de pedido **não cancelado** cujo `ID_Parcela_Origem` ainda **não** aparece em nenhum título. Quando o título nasce, a parcela sai (nunca as duas). Mesma regra para a parcela do pedido de compra e o compromisso: **conta-se a parcela e não o compromisso**. |
+| CX3 | **Entradas sem título.** O Pix Automático agendado (`Data_Liquidacao_Prevista`) e o repasse de loja ainda não repassado (`Data_Repasse_Prevista`) entram como entrada firme **na data prevista**. A cobrança de loja paga há mais tempo que o prazo e sem repasse **fica de fora** e já aparece na lista de pendências (regra PL8 do arquivo 09). |
+| CX4 | **Previsão avulsa e recorrente.** Quem projeta a folha do mês que vem, o aluguel ou um recebimento combinado registra uma **previsão avulsa** (entidade nova, seção 5). Ela expira sozinha e **não vira título**; quando o título real nasce, o usuário a encerra (a tela sugere o casamento por valor e data, nunca automático). |
+| CX5 | **Data de caixa (derivada).** **A pagar:** o vencimento; se cai em dia não útil bancário, o **dia útil anterior** (conservador; o parâmetro `caixa_pagar_dia_nao_util` permite o posterior). **A receber:** o vencimento mais o prazo de compensação (`caixa_prazo_compensacao_boleto_dias_uteis`, valor inicial 1), e se cai em dia não útil, o **dia útil seguinte**. **Receber vencido:** o título vencido há **até** `caixa_receber_vencido_max_dias` (valor inicial 30) entra **na data de hoje mais a compensação**; o vencido há mais tempo **sai** da projeção; o **devedor duvidoso** sai sempre. **Ajuste pelo atraso histórico do cliente:** fica **desligado** (`caixa_ajuste_atraso_historico` = não) e, se ligado, desloca a data pelo atraso médio ponderado pelo valor dos últimos 12 meses de baixas do participante. Título de tributo já nasce com a data do motor fiscal; **não recalculo**. |
+| CX6 | **Saldo inicial e divergência.** O saldo inicial de cada conta é o **saldo contábil** (soma de `Mov_Lancamento`). Se a última linha do extrato importado difere dele além dos lançamentos ainda não conciliados, a tela mostra a **divergência** e não esconde. **Conta com `Data_Encerramento` e conta marcada como saldo restrito ficam fora** do caixa livre (Q302-8). |
+| CX7 | **Saldo projetado diário, menor saldo e necessidade.** Por empresa e por moeda, dia a dia até o horizonte (o que o **usuário escolhe na tela**, CX13; padrão `caixa_horizonte_dias`, valor inicial 30): saldo(d) = saldo(d−1) + entradas(d) − saídas(d). O painel mostra o **menor saldo projetado** e o **dia em que ocorre**; se for negativo, é a **necessidade de caixa** daquele dia. **Nunca** se somam empresas diferentes (o caixa de uma não está disponível para outra; mútuo entre empresas tem efeito contábil e tributário) **nem** moedas diferentes. A visão do grupo econômico é **informativa**, com cada empresa e cada moeda em linha própria. |
+| CX8 | **Sobra sugerida (cálculo de tela).** Para cada aplicação cadastrada com condição vigente e `Entra_Na_Sugestao` verdadeiro: **sobra = o menor saldo projetado entre hoje e o dia da liquidez** (`Liquidez_Dias_Uteis` da aplicação, no mínimo `caixa_sobra_horizonte_minimo_dias`, valor inicial 0), descontados o valor mínimo de aplicação e a carência. **Exemplo, só para mostrar a conta (números inventados):** saldo hoje 500; saídas de 400 no dia 3 e de 250 no dia 8; entradas de 200 no dia 5 e de 300 no dia 12; saldos projetados 500, 100 (dia 3), 300 (dia 5), 50 (dia 8) e 350 (dia 12). Para uma aplicação de **liquidez diária** a sobra é **500**; com liquidez de **3 dias úteis**, **100**; com **12 dias**, **50**. O jeito ingênuo («saldo menos as saídas») daria −150 e esconderia que há 50 livres por 12 dias. **A sugestão não grava nada.** Quem decide registra o movimento (CX9); o efeito sobre o caixa aparece pelo próprio saldo. |
+| CX9 | **Movimento entre contas próprias.** Aplicação, resgate e transferência passam a ter **registro próprio** (entidade nova, seção 5), que gera **um lançamento contábil** (valor de origem e valor de destino, com a diferença indo a IOF, imposto retido ou tarifa pelo evento de conta que já existe). O movimento **programado** (data futura, sem lançamento) aparece na projeção como saída da conta de origem e entrada na de destino, **sem mudar o caixa total**. A conciliação do extrato casa as **duas linhas** do extrato (saída e entrada) com o mesmo movimento. O **líquido do resgate** (imposto de renda regressivo) **não é calculado aqui**: a retenção reaproveita o evento de conta e a retenção do título, como o documento 14 registra para a Tesouraria (revisão 3); **não reli** esse tratamento nos arquivos, **a conferir** na aplicação. |
+| CX10 | **Aviso de saldo insuficiente (nunca bloqueia).** Ao programar ou efetivar um pagamento que levaria a conta para saldo negativo, a tela avisa **quanto falta** e **qual aplicação resgatar**: primeiro a de menor liquidez em dias que cobre a falta no dia, depois a de menor valor mínimo de resgate. É o «sinalizar necessidade de resgate» do documento analítico, no mesmo espírito das outras travas suaves do dicionário. |
+| CX11 | **Folha de pagamento, 13º, férias e rescisão (nova na versão 2).** **O que o dicionário tem:** a apuração de folha (`Mov_Rh_Folha_Apuracao`) já separa o **tipo** (mensal, 13º primeira e segunda parcela, férias, rescisão, PLR, autônomo, inativos) e o **status** (aberta, calculada, fechada, paga); o título da folha (origem `folha_pagamento`) nasce **da apuração**; o gozo de férias tem data de início e status; o 13º pode ser adiantado junto com as férias; as guias de encargo seguem a tabela de vencimentos (FGTS Digital no dia 20, DCTFWeb do 13º no dia 20 de dezembro). **O que não tem:** nenhuma data **prevista** de pagamento da folha, do 13º, da PLR ou das férias; o prazo da rescisão (10 dias, art. 477 da CLT) está só como regra de aplicação. **Consequência:** a saída de pessoal e dos encargos fica **invisível** para a projeção até o título existir (**não confirmei em que status da apuração ele nasce**), e o **13º** (30/11 e 20/12) aparece como um buraco de caixa **de surpresa**. A provisão contábil mensal de férias e 13º é **competência, não caixa**: **não entra** na projeção. **Proposta, sem entidade nova:** (a) **apuração já calculada e ainda sem título** entra na camada 1 com o valor líquido calculado, na data de pagamento da regra abaixo; (b) **para o que ainda não foi apurado**, a projeção estima na camada 2 (`caixa_folha_estimativa`, valor inicial `ultimo_fechado`): a **mensal** pelo líquido da última mensal fechada da filial; os **encargos** pelo valor da última competência fechada, na data da tabela de vencimentos; o **13º**, **50% do bruto de salário fixo** da última mensal fechada em cada parcela, **sem descontos** (a segunda parcela real é menor: a estimativa **superestima a saída**, o lado conservador); (c) **as datas** vêm de parâmetros: mensal no **quinto dia útil do mês seguinte** (`caixa_folha_dia_util_pagamento`, a empresa pode pagar antes), 13º primeira parcela em **30/11** e segunda em **20/12** (`caixa_folha_13_primeira_data`, `caixa_folha_13_segunda_data`, antecipando para o dia útil anterior), **férias confirmadas** dois dias antes do início do gozo (`caixa_folha_ferias_dias_antes`) e **rescisão** dez dias corridos depois da data de desligamento já registrada; (d) a **previsão avulsa** (CX4) continua para o que a regra não sabe (admissões e desligamentos futuros, PLR, bônus). **As datas legais acima escrevi de memória** (CLT arts. 145, 459 e 477, Lei 4.749/1965); **devem ser confirmadas com o contador** antes de valerem, e são parâmetros, não texto fixo. |
+| CX12 | **Impostos incidentes sobre vendas (nova na versão 3).** **(a) Saída do tributo da venda.** O imposto da venda do mês vence no mês seguinte (ICMS pela obrigação da UF, ISS no dia 10 pela regra de vencimento, DAS e FGTS no dia 20, IPI e federais pela tabela de vencimentos) e **só aparece como título depois da apuração**. A projeção passa a ler, **por tributo e por filial**: **(1)** obrigação a recolher, guia de ISS, DAS ou parcela de parcelamento **já apurados** (com valor e vencimento, mesmo sem título): **camada 1**; **(2)** apuração do ICMS e dos demais em status `calculada`: **camada 1**, no vencimento da obrigação; **(3)** **o que ainda não foi apurado:** **camada 2**, por **apuração prévia** (`caixa_tributo_estimativa` = `apuracao_previa`): o mesmo cálculo da apuração, rodado sobre os documentos fiscais já emitidos e recebidos da competência aberta, **líquido de créditos** (nos regimes não cumulativos o imposto a pagar é débitos menos créditos, e **não** o imposto das vendas); se o cálculo não estiver disponível, `ultimo_fechado` (o valor do mesmo tributo no último mês fechado). No Simples, a estimativa parte da receita mensal já registrada. As datas seguem a tabela de vencimentos, que já antecipa ou prorroga; **não recalculo**. **O motor de transição (calendário e fase) decide quais tributos existem em cada data**; eu não fixo PIS, Cofins, CBS, IBS nem Imposto Seletivo no desenho. **(b) Entrada líquida.** O título a receber é **bruto**; a baixa mostra que o valor liquidado é o valor baixado mais o tributo segregado no split mais as retenções (arquivo 08, `Valor_Tributo_Split`). Para a projeção, a entrada esperada de uma venda é: **título menos o IBS e a CBS da nota, na proporção da parcela, quando a liquidação for por Pix, boleto, TED ou TEF e o split estiver em vigor pelo calendário** (`caixa_split_estimar`; cartão e voucher ficam de fora, como no Ato Conjunto citado no arquivo 08); e **menos a retenção que o cliente fará**, estimada pela tabela de percentuais de retenção federal **só para cliente que retém** (órgão público e os casos que a tabela conhece; `caixa_retencao_cliente_estimar`). **(c) Sem dupla contagem.** O IBS e a CBS **segregados no split não saem de novo** pela apuração prévia: o que o operador recolhe **não passa pelo caixa**, então a apuração prévia desconta o valor estimado do split; a retenção do cliente é **crédito** compensável (`Considerada_Antecipacao`), que reduz o imposto a pagar adiante e **também** é abatida da apuração prévia. **(d) Devoluções e cancelamentos** reduzem o imposto na própria apuração prévia (o cálculo usa os documentos vigentes). **(e)** O **parcelamento tributário** já tem parcelas futuras com vencimento e valor: entram **todas** na camada 1, sem esperar o título. |
+| CX13 | **Horizonte escolhido pelo usuário, saldo dia a dia e prazo de contratação de crédito (nova na versão 4; sua exigência).** **(a) O horizonte é do usuário.** A tela de caixa tem o campo «**dias à frente**» (X): o usuário digita quantos dias quer analisar; o padrão é `caixa_horizonte_dias` (valor inicial 30) e o teto é `caixa_horizonte_max_dias` (valor inicial 180, meu), porque quanto mais longe, mais a projeção só enxerga saída (CX1: não há previsão de venda) e mais conservadora ela fica. Mudou o X, a tela recalcula; **nada é gravado**. A **sobra** (CX8) continua usando o horizonte da liquidez da aplicação, **independentemente do X**. **(b) Dia a dia.** Para cada dia de hoje até hoje mais X, por empresa e por moeda (CX7): saldo inicial, entradas firmes, entradas prováveis, saídas firmes, saídas prováveis e saldo final; o dia de menor saldo e os dias de saldo negativo ficam destacados. Dia sem movimento **aparece** (saldo repetido), inclusive fim de semana e feriado bancário (as datas já foram deslocadas pela CX5). A consulta sabe a origem de cada linha (título, parcela, previsão avulsa), então o detalhe do dia é possível; o desenho da tela é construção. **(c) Folga para contratar crédito.** A projeção acha o **primeiro dia em que o saldo projetado fica negativo** (D) e dele subtrai o **prazo de contratação** (`caixa_prazo_contratacao_credito_dias_uteis`, valor inicial **10 dias úteis bancários**, meu e provisório; um valor por empresa): o **dia limite para decidir** é D menos o prazo, contado em dias úteis. Há **dois avisos separados**, um **só com o firme** (camada 1) e outro com **firme mais provável** (camadas 1 e 2), porque os dias podem diferir. O texto: «saldo fica negativo em D (necessidade de V); prazo para contratar crédito até L, faltam N dias úteis»; se L **já passou**: «**prazo estourado** há N dias úteis»; a tela sugere então resgatar aplicação de liquidez curta ou renegociar a saída (decisão sempre manual, como em CX8 e CX10). **(d) O mesmo raciocínio vale para o resgate:** o dia limite de cada aplicação é D menos a sua `Liquidez_Dias_Uteis`; a tela lista as aplicações com o dia limite de cada uma, da maior folga para a menor. **(e) Horizonte curto demais.** Se o X for **menor ou igual** ao prazo de contratação, a tela **avisa** que, com esse horizonte, um saldo negativo só apareceria quando já não houvesse folga para contratar; o mesmo vale se o X for menor que a maior liquidez em dias úteis das aplicações. **(f) O crédito previsto entra na projeção** como **previsão avulsa** (CX4): uma entrada na data esperada de liberação e as parcelas como saídas; quando o contrato for registrado, as parcelas passam a ser título (a origem empréstimo existe em `Mov_Titulo.Origem_Tipo`). A tela mostra o saldo **antes e depois** do crédito. O **limite de crédito pré-aprovado** continua fora (seção 4). **(g) O retrato (Q302-9)** guarda sempre o horizonte **padrão**, não o que o usuário escolheu na tela, para os retratos serem comparáveis entre os dias. **(h) A escolha do X** é de tela; lembrar o último valor do usuário é preferência de usuário e **não verifiquei** onde o dicionário a guarda; não crio entidade para isso. **Alerta por e-mail ou por mensagem** não está desenhado (construção). **Nenhuma entidade nova e nenhum campo novo:** é consulta sobre o que já existe, mais dois parâmetros. |
+
+18.2. Entidades novas
+
+Cad_Conta_Aplicacao_Condicao
+
+Seção 18.2. **A condição de uma conta de aplicação**: o que o sistema precisa saber para sugerir a sobra e para sinalizar o resgate. Hoje só existe a conta contábil do tipo Aplicação e o rendimento lançado por evento de conta; faltava a **liquidez**, o vencimento e a carência (CX8, CX10 e CX13). A sugestão é **cálculo de tela**, sem caixa mínimo e com decisão sempre manual.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Conta_Aplicacao_Condicao** | *identificador* | --- |
+| **ID_Conta_Aplicacao_Condicao_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Conta_Aplicacao_Condicao_Versao). ID_Conta_Aplicacao_Condicao é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Conta_Contabil** | *referência (Cad_Conta_Contabil) --- identidade* | A conta contábil do tipo Aplicação. |
+| **Liquidez_Dias_Uteis** | *inteiro* | Em quantos dias úteis o dinheiro volta ao caixa; 0 é liquidez diária. |
+| **Data_Vencimento_Titulo** | *data, opcional* | O vencimento do título, quando existe. |
+| **Data_Fim_Carencia** | *data, opcional* | Até quando o resgate não é permitido. |
+| **Indexador** | *enumeração {cdi, selic, ipca, prefixado, outro}* | O indexador da aplicação. |
+| **Percentual_Indexador** | *número, opcional* | Por exemplo 100 (% do CDI). |
+| **Taxa_Prefixada_Ano** | *número, opcional* | A taxa ao ano, quando prefixada. |
+| **Valor_Minimo_Aplicacao** | *número (19,4), opcional* | O menor valor aceito para aplicar. |
+| **Valor_Minimo_Resgate** | *número (19,4), opcional* | O menor valor aceito para resgatar. |
+| **Hora_Corte_Resgate** | *código (5), opcional* | No formato `HH:MM`. A hora de corte do pedido de resgate no dia. |
+| **Entra_Na_Sugestao** | *booleano* | Se a aplicação entra na sobra sugerida e no aviso de resgate. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 79 --- entidade nova: Cad_Conta_Aplicacao_Condicao.*
+
+Mov_Caixa_Movimento_Proprio
+
+Seção 18.2. **Aplicação, resgate ou transferência entre contas da mesma empresa.** Gera **um lançamento contábil** (valor de origem e valor de destino; a diferença é tarifa, IOF ou imposto e vai pelo evento de conta que já existe, CX9). O movimento **programado** (data futura, sem lançamento) aparece na projeção como saída da conta de origem e entrada na de destino, **sem mudar o caixa total**. Não troca o lançamento manual que a conciliação já aceita: dá a ele um registro próprio.
+
+*Vigência: não --- registra um evento.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Movimento_Proprio** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa. Origem e destino são **da mesma empresa** (CX7: o caixa de uma empresa não é de outra). |
+| **Tipo** | *enumeração {aplicacao, resgate, transferencia}* | O tipo do movimento. |
+| **ID_Conta_Origem** | *referência (Cad_Conta_Bancaria)* | A conta de onde sai. |
+| **ID_Conta_Destino** | *referência (Cad_Conta_Bancaria)* | A conta para onde vai. |
+| **Data_Movimento** | *data* | A data do movimento; futura quando programado. |
+| **Valor_Origem** | *número (19,4)* | O valor que sai da origem. |
+| **Valor_Destino** | *número (19,4)* | O valor que entra no destino; a diferença é tarifa, IOF ou imposto e precisa de evento de conta. |
+| **ID_Lote_Lancamento** | *referência (Mov_Lote_Lancamento), opcional* | O lançamento gerado; vazio até efetivar. Origem do lote: `caixa_aplicacao`, `caixa_resgate` ou `caixa_transferencia`. |
+| **Situacao** | *enumeração {ativo, cancelado}* | O cancelamento é evento, não apagamento. |
+| **ID_Usuario** | *referência (Cad_Usuario)* | Quem registrou. |
+| **Data_Hora_Registro** | *data/hora* | Quando foi registrado. |
+| **Observacao** | *texto, opcional* | --- |
+
+*Revisão 79 --- entidade nova: Mov_Caixa_Movimento_Proprio.*
+
+Cad_Caixa_Previsao_Avulsa
+
+Seção 18.2. **Entrada ou saída prevista sem documento**: a folha estimada de um mês que ainda não foi apurado, o aluguel, um recebimento combinado, um empréstimo previsto (CX13). Expira sozinha e **não vira título**; quando o título real nasce, o usuário a encerra (a tela sugere o casamento por valor e data, nunca automático, CX4).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Previsao_Avulsa** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa. |
+| **Sentido** | *enumeração {entrada, saida}* | Entrada ou saída de caixa. |
+| **Descricao** | *texto* | O que é. |
+| **Valor** | *número (19,4)* | O valor previsto. |
+| **ID_Moeda** | *referência (Cad_Moeda)* | A moeda. |
+| **ID_Conta_Bancaria** | *referência (Cad_Conta_Bancaria), opcional* | A conta, quando se sabe. |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | O participante, quando se sabe. |
+| **Data_Prevista** | *data* | A data prevista; na recorrência, a primeira. |
+| **Recorrencia** | *enumeração {semanal, quinzenal, mensal, anual}, opcional* | Vazio = data única. |
+| **Data_Final_Recorrencia** | *data, opcional* | O fim da recorrência. |
+| **Data_Encerramento** | *data, opcional* | Quando foi encerrada (o título real nasceu ou a previsão caiu). |
+| **Motivo_Encerramento** | *texto, opcional* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | Quem criou. |
+
+*Revisão 79 --- entidade nova: Cad_Caixa_Previsao_Avulsa.*
+
+Mov_Caixa_Projecao_Retrato
+
+Seção 18.2. **O retrato diário da projeção** (camadas 1 e 2), para medir depois se a projeção acertou e quanto dinheiro ficou parado. Como a projeção é derivada, sem o retrato não dá para reconstruir o que se projetou no passado (o vencimento do título muda). Uma linha por empresa, moeda, dia do retrato e dia projetado, **sempre no horizonte padrão** (`caixa_horizonte_dias`), e não no que o usuário escolheu na tela (CX13). **Única por empresa, moeda, data do retrato e data projetada.**
+
+*Vigência: não --- registra um evento.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Retrato** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa. |
+| **ID_Moeda** | *referência (Cad_Moeda)* | A moeda. Nunca se somam moedas diferentes (CX7). |
+| **Data_Retrato** | *data* | O dia em que o retrato foi tirado. |
+| **Data_Projetada** | *data* | O dia projetado. |
+| **Entradas_Firmes** | *número (19,4)* | Entradas da camada 1 naquele dia. |
+| **Saidas_Firmes** | *número (19,4)* | Saídas da camada 1 naquele dia. |
+| **Entradas_Provaveis** | *número (19,4)* | Entradas da camada 2 naquele dia. |
+| **Saidas_Provaveis** | *número (19,4)* | Saídas da camada 2 naquele dia. |
+| **Saldo_Projetado** | *número (19,4)* | O saldo projetado no fim do dia. |
+| **Menor_Saldo_Horizonte** | *número (19,4), opcional* | O menor saldo do horizonte; **só na linha do dia 0**. |
+
+*Revisão 79 --- entidade nova: Mov_Caixa_Projecao_Retrato.*
+
+18.3. Campo novo e valor de enumeração em entidades que existem
+
+| **Entidade** | **Mudança** | **O que é** |
+|---|---|---|
+| `Cad_Conta_Bancaria` | campo `Eh_Saldo_Restrito` | Booleano, opcional; conta vinculada, bloqueada ou de terceiros fica fora do caixa livre |
+| `Mov_Conciliacao_Bancaria.Origem_Tipo` | valor `mov_caixa_movimento_proprio` | A conciliação casa as duas linhas do extrato com o mesmo movimento |
+
+*Revisão 79 --- campo novo: `Cad_Conta_Bancaria` (+Eh_Saldo_Restrito); valores de enumeração novos: `Mov_Conciliacao_Bancaria.Origem_Tipo` (+mov_caixa_movimento_proprio).*

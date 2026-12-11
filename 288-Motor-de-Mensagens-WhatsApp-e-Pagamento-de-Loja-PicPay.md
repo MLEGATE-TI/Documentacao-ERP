@@ -2,6 +2,8 @@
 
 *Mlegate · ERP · Dicionário de dados · 07/12/2026*
 
+*Versão 8 (10/12/2026): você escreveu **«consolidar»** e respondeu «Aprovar tudo e gerar 250 v54» (D-N863), e com isso a leitura dos plug-ins do PicPay (documento 309) entra aqui: (a) as situações **`DENIED`, `ERROR` e `PARTIAL`** (Pix e cartão) e **`completed` e `analysis`** (carteira) passam a ser traduzidas (seção 4.2.1); (b) a **expiração mínima do Pix é de 10 minutos** (600 segundos); (c) o «Ainda não sei» da seção 4.2 encolheu; (d) **Q288-19** aberta (seção 6.2): qual rota do PicPay a Mlegate contrata. **Nenhuma entidade e nenhum campo novo**: a tradução usa a enumeração `Situacao` que já existe e o texto do provedor já fica em `Situacao_Provedor`.*
+
 *Versão 7 (07/12/2026): você escreveu **«consolidar»** e a **revisão 72** aplicou este desenho ao dicionário (documento 290, D-N786): **16 entidades e 235 campos** (a estimativa de 236 tinha 1 a mais: o modelo de mensagem tem 16 campos, não 17), 3 domínios novos, 4 ações de permissão, `token_api` no cofre e 8 parâmetros provisórios. As 8 entidades de mensagens estão na Fase 0 (seção 45) e as 8 do pagamento de loja na Tesouraria (seção 17). **Leitura minha:** `Cad_Msg_Modelo_Variavel` aponta o **modelo** (`ID_Msg_Modelo`), não a versão dele, porque o modelo aprovado no provedor não se edita: mudar texto ou variável é **cadastrar outro modelo**. Nada mais mudou.*
 
 *Versão 6 (07/12/2026): você respondeu as **três perguntas que faltavam**: **Q288-17 (b)** (a Celcoin **envia um extrato com as operações e os valores da comissão**), **Q288-17 (c)** e **Q288-18** (recomendações). **O desenho muda em um ponto:** como o extrato traz **cada operação com o seu valor**, a comissão é conferida **operação por operação**, e não só por período (**PL18**); `Mov_Comissao_Parceria` ganha `ID_Operacao_Externo` (**23 campos**). **Não há pergunta aberta neste documento** (a carga do fuso segue com a recomendação). Nada foi aplicado.*
@@ -23,7 +25,7 @@
 3. **Motor de pagamento de loja (nº 63, proposto):** cobra o cliente de uma loja virtual, recebe o aviso de pagamento, estorna e **baixa o título só no repasse**. **PicPay e Celcoin são os dois primeiros plug-ins**; os outros meios pesquisados seguem o mesmo molde (seção 4). **8 entidades e 126 campos** (v6). Não é o motor bancário (documento 250).
 4. **Contagem se tudo for aprovado (estimativa minha, a medir pelo `audit.py`):** de 1.308 para **1.324 entidades**, **235 campos novos** (a estimativa original dizia 236; **medido na revisão 72**: 235) e **1.612 tabelas físicas** (os três mestres levam tabela de versão).
 5. **O que a leitura da documentação mudou (seção 7):** a janela de envio virou **entidade com vigência e fuso**; o título fica **em aberto até o repasse**; a Celcoin entra com **taxa e comissão**; o PicPay tem **quatro APIs diferentes**, sem idempotência documentada e a Carteira **sem sandbox**.
-6. **Perguntas:** **todas respondidas** (Q288-1 a Q288-18, seção 6.1). **Sem bloqueio:** os dois motores só entram no dicionário quando você disser «consolidar».
+6. **Perguntas:** Q288-1 a Q288-18 **respondidas** (seção 6.1); **Q288-19** aberta, é do PicPay e não bloqueia (seção 6.2). **Sem bloqueio:** os dois motores só entram no dicionário quando você disser «consolidar».
 
 # 2. As respostas sobre o eSocial
 
@@ -199,7 +201,24 @@ Li em 07/12/2026 as páginas oficiais do **PicPay Business** (`developers-busine
 | **Sandbox** | Pix, Checkout e Link têm **ambiente de teste** (staging `ecommerce-api.svcp.ppay.me`; as páginas de credenciais de teste **não li**). **A Carteira não tem sandbox**: o teste é **em produção, sem custo**, e o pagamento pode ser estornado na hora |
 | **Taxas e repasse** | **Não constam em nenhuma página oficial lida.** Páginas de terceiros trazem números, **que não uso** (podem estar desatualizados e dependem de contrato). **Q288-15** |
 
-**Ainda não sei:** a lista **completa** de situações do Pix e do Checkout, os **campos obrigatórios** da criação (só vi exemplos), **retentativa e assinatura do aviso**, os **limites** de valor, **taxas** e **prazo de repasse**, e as páginas de credenciais de sandbox.
+**Ainda não sei (versão 8, depois do documento 309):** a lista **oficial** e completa de situações do Pix e do Checkout, a **lista oficial** dos campos obrigatórios (os plug-ins mostram o que um módulo em uso envia, não a lista da documentação), a **retentativa** do aviso, os **limites** de valor do PicPay, **taxas** e **prazo de repasse**, e as páginas de credenciais de sandbox.
+
+### 4.2.1 O que os plug-ins do PicPay fecharam em parte (documento 309; versão 8)
+
+Leitura de módulos de terceiros em uso (um novo, no endereço `checkout-api`, e um antigo, da carteira); **não é a documentação oficial**. **Sem campo novo.**
+
+| Situação do provedor | Efeito na `Situacao` do ERP | Observação |
+|---|---|---|
+| `PAID`, `completed` (carteira) | `paga` | `completed` é tratado como `paid` pelo módulo antigo |
+| `PRE_AUTHORIZED`, `created`, `analysis` (carteira) | `aguardando_pagamento` | Cobrança criada e não paga; `created` e `analysis` não mudam o pedido |
+| `CANCELED`, `DENIED`, `expired` | `cancelada` (ou `expirada` no `expired`) | Cobrança expirada não recebe pagamento (PL6) |
+| `ERROR` | `falhou` | O módulo novo não trata; o ERP registra e deixa a nova tentativa para a regra do meio (PL12 no cartão) |
+| `PARTIAL` | **`alertar`**, sem mudar a situação | O módulo novo não trata; a tradução fica em aberto até o PicPay dizer o que ele significa (leitura minha) |
+| `REFUNDED` | `estornada` ou `estornada_parcial`, conforme `refundedAmount` | Mesmo caminho do estorno e do cancelamento |
+| `CHARGEBACK` | `estornada` com alerta | Estorna o pedido |
+
+**Expiração do Pix:** o campo diz «igual ou maior que **600 segundos**», padrão 600. O parâmetro `pgto_loja_expiracao_minutos` (10) **não pode ficar abaixo de 10** num canal Pix do PicPay (leitura minha; o driver rejeita o cadastro). **Autenticação do aviso:** o módulo novo confirma o **token** no cabeçalho e a **ausência de assinatura** (PL do documento): quem autentica é o token e a **reconsulta** do status. A **retentativa** do aviso **não fecha**.
+
 
 ## 4.3 Entidades propostas (8, v5)
 
@@ -393,7 +412,11 @@ Você pediu «pesquisar o que mais tem». Li a documentação oficial de **Asaas
 
 ## 6.2 Perguntas abertas
 
-**Nenhuma.** A carga do fuso horário (Brasil por estado e os países que você indicar) segue com a recomendação, sem pergunta nova.
+| Id | Pergunta | Recomendação |
+|---|---|---|
+| **Q288-19** | **Qual rota do PicPay a Mlegate contrata:** o «Arranjo Aberto» (`checkout-api`) ou o PicPay Business (`ecommerce-api`)? Ou são o mesmo produto visto em datas diferentes? (Documento 309.) | **Aprovada como pergunta em 10/12/2026 (D-N863).** É pergunta ao **PicPay** (gerente ou portal). **Não muda o desenho:** o motor tem um plug-in por provedor e o endereço entra em `Url_Base_Api`; enquanto não houver resposta vale o desenho do documento (Pix, Checkout e Carteira, cada produto um canal) |
+
+A carga do fuso horário (Brasil por estado e os países que você indicar) segue com a recomendação, sem pergunta nova.
 
 **Sem bloqueio:** os dois motores **não** entram no dicionário enquanto você não disser «consolidar».
 
@@ -421,6 +444,7 @@ Você pediu «pesquisar o que mais tem». Li a documentação oficial de **Asaas
 | **D-N783** | **Resposta de 07/12/2026:** **Q288-17 (a)**: a comissão **pode ser da Mlegate ou do cliente, e não pode ficar fechada**. **Documento 288, versão 5:** `Cad_Comissao_Titularidade` (11 campos, com vigência), `Mov_Comissao_Parceria` com 5 campos novos (22), **PL17**, parâmetro `comissao_titular_padrao`, **Q288-18**; **16 entidades, 235 campos e 1.612 tabelas** (estimativa). Nada aplicado. |
 | **D-N785** | **Respostas de 07/12/2026:** **Q288-17 (b)** (a Celcoin envia um extrato com as operações e os valores da comissão), **Q288-17 (c)** e **Q288-18** (recomendações). **Documento 288, versão 6:** conferência da comissão **operação por operação** (PL18), `ID_Operacao_Externo` (23 campos na apuração), extrato guardado no GED; **sem pergunta aberta**; **16 entidades, 236 campos e 1.612 tabelas físicas** (estimativa). No documento 289, as **Q289-9 a Q289-12** também foram aprovadas pelas recomendações. Nada aplicado. |
 | **D-N786** | **«consolidar» de Alberto (07/12/2026; documento 290, revisão 72).** O desenho deste documento **entrou no dicionário**: **16 entidades e 235 campos** (8 do motor de mensagens na Fase 0, seção 45, e 8 do pagamento de loja na Tesouraria, seção 17), 3 domínios novos, `token_api` no cofre, 4 ações de permissão e 8 parâmetros provisórios. **A contagem de 236 campos estava 1 acima:** o modelo de mensagem (`Cad_Msg_Modelo`) tem **16 campos**, não 17 (o total do motor de mensagens é **109**, não 110). Medido pelo programa de auditoria. |
+| **D-N863** | **«Consolidar» de Alberto (10/12/2026), «Aprovar tudo e gerar 250 v54».** A **versão 8** deste documento grava a leitura dos plug-ins do PicPay (documento 309): cinco situações novas traduzidas, a expiração mínima de 10 minutos do Pix e a **Q288-19**. **Nenhuma entidade e nenhum campo novo** (revisão 80, documento 314). |
 | **D-N780** | **Respostas de 07/12/2026:** **Q288-13** sim; **Q288-14** todas as APIs do PicPay; **Q288-15** taxas e repasse são do contrato de cada empresa (sem padrão e sem valor inicial). **Seis páginas da Celcoin lidas** (versão 3): a comissão vem das parcerias; percentuais não públicos; **Q288-16** nova. Nada aplicado. |
 
 **Próximos números: D-N786, documento 290** (a D-N781 e o documento 289 são o plano de concentração dos documentos).

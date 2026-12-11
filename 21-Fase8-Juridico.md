@@ -7,6 +7,8 @@
 societário e distribuição de lucros, beneficiário final, LGPD, regras de
 uso de equipamentos, certificados digitais e procurações.*
 
+*Revisão 13 --- consolidação da revisão 73 do dicionário (documento 291 e D-N789: Q-MO01-2): `Cad_Certificado_Digital_Uso` ganha `ID_Empresa_Representada`, `ID_Procuracao` e `Papel` (um A1 de procurador, como o da Mlegate, pode transmitir ou assinar por vários clientes, com a procuração conferida pelo assinador); regra (10) do assinador; a regra (4) passa a refletir a Q-MO01-1; nenhuma entidade nova. O parâmetro `certificado_terceiro_aceito` e a carga estão na Fase 0, seção 46.*
+
 *Revisão 12 --- consolidação da revisão 72 do dicionário (documentos 287 e 288 e D-N776, D-N777, D-N785): `Mov_Lgpd_Consentimento.Meio_Coleta` ganha `whatsapp` e `contrato`; `Cad_Lgpd_Tratamento.Nome` e `Cad_Politica_Uso_Equipamento.Nome` passam a `texto (200)`; carga de uma linha provisória «comunicação por WhatsApp» em `Cad_Lgpd_Tratamento` (Fase 0, seção 45).*
 
 *Revisão 11 --- consolidação da revisão 70 do dicionário (documento 284 e D-N771: Q284-1 e Q284-2): `Cad_Certificado_Digital` ganha `Impressao_Digital`, `Cnpj_Titular`, `ID_Segredo_Arquivo` e `ID_Segredo_Senha` e perde `Referencia_Cofre` e `Dias_Aviso_Vencimento`; a chave e a senha passam a ficar **cifradas** no cofre (`Cad_Cofre_Segredo`, documento 01, seção 44); o assinador recusa certificado vencido em todo uso.*
@@ -1657,7 +1659,7 @@ certificado novo apontado pelo substituto.*
 | **Modelo** | *enumeração {A1, A3}* | --- |
 | **Numero_Serie** | *código (40)* | --- |
 | **Impressao_Digital** | *código (64), opcional* | Revisão 70 (documento 284, Q284-2; D-N771): a impressão digital (SHA-256) do certificado, lida **ao carregar**. Identifica o certificado sem guardar a chave. |
-| **Cnpj_Titular** | *código (14), opcional* | Revisão 70 (documento 284, Q284-2; D-N771): o CNPJ do titular, **alfanumérico** (D-N751), lido do certificado ao carregar. Tem de ser o da empresa, ou haver procuração vigente; divergência é ocorrência. |
+| **Cnpj_Titular** | *código (14), opcional* | Revisão 70 (documento 284, Q284-2; D-N771): o CNPJ do titular, **alfanumérico** (D-N751), lido do certificado ao carregar. Tem de ser o da empresa, ou haver procuração vigente; divergência é ocorrência. Revisão 73: quem diz a empresa representada e a procuração é a linha de uso (`Cad_Certificado_Digital_Uso`). |
 | **Autoridade_Certificadora** | *texto* | --- |
 | **Data_Emissao** | *data* | --- |
 | **Data_Validade** | *data* | A validade do próprio certificado. Revisão 70: o aviso antes do vencimento vem dos parâmetros `certificado_aviso_dias` e `certificado_bloquear_vencido`; uma rotina diária marca `vencido` e o assinador recusa o certificado vencido em todo uso. |
@@ -1672,33 +1674,24 @@ certificado novo apontado pelo substituto.*
 
 Cad_Certificado_Digital_Uso
 
-Para que o certificado serve; o sistema escolhe o certificado vigente
-pelo uso e pela empresa.
+Para que o certificado serve **e em nome de quem**; o sistema escolhe o
+certificado vigente pelo uso e pela empresa representada (revisão 73).
 
 *Vigência: sim.*
 
-  ------------------------ ---------------------------- ----------------------------------------
-  **Campo**                **Tipo lógico**              **Descrição / regra**
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Certificado_Uso** | *identificador* | --- |
+| **ID_Certificado** | *referência (Cad_Certificado_Digital)* | --- |
+| **ID_Uso_Certificado** | *referência (Cad_Classe_Sistema, domínio = uso_certificado_digital)* | nfe, nfse, sped, esocial, reinf, dctfweb, ecac, integracao_bancaria, assinatura_contrato, outro. |
+| **ID_Empresa_Representada** | *referência (Cad_Empresa)* | Revisão 73 (documento 291, Q-MO01-2; D-N789): a empresa **em nome da qual** o certificado transmite ou assina nesta linha. Quando o titular do certificado é a própria empresa, é a empresa do certificado; quando é um procurador (por exemplo, um A1 da Mlegate valendo para vários clientes), é o cliente. |
+| **ID_Procuracao** | *referência (Cad_Procuracao), opcional* | Revisão 73 (D-N789): a procuração que autoriza o titular a agir pela empresa representada. **Obrigatória quando o CNPJ do titular do certificado (`Cad_Certificado_Digital.Cnpj_Titular`) não é o da empresa representada.** O assinador **confere** que a procuração está vigente na data, não foi revogada e cobre o uso (no eSocial, o perfil, por `Cad_Procuracao_Perfil_Esocial`). O ERP não consulta a procuração na Receita nem na SEFAZ: quem informa é o usuário. |
+| **Papel** | *enumeração {transmissao, assinatura, transmissao_e_assinatura}* | Revisão 73 (D-N789): o papel do certificado nesta linha. **A transmissão (TLS mútuo) e a assinatura do conteúdo são dois papéis**: o certificado de um procurador pode ser aceito num e não no outro, conforme o parâmetro `certificado_terceiro_aceito` (Fase 0, seção 46). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
-  **ID_Certificado_Uso**   *identificador*              ---
-
-  **ID_Certificado**       *referência                  ---
-                           (Cad_Certificado_Digital)*   
-
-  **ID_Uso_Certificado**   *referência                  nfe, nfse, sped, esocial, reinf,
-                           (Cad_Classe_Sistema, domínio dctfweb, ecac, integracao_bancaria,
-                           = uso_certificado_digital)*  assinatura_contrato, outro.
-
-  **Vigencia_Inicio**      *data*                       Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**         *data*                       Último dia em que esta versão vale
-                                                        (inclusive). Sempre preenchida:
-                                                        31/12/9999 quando o fim é indefinido
-                                                        (versão vigente) --- convenção da Fase
-                                                        0, seção 2.
-
-  **Motivo_Vigencia**      *texto, opcional*            Por que esta versão foi criada.
-  ------------------------ ---------------------------- ----------------------------------------
+*Revisão 73 --- campos novos: ID_Empresa_Representada, ID_Procuracao e Papel; documento 291, Q-MO01-2, D-N789.*
 
 13\. Procurações
 
@@ -2162,7 +2155,7 @@ Revisão 68 (documento 276, seção 6.2; documento 277, seção 4.3; D-N754): **
 
 *Revisão 68 --- entidade nova: Mov_Assinatura.*
 
-**Regras do assinador (documento 276, seção 6.2; documento 277, seção 4.3).** (1) Sem perfil vigente para o alvo na data, o assinador **recusa e avisa**. (2) O assinador **não decide o conteúdo, só assina**; a validação do conteúdo continua no módulo (esquema e regras). (3) A chave privada e a senha ficam **cifradas** no cofre (`Cad_Cofre_Segredo`, revisão 70): o assinador as decifra **só em memória**, e cada uso gera o evento `usar_segredo` sem o valor. (4) **Certificado A3** (token ou cartão) não deixa a chave sair do dispositivo: assinar exige agente local ou HSM; o desenho do agente fica para o documento da transmissão, e a pergunta **A1 ou A3** segue aberta (não bloqueia). (5) O provedor de assinatura e autorização do CT-e (PAA) continua só guardado (`Cnpj_Provedor_Paa`); o ERP não o implementa. (6) A assinatura de contrato (`Forma_Assinatura`) **não passa por aqui**. (7) **Pré-validação do eSocial (ocorrência, não bloqueio):** certificado vigente, não revogado, série A, ICP-Brasil; CNPJ base do e-CNPJ igual ao do declarante **ou** procuração vigente com o perfil do grupo do evento; uso para assinatura habilitado no certificado. (8) **O ERP nunca guarda a chave de certificado de terceiro** (MOS 8.2.1.1.2): só a do próprio declarante, ou o certificado do procurador dentro do cofre dele. (9) **Revisão 70 (D-N771): certificado vencido, revogado ou substituído é recusado em todo uso** (parâmetro `certificado_bloquear_vencido`), não só no eSocial.
+**Regras do assinador (documento 276, seção 6.2; documento 277, seção 4.3).** (1) Sem perfil vigente para o alvo na data, o assinador **recusa e avisa**. (2) O assinador **não decide o conteúdo, só assina**; a validação do conteúdo continua no módulo (esquema e regras). (3) A chave privada e a senha ficam **cifradas** no cofre (`Cad_Cofre_Segredo`, revisão 70): o assinador as decifra **só em memória**, e cada uso gera o evento `usar_segredo` sem o valor. (4) **Certificado A3** (token ou cartão) não deixa a chave sair do dispositivo: assinar exige agente local ou HSM; o desenho do agente fica para quando houver um caso real (Q-MO01-1, D-N789: o **A1 é o padrão** de tudo o que roda sozinho; com só A3, a transmissão usa um A1 de procurador ou da empresa e o agente local fica só para a assinatura). (5) O provedor de assinatura e autorização do CT-e (PAA) continua só guardado (`Cnpj_Provedor_Paa`); o ERP não o implementa. (6) A assinatura de contrato (`Forma_Assinatura`) **não passa por aqui**. (7) **Pré-validação do eSocial (ocorrência, não bloqueio):** certificado vigente, não revogado, série A, ICP-Brasil; CNPJ base do e-CNPJ igual ao do declarante **ou** procuração vigente com o perfil do grupo do evento; uso para assinatura habilitado no certificado. (8) **O ERP nunca guarda a chave de certificado de terceiro** (MOS 8.2.1.1.2): só a do próprio declarante, ou o certificado do procurador dentro do cofre dele. (9) **Revisão 70 (D-N771): certificado vencido, revogado ou substituído é recusado em todo uso** (parâmetro `certificado_bloquear_vencido`), não só no eSocial. (10) **Revisão 73 (D-N789): certificado de procurador.** Quando o `Cnpj_Titular` do certificado não é o da empresa representada da linha de uso, o assinador exige `ID_Procuracao` **vigente na data, não revogada e que cubra o uso**, e consulta o parâmetro `certificado_terceiro_aceito` do uso: se o papel pedido (transmissão ou assinatura) não é aceito para certificado de terceiro, **recusa e registra a ocorrência** em `Mov_Assinatura.Resultado`; sem linha vigente do parâmetro, a validação falha com ocorrência (D-N752). A assinatura da NF-e com certificado de procurador **não está confirmada** (a carga a trata como não aceita até a conferência no MOC).
 
 20.2. Procuração do eSocial por perfil (documento 277, seção 4.3)
 
