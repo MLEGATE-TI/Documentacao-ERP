@@ -4,6 +4,16 @@
 
 *Separação, aval de qualidade e embarque em três fases; transportadora real ou veículo próprio, com rastreio por trecho; custo real de frete pago à transportadora; envio multimodal como rede de trechos*
 
+*Revisão 13 --- consolidação da revisão 119 do dicionário (documento 425; D-N1062 e D-N1064): sem entidade nova. O painel passa a 37 colunas: a situação da qualidade.*
+
+*Revisão 12 --- consolidação da revisão 118 do dicionário (documento 423; D-N1058, D-N1060 e D-N1061): sem entidade nova. O painel passa a 36 colunas: a origem da mercadoria e o aviso de que falta a ficha de importação.*
+
+*Revisão 11 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): **2 entidades novas**: a confirmação da entrega. O painel e a rota passam a mostrar o conserto e a transferência a embarcar.*
+
+*Revisão 10 --- consolidação da revisão 116 do dicionário (documento 418; D-N1053 e D-N1054): **4 entidades novas** (anexo, seção 12): a restrição de circulação, com horário e contorno, e a autorização do veículo. A rota ganha hora de saída, viagem do dia e espera. O painel passa a 34 colunas. Regras HR1 a HR10.*
+
+*Revisão 9 --- consolidação da revisão 115 do dicionário (documentos 410 a 416; D-N1035 a D-N1051): **4 entidades novas**: a coleta e a rota sugerida, com paradas e itens (anexos, seções 10 e 11), e a descrição do **painel de gerenciamento da expedição** (anexo, seção 10). O item do embarque aceita outras origens além da venda. Regras PE1 a PE16.*
+
 *Revisão 8 — construída junto com a revisão 42 da Fase 0: tipo lógico "código (n)" definido por Alberto — todo campo que identifica algo (inscrição, documento, agência, conta, número e série de nota, matrícula, código oficial) é caractere, nunca numérico: os zeros à esquerda fazem parte do código, e o padrão pode passar a aceitar letras ou mudar de tamanho, como aconteceu com o CNPJ alfanumérico. Campos revistos: Codigo_Rastreio.*
 
 *Revisão 7 — Bloco 1 (fundação) da validação geral do dicionário pedida por Alberto, construído junto com a revisão 41 da Fase 0 — vigência explícita em todas as tabelas com o trio Vigencia_Inicio/Vigencia_Fim/Motivo_Vigencia (fim inclusivo e sempre preenchido, 31/12/9999 quando indefinido) e ID da versão nos cadastros mestres referenciados; origem e destino do trecho desmembrados; chave primária de Mov_Expedicao_Trecho_Precedencia.*
@@ -48,12 +58,17 @@ O cabeçalho de um embarque físico — um caminhão, uma coleta, um envio — q
 
 *Vigência: não — cada embarque é um evento; uma correção (ex.: item retirado da carga antes de sair) edita a própria linha enquanto Status ainda não é embarcado.*
 
+*Único: (ID_Filial, Numero).*
+
 |                                         |                                                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |-----------------------------------------|-----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo**                               | **Tipo lógico**                                                                   | **Descrição / regra**                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | **ID_Expedicao**                        | *identificador*                                                                   | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | **ID_Filial**                           | *referência (Cad_Filial, Fase 0)*                                                 | A filial de onde a mercadoria sai.                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Numero** | *código (20)* | Revisão 117 (documento 421): o número que a pessoa vê, sem buraco e por filial. Sai de `Cad_Numerador`. O identificador do banco é um só para todas as empresas e não serve para isso (NR1). |
 | **Data_Hora_Abertura**                  | *data/hora*                                                                       | Quando o embarque foi aberto — o momento em que os itens abaixo passam a existir com Status=a_separar (Fase 1 começando).                                                                                                                                                                                                                                                                                                                                          |
+| **Agrupamento** | *enumeração {avulso, ordem_producao, projeto, cliente, proximidade}, opcional* | Revisão 115 (documento 415, versão 5): por que estes itens estão juntos: a mesma ordem, o mesmo projeto, o mesmo cliente ou a mesma cidade (PE6 e PE7). Vazio vale `avulso`. Revisão 115 (documento 415, versões 5 e 7): por que estes itens estão juntos: a mesma ordem, o mesmo projeto, o mesmo cliente ou endereços vizinhos (PE6 e PE7). Vazio vale `avulso`. |
+| **Data_Hora_Prevista_Saida** | *data/hora, opcional* | Revisão 115 (documento 410): quando o caminhão deve sair. A Expedição só guardava a abertura e o embarque já feito. |
 | **Status**                              | *enumeração {em_separacao, aguardando_qualidade, liberado, embarcado, cancelado}* | Adicionado nesta revisão (2) como um ROLL-UP explícito do Status de cada Mov_Expedicao_Saida_Item, não mais um campo independente: em_separacao enquanto existir item em a_separar; aguardando_qualidade quando todos os itens já estão pelo menos separado, mas ao menos um segue aguardando_qualidade; liberado quando todos os itens estão liberado. embarcado e cancelado continuam sendo transições do próprio cabeçalho — eventos, não deriváveis dos itens. |
 | **Tipo_Execucao_Transporte**            | *enumeração {veiculo_proprio, transportadora}, opcional*                          | Adicionado nesta revisão (2), pedido pela especificação: corrige a Nota da Revisão 1, que tinha assumido frota própria fora de escopo — confirmado que o embarque pode ser executado por veículo próprio da Mlegate ou por transportadora terceirizada. Preenchido só na confirmação do embarque (Fase 3, seção 4).                                                                                                                                                |
 | **ID_Participante_Transportadora_Real** | *referência (Cad_Participante, opcional)*                                         | Preenchido só quando Tipo_Execucao_Transporte=transportadora. Distinto de Mov_Pedido_Venda_Item_Entrega_Programada.ID_Participante_Transportadora_Referencia (CRM & Vendas), que é só a base de custo cotada na venda — o vendedor pode ter cotado Correios, e a Mlegate acabar enviando pela DHL.                                                                                                                                                                 |
@@ -61,6 +76,8 @@ O cabeçalho de um embarque físico — um caminhão, uma coleta, um envio — q
 | **Codigo_Rastreio**                     | *código (até 50), opcional*                                                       | Usado no envio DIRETO, sem trechos multimodais (seção 6) — a maioria dos casos. Quando o embarque tem trechos, o rastreio de referência por responsabilidade de execução passa a ser o de cada Mov_Expedicao_Trecho (seção 6); este campo do cabeçalho fica então opcional/informativo, a critério da operação.                                                                                                                                                    |
 | **ID_Contrato**                         | *referência (Cad_Gestao_Contrato, Fase 6 — Gestão de Contratos), opcional*        | Adicionado nesta revisão (5): preenchido quando o frete deste embarque é coberto por um contrato de frete pré-estabelecido com a transportadora (posição Contratante daquele contrato) — vazio para frete eventual, que continua entrando como compra avulsa (seção 5).                                                                                                                                                                                            |
 | **Data_Hora_Embarque**                  | *data/hora, opcional*                                                             | Preenchida ao confirmar Status=embarcado.                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Data_Hora_Aviso_Embarque** | *data/hora, opcional* | Revisão 115 (documento 412): quando o aviso de embarque foi mandado ao cliente. |
+| **Protocolo_Aviso_Embarque** | *código (50), opcional* | Revisão 115 (documento 412): a resposta do cliente. |
 
 Mov_Expedicao_Saida_Item
 
@@ -73,7 +90,12 @@ Uma linha de um embarque — a fração de uma entrega programada que está send
 | **Campo**                     | **Tipo lógico**                                                       | **Descrição / regra**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **ID_Item**                   | *identificador*                                                       | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **ID_Expedicao**              | *referência (Mov_Expedicao_Saida)*                                    | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| **ID_Entrega_Programada**     | *referência (Mov_Pedido_Venda_Item_Entrega_Programada, CRM & Vendas)* | O compromisso de entrega sendo cumprido — o mesmo gancho que CRM & Vendas já deixou apontado para uma futura Expedição.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **ID_Entrega_Programada** | *referência (Mov_Pedido_Venda_Item_Entrega_Programada, CRM & Vendas, opcional)* | O compromisso de entrega sendo cumprido — o mesmo gancho que CRM & Vendas já deixou apontado para uma futura Expedição. Revisão 115 (documento 415): passa a opcional. Só a venda, a consignação e a troca têm entrega programada. |
+| **Origem_Tipo** | *enumeração {entrega_programada, faccao, retorno_industrializacao, transferencia, devolucao_compra, residuo, outro, producao, ordem_servico}* | Revisão 115 (documento 415): a Expedição só conhecia a venda. O tecido que vai para a facção e a transferência entre filiais saíam sem passar por ela. Revisão 115 (documento 415, versão 5): `producao`: o material que vai para a fábrica. |
+| **ID_Origem** | *identificador do registro de origem, opcional* | Revisão 115 (documento 415): conforme a origem: a fase da ordem, o movimento de transferência, a devolução de compra ou o manifesto. Vazio na entrega programada. |
+| **ID_Participante_Destino** | *referência (Cad_Participante), opcional* | Revisão 115 (documento 415, versão 4): para quem vai, quando não há entrega programada: a oficina, o fornecedor, o destinador ou a outra filial. O painel precisa mostrar. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | Revisão 115 (documento 415, versão 4): o que vai, quando não há entrega programada. Obrigatório nesse caso. |
+| **ID_Item_Ordem_Producao** | *referência (Mov_Ordem_Producao_Item), opcional* | Revisão 115 (documento 415, versão 5): o material que a Expedição separa para uma ordem de produção ou um projeto. É por ele que o painel separa tudo de uma ordem de uma vez (PE6). |
 | **Quantidade_Expedida**       | *número*                                                              | Pode ser menor que Mov_Pedido_Venda_Item_Entrega_Programada.Quantidade_Programada — cobre o caso, já citado no levantamento original, de uma entrega saindo em mais de um embarque físico (várias linhas, em Mov_Expedicao_Saida diferentes, apontando para a mesma entrega programada — inclusive de filiais diferentes, ver comportamento abaixo).                                                                                                                                                                    |
 | **Status**                    | *enumeração {a_separar, separado, aguardando_qualidade, liberado}*    | Adicionado nesta revisão (2), pedido pela especificação: a_separar ao nascer a linha — ainda não localizado/reunido fisicamente (Fase 1, a lista de separação em si); separado quando a separação física termina e o item é transferido para ID_Posicao_Separacao (abaixo); a partir daí, aguardando_qualidade ou liberado dependendo de Requer_Inspecao_Saida (Fase 0) e do resultado da inspeção (seção 3) — mesmo critério já usado na Revisão 1, agora explícito neste campo em vez de calculado só implicitamente. |
 | **ID_Posicao_Separacao**      | *referência (Cad_Posicao_Estoque, Fase 1 — Estoque, opcional)*        | Adicionado nesta revisão (2): a posição física (buffer/área de separação) para onde o item vai ao passar para Status=separado, pronta para a inspeção de qualidade — preenchida pela mesma transferência física (Mov_Estoque_Movimento, Estoque) que move o item da posição original para ali; nenhum tipo de movimento novo, ver seção 7 (Conexões) e Notas.                                                                                                                                                           |
@@ -186,6 +208,8 @@ O vínculo entre um trecho e o(s) embarque(s) (Mov_Expedicao_Saida) cuja carga f
 
 *Vigência: não — vínculo simples; uma correção de carga edita ou remove a linha.*
 
+*Único: (ID_Trecho, ID_Expedicao, ID_Pedido_Venda).*
+
 |                             |                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |-----------------------------|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo**                   | **Tipo lógico**                               | **Descrição / regra**                                                                                                                                                                                                                                                                                                                                                                                                                |
@@ -210,7 +234,7 @@ Referência rápida do que este módulo consome — nunca redescrito aqui, só r
 | **Entidade referenciada**                                                            | **Como este módulo usa**                                                                                                                                                                                                                                                                     | **Observação**                                                       |
 | **Cad_Filial**                                                                       | A filial de onde o embarque sai (seção 2).                                                                                                                                                                                                                                                   | *Fase 0, só referenciado*                                            |
 | **Cad_Participante (classe transportadora)**                                         | A transportadora real que executa o embarque, e cada transportadora de um trecho (seções 2, 4 e 6).                                                                                                                                                                                          | *Mesmo cadastro único do Fase 0*                                     |
-| **Cad_Participante_Cliente_Atendido, via Mov_Nota_Fiscal_Entrada_Item (Compras)**    | O cliente cujo frete real está sendo apurado (seção 5).                                                                                                                                                                                                                                      | *Fase 1 — Compras, revisão 9*                                        |
+| **Mov_Nota_Fiscal_Entrada_Item.ID_Participante_Cliente_Atendido (Compras)**    | O cliente cujo frete real está sendo apurado (seção 5).                                                                                                                                                                                                                                      | *Fase 1 — Compras, revisão 9*                                        |
 | **Cad_Produto_Servico_Transportadora**                                               | Sugestão de transportadoras aptas para um produto, usada como referência (não trava) na escolha da transportadora real (seção 4).                                                                                                                                                            | *Fase 0, só referenciado*                                            |
 | **Cad_Produto_Servico / Cad_Produto_Servico_Dimensao_Valor (Requer_Inspecao_Saida)** | Decide se um item exige aval de qualidade antes do embarque (seção 3).                                                                                                                                                                                                                       | *Fase 0, revisão 25*                                                 |
 | **Cad_Ativo_Imobilizado (Fase 0)**                                                   | O veículo próprio escolhido no embarque quando Tipo_Execucao_Transporte=veiculo_proprio — cadastro, contador de uso, plano de manutenção preventiva/corretiva e depreciação (seções 2 e 4).                                                                                                  | *Fase 0, revisão 26, novo transversal*                               |
@@ -279,3 +303,326 @@ Esta Revisão 6 fecha o comportamento de fechamento de período para o módulo: 
 *Revisão 7 — Bloco 1 da validação geral consolidado junto com a Fase 0 (revisão 41). Próximos passos combinados com Alberto: Bloco 2 (fiscal) e Bloco 3 (folha e jurídico), cada um com desenho próprio para aprovação antes de consolidar.*
 
 *Revisão 8 — tipo lógico "código" aplicado junto com a revisão 42 da Fase 0. Próximos passos combinados com Alberto: Bloco 2 (fiscal) e Bloco 3 (folha e jurídico), cada um com desenho próprio para aprovação antes de consolidar.*
+
+10\. Anexo --- Documento 415: coleta e painel da expedição (revisão 115)
+
+
+Mov_Expedicao_Coleta
+
+O caminhão que vai buscar: a sobra da safra na loja, as peças prontas na facção, o produto do recall.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Coleta** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | Para onde vem. |
+| **Origem_Tipo** | *enumeração {devolucao_venda, devolucao_consignacao, faccao, recall, outro, ordem_servico}* | --- |
+| **ID_Origem** | *identificador do registro de origem, opcional* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | Onde buscar. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | --- |
+| **Quantidade_Prevista** | *número, opcional* | --- |
+| **Data_Prevista** | *data* | --- |
+| **Data_Hora_Agendada** | *data/hora, opcional* | Revisão 116 (documento 418): a hora marcada para buscar, quando o endereço exige (HR4). |
+| **Senha_Agendamento** | *texto (60), opcional* | Revisão 116 (documento 418): --- |
+| **ID_Expedicao** | *referência (Mov_Expedicao_Saida), opcional* | A viagem que vai passar lá, quando aproveita a entrega. |
+| **ID_Participante_Transportadora** | *referência (Cad_Participante), opcional* | --- |
+| **Data_Hora_Chegada** | *data/hora, opcional* | --- |
+| **Quantidade_Chegada** | *número, opcional* | O que foi contado na chegada. |
+| **Status** | *enumeração {a_coletar, em_viagem, recebida, cancelada}* | --- |
+
+10.1. O painel de gerenciamento da expedição
+
+É consulta, sem tabela. Uma linha por entrega, com o que falta para ela sair.
+
+| **Grupo** | **Coluna** | **De onde vem** |
+|---|---|---|
+| O quê | Tipo e número | Entrega, embarque, coleta, produção, conserto ou transferência a embarcar (revisão 117) |
+| O quê | Filial | Pedido, embarque ou coleta |
+| O quê | Pedido | O pedido de venda da entrega |
+| O quê | Parceiro | O cliente, a oficina, o fornecedor, a outra filial ou o lugar da coleta |
+| O quê | Produto | Item do pedido, do embarque ou da coleta |
+| O quê | Quantidade | O que falta sair ou buscar |
+| Quando | Último dia para sair | Data prometida menos os dias de transporte. Se o cliente não recebe no dia prometido, volta para o último dia em que recebe (HR2). Na coleta, a data prevista |
+| Quando | Recebe no dia | O endereço recebe no dia prometido? Vazio: ninguém cadastrou |
+| Quando | Agendado | A hora marcada com o cliente |
+| Quando | Previsão | Fim da ordem de produção, ou a próxima entrega de compra |
+| Quando | Em risco | O último dia já passou, ou a previsão é depois dele |
+| Para onde | Ordem de produção | A ordem que vai usar o material, ou a que atende esta entrega |
+| Para onde | Fase | A fase da ordem que precisa do material |
+| Para onde | Projeto | A ordem marcada como projeto: a própria, a mãe ou a avó |
+| Para onde | Cidade de destino | Do endereço de entrega do pedido. Sem ele, do endereço de entrega ou fiscal do parceiro. Só informa: quem junta é a distância |
+| Para onde | Localização | `endereco`: o ponto é do próprio endereço. `cep`: é aproximado. Vazio: não há ponto, e a rota não calcula |
+| Para onde | Forma de entrega | A do pedido. `uso_interno`: a peça vai para a bancada do conserto e não embarca |
+| Para onde | Peso bruto | Quantidade × peso bruto do produto |
+| Juntar | Mesmo cliente | Quantas outras linhas prontas vão para o mesmo parceiro, no mesmo endereço ou em endereço vizinho |
+| Juntar | Vizinhos | Quantas outras linhas prontas vão para até `rota_raio_juntar_km`, de qualquer parceiro e em qualquer cidade, contando as coletas |
+| Juntar | Dias, com o cliente | Quantos dias esta entrega anda para sair junto com a primeira do mesmo cliente |
+| Juntar | Dias, com o vizinho | Quantos dias anda para sair junto com a primeira da vizinhança |
+| Juntar | Consultar cliente | `nao`; `so_vizinho`: só para juntar com o vizinho passa do que ele aceitou; `sim`: passa até para juntar com as entregas dele mesmo |
+| Estoque | Coberto | Disponível dividido pela ordem de aprovação dos pedidos (R11 do documento 251) |
+| Estoque | Posição | Onde está a maior parte do produto. No item separado, a posição de separação |
+| Estoque | Fora de condição | Rejeitado, em reparo ou descarte: não entra no coberto, e o operador precisa saber |
+| Estoque | Vencido | Lote vencido na filial (VC8) |
+| Estoque | Outras filiais | O disponível nas outras filiais. Só informa: a transferência é decisão da pessoa |
+| Andamento | Situação | `separar`, `parcial`, `aguardando_producao`, `aguardando_compra`, `sem_previsao`, ou a situação do embarque ou da coleta |
+| Andamento | Embarque | A viagem em que o item está |
+| Andamento | Lote | O lote separado |
+| Andamento | Nota fiscal | A nota que acompanha a mercadoria |
+| Andamento | Transportadora | A do embarque ou da coleta |
+| Andamento | Ficha de importação | `falta` quando a entrega vai para outro Estado, a origem é 3, 5 ou 8 e não há número (revisão 118, FI10). Vazio no resto |
+| Andamento | Origem da mercadoria | A do lote; sem lote, a do produto (revisão 118) |
+| Andamento | Qualidade | Só no que já está em separação: `nao_conforme`, o lote tem não conformidade sem destino; `inspecao`, espera o resultado; `reprovada`, a última inspeção da saída reprovou (revisão 119, QL19). Vazio no resto |
+
+| **Nº** | **Regra** |
+|---|---|
+| **PE1** | O painel mostra **tudo** o que sai e o que tem de ser buscado, e não só a venda |
+| **PE2** | A venda passa na frente da produção, e entre vendas vale a ordem de aprovação. Quem não tem cobertura diz por quê |
+| **PE3** | A entrega que já está num embarque aparece uma vez só, com a situação do embarque. O que falta dela aparece em outra linha |
+| **PE4** | A nota já emitida e a mercadoria ainda na doca continuam no painel até o embarque |
+| **PE5** | A grade fechada só fica `separar` quando a caixa inteira está coberta |
+| **PE6** | **Separar tudo da ordem ou do projeto.** A pessoa filtra pela ordem, pela fase ou pelo projeto e manda separar. O ERP abre uma separação só, com tudo o que está coberto, e mostra o que ficou faltando. O projeto traz as ordens filhas. O estoque continua sendo da venda primeiro, e depois da produção |
+| **PE7** | **Juntar: primeiro o cliente, depois a distância** (decisão de 30/12/2026). O que é do mesmo cliente vai junto. Depois entra quem está perto, até `rota_raio_juntar_km`. **A cidade não junta nem separa:** a zona oeste de São Paulo junta com Osasco, e não com a zona leste. O mesmo cliente com endereços longe um do outro são dois destinos. A coleta entra na conta, e a retirada pelo cliente fica de fora |
+| **PE8** | **Adiantar.** Só se adianta o que já está coberto, sem tirar de pedido aprovado antes. Se passa de `Dias_Antecipacao_Aceitos`, a pessoa consulta o cliente antes. A nota adiantada sai com a mercadoria |
+| **PE9** | **O vencimento não anda** (decisão de 30/12/2026). A parcela da nota copia a data da parcela do pedido (`Mov_Pedido_Venda_Parcela.Data_Vencimento`), e o título copia a da nota (revisão 117, PN1). O ERP não conta o prazo de novo pela emissão da nota adiantada. Só muda se o cliente aceitar outra data. O ERP avisa quando o título vence antes da parcela, e quando o adiantamento muda o mês do faturamento e do imposto |
+| **PE10** | **Onde fica.** Vale o ponto do endereço; sem ele, o do CEP, que é aproximado. Entrega confirmada com localização propõe o ponto certo para o cadastro, e a pessoa aceita. Sem ponto nenhum, a rota não inventa: mostra a linha à parte |
+| **PE11** | **O ERP sugere a rota, e a pessoa decide.** Ele lê do painel o que está pronto e não está em viagem, e não vai por transportadora. A sugestão não reserva, não separa e não emite nota. Aceita, ela abre o embarque |
+| **PE12** | **A ordem da conta.** (1) Entra tudo o que precisa sair naquele dia. (2) Junta os vizinhos, e quem está no caminho. (3) Com o lugar que sobra, entram as entregas futuras **do mesmo cliente**. (4) Só depois, as futuras dos **vizinhos**. O que passa do que o cliente aceitou não entra: aparece ao lado, para consultar. O adiantado nunca tira o lugar do que vence |
+| **PE13** | **O que nunca passa:** o peso e o volume do veículo, em cada trecho, porque a coleta sobe enquanto a entrega desce; o número de paradas; e o tempo da viagem. O cliente que sozinho passa do tempo vai sozinho, com aviso |
+| **PE14** | **A ordem das paradas** é a mais curta. Até 9 paradas, a conta é exata. Com mais, é aproximada. O carregamento é ao contrário: a última entrega entra primeiro no caminhão |
+| **PE15** | **A pessoa muda o que quiser:** tira parada, troca a ordem, troca o veículo. O ERP refaz os quilômetros e confere o peso. O motivo de descartar fica guardado |
+| **PE16** | **A distância** é a linha reta mais o fator, e serve para comparar caminhos, não para pagar frete. Com serviço de mapa, vale a dele (`Fonte_Distancia`) |
+| **PE17** | **Conserto e transferência (revisão 117).** A peça reservada para uma ordem de serviço e a mercadoria reservada para outra filial são linhas do painel. Entram na mesma fila da venda, pela hora da reserva, e na frente da produção. O último dia da peça é a data em que o conserto precisa dela ou, sem essa data, o prazo do conserto |
+| **PE18** | O que já está num embarque sai desta linha e aparece na do embarque (PE3). A peça de uso interno aparece para separar, e não entra na rota nem na conta de juntar |
+| **PE19** | Falta peça para o conserto, e o produto não tem política de reposição: a sugestão de compra pede só a parte do conserto, com o motivo `garantia`. Com política, é ela que sugere |
+
+11\. Anexo --- Documento 415: a rota sugerida (revisão 115)
+
+
+Mov_Expedicao_Rota
+
+Uma viagem sugerida pelo ERP: que caminhão, que paradas e quantos quilômetros. Só vira embarque quando alguém aceita (PE11).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Rota** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | De onde sai. |
+| **Data_Saida** | *data* | --- |
+| **Hora_Saida** | *código (5), opcional* | Revisão 116 (documento 418): No formato `HH:MM`. O ERP atrasa a saída quando chegar cedo só faria o caminhão esperar (HR3). |
+| **Viagem_Do_Dia** | *número* | Revisão 116 (documento 418): 1, ou 2 quando o mesmo caminhão volta e sai de novo (HR10). |
+| **ID_Veiculo_Transporte** | *referência (Cad_Veiculo_Transporte), opcional* | O menor que leva a carga. Vazio: não há veículo livre para ela. |
+| **ID_Expedicao** | *referência (Mov_Expedicao_Saida), opcional* | O embarque que nasceu quando a rota foi aceita. |
+| **Fonte_Distancia** | *enumeração {linha_reta, mapa}* | --- |
+| **Km_Previsto** | *número* | Com a volta, se o parâmetro mandar. |
+| **Minutos_Previsto** | *número* | Direção e paradas. |
+| **Peso_Kg** | *número* | O maior peso no caminhão em algum trecho. |
+| **Volume_M3** | *número, opcional* | O maior volume em algum trecho. |
+| **Km_Separado** | *número, opcional* | Quantos quilômetros seriam com uma viagem para cada parceiro. A diferença é a economia. |
+| **Raio_Km** | *número* | O `rota_raio_juntar_km` usado nesta sugestão. A pessoa pode ter mudado na tela. |
+| **Economia_Percentual** | *número* | O `rota_economia_minima_percentual` usado nesta sugestão. |
+| **Km_Realizado** | *número, opcional* | --- |
+| **Status** | *enumeração {sugerida, aceita, descartada, concluida}* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario), opcional* | Quem aceitou ou descartou. |
+| **Data_Hora_Decisao** | *data/hora, opcional* | --- |
+| **Motivo** | *texto (300), opcional* | Por que descartou ou mudou. |
+
+Mov_Expedicao_Rota_Parada
+
+Cada lugar em que o caminhão para, na ordem.
+
+*Vigência: não.*
+
+*Único: (ID_Rota, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Parada** | *identificador* | --- |
+| **ID_Rota** | *referência (Mov_Expedicao_Rota)* | --- |
+| **Sequencia** | *número* | A ordem da visita. O carregamento é na ordem contrária (PE14). |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **ID_Endereco** | *referência (Cad_Participante_Endereco), opcional* | --- |
+| **Km_Desde_Anterior** | *número* | --- |
+| **Hora_Prevista** | *data/hora, opcional* | --- |
+| **Minutos_Espera** | *número, opcional* | Revisão 116 (documento 418): quanto o caminhão espera até poder descarregar. |
+
+Mov_Expedicao_Rota_Parada_Item
+
+O que se entrega ou se busca em cada parada.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Item** | *identificador* | --- |
+| **ID_Parada** | *referência (Mov_Expedicao_Rota_Parada)* | --- |
+| **ID_Entrega_Programada** | *referência (Mov_Pedido_Venda_Item_Entrega_Programada), opcional* | Quando é entrega. |
+| **ID_Coleta** | *referência (Mov_Expedicao_Coleta), opcional* | Quando é para buscar. Um dos dois é obrigatório, e só um. Revisão 117 (documento 421): as origens agora são quatro, e só uma é preenchida. |
+| **ID_Ordem_Servico_Item** | *referência (Mov_Ordem_Servico_Item), opcional* | Revisão 117 (documento 420): quando é peça ou produto de garantia. Só uma das origens é preenchida. |
+| **ID_Transferencia_Item** | *referência (Mov_Transferencia_Filial_Item), opcional* | Revisão 117 (documento 421): quando é transferência entre filiais. |
+| **Quantidade** | *número* | --- |
+| **Peso_Kg** | *número, opcional* | Vazio: o produto não tem peso no cadastro, e a rota avisa. |
+| **Motivo_Entrada** | *enumeração {prazo, mesmo_cliente, vizinho}* | Por que entrou nesta viagem (PE12). |
+| **Dias_Adiantados** | *número* | Zero quando saiu no prazo. |
+
+12\. Anexo --- Documento 418: horário do cliente e restrição de caminhão (revisão 116)
+
+
+Cad_Restricao_Circulacao
+
+Uma regra de cidade que proíbe caminhão numa área: zona de restrição ou rodízio. Serve para qualquer município.
+
+*Vigência: sim.*
+
+*Único: (ID_Municipio, Nome, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Restricao** | *identificador* | --- |
+| **ID_Restricao_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Restricao_Circulacao_Versao). ID_Restricao é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Municipio** | *referência (Cad_Municipio)* | --- |
+| **Nome** | *texto (100)* | --- |
+| **Peso_Bruto_Acima_Kg** | *número, opcional* | Atinge o veículo cujo peso (tara mais capacidade) passa disto. |
+| **Comprimento_Acima_M** | *número, opcional* | Atinge o que passa disto. |
+| **Largura_Acima_M** | *número, opcional* | --- |
+| **Eixos_Acima** | *número, opcional* | --- |
+| **Vale_Feriado** | *booleano* | Falso: no feriado, a regra não vale. |
+| **Fundamento** | *texto (200)* | O ato da prefeitura. |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Restricao_Circulacao_Horario
+
+Quando a regra proíbe. No rodízio, cada linha traz os finais de placa do dia.
+
+*Vigência: sim.*
+
+*Único: (ID_Restricao, Dia_Semana, Hora_Inicio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Restricao_Horario** | *identificador* | --- |
+| **ID_Restricao** | *referência (Cad_Restricao_Circulacao)* | --- |
+| **Dia_Semana** | *enumeração {segunda, terca, quarta, quinta, sexta, sabado, domingo}* | --- |
+| **Hora_Inicio** | *código (5)* | No formato `HH:MM`. |
+| **Hora_Fim** | *código (5)* | No formato `HH:MM`. `24:00` é o fim do dia. |
+| **Finais_Placa** | *código (10), opcional* | Os finais atingidos, juntos: `12`. Vazio: todas as placas. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Restricao_Circulacao_Ponto
+
+O contorno da área, ponto a ponto, na ordem. O último liga ao primeiro. Com menos de três pontos, a rota não enxerga a regra, e o ERP avisa.
+
+*Vigência: sim.*
+
+*Único: (ID_Restricao, Sequencia, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Restricao_Ponto** | *identificador* | --- |
+| **ID_Restricao** | *referência (Cad_Restricao_Circulacao)* | --- |
+| **Sequencia** | *número* | --- |
+| **Latitude** | *número* | --- |
+| **Longitude** | *número* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Veiculo_Autorizacao
+
+A licença que deixa o veículo rodar na área proibida: a autorização do caminhão pequeno, a de perecível, a de mudança.
+
+*Vigência: sim.*
+
+*Único: (ID_Veiculo_Transporte, ID_Restricao, Dia_Semana, Hora_Inicio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Veiculo_Autorizacao** | *identificador* | --- |
+| **ID_Veiculo_Transporte** | *referência (Cad_Veiculo_Transporte)* | --- |
+| **ID_Restricao** | *referência (Cad_Restricao_Circulacao)* | --- |
+| **Numero** | *texto (60)* | --- |
+| **Dia_Semana** | *enumeração {todos, segunda, terca, quarta, quinta, sexta, sabado, domingo}* | --- |
+| **Hora_Inicio** | *código (5), opcional* | No formato `HH:MM`. Vazio: vale o dia inteiro. |
+| **Hora_Fim** | *código (5), opcional* | No formato `HH:MM`. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | A autorização guardada. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+12.1. Regras HR1 a HR10
+
+| **Nº** | **Regra** |
+|---|---|
+| **HR1** | **Na venda.** Ao marcar a data da entrega, o ERP avisa se o cliente não recebe naquele dia. É o momento de corrigir, porque ainda não há caminhão nem nota |
+| **HR2** | **No painel.** Se a data ficou num dia sem recebimento, o último dia para sair volta para o dia anterior em que o cliente recebe. O feriado conta como dia sem recebimento, salvo linha própria |
+| **HR3** | **Na rota.** A descarga inteira tem de caber dentro do horário. O caminhão pode chegar antes e esperar, e a espera conta no tempo da viagem. A saída da filial atrasa quando isso evita a espera |
+| **HR4** | **Agendamento.** Quem exige hora marcada só entra na rota com ela. A janela é a hora marcada, mais ou menos a tolerância |
+| **HR5** | **Caminhão que não entra.** A regra atinge o veículo que passa de **qualquer** medida informada. Sem medida informada, atinge todos. No endereço, vale o tamanho máximo do acesso |
+| **HR6** | **Zona e rodízio** proíbem a parada, a saída e a volta à filial dentro da área, naquele dia e horário. A autorização vigente do veículo libera o período dela |
+| **HR7** | **O caminho não é conferido.** A rota sabe onde o caminhão para, e não por que rua passa. Avenida proibida continua com o motorista, até haver serviço de mapa com perfil de caminhão |
+| **HR8** | **Sem peso, tamanho ou placa** no cadastro do veículo, o ERP trata como atingido. Assim erra para o lado seguro |
+| **HR9** | **Quem fica de fora** aparece com o motivo: não recebe no dia, falta agendar, caminhão não entra, ou não dá tempo. A pessoa decide |
+| **HR10** | **Segunda viagem.** Faltou caminhão, e um volta cedo: o ERP sugere outra viagem para ele, com o tempo de carregar. As duas juntas não passam do tamanho da viagem. Nelas não entra entrega adiantada, para não atrasar a que vence |
+
+13\. Anexo --- Documento 421: a entrega (revisão 117)
+
+
+Mov_Entrega
+
+O que aconteceu na chegada ao cliente. O ERP parava no embarque.
+
+*Vigência: não.*
+
+*Único: (ID_Expedicao, ID_Nota_Fiscal_Saida, Numero_Tentativa).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Entrega** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **ID_Expedicao** | *referência (Mov_Expedicao_Saida)* | --- |
+| **ID_Nota_Fiscal_Saida** | *referência (Mov_Nota_Fiscal_Saida), opcional* | --- |
+| **ID_Parada** | *referência (Mov_Expedicao_Rota_Parada), opcional* | Quando saiu pela rota. |
+| **Numero_Tentativa** | *número* | --- |
+| **Data_Hora_Chegada** | *data/hora* | --- |
+| **Resultado** | *enumeração {entregue, recusa_parcial, recusa_total, ausente, endereco_errado, extraviada}* | --- |
+| **Nome_Recebedor** | *texto (100), opcional* | --- |
+| **Documento_Recebedor** | *código (14), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O canhoto ou a foto. |
+| **ID_Dfe_Evento** | *referência (Mov_Dfe_Evento), opcional* | O comprovante ou o insucesso enviado à Sefaz. |
+| **Origem** | *enumeração {motorista, transportadora, cliente, edi, manual}* | --- |
+| **Observacao** | *texto (300), opcional* | --- |
+
+Mov_Entrega_Item
+
+O que o cliente aceitou e o que voltou.
+
+*Vigência: não.*
+
+*Único: (ID_Entrega, ID_Item_Expedicao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Entrega_Item** | *identificador* | --- |
+| **ID_Entrega** | *referência (Mov_Entrega)* | --- |
+| **ID_Item_Expedicao** | *referência (Mov_Expedicao_Saida_Item)* | --- |
+| **Quantidade_Aceita** | *número* | --- |
+| **Quantidade_Recusada** | *número* | --- |
+| **Quantidade_Avariada** | *número* | --- |
+| **ID_Motivo** | *referência (Cad_Classe_Sistema, domínio = motivo_devolucao), opcional* | --- |
+
+13.1. Regras EN1 a EN6
+
+| **Nº** | **Regra** |
+|---|---|
+| **EN1** | Embarque não é entrega. O pedido só passa a **entregue** com este registro. Quando o cliente retira, a saída já é a entrega |
+| **EN2** | Recusa abre a devolução e a coleta, e a mercadoria volta ao estoque como rejeitada até alguém ver |
+| **EN3** | Avaria no caminho: o ERP separa o que cobrar da transportadora |
+| **EN4** | **Receita:** a venda vira receita quando o cliente recebe, ou no embarque, conforme o frete combinado. Nota do mês com mercadoria ainda no caminho sai do resultado do mês e volta no seguinte (`Mov_Receita_Em_Transito`) |
+| **EN5** | O início da garantia e o prazo de devolução contam daqui |
+| **EN6** | Sem confirmação depois do prazo, o ERP cobra a transportadora ou o motorista |

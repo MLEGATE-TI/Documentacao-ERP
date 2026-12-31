@@ -5,6 +5,88 @@
 *Cadastro único, vigência, motor de regras, régua de aprovação,
 dimensões contábeis, GED e usuários/permissões*
 
+*Revisão 155 --- consolidação da revisão 120 do dicionário (documento 427; D-N1065 e D-N1066): sem entidade nova. Dez parâmetros da requisição de compra.*
+
+*Revisão 154 --- consolidação da revisão 119 do dicionário (documento 425; D-N1062 e D-N1064): sem entidade nova. Domínio `defeito_qualidade` e oito parâmetros da qualidade.*
+
+*Revisão 153 --- consolidação da revisão 118 do dicionário (documento 423; D-N1058, D-N1060 e D-N1061): sem entidade nova. Domínio `unidade_fci`, com as abreviaturas do manual da FCI, e cinco parâmetros.*
+
+*Revisão 152 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): **1 entidade nova**, `Cad_Numerador`: o número do documento por filial, sem buraco. Parâmetros da garantia, das parcelas, da entrega e da remessa. Únicos declarados onde faltavam.*
+
+*Revisão 151 --- consolidação da revisão 116 do dicionário (documento 418; D-N1053 e D-N1054): **2 entidades novas** (anexo, seção 91): o horário de recebimento e o acesso ao endereço. Cinco parâmetros.*
+
+*Revisão 150 --- consolidação da revisão 115 do dicionário (documentos 410 a 416; D-N1035 a D-N1051): **10 entidades novas** (anexos, seções 87, 88 e 90): o código do produto em cada parceiro, o modelo, a cor, o tamanho e a etiqueta da confecção, e o ponto de cada CEP no mapa. O endereço ganha latitude e longitude, e o produto ganha volume. `Cad_Classe_Sistema.Codigo` passa de 30 a 60 letras. Parâmetros novos da agenda da produção, do produto vencido e da consignação e da rota (seções 86, 89 e 90). `Cad_Parametro_Vigente` passa a aceitar valor por empresa e por filial.*
+
+*Revisão 149 --- consolidação da revisão 114 do dicionário (documentos 407 e 408; D-N1029 a D-N1034): **2 campos novos**: `Escopo` em `Cad_Aviso_Motor`, com a regra AV7, e `Valor_Documento_Evento` em `Mov_Dfe_Evento`. Domínio novo `tipo_documento_ecf` e parâmetros novos em `parametro_vigente`.*
+
+*Revisão 148 --- consolidação da revisão 113 do dicionário (documento 405; D-N1027 e D-N1028): **1 entidade nova**, `Cad_Aviso_Motor` (anexo, seção 85), com as regras AV1 a AV6 e GR1 a GR8. `Mov_Processo_Inconsistencia` recebe os avisos do Motor, e `Cad_Rastreio_Relacao` ganha dois campos e a ligação cujo campo está na origem.*
+
+*Revisão 147 --- consolidação da revisão 112 do dicionário (documentos 398 a 403; D-N1017 a D-N1026): **34 entidades novas** de segurança: login, segundo fator, sessão, banco, hospedagem, proteção do dado, gestão da ISO 27001 e cópia de segurança. Campos novos em `Cad_Usuario`, `Cad_Perfil`, `Cad_Documento` e `Cad_Documento_Classe`. Regras **SA1 a SA50**, **HO1 a HO13**, **GI1 a GI7** e **CS1 a CS14** (anexo, seção 84).*
+
+*Revisão 146 --- consolidação da revisão 111 do dicionário (documentos 395 e 396; D-N1009 a D-N1016): nenhuma entidade nem campo novo e **oito domínios novos**, com as tabelas do PNCP; valores novos em `modulo_fiscal_opcional` e `parametro_vigente`. A lista está no anexo, seção 83.*
+
+*Revisão 145 --- consolidação da revisão 110 do dicionário (documento 393; D-N1006 a D-N1008): nenhuma entidade nova e **11 campos novos** em `Cad_Obra`, que deixa de exigir contrato; valores novos em `Cad_Serie_Cotacao.Fonte` e `Mov_Lote_Lancamento.Origem_Tipo`. Os domínios estão no anexo, seção 82.*
+
+*Revisão 144 --- consolidação da revisão 109 do dicionário (documento 390; D-N1003 e D-N1004): nenhuma entidade nem campo novo e **6 valores novos** em `parametro_vigente`. A lista está no anexo, seção 81.*
+
+*Revisão 143 --- consolidação da revisão 108 do dicionário (documento 386; D-N996 e D-N997): nenhuma entidade nova, **3 campos novos** (centro de custo e taxa autorizada da ANTT), a finalidade `regulatorio` no plano de contas e duas origens de lote contábil. A lista está no anexo, seção 80.*
+
+*Revisão 142 --- consolidação da revisão 107 do dicionário (documento 384; D-N993 e D-N994): nenhuma entidade nova, **9 campos novos** no cadastro do ativo, na depreciação e no ajuste de valor, o cálculo `unidades_produzidas`, quatro tipos de ajuste e nove origens de lote contábil. A lista está no anexo, seção 79.*
+
+*Revisão 141 --- consolidação da revisão 106 do dicionário (documento 382; D-N989 a D-N991): nenhuma entidade nova, **4 campos novos**, os prazos da DeRE e do pagamento da CBS e do IBS no cadastro de vencimentos e **15 datas novas** no domínio `parametro_transicao`. A lista está no anexo, seção 78.*
+
+*Revisão 140 --- consolidação da revisão 105 do dicionário (documento 380; D-N986 a D-N988): nenhuma entidade nova, **1 campo novo** em `Cad_Combustivel_Regime`, as datas do imposto de exportação e das ajudas ao diesel e a troca de sistema no meio do ano. A lista está no anexo, seção 77.*
+
+*Revisão 139 --- consolidação da revisão 104 do dicionário (documento 378; D-N983 a D-N985): nenhuma entidade nova. O domínio `perfil_destinatario_st`, um valor novo em `agente_cadeia_combustiveis` e **3 parâmetros novos**. A lista está no anexo, seção 76.*
+
+*Revisão 138 --- consolidação da revisão 103 do dicionário (documentos 375 e 376; D-N979 a D-N982): **6 entidades novas**, do controle físico dos bens, 1 campo novo em `Cad_Serie_Cotacao`, 3 em `Cad_Ativo_Imobilizado`, **5 parâmetros novos** e a receita líquida do BI sem IBS e CBS (R15). A lista está no anexo, seção 75.*
+
+*Revisão 137 --- consolidação da revisão 102 do dicionário (documento 373; D-N976 a D-N978): **5 parâmetros novos**. A lista está no anexo, seção 74.*
+
+*Revisão 136 --- consolidação da revisão 101 do dicionário (documentos 369 e 370; D-N969 a D-N974): **1 campo novo** em `Cad_Conta_Contabil`, **3 parâmetros novos** e quatro datas novas no domínio `parametro_transicao`. A lista está no anexo, seção 73.*
+
+*Revisão 135 --- consolidação da revisão 100 do dicionário (documento 367; D-N965 a D-N968): **14 parâmetros novos**, dos convênios, dos precatórios e da dívida pública. A lista está no anexo, seção 72.*
+
+*Revisão 134 --- consolidação da revisão 99 do dicionário (documento 365; D-N963 e D-N964): **10 parâmetros novos**, dos tributos do município e da dívida ativa. A lista está no anexo, seção 71.*
+
+*Revisão 133 --- consolidação da revisão 98 do dicionário (documento 363; D-N960 a D-N962): **7 parâmetros novos**, dos prazos dos relatórios públicos. A lista está no anexo, seção 70.*
+
+*Revisão 132 --- consolidação da revisão 97 do dicionário (documentos 358 a 361; D-N953 a D-N959): **5 domínios novos** em `Cad_Classe_Sistema` e **13 parâmetros novos** da contabilidade pública, do Comprev e do imposto sobre valores de anos anteriores. A lista está no anexo, seção 69.*
+
+*Revisão 131 --- consolidação da revisão 96 do dicionário (documentos 355 e 356; D-N947 a D-N952): **7 domínios novos** em `Cad_Classe_Sistema`, com 1.954 códigos das tabelas de segurança do trabalho do eSocial, e **16 parâmetros novos** do estágio, dos exames, do PGR e do ruído. A lista está no anexo, seção 68.*
+
+*Revisão 130 --- consolidação da revisão 95 do dicionário (documento 353; D-N945 e D-N946): **4 campos novos** em `Cad_Regra_Vencimento`, para o vencimento do IBS e da CBS pelo calendário da cidade da matriz e para as datas dos arranjos de pagamento. A lista está no anexo, seção 67.*
+
+*Revisão 129 --- consolidação da revisão 94 do dicionário (documento 351; D-N943 e D-N944): **nenhuma entidade nem campo novo** neste arquivo; 14 eventos novos da NF-e, a nota de débito 09 e os nomes oficiais dos tipos de nota de débito e de crédito. A lista está no anexo, seção 66.*
+
+*Revisão 128 --- consolidação da revisão 93 do dicionário (documentos 344 a 349; D-N932 a D-N942): correção do **REIDI** (prazo sem acréscimo, CBS e IBS desde 2027, frase da locação; regras **RD1 a RD8**) e **11 parâmetros novos** (consignado, futebol, REIDI e Dirbi), com 16 linhas de carga. A lista está no anexo, seção 65.*
+
+*Revisão 127 --- consolidação da revisão 92 do dicionário (documentos 340 e 342; D-N921 a D-N931): **nenhuma entidade nem campo novo** neste arquivo; **15 parâmetros novos** (folha, consignado e intermitente), 19 linhas de carga e o valor `irrf_plr` em `tipo_tabela_progressiva`. A lista está no anexo, seção 64.*
+
+*Revisão 126 --- consolidação da revisão 91 do dicionário (documento 339; D-N918 a D-N920): **nenhuma entidade nem campo novo** neste arquivo; **20 parâmetros novos** (licenças, afastamento e aviso prévio) e 34 linhas de carga. A lista está no anexo, seção 63.*
+
+*Revisão 125 --- consolidação da revisão 90 do dicionário (documentos 336 e 337; D-N912 a D-N917): **nenhuma entidade nem campo novo** neste arquivo; **18 parâmetros novos** (limites da CLT, prazos do eSocial, EC 141 e isenção do aposentado) e **3 domínios novos**; corrigido o início de `esocial_regime_jornada_por_motivo`. A lista está no anexo, seção 62.*
+
+*Revisão 124 --- consolidação da revisão 89 do dicionário (documento 334; D-N909 a D-N911): **23 entidades com vigência ganham chave e trava de período; campos novos: `Cad_Participante_Dados_Pessoa_Fisica.ID_Dados_Pessoa_Fisica`, `Cad_Participante_Estrangeiro.ID_Participante_Estrangeiro`; regras EB1 a EB6 (embalagens do mesmo produto)**. A lista está no anexo, seção 61.*
+
+*Revisão 123 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). **1 entidade nova** (`Cad_Produto_Servico_Empresa`), campos novos no cofre, no documento do participante e no código anterior do produto; regras **VG1 a VG7** (troca de vigência), **DP1 a DP4** (documento do participante) e **CI1 a CI6** (código do produto por empresa). A lista completa está no anexo, seção 60.*
+
+*Revisão 122 --- consolidação da revisão 87 do dicionário (documento 330; D-N899 a D-N901, «consolidar»): as regras **PE5 a PE10** do pagamento de loja (arquivos 05, 08 e 09). **Nenhuma entidade nem campo novo** neste arquivo; **1 parâmetro novo** (`pgto_loja_cartao_tentativas_max`, anexo, seção 59) e o dono do `pgto_loja_expiracao_minutos` passa a **CRM & Vendas**.*
+
+*Revisão 121 --- consolidação da revisão 86 do dicionário (documento 328; D-N896 e D-N897, «consolidar» de 22/12/2026): a **regra fica no dono** também **na migração do sistema anterior** (anexo 48): **MG1 a MG7** (anexo, seção 58). **Nenhuma entidade nova**; **1 campo novo** (`Mov_Ativo_Depreciacao.Origem`, valores `calculo` e `migracao`); **1 valor de enumeração novo** (`migracao_lote` em `Mov_Aprovacao_Instancia.Origem_Tipo`); texto novo em `Mov_Lote_Lancamento`, `Mov_Lancamento`, `Mov_Migracao_Lote`, `Mov_Migracao_Conferencia` e nas regras M1, M4, M5, M6, M7, M9 e M11. Sem parâmetro novo.*
+
+*Revisão 120 --- consolidação da revisão 85 do dicionário (documento 326; D-N891 a D-N894, «consolidar» de 18/12/2026): a **regra fica no emissor** também **na liberação da transmissão das obrigações** (Reinf, Simples, MIT, DCTFWeb) e no **aviso do módulo ao assinador sobre a procuração**. **1 entidade nova** (`Mov_Assinatura_Restricao_Procuracao`, arquivo 21, anexo 22) e **1 valor de enumeração novo** (`validada` em `Mov_Simples_Declaracao_Anual.Status`, arquivo 10). Entra o **anexo 57** (resumo); as regras **FO3**, **FO4** e **FO5** estão no arquivo 10 (anexo 65) e a **AS1**, no arquivo 21 (anexo 22).*
+
+*Revisão 119 --- consolidação da revisão 84 do dicionário (documento 324; D-N888 a D-N890, «consolidar» de 18/12/2026): a **regra fica no emissor** também no **Open Finance**, no **Portal do Cliente** e na **Celcoin como agregador**. **Nenhuma entidade, nenhum campo e nenhum parâmetro novo**; só texto. Entra o **anexo 56** (resumo); as regras **OF1** (arquivo 08, anexo 21), **PC1** (arquivos 05, 12 e 13) e **PC2** (arquivos 06 e 13) estão nos módulos dos emissores.*
+
+*Revisão 118 --- consolidação da revisão 83 do dicionário (documento 322; D-N885 a D-N887, «consolidar» de 18/12/2026): a **regra fica no emissor** também nas **obrigações** (eSocial, Reinf, DCTFWeb, MIT, Simples, Integra Contador e escriturações) e no **pagamento de loja**. **Nenhuma entidade e nenhum campo novo**; **1 parâmetro novo**: `transmissao_tentativas_max` (dono TI, valor inicial 3, provisório; o teto de tentativas das transmissões, que a PI4 mandava ser parâmetro). Entra o **anexo 55**; as regras **FO1** (arquivo 10, anexo 64), **FO2** (arquivo 11, seção 39) e **PE1 a PE4** (arquivos 05, 08 e 09) estão nos módulos dos emissores.*
+
+*Revisão 117 --- consolidação da revisão 82 do dicionário (documento 320; D-N882 e D-N883, «consolidar» de 18/12/2026): a **regra fica no emissor** também no **envio bancário** e na **transmissão fiscal**. **Nenhuma entidade nova**; **1 campo novo**: `Cad_Dfe_Emitente_Configuracao.Entrada_Contingencia_Automatica`; **1 parâmetro novo**: `pagamento_tolerancia_diferenca_valor` (dono Financeiro, valor inicial R$ 0,00); texto novo em `Cad_Dfe_Codigo_Retorno.Acao_Padrao`, `Mov_Dfe_Tarefa.Status`, `Mov_Dfe_Transmissao.Transacao_Atomica`, `Cad_Autoridade_Fiscal_Atendimento`, `Mov_Dfe_Status_Servico` e `Mov_Dfe_Contingencia`. Entra o **anexo 54** com as regras **FD1 a FD4** do **emissor fiscal**; as regras **BE1 a BE7** do banco estão nos arquivos 08 (seção 19), 09 (seção 19) e 11 (seção 38).*
+
+*Revisão 116 --- consolidação da revisão 81 do dicionário (documentos 315, 316, 317 e 318; D-N866 a D-N880, «consolidar» de 11/12/2026): **7 entidades novas na Fase 0** (anexo 52, o **motor de e-mail**, motor nº 65: `Cad_Email_Conta`, `Cad_Email_Rota`, `Mov_Email_Mensagem`, `Mov_Email_Tentativa`, `Mov_Email_Destinatario`, `Mov_Email_Anexo` e `Mov_Email_Evento`, 111 campos); **1 campo novo** em `Mov_Documento_Fiscal` (`ID_Dfe_Contingencia`) e **2** em `Cad_Dfe_Emitente_Configuracao` (`Guarda_Eletronica_Contingencia` e `ID_Documento_Termo_Guarda`); **2 valores de enumeração** em `Cad_Autoridade_Fiscal_Servico.Tipo_Servico` (`qrcode_nfce` e `consulta_chave_nfce`); **1 valor** em `tipo_segredo_cofre` (`credencial_email`); **3 ações** em `Cad_Permissao.Acao` (`gerir_conta_email`, `gerir_rota_email` e `reenviar_email`); **1 domínio aberto** (`provedor_email`); **4 parâmetros com vigência** (anexo 53: 2 do preço de gôndola e 2 do e-mail); **1 campo sai** do motor de WhatsApp (`Cad_Msg_Modelo.Contem_Dado_Sensivel`) e o **texto de 5 regras e de 7 descrições** da seção 45 muda: **a regra fica no emissor, nunca no mensageiro** (D-N878 e D-N880). A entidade do consumidor da NFC-e e o preço de gôndola estão no arquivo 05 (seção 16); a regra da folha, no arquivo 11 (seção 37); as regras do módulo de privacidade, no arquivo 21 (seção 21).*
+
+*Revisão 115 --- consolidação da revisão 79 do dicionário (documentos 302, 303 e 304; D-N844 a D-N848): **2 entidades novas na Fase 0** (anexo 50, o contrato comum dos plug-ins, motor nº 13: `Cad_Fonte_Externa` e `Mov_Plugin_Saude`, 26 campos), **2 campos opcionais** (`Mov_Consulta_Cadastro_Externo.ID_Fonte_Externa` e `Cad_Tabela_Oficial.ID_Fonte_Externa`), **1 domínio aberto** (`familia_plugin`, 8 valores), **3 valores de enumeração** em `Mov_Lote_Lancamento.Origem_Tipo` (`caixa_aplicacao`, `caixa_resgate`, `caixa_transferencia`) e **24 parâmetros com vigência** (anexo 51: 17 da gestão de caixa, 4 dos plug-ins e 3 da capacidade da produção). As entidades de caixa estão no arquivo 09 (seção 18) e as de capacidade da produção, no arquivo 06 (seção 16).*
+
 *Revisão 114 --- consolidação da revisão 78 do dicionário (documento 300 e D-N831, D-N834, D-N835 e D-N836: gestão de projetos): **nenhuma entidade nova na Fase 0** (as três entidades e os nove campos estão no arquivo 06, seção 15). Aqui entram **três valores de enumeração** (`projeto_entregavel_custo` e `projeto_entregavel_conclusao` em `Mov_Lote_Lancamento.Origem_Tipo`; `projeto_replanejamento` em `Mov_Aprovacao_Instancia.Origem_Tipo`) e **cinco parâmetros com vigência** (`parametro_vigente`, que passa de 69 para 74 nomes) com as cinco linhas de `Cad_Parametro_Vigente` (seção 49).*
 
 *Revisão 113 --- consolidação da revisão 77 do dicionário (documento 298 e D-N828: Q298-1 a Q298-6): **4 entidades novas** do **motor de migração do sistema anterior** (anexo, seção 48: o lote da carga, os itens do lote, o de-para de códigos e a conferência de abertura); 1 domínio novo em `Cad_Classe_Sistema` (`sistema_origem_migracao`); o valor `abertura_migracao` em `Mov_Lote_Lancamento.Origem_Tipo`; e o valor `migracao` em `Mov_Estoque_Movimento.Origem_Tipo` (Estoque), `Mov_Titulo.Origem_Tipo` (Contas a Pagar e Receber) e `Mov_Credito_Fiscal.Origem` (Contabilidade e Fiscal).*
@@ -516,6 +598,11 @@ por que a versão foi criada.
     Vigencia_Inicio, Vigencia_Fim); único em (chave do registro,
     Vigencia_Inicio).
 
+-   **Troca de vigência (revisão 88, regras VG1 a VG7, anexo, seção 60):**
+    toda alteração de vigência passa por **uma rotina única** da camada,
+    e o **banco recusa** a janela que se sobrepõe (restrição de exclusão
+    no PostgreSQL, gatilho no SQL Server).
+
 -   Vale só para o trio de vigência. Datas de negócio que ainda podem
     não ter acontecido (ex.: Data_Desligamento de um vínculo,
     Data_Conclusao de uma ordem) continuam vazias até o fato ocorrer ---
@@ -580,6 +667,28 @@ Mov_Gestao_Contrato_Medicao e Mov_Gestao_Contrato_Entregavel (Gestão de
 Contratos), Cad_Rh_Codigo_Incidencia e Cad_Rh_Lotacao_Tributaria (Folha
 & RH, revisão 45) e Cad_Processo, Cad_Lgpd_Tratamento,
 Cad_Politica_Uso_Equipamento e Cad_Procuracao (Fase 8 --- Jurídico).*
+
+**Unicidade que não é identidade (revisão 88; documento 332, Q332-3).** A
+linha «*Único: (campos).*», logo antes da tabela da entidade, manda o
+banco criar uma chave única com aqueles campos. Mais de um grupo se
+separa com ponto e vírgula. **Dois vazios contam como iguais**, nos dois
+bancos. A condição vem depois de «quando»: `preenchido` (só compara se
+todos os campos do grupo têm valor), `X vazio`, `X preenchido`,
+`X diferente de v`, `X igual a v` e `versão vigente` (Vigencia_Fim =
+31/12/9999); mais
+de uma se liga com «e». A marca «identidade» segue a mesma regra do
+vazio, e em entidade com vigência e sem versão separada a chave inclui
+sempre Vigencia_Inicio.
+
+**Grupo com Vigencia_Inicio cria também a trava de período (revisão 89;
+documento 334).** O banco recusa dois registros com os mesmos campos do
+grupo e períodos que se cruzam. Uma entidade pode ter mais de um grupo,
+e **cada grupo tem a sua trava**. Com «quando», a trava só compara os
+registros que atendem à condição (uma só conta principal por vez, por
+exemplo). O grupo só com Vigencia_Inicio quer dizer **um registro por
+vez**, como nos parâmetros da lei. Três entidades com vigência ficam sem
+trava de propósito: Mov_Estoque_Custo_Medio,
+Mov_Rh_Estabilidade_Provisoria e Mov_Gestao_Contrato_Consumo.
 
 2.3. Cadastros oficiais: nome muda, código não
 
@@ -689,6 +798,13 @@ inteira.
     esquerda de um contador só aparecem na hora de gerar um arquivo que
     os exige.
 
+-   **Tamanho do número (revisão 88; documento 332, F4 e F5):** em
+    \"número (p,s)\", **p é o total de dígitos e s os decimais**, como no
+    banco. Os leiautes oficiais escrevem \"8,3\" ou \"8v3\" para **8
+    inteiros e 3 decimais**: ao copiar, soma-se (8,3 do leiaute = número
+    (11,3)). Valor unitário é número (21,10), como na NF-e. Sem tamanho
+    escrito, vale a tabela por nome de campo do documento 31, seção 4.
+
 3\. Cadastro de sistema (domínios, classes e códigos oficiais)
 
 Duas famílias de cadastro transversal, usadas por praticamente todas as
@@ -720,8 +836,8 @@ referenciou.*
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Classe_Sistema** | *identificador* | --- |
 | **ID_Classe_Sistema_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Classe_Sistema_Versao). ID_Classe_Sistema é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
-| **Dominio** | *enumeração {tipo_documento_fiscal, area_negocio_regra, tipo_conta, tipo_movimento_cta, tipo_saldo_cta, tipo_lancamento_contabil, motivo_devolucao, cargo_comercial, tipo_investimento_financeiro, tipo_credito_adiantamento, tipo_evento_conta_financeira, tipo_emprestimo, tipo_indexador_financeiro, tipo_ocorrencia_retorno_bancario, tipo_classificacao_extrato, tipo_documento_cobranca, tipo_finalidade_pagamento, tipo_notificacao_sistema, tipo_provedor_integracao_bancaria, tipo_retencao_pagamento, tipo_bloco_obrigacao, tipo_chamado_portal, cbo, categoria_trabalhador_esocial, motivo_desligamento_esocial, tipo_evento_esocial, tipo_estabilidade_provisoria, codigo_suspensao_esocial, categoria_remuneratoria_verba, tipo_dependente_esocial, tipo_beneficio_rh, tipo_item_sped, tipo_logradouro, origem_mercadoria, segmento_cest, situacao_documento_fiscal, indicador_presenca, modalidade_frete, criterio_local_operacao, indicador_atividade_sped, perfil_efd, regime_apuracao_icms, tipo_regime_icms, tipo_regime_especial_federal, setor_infraestrutura_reidi, situacao_suspensao_regime_especial, enquadramento_ipi, motivo_desoneracao_icms, modalidade_base_icms, modalidade_base_icms_st, contribuicao_social_pis_cofins, tipo_credito_pis_cofins, base_credito_pis_cofins, grupo_natureza_receita, atividade_presuncao, periodicidade_limite_presuncao, tipo_regime_imobiliario, tipo_imovel, tipo_valor_inicial_redutor, tipo_componente_redutor, tipo_redutor_social, tipo_operacao_imobiliaria, criterio_redutor_permuta, qualificacao_assinante, qualificacao_socio, tipo_servico_reinf, tipo_transacao_motor, tipo_tratamento_motor, motivo_correcao_decisao, campo_criterio_regra, forma_opcao_regime_imobiliario, meio_recolhimento_tributo, natureza_rubrica_esocial, tipo_lotacao_esocial, fpas_esocial, codigo_terceiros_esocial, regime_ponto_esocial, estado_civil_esocial, grau_instrucao_esocial, classe_condicao_estrangeiro, tipo_contrato_processo_esocial, tipo_tabela_progressiva, tipo_deficiencia, area_processo, papel_processual, orgao_judicial_cnj, classe_processual_cnj, tipo_andamento_processo, abrangencia_risco_fiscal, tipo_pericia, fase_pericia, conselho_profissional, tipo_restricao_escopo, categoria_dado_sensivel, base_legal_lgpd, tipo_ato_societario, categoria_titular_lgpd, direito_titular_lgpd, tipo_equipamento_corporativo, tipo_regra_uso_equipamento, uso_certificado_digital, poder_procuracao, gatilho_penalidade_contrato, tipo_deducao_dere, area_rh, tipo_servico_lote_cnab, classificacao_tributaria_contribuinte, tipo_evento_reinf, forma_tributacao_exterior, relacao_fonte_pagadora_exterior, grupo_natureza_rendimento, codigo_ajuste_cprb, categoria_dctfweb, qualificacao_pj_mit, motivo_suspensao, motivo_afastamento_esocial, tipo_evento_dfe, forma_pagamento_dfe, motivo_inventario, motivo_ressarcimento_icms_st, tipo_evento_especial_escrituracao, tipo_nota_debito, tipo_nota_credito, formato_impressao_dfe, modo_prestacao_nfse, vinculo_prestacao_nfse, mecanismo_apoio_comex_prestador, mecanismo_apoio_comex_tomador, movimentacao_temporaria_bens, meio_pagamento_dfe, tributacao_nfts, tributacao_nfse_sp, opcao_simples_nfse_sp, retencao_pis_cofins_csll_nfse, natureza_operacao_nfse_sp, local_incidencia_nfse_sp, motivo_rejeicao_nfse, situacao_aceite_nfse, tipo_documento_nfts, conta_apuracao_cbs, origem_debito_cbs, estado_apropriacao_credito_cbs, estado_utilizacao_credito_cbs, tipo_recolhimento_cbs, classe_estabelecimento_industrial_efd, modulo_fiscal_opcional, motivo_exigibilidade_suspensa_simples, tipo_parametro_simples, categoria_obra_cno, destinacao_obra_cno, tipo_obra_cno, vinculo_responsavel_cno, tipo_ato_doi, natureza_titulo_doi, forma_pagamento_doi, regime_bens_doi, tipo_imovel_doi, tipo_operacao_imobiliaria_doi, origem_darf_avulso, origem_parcelamento_tributario, tipo_dependencia_desif, tipo_consolidacao_desif, motivo_nao_exigibilidade_desif, tipo_faturamento_nfcom, tipo_assinante_nfcom, tipo_servico_utilizado_nfcom, unidade_medida_nfcom, motivo_substituicao_nfcom, tipo_ressarcimento_nfcom, tipo_parcela_ajuste_bc_locacao, tipo_unidade_transporte, tipo_unidade_carga, tipo_carga_antt, tipo_rodado, tipo_carroceria, categoria_combinacao_veicular, tipo_componente_pagamento_frete, tipo_vale_pedagio, tipo_documento_anterior, tipo_periodo_entrega, motivo_insucesso_entrega, tipo_antecipacao_parcelas, origem_ajuste_pis_cofins, tipo_detalhamento_cprb, motivo_dispensa_entrega_efd, natureza_acao_judicial_efd, natureza_processo_administrativo_efd, tipo_conhecimento_embarque, tipo_cte_efd, classificacao_item_utilidade, origem_deducao_diversa_efd, indicador_atividade_receita_deducao, obrigacao_icms_recolher, tipo_utilizacao_credito_icms, codigo_receita_icms, produto_usina_sucroalcooleira, regime_iss, tipo_modelo_documento, perfil_prazo, natureza_pj_efd_contribuicoes, indicador_atividade_efd_contribuicoes, origem_processo_efd, indicador_pagamento_documento, grupo_documento_opcao_efd, tipo_equipamento_fiscal, natureza_frete_efd, tipo_receita_comunicacao_efd, natureza_operacao_fiscal_diversa, genero_bem_ativo_efd, utilizacao_bem_ativo_efd, parcelamento_credito_ativo_efd, natureza_retencao_pis_cofins, indicador_composicao_receita_recebida, tipo_sociedade_cooperativa, natureza_credito_diferido, orgao_processo_administrativo, excecao_reducao_lc224, segmento_contribuinte_csll, situacao_cadastral_cnpj, situacao_solicitacao_cbs, tipo_operacao_integra_contador, situacao_apuracao_mit, modalidade_operacao_abi, natureza_operacao_abi, detalhe_operacao_abi, finalidade_nfeabi, tipo_emitente_abi, tipo_imovel_nota_abi, especie_imovel_abi, enquadramento_imovel_abi, tipo_instrumento_abi, forma_pagamento_abi, evento_pagamento_parcela_abi, tipo_faturamento_nfag, tipo_ligacao_nfag, categoria_ligacao_nfag, origem_quantidade_nfag, faixa_tarifa_nfag, grandeza_medida_nfag, motivo_nao_leitura_nfag, motivo_substituicao_nfag, classificacao_item_nfag, natureza_saldo_transicao_cbs, via_pedido_utilizacao_credito, motivo_estoque_sem_credito_anterior, motivo_inelegibilidade_estoque_cbs, forma_tributacao_periodo_credito, tipo_periodo_credito_puc, detentor_credito_puc, tipo_item_estoque_abertura_cbs, motivo_inelegibilidade_bem_usado_cbs, tipo_hora_ponto, parametro_transicao, fase_transicao_tributaria, tipo_admissao_esocial, tipo_provimento_esocial, treinamento_capacitacao_esocial, indicador_perfil_ecf, parametro_ecf, natureza_aliquota, hipotese_legal_temporario, plano_rpps, regime_previdenciario, segmento_plano_referencial, forma_tributacao_ecf, tipo_entidade_imune_ecf, tipo_lista_legal, tipo_operacao_equiparada, efeito_credito_operacao, criterio_base_operacao, categoria_credito_presumido, bloco_destino_baixa, indicador_aliquota_csll_ecf, forma_origem_baixa, processo_automatico, situacao_duimp, situacao_analise_retificacao, situacao_licenciamento, controle_carga, canal_analise_risco, resultado_tratamento_administrativo, situacao_conferencia_aduaneira, situacao_conferencia_anuente, resultado_analise_risco_rfb, resultado_analise_risco_anuente, situacao_pcce_icms, tipo_evento_pcce_icms, tipo_tratamento_icms, tipo_despesa_importacao, qualificacao_cbs, categoria_receita_tef, programa_conformidade, classificacao_programa_conformidade, motivo_exclusao_programa, motivo_cancelamento_selo, tipo_documento_ajuste_ibs_cbs, indicacao_registro_medicamento, meio_pagamento_vinculo_dfe, classificacao_item_nf3e, classificacao_item_nfgas, motivo_substituicao_nfgas, motivo_substituicao_nf3e, grupo_criterio_uso_preponderante, hipotese_uso_consumo_pessoal, motivo_inelegibilidade_alienacao_uso_pessoal, componente_base_calculo_ibs_cbs, metodo_valor_mercado, hipotese_valor_mercado, tipo_viagem_bpe_rodoviario, tipo_viagem_bpe_aereo, tipo_desconto_bpe_rodoviario, tipo_desconto_bpe_aereo, tipo_servico_bpe, tipo_acomodacao_bpe, tipo_veiculo_travessia_bpe, forma_pagamento_bpe, indicador_beneficio_icms, responsavel_retencao_icms_st, origem_processo_icms, tipo_frete_redespacho, modelo_intermediacao, hipotese_fato_gerador, tipo_ajuste_operacao_cbs, hipotese_acrescimo_cbs, agente_cadeia_combustiveis, natureza_receita_icms_uf, classe_enquadramento_ipi, selo_controle_ipi, classificacao_contribuinte_ipi, tipo_documento_iss_df, tipo_dispositivo_documento_fiscal, tipo_transporte_carga_efd, tipo_assinante_comunicacao_efd, tipo_servico_terminal_efd, beneficio_zfm_alc, natureza_subconta_ecd, relacionamento_ecd, tipo_documento_ecd, motivo_substituicao_ecd, plano_referencial_ecd, motivo_suspensao_cnpj, ecf_situacao_inicio_periodo, ecf_situacao_especial, ecf_evento_scp, instituto_beneficio_ibs_cbs, motivo_ineficacia_consulta, tipo_beneficio_programa_conformidade, tipo_penalidade_ibs_cbs, hipotese_reducao_multa, hipotese_fato_gerador_is, tipo_contribuinte_is, tipo_base_calculo_is, grupo_produto_is, base_regime_especifico, tipo_relacao_dere, tecnologia_propulsao_veiculo, categoria_veiculo_eficiencia, tipo_atividade_pd_mover, destinacao_autopeca_venda, tipo_perfil_autopecas, acordo_st_icms, metodo_calculo_st_uf, perfil_remetente_st, hipotese_nao_aplicacao_st, condicao_produto_is, metodologia_valor_referencia_is, tipo_pequeno_produtor_is, destinacao_gas_natural_is, modalidade_prognostico_is, bandeira_cartao_dfe, categoria_veiculo_via, modalidade_passagem_via, modalidade_pagamento_via, descricao_estoque_abertura_cbs, tipo_movimento_remessa_bancaria, motivo_baixa_titulo_bancario, parametro_vigente, tipo_jornada_esocial, tempo_parcial_esocial, regime_jornada_esocial, formato_assinatura, algoritmo_digest_assinatura, algoritmo_assinatura, canonicalizacao_assinatura, alvo_assinatura, perfil_procuracao_esocial, ambiente_envio, periodo_cota_abono, acao_excesso_cota_abono, canal_historico_esocial, tipo_consulta_historico, origem_reembolso_saude, tipo_acao_auditoria, canal_acao_auditoria, tipo_relacao_rastreio, tipo_transmissao, motivo_retificacao_transmissao, tipo_segredo_cofre, provedor_mensagem, provedor_pagamento_loja, tipo_operacao_provedor, grupo_exportacao_template, motivo_exclusao_template, tipo_agrupamento_bi, componente_resultado_venda, origem_componente_resultado, sistema_origem_migracao} --- identidade* | Extensível --- um novo domínio de classificação não exige nova tabela, só um novo valor aqui. Corrigido nesta revisão (39): os onze domínios abaixo já eram usados por Folha & RH (Fase 5) e citados na tabela da seção 16 desde as revisões 27, 31 e 33, mas nunca tinham sido de fato incluídos neste enum --- bug de consolidação encontrado na revisão geral de módulos pedida por Alberto. cbo classifica a Classificação Brasileira de Ocupações (Cad_Rh_Cargo.ID_Cbo e Mov_Rh_Cargo_Condicao_Risco.ID_Cbo). categoria_trabalhador_esocial classifica a categoria do trabalhador exigida pelo evento de admissão do eSocial (S-2200). motivo_desligamento_esocial classifica o motivo de desligamento exigido pelo evento S-2299. tipo_evento_esocial classifica o código/nome do próprio evento eSocial (ex.: S-2200, S-2299). rubrica_esocial classifica o código de rubrica da Tabela de Rubricas do eSocial (evento S-1010). tipo_afastamento_esocial classifica o tipo de afastamento/evento estruturado do eSocial (ex.: exame, acidente de trabalho). tipo_estabilidade_provisoria classifica o motivo de estabilidade de um vínculo (gestante, CIPA, acidentado, entre outros). codigo_suspensao_esocial classifica o indicativo de suspensão de exigibilidade da tabela oficial do eSocial. categoria_remuneratoria_verba classifica a verba de folha para o relatório de transparência salarial (Lei 14.611/2023). tipo_dependente_esocial classifica o grau de parentesco de um dependente pela tabela oficial do eSocial. tipo_beneficio_rh --- órfão até esta revisão, nem sequer citado na seção 16 --- classifica o tipo de benefício concedido ao colaborador (plano de saúde, odontológico, vale-transporte, vale-refeição, vale-alimentação, previdência privada, seguro de vida, entre outros), usado por Folha & RH (Fase 5, seção 17). tipo_chamado_portal foi adicionado na revisão 38, pedido pela especificação do novo módulo Fase 7 Portal do Cliente: classifica o motivo de abertura de um chamado do cliente pelo portal (Mov_Portal_Chamado.ID_Tipo_Chamado, Fase 7, seção 7) --- deliberadamente um domínio aberto, e não uma enumeração fechada dentro da própria tabela, porque Alberto foi explícito que o motivo não pode ficar restrito a devolução (\"pois temos garantia de produtos que pode ser a solicitação de um reparo\"); os dois valores já em uso nascem cadastrados como linhas deste domínio --- devolucao e reparo_garantia ---, e um terceiro motivo futuro (ex.: uma dúvida geral, uma reclamação sem devolução física) é só uma linha nova aqui, nunca uma mudança de estrutura naquele módulo. motivo_devolucao (Fase 1 --- Compras/CRM & Vendas) e cargo_comercial (Fase 1 --- CRM & Vendas) foram acrescentados à lista por completude --- já estavam em uso, faltava só o registro aqui. tipo_investimento_financeiro foi adicionado na revisão 17, pedido pela especificação do módulo Fase 2 Contas a Pagar/Receber: classifica o tipo de aplicação financeira (CDB, fundo de renda fixa, LCI/LCA, poupança\...), usado para decidir o tratamento de PIS/COFINS do rendimento. tipo_credito_adiantamento, tipo_evento_conta_financeira e tipo_emprestimo foram adicionados na revisão 18, pedidos pela consolidação do mesmo módulo: tipo_credito_adiantamento classifica a origem de um crédito comercial não-financeiro (bonificação, crédito tributário, entre outros); tipo_evento_conta_financeira classifica um evento lançado direto numa conta de banco/aplicação (rendimento, perda, tarifa, taxa de administração, entre outros) --- SUBSTITUI o valor tipo_taxa_bancaria criado na revisão 17, que cobria só tarifa e não tinha espaço para \"perda\"; tipo_emprestimo classifica um empréstimo bancário (hot money, capital de giro, financiamento de longo prazo, entre outros). tipo_indexador_financeiro foi adicionado na revisão 19, pedido pela mesma consolidação: classifica o indexador de um empréstimo pós-fixado (CDI, IPCA, SELIC, entre outros) --- preenchido em Mov_Emprestimo.ID_Indexador só quando a taxa contratada é um spread sobre um indexador, vazio quando é prefixada. tipo_ocorrencia_retorno_bancario (criado na revisão 20 como tipo_ocorrencia_cnab, renomeado na revisão 22 para nome canal-neutro, ver Notas) classifica o código de ocorrência que cada banco define no retorno bancário (liquidado, rejeitado, baixado, entrada confirmada, entre outros), usado em Mov_Retorno_Bancario_Item.ID_Codigo_Ocorrencia (Fase 2 --- Tesouraria). tipo_classificacao_extrato, adicionado na revisão 21, classifica a categoria de triagem de uma linha de extrato bancário quando o histórico do banco não é suficiente (ex.: pagamento de fornecedor, recebimento de cliente, tarifa, rendimento). tipo_documento_cobranca e tipo_finalidade_pagamento (renomeados na revisão 22 de tipo_documento_cnab e tipo_finalidade_pagamento_cnab, mesmo critério canal-neutro) classificam, respectivamente, a espécie do título numa remessa de cobrança (duplicata mercantil, nota promissória, entre outros, conforme a tabela do FEBRABAN) e a finalidade de um pagamento a fornecedor (DOC, TED, entre outros). tipo_notificacao_sistema e tipo_provedor_integracao_bancaria, adicionados na revisão 22, pedidos pela consolidação (Revisão 3) do módulo Fase 2 Tesouraria: o primeiro classifica o tipo de notificação que um e-mail cadastrado em Cad_Participante_Email pode receber (ex.: notificacao_regua_vendas, notificacao_regua_gestor_vendas, notificacao_regua_financeiro); o segundo classifica o provedor técnico que processou um envio/retorno bancário quando não é o próprio banco diretamente (ex.: celcoin, banco_direto, outro). tipo_tributo, tipo_retencao_pagamento e tipo_bloco_obrigacao foram adicionados nesta revisão (23), pedidos pela consolidação da Fase 2 Contabilidade & Fiscal: tipo_tributo classifica qual tributo uma linha de apuração ou de crédito fiscal representa (icms, ipi, pis, cofins, iss, cbs, ibs, imposto_seletivo, outro); tipo_retencao_pagamento classifica o tipo de retenção na fonte, nos dois sentidos --- a que a Mlegate faz ao pagar um fornecedor e a que o cliente faz ao pagar a Mlegate (irrf, inss, iss_retido, pis_cofins_csll_retido, ibs_retido, cbs_retido, outro); tipo_bloco_obrigacao classifica o bloco de obrigação acessória (SPED Fiscal, SPED Contribuições, ECD, ECF, Reinf, DCTFWeb, Escrituração IBS/CBS, entre outros) que uma conta contábil alimenta. O antigo valor cst_ibs_cbs foi APOSENTADO nesta revisão (23): a Fase 2 Contabilidade & Fiscal construiu um pré-cadastro próprio e mais completo (Cad_Cst, cobrindo todos os tributos, não só IBS/CBS) --- ver Notas. Revisão 41: tipo_tributo APOSENTADO --- os tributos passam a ter um único cadastro, Cad_Imposto (seção 8), e as FKs que apontavam para este domínio (Cad_Cst, Mov_Apuracao_Tributo_Item, Mov_Credito_Fiscal, em Contabilidade & Fiscal) passam a apontar para lá; novos domínios tipo_item_sped (o tipo do item do registro 0200 da EFD ICMS/IPI: 00 mercadoria para revenda, 01 matéria-prima, 02 embalagem, 03 produto em processo, 04 produto acabado, 05 subproduto, 06 produto intermediário, 07 material de uso e consumo, 08 ativo imobilizado, 09 serviços, 10 outros insumos, 99 outras) e tipo_logradouro (Tabela 20 do eSocial). Revisão 43 (Bloco 2, fiscal): novos domínios --- origem_mercadoria classifica a origem da mercadoria da Tabela A do ICMS, de 0 a 8, no produto e no item da nota; segmento_cest classifica os segmentos de 01 a 28 do Convênio ICMS 142/2018, de Cad_Cest; indicador_operacao_nfse classifica o cIndOp da NFS-e nacional, na correlação do serviço; modelo_documento_fiscal classifica o modelo do documento fiscal (Tabela 4.1.1 da EFD ICMS/IPI: 55, 57, 65, NFS-e e demais), no cabeçalho das notas; situacao_documento_fiscal classifica a situação fiscal do documento (Tabela 4.1.2: regular, cancelado, denegado, inutilizado, complementar, extemporâneo e demais); indicador_presenca classifica o indPres da NF-e; modalidade_frete classifica o modFrete da NF-e: emitente, destinatário, terceiros, sem frete; criterio_local_operacao classifica a regra do local da operação aplicada (art. 11 da LC 214: entrega do bem, domicílio do adquirente, local do imóvel, local da prestação e demais); indicador_atividade_sped classifica o indicador de atividade do registro 0000 da EFD ICMS/IPI (industrial ou equiparado, outros); perfil_efd classifica o perfil de apresentação da EFD ICMS/IPI (A, B ou C); regime_apuracao_icms classifica o regime de apuração do ICMS do estabelecimento (periódico, estimativa e os que a UF prevê); tipo_regime_icms classifica o tipo de regime especial de ICMS concedido ao estabelecimento (diferimento, crédito presumido, redução de base, ST com MVA ajustada, crédito acumulado, TARE e outros); tipo_regime_especial_federal classifica o regime especial federal da habilitação (REIDI, REPES e os que vierem); setor_infraestrutura_reidi classifica o setor de infraestrutura do projeto do REIDI (transportes, energia, saneamento básico, irrigação e demais da lei e do decreto); situacao_suspensao_regime_especial classifica a situação da suspensão de tributo no regime especial (suspensa, convertida em alíquota zero, revertida); enquadramento_ipi classifica o cEnq da NF-e (3 dígitos); motivo_desoneracao_icms classifica o motivo da desoneração do ICMS; modalidade_base_icms classifica o modBC da NF-e; modalidade_base_icms_st classifica o modBCST da NF-e; contribuicao_social_pis_cofins classifica a tabela 4.3.5 da EFD-Contribuições; tipo_credito_pis_cofins classifica a tabela 4.3.6 da EFD-Contribuições; base_credito_pis_cofins classifica a tabela 4.3.7 da EFD-Contribuições; grupo_natureza_receita classifica o grupo das tabelas 4.3.10 a 4.3.17 (monofásico, alíquota zero, suspensão e demais); atividade_presuncao classifica a atividade do percentual de presunção do Lucro Presumido; periodicidade_limite_presuncao classifica a periodicidade da apuração (mensal 1 mês, bimestral 2, trimestral 3, semestral 6, anual 12), com o número de meses na definição do domínio; tipo_regime_imobiliario classifica o regime especial de imóveis (ret_geral, ret_interesse_social, ret_construtora_art29, parcelamento_art486, locacao_art487); tipo_imovel classifica o tipo de imóvel (terreno, lote, unidade_autonoma, predio_isolado, imovel_rural, outro); tipo_valor_inicial_redutor classifica a origem do valor inicial do redutor de ajuste; tipo_componente_redutor classifica o tipo de componente que entra no redutor de ajuste depois do valor inicial (ITBI, laudêmio e contrapartidas); tipo_redutor_social classifica o tipo de redutor social (venda de imóvel residencial novo, venda de lote residencial, locação residencial); tipo_operacao_imobiliaria classifica o tipo de operação com imóvel no regime geral (alienação, cessão de direitos reais, locação, administração e intermediação, construção civil e outras); criterio_redutor_permuta classifica o critério do redutor de ajuste na permuta de imóveis; qualificacao_assinante classifica a qualificação do assinante do registro J930 da ECD (203 diretor, 205 administrador, 309 procurador, 900 contador, 920 auditor independente e demais); qualificacao_socio classifica a qualificação do sócio no quadro societário da Receita, no registro Y600 da ECF; tipo_servico_reinf classifica o tipo de serviço da Tabela 06 da EFD-Reinf; tipo_transacao_motor classifica o tipo de transação de uma decisão do Motor de Regras (item de nota de entrada, item de nota de saída, lançamento, retenção e demais); tipo_tratamento_motor classifica o que o Motor decidiu (cfop, cst_icms, cst_ipi, cst_pis_cofins, cst_ibs_cbs, cclasstrib, natureza_receita, cbenef, tipo_credito, natureza_rendimento, conta_contabil, destinacao e demais); motivo_correcao_decisao classifica o motivo de uma correção do usuário (erro_anterior, mudanca_politica, mudanca_legislacao, excecao_operacao, outro); só o que não é erro alimenta o aprendizado; campo_criterio_regra classifica o campo de um critério do Motor de Regras, com os valores que eram a enumeração fixa de Cad_Motor_Regra_Criterio e os novos campos fiscais. Revisão 44: novos domínios --- forma_opcao_regime_imobiliario classifica a forma da opção pelo regime especial de imóveis (ato declaratório executivo, requerimento, declaração, outra), definida como parâmetro em Cad_Regra_Imobiliaria; meio_recolhimento_tributo classifica o meio pelo qual o tributo apurado é recolhido (DARF, guia do IBS e da CBS gerada no site do governo e os que vierem). Revisão 45 (Bloco 3): novos domínios --- natureza_rubrica_esocial classifica a natureza da rubrica (Tabela 03 do eSocial, natRubr, 4 dígitos), em Cad_Rh_Verba; tipo_lotacao_esocial classifica o tipo de lotação tributária (Tabela 10 do eSocial), em Cad_Rh_Lotacao_Tributaria; fpas_esocial classifica o código do FPAS (3 dígitos) da lotação tributária; codigo_terceiros_esocial classifica o código de terceiros (Sistema S, salário-educação, INCRA; codTercs, 4 posições) de cada lotação; regime_ponto_esocial classifica o regime de registro de ponto do S-1005 (não utiliza, manual, mecânico, eletrônico ou outros); estado_civil_esocial classifica o estado civil da tabela do eSocial (códigos de 1 a 5), em Cad_Participante_Dados_Pessoa_Fisica; grau_instrucao_esocial classifica o grau de instrução da tabela do eSocial (códigos de 01 a 12); classe_condicao_estrangeiro classifica a condição de ingresso e permanência do trabalhador estrangeiro (Cad_Participante_Estrangeiro); tipo_contrato_processo_esocial classifica o tipo de contrato do S-2500 (tpContr, nove valores): formalizado sem alteração de datas, com alteração da admissão, com alteração do desligamento, com alteração das duas datas, reconhecimento de vínculo, trabalhador sem vínculo sem reconhecimento, vínculo anterior ao eSocial, responsabilidade indireta e unicidade contratual; tipo_tabela_progressiva classifica o tipo de tabela progressiva de Folha & RH (valores iniciais inss_empregado e irrf_mensal; outro tributo progressivo é um valor novo); tipo_deficiencia classifica o tipo de deficiência do S-2200 (física, visual, auditiva, mental, intelectual); a pessoa pode ter mais de uma, cada uma numa linha de Cad_Participante_Deficiencia; area_processo classifica a área do processo (trabalhista, tributário, cível, consumidor, ambiental, previdenciário, família, societário, regulatório, outro), em Cad_Processo; família cobre a pensão alimentícia; papel_processual classifica o papel de uma parte no processo (autor, réu, litisconsorte, terceiro interessado, assistente, perito, testemunha); orgao_judicial_cnj classifica o órgão do Judiciário (segmento e tribunal do número CNJ) ou o órgão administrativo em que o processo tramita, com a carga da tabela do CNJ; classe_processual_cnj classifica a classe processual da Tabela Processual Unificada do CNJ, que muda quando o processo sobe em recurso; tipo_andamento_processo classifica o tipo de movimento de um processo, a partir dos movimentos mais usados da Tabela Processual Unificada do CNJ; abrangencia_risco_fiscal classifica a matéria fiscal contestada sobre a qual a empresa decide o risco (acrescimo_lc_224 na carga inicial; outras matérias entram como valor novo); tipo_pericia classifica o tipo de perícia (contábil, médica, engenharia, insalubridade e periculosidade, grafotécnica, informática forense, avaliação de bens, outra); fase_pericia classifica a fase da perícia, do requerimento e da nomeação até o laudo, os esclarecimentos e a homologação; conselho_profissional classifica o conselho profissional do perito ou do assistente técnico (CRC, CREA, CRM, CORECON, CAU e outros); tipo_restricao_escopo classifica o tipo de restrição de Cad_Usuario_Escopo (filial, departamento, area_rh, local_estoque, produto, classificacao_produto, valor_dimensao_contabil); categoria_dado_sensivel classifica a categoria de dado sensível do art. 11 da LGPD (origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, genético, biométrico); base_legal_lgpd classifica a base legal da LGPD (arts. 7 e 11) que autoriza um tratamento: consentimento, obrigação legal, execução de contrato, exercício regular de direitos, tutela da saúde e as demais; tipo_ato_societario classifica o tipo de ato societário (contrato social, alteração contratual, distrato, ata de assembleia, ata de reunião de sócios, ata de conselho, ata de diretoria, protocolo de incorporação, cisão ou fusão); categoria_titular_lgpd classifica a categoria de titular de dados (colaborador, candidato, cliente, fornecedor, sócio, visitante, dependente); direito_titular_lgpd classifica o direito do titular do art. 18 da LGPD (confirmação do tratamento, acesso, correção, anonimização, bloqueio ou eliminação, portabilidade, eliminação de dados tratados com consentimento, informação sobre compartilhamento, informação sobre a consequência de não consentir, revogação do consentimento, revisão de decisão automatizada); tipo_equipamento_corporativo classifica o tipo de equipamento corporativo (celular, notebook, desktop, tablet, monitor, impressora, chip de linha, token ou cartão de acesso, outro); tipo_regra_uso_equipamento classifica o tipo de regra de uma política de uso de equipamento (uso pessoal, instalação de software, e-mail pessoal, redes sociais, nuvem pessoal, uso de equipamento do colaborador, monitoramento, geolocalização, bloqueio remoto, criptografia obrigatória, senha mínima, bloqueio de tela, backup, uso fora do expediente e as demais); uso_certificado_digital classifica para que um certificado digital serve (nfe, nfse, sped, esocial, reinf, dctfweb, ecac, integracao_bancaria, assinatura_contrato, outro); poder_procuracao classifica o poder conferido por uma procuração (representar perante a Receita, transmitir obrigações, assinar contratos, representar em juízo, receber citação, movimentar conta bancária, substabelecer, outro); gatilho_penalidade_contrato classifica o fato que dispara uma penalidade contratual (atraso na entrega, atraso no pagamento, rescisão antecipada, descumprimento de nível de serviço, quebra de confidencialidade, outro); tipo_deducao_dere classifica a categoria de dedução da apuração por estimativa da DeRE (repasse de sinistro, premiação paga, provisão financeira e as demais que a Receita cobrir), em Cad_Conta_Contabil_Cod_Trib_Dere --- corrigido na revisão 45: já era usado por campo e faltava na lista; area_rh classifica a área de RH (recrutamento e seleção, folha, treinamento, benefícios e as demais) usada por Cad_Usuario_Escopo e pelas verbas --- corrigido na revisão 45: já era usado por campos e faltava na lista; tipo_servico_lote_cnab classifica o tipo de serviço do lote CNAB (Tesouraria) --- corrigido na revisão 45: já era usado por campos e faltava na lista. Aposentados na revisão 45: rubrica_esocial (a rubrica é do próprio empregador, é a verba de Cad_Rh_Verba com Codigo_Rubrica; não há lista oficial) e tipo_afastamento_esocial (não era usado por nenhum campo). Quatro tipos novos em tipo_notificacao_sistema: notificacao_vencimento_certificado, notificacao_vencimento_procuracao, notificacao_prazo_processual e notificacao_prazo_lgpd. A quantidade de códigos de cada tabela oficial do eSocial ainda não foi conferida; a carga inicial vem do manual oficial e passa pela validação de dados legais provisórios (seção 9). Revisão 46 (Bloco 4): classificacao_tributaria_contribuinte classifica a classificação tributária do contribuinte pela Tabela 08 (19 códigos: 01, 02, 03, 04, 06, 07, 08, 09, 10, 11, 13, 14, 21, 22, 60, 70, 80, 85 e 99; a mesma tabela no eSocial e na Reinf, usada pelo S-1000 e pelo R-1000; 21 e 22 exigem inscrição por CPF); tipo_evento_reinf classifica os 23 eventos da Reinf, de R-1000 a R-9015 (Tabela 10); forma_tributacao_exterior classifica a forma de tributação do beneficiário domiciliado no exterior (Tabela 02, 11 códigos: 10, 11, 12, 13 e 30 com retenção; 40, 41, 42, 43, 44 e 50 sem retenção); relacao_fonte_pagadora_exterior classifica a relação da fonte pagadora com o beneficiário no exterior (Tabela 03, 9 códigos, só R-4020); grupo_natureza_rendimento classifica os 11 grupos da Tabela 01 (10 a 20); codigo_ajuste_cprb classifica os 11 códigos de ajuste da CPRB do R-2060. Também na revisão 46, tipo_retencao_pagamento troca pis_cofins_csll_retido por csll, cofins, pis_pasep e agregado_csll_cofins_pis, porque o R-4020 informa base e valor de cada tributo ou do conjunto agregado. Revisão 47 (Bloco 5): categoria_dctfweb classifica as categorias da DCTFWeb (códigos 40, 41, 44, 45, 46, 50 e 51 do esquema de saída; o manual lista sete categorias --- Geral, Geral PF, 13º salário, 13º salário PF, Espetáculo Desportivo, Aferição e Reclamatória Trabalhista --- mas não diz qual código é qual, e a correspondência fica a confirmar com o primeiro XML real); qualificacao_pj_mit classifica as 12 qualificações da pessoa jurídica do MIT; motivo_suspensao classifica os 13 motivos de suspensão que o XML da DCTFWeb aceita (1, 2, 3, 4, 5, 8 a 15), dos quais o MIT usa 10 (1, 2, 4, 5, 8, 9, 10, 11, 12 e 13). Os domínios tipo_evento_esocial e meio_recolhimento_tributo ganham os eventos S-5011, S-5012 e S-5501 e o DARF da DCTFWeb, e campo_criterio_regra ganha natureza_titulo_folha. Revisão 48 (ajustes da Folha, NT 07/2026): motivo_afastamento_esocial classifica os motivos de afastamento da Tabela 18 do eSocial (codMotAfast), em Mov_Rh_Ficha_Evento. Os motivos 01 (acidente ou doença do trabalho) e 03 (acidente ou doença não relacionada ao trabalho) acionam o infoMesmoMtv do S-2230. A carga completa vem de Cad_Tabela_Oficial (esocial_tabela_18). Revisão 5: quatro domínios novos (situacao_cadastral_cnpj, situacao_solicitacao_cbs, tipo_operacao_integra_contador e situacao_apuracao_mit); os valores de origem_debito_cbs (8 para 13), excecao_reducao_lc224 (13 para 14) e segmento_contribuinte_csll (5 para 6) mudam na tabela de domínios da Fase 0, seção 16. Revisão 6: onze domínios novos da NF-e ABI (documento 62); os valores vêm do Anexo I do MOC, que ainda não chegou, e entram com vigência quando chegar. O domínio tipo_evento_dfe ganha as linhas de apropriação de créditos individuais e de pagamento de parcela da NF-e ABI (código a carregar). Revisão 7: nove domínios da NFAg (documento 60, só código e descrição do schema 1.00d) e quatro da transição de PIS/Cofins para a CBS (documento 61); abertos, com vigência. Revisão 9: cinco domínios novos (documento 67; PUC, estoque de abertura e bens usados); abertos, com vigência. Revisão 10: um domínio novo (documento 69, D-N183): tipo_hora_ponto, aberto, com vigência. Revisão 11: dois domínios novos (documento 72, D-N192): parametro_transicao (20 valores iniciais) e fase_transicao_tributaria, abertos, com vigência. Revisão 13: três domínios novos (documento 75, D-N221): tipo_admissao_esocial, tipo_provimento_esocial e treinamento_capacitacao_esocial, abertos, com vigência. Revisão 14: dois domínios novos (documento 76, D-N226 e D-N227): indicador_perfil_ecf e parametro_ecf, abertos, com vigência. Revisão 17: seis domínios novos (documentos 86 a 88): natureza_aliquota (D-N291), modo_composicao_noturna (D-N297), hipotese_legal_temporario, plano_rpps e regime_previdenciario (D-N305) e segmento_plano_referencial (D-N321); mais ampliação de indicador_perfil_ecf (D-N307) e parametro_ecf (D-N310). Revisão 18: dois domínios novos (documento 91): forma_tributacao_ecf (D-N329) e tipo_entidade_imune_ecf (D-N331). Revisão 19: cinco domínios novos (documento 90): tipo_lista_legal (D-N269), tipo_operacao_equiparada e efeito_credito_operacao e criterio_base_operacao (D-N285 a D-N290) e categoria_credito_presumido (D-N334); o domínio modo_composicao_noturna sai (D-N335, Q87-27). Revisão 22: um domínio novo, bloco_destino_baixa (D-N352, documento 111, Q111-14): o bloco para o qual a baixa de um tipo leva valor. Hoje só existe y520; um bloco novo é uma linha nova do domínio, sem tabela nova. Revisão 24: um domínio novo, indicador_aliquota_csll_ecf (D-N365, documento 93, Q93-5, respondida por Alberto em 22/10/2026): os valores do campo IND_ALIQ_CSLL do registro 0020 da ECF que o contador escolhe por ano (Mov_Ecf_Escolha_Contador_Ano). Domínio fechado com os cinco valores do leiaute 12: 1 (9%), 3 (20%), 4 (15%), 7 (9% e 12%) e 8 (15% e 17,5%), com a alíquota na descrição de cada valor. Os valores 5 e 6 (de 2021) não entram. Código novo da Receita é linha nova do domínio. Revisão 25: dois domínios novos. forma_origem_baixa (D-N367 a D-N370 e documento 123, Q113-5, respondida por Alberto em 27/10/2026): as formas de pagamento e de recebimento que vêm do banco ou da remessa e que Cad_Tipo_Baixa_Forma liga ao tipo da baixa; domínio aberto, com valores de partida na seção do anexo. processo_automatico (documento 123, Q113-11): os processos que rodam sozinhos e podem parar com erro ou pendência, usados por Mov_Processo_Inconsistencia; domínio aberto. Revisão 26: 15 domínios novos, todos abertos (o Portal pode ampliar os valores): os 14 do comércio exterior (documentos 142, 143 e 144: situacao_duimp, situacao_analise_retificacao, situacao_licenciamento, controle_carga, canal_analise_risco, resultado_tratamento_administrativo, situacao_conferencia_aduaneira, situacao_conferencia_anuente, resultado_analise_risco_rfb, resultado_analise_risco_anuente, situacao_pcce_icms, tipo_evento_pcce_icms, tipo_tratamento_icms e tipo_despesa_importacao) e qualificacao_cbs (documento 116, B2). Os valores de partida do comércio exterior, lidos nas especificações públicas do Portal em 28/10/2026, estão no anexo desta revisão; os 30 tipos de qualificacao_cbs (aprovados na Q116-2) só entram na carga depois da conferência do contador com cada artigo. O domínio uso_certificado_digital ganha o valor portal_unico (documento 144, Q143-3) e campo_criterio_regra ganha qualificacao_cbs_do_adquirente e qualificacao_cbs_do_fornecedor (documento 116, seção 5); são linhas de carga, sem campo novo. Revisão 27: um domínio novo, categoria_receita_tef (documento 147, Q147-2, aprovada): as 17 categorias de receita do art. 423 do Decreto 12.955 para a apuração do TEF da SAF; domínio aberto (D-N305), porque o regulamento pode ampliar a lista. Os 17 valores de partida estão no anexo desta revisão. Também na revisão 27: bloco_destino_baixa ganha a linha tef_saf (documento 149, Q149-3), o bloco do TEF; é linha de carga, sem campo novo. Revisão 29: 11 domínios novos, todos abertos. Os 4 do B0b-1 (documento 140, seção 5.6; D-N447): programa_conformidade (confia, sintonia, oea; LC 225, art. 18), classificacao_programa_conformidade (sem carga: o ato da RFB que regulamenta os programas não foi lido), motivo_exclusao_programa (7 valores) e motivo_cancelamento_selo (7 valores). Mais: tipo_documento_ajuste_ibs_cbs (documento 153, Q153-9 e Q153-11; valor de partida evento_nao_ocorrencia_fornecimento_pagamento_antecipado, item 4.4 da cartilha do CG-IBS), indicacao_registro_medicamento (documento 138, Q138-8 a Q138-10; doencas_raras, doencas_negligenciadas, oncologia, diabetes, hiv_aids_ist, cardiovasculares, farmacia_popular) meio_pagamento_vinculo_dfe (documento 162, Q162-1; códigos 15, 17, 18, 20, 23 e 24 do IT 2026.001) e, do documento 165, classificacao_item_nfgas e classificacao_item_nf3e (a tabela de classificação não chegou: entra só o código), motivo_substituicao_nfgas (01 a 06) e motivo_substituicao_nf3e (01 a 05). O domínio tipo_lista_legal ganha o valor medicamento_art146 e origem_parcelamento_tributario ganha confia_art_25 e sintonia_art_32. Os valores de partida estão no anexo do módulo 10 (seção 43). Revisão 30: 19 domínios novos, todos abertos. Do documento 156 (D-N463 e D-N465): grupo_criterio_uso_preponderante, hipotese_uso_consumo_pessoal, motivo_inelegibilidade_alienacao_uso_pessoal, componente_base_calculo_ibs_cbs, metodo_valor_mercado e hipotese_valor_mercado. Do documento 164 (D-N462, BP-e): tipo_viagem_bpe_rodoviario, tipo_viagem_bpe_aereo, tipo_desconto_bpe_rodoviario, tipo_desconto_bpe_aereo, tipo_servico_bpe, tipo_acomodacao_bpe, tipo_veiculo_travessia_bpe e forma_pagamento_bpe. Do documento 168 (D-N460 e D-N461): indicador_beneficio_icms, responsavel_retencao_icms_st, motivo_restituicao_complemento_icms_st, origem_processo_icms e tipo_frete_redespacho. Valores novos em domínios existentes (carga, sem mudança de estrutura): modulo_fiscal_opcional ganha efd_c176, efd_c180, efd_c181, efd_c185, efd_c186 e efd_1250_1255; situacao_documento_fiscal ganha 09 e 10; modelo_documento_fiscal ganha 63; tipo_operacao_equiparada ganha fornecimento_art5_i_a e fornecimento_art5_i_b; qualificacao_cbs ganha agente_ccee. Revisão 31: 5 domínios novos, todos abertos: modelo_intermediacao (documento 150: comissao, repasse_revenda, taxa_servico_propria), hipotese_fato_gerador (12 valores), tipo_ajuste_operacao_cbs (4) e hipotese_acrescimo_cbs (28) (documento 157) e agente_cadeia_combustiveis (documentos 170 e 173: 13 valores). Valores novos em domínios existentes (carga, sem mudança de estrutura): componente_base_calculo_ibs_cbs ganha gorjeta_bar_restaurante e intermediacao_plataforma_pedido (documento 150); campo_criterio_regra ganha 9 critérios do documento 150 e 3 do documento 170 (combustivel_do_item, agente_cadeia_do_emitente e agente_cadeia_do_destinatario); parametro_transicao ganha prazo_ressarcimento_transicao_2026 e prazo_suprimento_intimacao_2026, e o código reducao_cbs_art_585 passa a reducao_cbs_transicao (documento 157). Revisão 32 (documentos 172 e 175): saem da lista codigo_informacao_adicional_apuracao_icms (COD_INF_ADIC passa a ser a entidade Cad_Icms_Informacao_Adicional_Codigo, com UF e vigência; documento 172, seção 5.3) e motivo_restituicao_complemento_icms_st (a tabela 5.7 passa a ser Cad_Efd_Codigo_Estadual, tabela cod_mot_rest_compl_st; documento 172, seção 7): nenhum campo os usa mais. Revisão 32: 9 domínios novos, todos abertos: natureza_receita_icms_uf (19 valores), classe_enquadramento_ipi (31), selo_controle_ipi (50), classificacao_contribuinte_ipi (10) e tipo_documento_iss_df (8, o TAB_DOC_ISS do DF), do documento 172; tipo_dispositivo_documento_fiscal (6), tipo_transporte_carga_efd (7), tipo_assinante_comunicacao_efd (6) e tipo_servico_terminal_efd (6), do documento 175 (o tipo_conhecimento_embarque do documento 175 já existia desde o documento 43, com os mesmos 22 valores, e é reaproveitado). Valores novos em domínios existentes (carga, sem mudança de estrutura): bloco_destino_baixa ganha efd_1601 (documento 176) e modulo_fiscal_opcional ganha 13 valores de habilitação por empresa (documento 175). Revisão 34: 6 domínios novos, todos abertos: beneficio_zfm_alc (documento 158: 10 benefícios da Zona Franca de Manaus e das áreas de livre comércio); natureza_subconta_ecd (documento 184: 25 naturezas da subconta, com o número do manual como código); relacionamento_ecd (documento 184: 11 códigos do 0180); tipo_documento_ecd, motivo_substituicao_ecd e plano_referencial_ecd (documento 183: J800, J801 e COD_PLAN_REF do 0000). Valores novos em domínios existentes (carga, sem mudança de estrutura): tipo_regime_especial_federal ganha suframa_zfm_alc, tipo_lista_legal ganha zfm_alc_bens_excluidos, parametro_transicao ganha redutor_compras_governamentais e campo_criterio_regra ganha 7 critérios (documento 158); modulo_fiscal_opcional ganha ecd_moeda_funcional, ecd_subcontas_ras e ecd_consolidada (documento 184); classificacao_item_nfgas recebe os 46 códigos do cClass da NFGás (Q184-14). Revisão 35: 4 domínios novos, todos abertos: motivo_suspensao_cnpj (documento 190, Q190-1: 24 motivos do Anexo I da IN RFB 2.333/2026, Anexo VI da IN 2.119); ecf_situacao_inicio_periodo, ecf_situacao_especial e ecf_evento_scp (documento 192, Q192-2: 21 valores do registro 0000 da ECF, com o número do manual como código). Valores novos em domínios existentes (carga, sem mudança de estrutura): situacao_cadastral_cnpj (5), tipo_regime_especial_federal (+2), situacao_suspensao_regime_especial (+3), tipo_lista_legal (+autopecas_lei_10485), modulo_fiscal_opcional (+ipi_suspensao e ipi_apuracao), motivo_exclusao_programa (+4), origem_parcelamento_tributario (+plano_regularizacao_confia), parametro_ecf (+limite_moeda_exterior_anual) e classificacao_programa_conformidade (5 do Sintonia). Revisão 36: 9 domínios novos, todos abertos: instituto_beneficio_ibs_cbs (5), motivo_ineficacia_consulta (6), tipo_beneficio_programa_conformidade (7), tipo_penalidade_ibs_cbs (29) e hipotese_reducao_multa (4) (documento 159; D-N524, D-N525 e D-N526, Q196-2); hipotese_fato_gerador_is (8), tipo_contribuinte_is (5), tipo_base_calculo_is (7) e grupo_produto_is (7) (documento 196, Q196-7). Valores novos em domínios existentes (carga, sem mudança de estrutura): programa_conformidade (+pnct) e hipotese_valor_mercado (+imposto_seletivo_demais_hipoteses, art. 414, VI). Revisão 37: 2 domínios novos, abertos: base_regime_especifico (23 valores: as bases de cálculo da lei para os regimes específicos de serviços financeiros, seguro e plano de saúde) e tipo_relacao_dere (11 valores: os papéis da pessoa identificada na DeRE) (documento 198; D-N529 e D-N530, Q198-1 e Q198-7). Valor novo é carga, sem mudança de estrutura. Revisão 40: 5 domínios novos, todos abertos: tecnologia_propulsao_veiculo (14) e categoria_veiculo_eficiencia (8) (documento 204; D-N548, Q204-1); tipo_atividade_pd_mover (6) (documento 206; D-N548); destinacao_autopeca_venda (7) e tipo_perfil_autopecas (8) (documento 209; D-N548, Q209-1). Revisão 43: 9 domínios novos, todos abertos: acordo_st_icms (4), metodo_calculo_st_uf (5), perfil_remetente_st (4) e hipotese_nao_aplicacao_st (9) (documento 215; D-N571, Q215-2); condicao_produto_is (5), metodologia_valor_referencia_is (5), tipo_pequeno_produtor_is (5), destinacao_gas_natural_is (3) e modalidade_prognostico_is (6) (documento 216; D-N575, Q216-2). Revisão 45: 1 domínio novo, aberto: bandeira_cartao_dfe (28 valores, a tabela de bandeiras do Portal da NF-e; D-N588, Q221-11). Revisão 47: 3 domínios novos, abertos: categoria_veiculo_via (14), modalidade_passagem_via (5) e modalidade_pagamento_via (6) (NFS-e Via, schema v1.01 e NT 010; documento 227; D-N595, Q227-1). Revisão 49: 1 domínio novo, aberto: descricao_estoque_abertura_cbs (10 códigos provisórios da tabela da NT 13/2026; documento 226, D-N600: Q226-1). Revisão 56: 2 domínios novos, abertos: tipo_movimento_remessa_bancaria (13 comandos de cobrança da remessa, que cada driver traduz para o código do banco) e motivo_baixa_titulo_bancario (9 motivos da baixa do título, que separam o que paga do que só encerra a cobrança) (documento 250; D-N639 a D-N658: R107). Revisão 69: 5 domínios novos, abertos e provisórios (nomes meus): tipo_acao_auditoria (18), canal_acao_auditoria (7), tipo_relacao_rastreio (11), tipo_transmissao (23) e motivo_retificacao_transmissao (6) (documentos 282 e 283; D-N766 a D-N769). Revisão 75: 5 domínios novos, abertos e provisórios (nomes meus): grupo_exportacao_template, motivo_exclusao_template, tipo_agrupamento_bi, componente_resultado_venda e origem_componente_resultado (documento 294; D-N822). Revisão 77: 1 domínio novo, aberto e provisório (nome meu): sistema_origem_migracao (documento 298; D-N828), **sem valor inicial**: cada sistema de origem é cadastrado quando a migração é combinada. |
-| **Codigo** | *código (até 30) --- identidade* | --- |
+| **Dominio** | *enumeração {tipo_beneficio_publico_esocial, motivo_cessacao_beneficio_esocial, dependente_instituidor_pensao_esocial, tipo_documento_fiscal, area_negocio_regra, tipo_conta, tipo_movimento_cta, tipo_saldo_cta, tipo_lancamento_contabil, motivo_devolucao, cargo_comercial, tipo_investimento_financeiro, tipo_credito_adiantamento, tipo_evento_conta_financeira, tipo_emprestimo, tipo_indexador_financeiro, tipo_ocorrencia_retorno_bancario, tipo_classificacao_extrato, tipo_documento_cobranca, tipo_finalidade_pagamento, tipo_notificacao_sistema, tipo_provedor_integracao_bancaria, tipo_retencao_pagamento, tipo_bloco_obrigacao, tipo_chamado_portal, cbo, categoria_trabalhador_esocial, motivo_desligamento_esocial, tipo_evento_esocial, tipo_estabilidade_provisoria, codigo_suspensao_esocial, categoria_remuneratoria_verba, tipo_dependente_esocial, tipo_beneficio_rh, tipo_item_sped, tipo_logradouro, origem_mercadoria, segmento_cest, situacao_documento_fiscal, indicador_presenca, modalidade_frete, criterio_local_operacao, indicador_atividade_sped, perfil_efd, regime_apuracao_icms, tipo_regime_icms, tipo_regime_especial_federal, setor_infraestrutura_reidi, situacao_suspensao_regime_especial, enquadramento_ipi, motivo_desoneracao_icms, modalidade_base_icms, modalidade_base_icms_st, contribuicao_social_pis_cofins, tipo_credito_pis_cofins, base_credito_pis_cofins, grupo_natureza_receita, atividade_presuncao, periodicidade_limite_presuncao, tipo_regime_imobiliario, tipo_imovel, tipo_valor_inicial_redutor, tipo_componente_redutor, tipo_redutor_social, tipo_operacao_imobiliaria, criterio_redutor_permuta, qualificacao_assinante, qualificacao_socio, tipo_servico_reinf, tipo_transacao_motor, tipo_tratamento_motor, motivo_correcao_decisao, campo_criterio_regra, forma_opcao_regime_imobiliario, meio_recolhimento_tributo, natureza_rubrica_esocial, tipo_lotacao_esocial, fpas_esocial, codigo_terceiros_esocial, regime_ponto_esocial, estado_civil_esocial, grau_instrucao_esocial, classe_condicao_estrangeiro, tipo_contrato_processo_esocial, tipo_tabela_progressiva, tipo_deficiencia, area_processo, papel_processual, orgao_judicial_cnj, classe_processual_cnj, tipo_andamento_processo, abrangencia_risco_fiscal, tipo_pericia, fase_pericia, conselho_profissional, tipo_restricao_escopo, categoria_dado_sensivel, base_legal_lgpd, tipo_ato_societario, categoria_titular_lgpd, direito_titular_lgpd, tipo_equipamento_corporativo, tipo_regra_uso_equipamento, uso_certificado_digital, poder_procuracao, gatilho_penalidade_contrato, tipo_deducao_dere, area_rh, tipo_servico_lote_cnab, classificacao_tributaria_contribuinte, tipo_evento_reinf, forma_tributacao_exterior, relacao_fonte_pagadora_exterior, grupo_natureza_rendimento, codigo_ajuste_cprb, categoria_dctfweb, qualificacao_pj_mit, motivo_suspensao, motivo_afastamento_esocial, tipo_evento_dfe, forma_pagamento_dfe, motivo_inventario, motivo_ressarcimento_icms_st, tipo_evento_especial_escrituracao, tipo_nota_debito, tipo_nota_credito, formato_impressao_dfe, modo_prestacao_nfse, vinculo_prestacao_nfse, mecanismo_apoio_comex_prestador, mecanismo_apoio_comex_tomador, movimentacao_temporaria_bens, meio_pagamento_dfe, tributacao_nfts, tributacao_nfse_sp, opcao_simples_nfse_sp, retencao_pis_cofins_csll_nfse, natureza_operacao_nfse_sp, local_incidencia_nfse_sp, motivo_rejeicao_nfse, situacao_aceite_nfse, tipo_documento_nfts, conta_apuracao_cbs, origem_debito_cbs, estado_apropriacao_credito_cbs, estado_utilizacao_credito_cbs, tipo_recolhimento_cbs, classe_estabelecimento_industrial_efd, modulo_fiscal_opcional, motivo_exigibilidade_suspensa_simples, tipo_parametro_simples, categoria_obra_cno, destinacao_obra_cno, tipo_obra_cno, vinculo_responsavel_cno, tipo_ato_doi, natureza_titulo_doi, forma_pagamento_doi, regime_bens_doi, tipo_imovel_doi, tipo_operacao_imobiliaria_doi, origem_darf_avulso, origem_parcelamento_tributario, tipo_dependencia_desif, tipo_consolidacao_desif, motivo_nao_exigibilidade_desif, tipo_faturamento_nfcom, tipo_assinante_nfcom, tipo_servico_utilizado_nfcom, unidade_medida_nfcom, motivo_substituicao_nfcom, tipo_ressarcimento_nfcom, tipo_parcela_ajuste_bc_locacao, tipo_unidade_transporte, tipo_unidade_carga, tipo_carga_antt, tipo_rodado, tipo_carroceria, categoria_combinacao_veicular, tipo_componente_pagamento_frete, tipo_vale_pedagio, tipo_documento_anterior, tipo_periodo_entrega, motivo_insucesso_entrega, tipo_antecipacao_parcelas, origem_ajuste_pis_cofins, tipo_detalhamento_cprb, motivo_dispensa_entrega_efd, natureza_acao_judicial_efd, natureza_processo_administrativo_efd, tipo_conhecimento_embarque, tipo_cte_efd, classificacao_item_utilidade, origem_deducao_diversa_efd, indicador_atividade_receita_deducao, obrigacao_icms_recolher, tipo_utilizacao_credito_icms, codigo_receita_icms, produto_usina_sucroalcooleira, regime_iss, tipo_modelo_documento, perfil_prazo, natureza_pj_efd_contribuicoes, indicador_atividade_efd_contribuicoes, origem_processo_efd, indicador_pagamento_documento, grupo_documento_opcao_efd, tipo_equipamento_fiscal, natureza_frete_efd, tipo_receita_comunicacao_efd, natureza_operacao_fiscal_diversa, genero_bem_ativo_efd, utilizacao_bem_ativo_efd, parcelamento_credito_ativo_efd, natureza_retencao_pis_cofins, indicador_composicao_receita_recebida, tipo_sociedade_cooperativa, natureza_credito_diferido, orgao_processo_administrativo, excecao_reducao_lc224, segmento_contribuinte_csll, situacao_cadastral_cnpj, situacao_solicitacao_cbs, tipo_operacao_integra_contador, situacao_apuracao_mit, modalidade_operacao_abi, natureza_operacao_abi, detalhe_operacao_abi, finalidade_nfeabi, tipo_emitente_abi, tipo_imovel_nota_abi, especie_imovel_abi, enquadramento_imovel_abi, tipo_instrumento_abi, forma_pagamento_abi, evento_pagamento_parcela_abi, tipo_faturamento_nfag, tipo_ligacao_nfag, categoria_ligacao_nfag, origem_quantidade_nfag, faixa_tarifa_nfag, grandeza_medida_nfag, motivo_nao_leitura_nfag, motivo_substituicao_nfag, classificacao_item_nfag, natureza_saldo_transicao_cbs, via_pedido_utilizacao_credito, motivo_estoque_sem_credito_anterior, motivo_inelegibilidade_estoque_cbs, forma_tributacao_periodo_credito, tipo_periodo_credito_puc, detentor_credito_puc, tipo_item_estoque_abertura_cbs, motivo_inelegibilidade_bem_usado_cbs, tipo_hora_ponto, parametro_transicao, fase_transicao_tributaria, tipo_admissao_esocial, tipo_provimento_esocial, treinamento_capacitacao_esocial, indicador_perfil_ecf, parametro_ecf, natureza_aliquota, hipotese_legal_temporario, plano_rpps, regime_previdenciario, segmento_plano_referencial, forma_tributacao_ecf, tipo_entidade_imune_ecf, tipo_lista_legal, tipo_operacao_equiparada, efeito_credito_operacao, criterio_base_operacao, categoria_credito_presumido, bloco_destino_baixa, indicador_aliquota_csll_ecf, forma_origem_baixa, processo_automatico, situacao_duimp, situacao_analise_retificacao, situacao_licenciamento, controle_carga, canal_analise_risco, resultado_tratamento_administrativo, situacao_conferencia_aduaneira, situacao_conferencia_anuente, resultado_analise_risco_rfb, resultado_analise_risco_anuente, situacao_pcce_icms, tipo_evento_pcce_icms, tipo_tratamento_icms, tipo_despesa_importacao, qualificacao_cbs, categoria_receita_tef, programa_conformidade, classificacao_programa_conformidade, motivo_exclusao_programa, motivo_cancelamento_selo, tipo_documento_ajuste_ibs_cbs, indicacao_registro_medicamento, meio_pagamento_vinculo_dfe, classificacao_item_nf3e, classificacao_item_nfgas, motivo_substituicao_nfgas, motivo_substituicao_nf3e, grupo_criterio_uso_preponderante, hipotese_uso_consumo_pessoal, motivo_inelegibilidade_alienacao_uso_pessoal, componente_base_calculo_ibs_cbs, metodo_valor_mercado, hipotese_valor_mercado, tipo_viagem_bpe_rodoviario, tipo_viagem_bpe_aereo, tipo_desconto_bpe_rodoviario, tipo_desconto_bpe_aereo, tipo_servico_bpe, tipo_acomodacao_bpe, tipo_veiculo_travessia_bpe, forma_pagamento_bpe, indicador_beneficio_icms, responsavel_retencao_icms_st, origem_processo_icms, tipo_frete_redespacho, modelo_intermediacao, hipotese_fato_gerador, tipo_ajuste_operacao_cbs, hipotese_acrescimo_cbs, agente_cadeia_combustiveis, natureza_receita_icms_uf, classe_enquadramento_ipi, selo_controle_ipi, classificacao_contribuinte_ipi, tipo_documento_iss_df, tipo_dispositivo_documento_fiscal, tipo_transporte_carga_efd, tipo_assinante_comunicacao_efd, tipo_servico_terminal_efd, beneficio_zfm_alc, natureza_subconta_ecd, relacionamento_ecd, tipo_documento_ecd, tipo_documento_ecf, motivo_substituicao_ecd, plano_referencial_ecd, motivo_suspensao_cnpj, ecf_situacao_inicio_periodo, ecf_situacao_especial, ecf_evento_scp, instituto_beneficio_ibs_cbs, motivo_ineficacia_consulta, tipo_beneficio_programa_conformidade, tipo_penalidade_ibs_cbs, hipotese_reducao_multa, hipotese_fato_gerador_is, tipo_contribuinte_is, tipo_base_calculo_is, grupo_produto_is, base_regime_especifico, tipo_relacao_dere, tecnologia_propulsao_veiculo, categoria_veiculo_eficiencia, tipo_atividade_pd_mover, destinacao_autopeca_venda, tipo_perfil_autopecas, acordo_st_icms, metodo_calculo_st_uf, perfil_remetente_st, hipotese_nao_aplicacao_st, condicao_produto_is, metodologia_valor_referencia_is, tipo_pequeno_produtor_is, destinacao_gas_natural_is, modalidade_prognostico_is, bandeira_cartao_dfe, categoria_veiculo_via, modalidade_passagem_via, modalidade_pagamento_via, descricao_estoque_abertura_cbs, tipo_movimento_remessa_bancaria, motivo_baixa_titulo_bancario, parametro_vigente, tipo_jornada_esocial, tempo_parcial_esocial, regime_jornada_esocial, formato_assinatura, algoritmo_digest_assinatura, algoritmo_assinatura, canonicalizacao_assinatura, alvo_assinatura, perfil_procuracao_esocial, ambiente_envio, periodo_cota_abono, acao_excesso_cota_abono, canal_historico_esocial, tipo_consulta_historico, origem_reembolso_saude, tipo_acao_auditoria, canal_acao_auditoria, tipo_relacao_rastreio, tipo_transmissao, motivo_retificacao_transmissao, tipo_segredo_cofre, provedor_mensagem, provedor_pagamento_loja, tipo_operacao_provedor, grupo_exportacao_template, motivo_exclusao_template, tipo_agrupamento_bi, componente_resultado_venda, origem_componente_resultado, sistema_origem_migracao, familia_plugin, provedor_email, parte_atingida_esocial, agente_causador_acidente_esocial, situacao_geradora_acidente_esocial, natureza_lesao_esocial, agente_nocivo_esocial, procedimento_diagnostico_esocial, unidade_medida_agente_nocivo_esocial, funcao_publica, subfuncao_publica, motivo_cessacao_comprev, exigencia_comprev, tipo_documento_comprev, perfil_destinatario_st, modalidade_contratacao_pncp, modo_disputa_pncp, criterio_julgamento_pncp, instrumento_convocatorio_pncp, amparo_legal_pncp, tipo_contrato_pncp, tipo_documento_pncp, categoria_processo_pncp, unidade_fci, defeito_qualidade} --- identidade* | Extensível --- um novo domínio de classificação não exige nova tabela, só um novo valor aqui. Corrigido nesta revisão (39): os onze domínios abaixo já eram usados por Folha & RH (Fase 5) e citados na tabela da seção 16 desde as revisões 27, 31 e 33, mas nunca tinham sido de fato incluídos neste enum --- bug de consolidação encontrado na revisão geral de módulos pedida por Alberto. cbo classifica a Classificação Brasileira de Ocupações (Cad_Rh_Cargo.ID_Cbo e Mov_Rh_Cargo_Condicao_Risco.ID_Cbo). categoria_trabalhador_esocial classifica a categoria do trabalhador exigida pelo evento de admissão do eSocial (S-2200). motivo_desligamento_esocial classifica o motivo de desligamento exigido pelo evento S-2299. tipo_evento_esocial classifica o código/nome do próprio evento eSocial (ex.: S-2200, S-2299). rubrica_esocial classifica o código de rubrica da Tabela de Rubricas do eSocial (evento S-1010). tipo_afastamento_esocial classifica o tipo de afastamento/evento estruturado do eSocial (ex.: exame, acidente de trabalho). tipo_estabilidade_provisoria classifica o motivo de estabilidade de um vínculo (gestante, CIPA, acidentado, entre outros). codigo_suspensao_esocial classifica o indicativo de suspensão de exigibilidade da tabela oficial do eSocial. categoria_remuneratoria_verba classifica a verba de folha para o relatório de transparência salarial (Lei 14.611/2023). tipo_dependente_esocial classifica o grau de parentesco de um dependente pela tabela oficial do eSocial. tipo_beneficio_rh --- órfão até esta revisão, nem sequer citado na seção 16 --- classifica o tipo de benefício concedido ao colaborador (plano de saúde, odontológico, vale-transporte, vale-refeição, vale-alimentação, previdência privada, seguro de vida, entre outros), usado por Folha & RH (Fase 5, seção 17). tipo_chamado_portal foi adicionado na revisão 38, pedido pela especificação do novo módulo Fase 7 Portal do Cliente: classifica o motivo de abertura de um chamado do cliente pelo portal (Mov_Portal_Chamado.ID_Tipo_Chamado, Fase 7, seção 7) --- deliberadamente um domínio aberto, e não uma enumeração fechada dentro da própria tabela, porque Alberto foi explícito que o motivo não pode ficar restrito a devolução (\"pois temos garantia de produtos que pode ser a solicitação de um reparo\"); os dois valores já em uso nascem cadastrados como linhas deste domínio --- devolucao e reparo_garantia ---, e um terceiro motivo futuro (ex.: uma dúvida geral, uma reclamação sem devolução física) é só uma linha nova aqui, nunca uma mudança de estrutura naquele módulo. motivo_devolucao (Fase 1 --- Compras/CRM & Vendas) e cargo_comercial (Fase 1 --- CRM & Vendas) foram acrescentados à lista por completude --- já estavam em uso, faltava só o registro aqui. tipo_investimento_financeiro foi adicionado na revisão 17, pedido pela especificação do módulo Fase 2 Contas a Pagar/Receber: classifica o tipo de aplicação financeira (CDB, fundo de renda fixa, LCI/LCA, poupança\...), usado para decidir o tratamento de PIS/COFINS do rendimento. tipo_credito_adiantamento, tipo_evento_conta_financeira e tipo_emprestimo foram adicionados na revisão 18, pedidos pela consolidação do mesmo módulo: tipo_credito_adiantamento classifica a origem de um crédito comercial não-financeiro (bonificação, crédito tributário, entre outros); tipo_evento_conta_financeira classifica um evento lançado direto numa conta de banco/aplicação (rendimento, perda, tarifa, taxa de administração, entre outros) --- SUBSTITUI o valor tipo_taxa_bancaria criado na revisão 17, que cobria só tarifa e não tinha espaço para \"perda\"; tipo_emprestimo classifica um empréstimo bancário (hot money, capital de giro, financiamento de longo prazo, entre outros). tipo_indexador_financeiro foi adicionado na revisão 19, pedido pela mesma consolidação: classifica o indexador de um empréstimo pós-fixado (CDI, IPCA, SELIC, entre outros) --- preenchido em Mov_Emprestimo.ID_Indexador só quando a taxa contratada é um spread sobre um indexador, vazio quando é prefixada. tipo_ocorrencia_retorno_bancario (criado na revisão 20 como tipo_ocorrencia_cnab, renomeado na revisão 22 para nome canal-neutro, ver Notas) classifica o código de ocorrência que cada banco define no retorno bancário (liquidado, rejeitado, baixado, entrada confirmada, entre outros), usado em Mov_Retorno_Bancario_Item.ID_Codigo_Ocorrencia (Fase 2 --- Tesouraria). tipo_classificacao_extrato, adicionado na revisão 21, classifica a categoria de triagem de uma linha de extrato bancário quando o histórico do banco não é suficiente (ex.: pagamento de fornecedor, recebimento de cliente, tarifa, rendimento). tipo_documento_cobranca e tipo_finalidade_pagamento (renomeados na revisão 22 de tipo_documento_cnab e tipo_finalidade_pagamento_cnab, mesmo critério canal-neutro) classificam, respectivamente, a espécie do título numa remessa de cobrança (duplicata mercantil, nota promissória, entre outros, conforme a tabela do FEBRABAN) e a finalidade de um pagamento a fornecedor (DOC, TED, entre outros). tipo_notificacao_sistema e tipo_provedor_integracao_bancaria, adicionados na revisão 22, pedidos pela consolidação (Revisão 3) do módulo Fase 2 Tesouraria: o primeiro classifica o tipo de notificação que um e-mail cadastrado em Cad_Participante_Email pode receber (ex.: notificacao_regua_vendas, notificacao_regua_gestor_vendas, notificacao_regua_financeiro); o segundo classifica o provedor técnico que processou um envio/retorno bancário quando não é o próprio banco diretamente (ex.: celcoin, banco_direto, outro). tipo_tributo, tipo_retencao_pagamento e tipo_bloco_obrigacao foram adicionados nesta revisão (23), pedidos pela consolidação da Fase 2 Contabilidade & Fiscal: tipo_tributo classifica qual tributo uma linha de apuração ou de crédito fiscal representa (icms, ipi, pis, cofins, iss, cbs, ibs, imposto_seletivo, outro); tipo_retencao_pagamento classifica o tipo de retenção na fonte, nos dois sentidos --- a que a Mlegate faz ao pagar um fornecedor e a que o cliente faz ao pagar a Mlegate (irrf, inss, iss_retido, pis_cofins_csll_retido, ibs_retido, cbs_retido, outro); tipo_bloco_obrigacao classifica o bloco de obrigação acessória (SPED Fiscal, SPED Contribuições, ECD, ECF, Reinf, DCTFWeb, Escrituração IBS/CBS, entre outros) que uma conta contábil alimenta. O antigo valor cst_ibs_cbs foi APOSENTADO nesta revisão (23): a Fase 2 Contabilidade & Fiscal construiu um pré-cadastro próprio e mais completo (Cad_Cst, cobrindo todos os tributos, não só IBS/CBS) --- ver Notas. Revisão 41: tipo_tributo APOSENTADO --- os tributos passam a ter um único cadastro, Cad_Imposto (seção 8), e as FKs que apontavam para este domínio (Cad_Cst, Mov_Apuracao_Tributo_Item, Mov_Credito_Fiscal, em Contabilidade & Fiscal) passam a apontar para lá; novos domínios tipo_item_sped (o tipo do item do registro 0200 da EFD ICMS/IPI: 00 mercadoria para revenda, 01 matéria-prima, 02 embalagem, 03 produto em processo, 04 produto acabado, 05 subproduto, 06 produto intermediário, 07 material de uso e consumo, 08 ativo imobilizado, 09 serviços, 10 outros insumos, 99 outras) e tipo_logradouro (Tabela 20 do eSocial). Revisão 43 (Bloco 2, fiscal): novos domínios --- origem_mercadoria classifica a origem da mercadoria da Tabela A do ICMS, de 0 a 8, no produto e no item da nota; segmento_cest classifica os segmentos de 01 a 28 do Convênio ICMS 142/2018, de Cad_Cest; indicador_operacao_nfse classifica o cIndOp da NFS-e nacional, na correlação do serviço; modelo_documento_fiscal classifica o modelo do documento fiscal (Tabela 4.1.1 da EFD ICMS/IPI: 55, 57, 65, NFS-e e demais), no cabeçalho das notas; situacao_documento_fiscal classifica a situação fiscal do documento (Tabela 4.1.2: regular, cancelado, denegado, inutilizado, complementar, extemporâneo e demais); indicador_presenca classifica o indPres da NF-e; modalidade_frete classifica o modFrete da NF-e: emitente, destinatário, terceiros, sem frete; criterio_local_operacao classifica a regra do local da operação aplicada (art. 11 da LC 214: entrega do bem, domicílio do adquirente, local do imóvel, local da prestação e demais); indicador_atividade_sped classifica o indicador de atividade do registro 0000 da EFD ICMS/IPI (industrial ou equiparado, outros); perfil_efd classifica o perfil de apresentação da EFD ICMS/IPI (A, B ou C); regime_apuracao_icms classifica o regime de apuração do ICMS do estabelecimento (periódico, estimativa e os que a UF prevê); tipo_regime_icms classifica o tipo de regime especial de ICMS concedido ao estabelecimento (diferimento, crédito presumido, redução de base, ST com MVA ajustada, crédito acumulado, TARE e outros); tipo_regime_especial_federal classifica o regime especial federal da habilitação (REIDI, REPES e os que vierem); setor_infraestrutura_reidi classifica o setor de infraestrutura do projeto do REIDI (transportes, energia, saneamento básico, irrigação e demais da lei e do decreto); situacao_suspensao_regime_especial classifica a situação da suspensão de tributo no regime especial (suspensa, convertida em alíquota zero, revertida); enquadramento_ipi classifica o cEnq da NF-e (3 dígitos); motivo_desoneracao_icms classifica o motivo da desoneração do ICMS; modalidade_base_icms classifica o modBC da NF-e; modalidade_base_icms_st classifica o modBCST da NF-e; contribuicao_social_pis_cofins classifica a tabela 4.3.5 da EFD-Contribuições; tipo_credito_pis_cofins classifica a tabela 4.3.6 da EFD-Contribuições; base_credito_pis_cofins classifica a tabela 4.3.7 da EFD-Contribuições; grupo_natureza_receita classifica o grupo das tabelas 4.3.10 a 4.3.17 (monofásico, alíquota zero, suspensão e demais); atividade_presuncao classifica a atividade do percentual de presunção do Lucro Presumido; periodicidade_limite_presuncao classifica a periodicidade da apuração (mensal 1 mês, bimestral 2, trimestral 3, semestral 6, anual 12), com o número de meses na definição do domínio; tipo_regime_imobiliario classifica o regime especial de imóveis (ret_geral, ret_interesse_social, ret_construtora_art29, parcelamento_art486, locacao_art487); tipo_imovel classifica o tipo de imóvel (terreno, lote, unidade_autonoma, predio_isolado, imovel_rural, outro); tipo_valor_inicial_redutor classifica a origem do valor inicial do redutor de ajuste; tipo_componente_redutor classifica o tipo de componente que entra no redutor de ajuste depois do valor inicial (ITBI, laudêmio e contrapartidas); tipo_redutor_social classifica o tipo de redutor social (venda de imóvel residencial novo, venda de lote residencial, locação residencial); tipo_operacao_imobiliaria classifica o tipo de operação com imóvel no regime geral (alienação, cessão de direitos reais, locação, administração e intermediação, construção civil e outras); criterio_redutor_permuta classifica o critério do redutor de ajuste na permuta de imóveis; qualificacao_assinante classifica a qualificação do assinante do registro J930 da ECD (203 diretor, 205 administrador, 309 procurador, 900 contador, 920 auditor independente e demais); qualificacao_socio classifica a qualificação do sócio no quadro societário da Receita, no registro Y600 da ECF; tipo_servico_reinf classifica o tipo de serviço da Tabela 06 da EFD-Reinf; tipo_transacao_motor classifica o tipo de transação de uma decisão do Motor de Regras (item de nota de entrada, item de nota de saída, lançamento, retenção e demais); tipo_tratamento_motor classifica o que o Motor decidiu (cfop, cst_icms, cst_ipi, cst_pis_cofins, cst_ibs_cbs, cclasstrib, natureza_receita, cbenef, tipo_credito, natureza_rendimento, conta_contabil, destinacao e demais); motivo_correcao_decisao classifica o motivo de uma correção do usuário (erro_anterior, mudanca_politica, mudanca_legislacao, excecao_operacao, outro); só o que não é erro alimenta o aprendizado; campo_criterio_regra classifica o campo de um critério do Motor de Regras, com os valores que eram a enumeração fixa de Cad_Motor_Regra_Criterio e os novos campos fiscais. Revisão 44: novos domínios --- forma_opcao_regime_imobiliario classifica a forma da opção pelo regime especial de imóveis (ato declaratório executivo, requerimento, declaração, outra), definida como parâmetro em Cad_Regra_Imobiliaria; meio_recolhimento_tributo classifica o meio pelo qual o tributo apurado é recolhido (DARF, guia do IBS e da CBS gerada no site do governo e os que vierem). Revisão 45 (Bloco 3): novos domínios --- natureza_rubrica_esocial classifica a natureza da rubrica (Tabela 03 do eSocial, natRubr, 4 dígitos), em Cad_Rh_Verba; tipo_lotacao_esocial classifica o tipo de lotação tributária (Tabela 10 do eSocial), em Cad_Rh_Lotacao_Tributaria; fpas_esocial classifica o código do FPAS (3 dígitos) da lotação tributária; codigo_terceiros_esocial classifica o código de terceiros (Sistema S, salário-educação, INCRA; codTercs, 4 posições) de cada lotação; regime_ponto_esocial classifica o regime de registro de ponto do S-1005 (não utiliza, manual, mecânico, eletrônico ou outros); estado_civil_esocial classifica o estado civil da tabela do eSocial (códigos de 1 a 5), em Cad_Participante_Dados_Pessoa_Fisica; grau_instrucao_esocial classifica o grau de instrução da tabela do eSocial (códigos de 01 a 12); classe_condicao_estrangeiro classifica a condição de ingresso e permanência do trabalhador estrangeiro (Cad_Participante_Estrangeiro); tipo_contrato_processo_esocial classifica o tipo de contrato do S-2500 (tpContr, nove valores): formalizado sem alteração de datas, com alteração da admissão, com alteração do desligamento, com alteração das duas datas, reconhecimento de vínculo, trabalhador sem vínculo sem reconhecimento, vínculo anterior ao eSocial, responsabilidade indireta e unicidade contratual; tipo_tabela_progressiva classifica o tipo de tabela progressiva de Folha & RH (valores iniciais inss_empregado, irrf_mensal e irrf_plr, este da revisão 92, documento 342; contribuicao_rpps e acumulacao_beneficios, da revisão 97, documentos 358 e 359; outro tributo progressivo é um valor novo); tipo_deficiencia classifica o tipo de deficiência do S-2200 (física, visual, auditiva, mental, intelectual); a pessoa pode ter mais de uma, cada uma numa linha de Cad_Participante_Deficiencia; area_processo classifica a área do processo (trabalhista, tributário, cível, consumidor, ambiental, previdenciário, família, societário, regulatório, outro), em Cad_Processo; família cobre a pensão alimentícia; papel_processual classifica o papel de uma parte no processo (autor, réu, litisconsorte, terceiro interessado, assistente, perito, testemunha); orgao_judicial_cnj classifica o órgão do Judiciário (segmento e tribunal do número CNJ) ou o órgão administrativo em que o processo tramita, com a carga da tabela do CNJ; classe_processual_cnj classifica a classe processual da Tabela Processual Unificada do CNJ, que muda quando o processo sobe em recurso; tipo_andamento_processo classifica o tipo de movimento de um processo, a partir dos movimentos mais usados da Tabela Processual Unificada do CNJ; abrangencia_risco_fiscal classifica a matéria fiscal contestada sobre a qual a empresa decide o risco (acrescimo_lc_224 na carga inicial; outras matérias entram como valor novo); tipo_pericia classifica o tipo de perícia (contábil, médica, engenharia, insalubridade e periculosidade, grafotécnica, informática forense, avaliação de bens, outra); fase_pericia classifica a fase da perícia, do requerimento e da nomeação até o laudo, os esclarecimentos e a homologação; conselho_profissional classifica o conselho profissional do perito ou do assistente técnico (CRC, CREA, CRM, CORECON, CAU e outros); tipo_restricao_escopo classifica o tipo de restrição de Cad_Usuario_Escopo (filial, departamento, area_rh, local_estoque, produto, classificacao_produto, valor_dimensao_contabil); categoria_dado_sensivel classifica a categoria de dado sensível do art. 11 da LGPD (origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, genético, biométrico); base_legal_lgpd classifica a base legal da LGPD (arts. 7 e 11) que autoriza um tratamento: consentimento, obrigação legal, execução de contrato, exercício regular de direitos, tutela da saúde e as demais; tipo_ato_societario classifica o tipo de ato societário (contrato social, alteração contratual, distrato, ata de assembleia, ata de reunião de sócios, ata de conselho, ata de diretoria, protocolo de incorporação, cisão ou fusão); categoria_titular_lgpd classifica a categoria de titular de dados (colaborador, candidato, cliente, fornecedor, sócio, visitante, dependente); direito_titular_lgpd classifica o direito do titular do art. 18 da LGPD (confirmação do tratamento, acesso, correção, anonimização, bloqueio ou eliminação, portabilidade, eliminação de dados tratados com consentimento, informação sobre compartilhamento, informação sobre a consequência de não consentir, revogação do consentimento, revisão de decisão automatizada); tipo_equipamento_corporativo classifica o tipo de equipamento corporativo (celular, notebook, desktop, tablet, monitor, impressora, chip de linha, token ou cartão de acesso, outro); tipo_regra_uso_equipamento classifica o tipo de regra de uma política de uso de equipamento (uso pessoal, instalação de software, e-mail pessoal, redes sociais, nuvem pessoal, uso de equipamento do colaborador, monitoramento, geolocalização, bloqueio remoto, criptografia obrigatória, senha mínima, bloqueio de tela, backup, uso fora do expediente e as demais); uso_certificado_digital classifica para que um certificado digital serve (nfe, nfse, sped, esocial, reinf, dctfweb, ecac, integracao_bancaria, assinatura_contrato, outro); poder_procuracao classifica o poder conferido por uma procuração (representar perante a Receita, transmitir obrigações, assinar contratos, representar em juízo, receber citação, movimentar conta bancária, substabelecer, outro); gatilho_penalidade_contrato classifica o fato que dispara uma penalidade contratual (atraso na entrega, atraso no pagamento, rescisão antecipada, descumprimento de nível de serviço, quebra de confidencialidade, outro); tipo_deducao_dere classifica a categoria de dedução da apuração por estimativa da DeRE (repasse de sinistro, premiação paga, provisão financeira e as demais que a Receita cobrir), em Cad_Conta_Contabil_Cod_Trib_Dere --- corrigido na revisão 45: já era usado por campo e faltava na lista; area_rh classifica a área de RH (recrutamento e seleção, folha, treinamento, benefícios e as demais) usada por Cad_Usuario_Escopo e pelas verbas --- corrigido na revisão 45: já era usado por campos e faltava na lista; tipo_servico_lote_cnab classifica o tipo de serviço do lote CNAB (Tesouraria) --- corrigido na revisão 45: já era usado por campos e faltava na lista. Aposentados na revisão 45: rubrica_esocial (a rubrica é do próprio empregador, é a verba de Cad_Rh_Verba com Codigo_Rubrica; não há lista oficial) e tipo_afastamento_esocial (não era usado por nenhum campo). Quatro tipos novos em tipo_notificacao_sistema: notificacao_vencimento_certificado, notificacao_vencimento_procuracao, notificacao_prazo_processual e notificacao_prazo_lgpd. A quantidade de códigos de cada tabela oficial do eSocial ainda não foi conferida; a carga inicial vem do manual oficial e passa pela validação de dados legais provisórios (seção 9). Revisão 46 (Bloco 4): classificacao_tributaria_contribuinte classifica a classificação tributária do contribuinte pela Tabela 08 (19 códigos: 01, 02, 03, 04, 06, 07, 08, 09, 10, 11, 13, 14, 21, 22, 60, 70, 80, 85 e 99; a mesma tabela no eSocial e na Reinf, usada pelo S-1000 e pelo R-1000; 21 e 22 exigem inscrição por CPF); tipo_evento_reinf classifica os 23 eventos da Reinf, de R-1000 a R-9015 (Tabela 10); forma_tributacao_exterior classifica a forma de tributação do beneficiário domiciliado no exterior (Tabela 02, 11 códigos: 10, 11, 12, 13 e 30 com retenção; 40, 41, 42, 43, 44 e 50 sem retenção); relacao_fonte_pagadora_exterior classifica a relação da fonte pagadora com o beneficiário no exterior (Tabela 03, 9 códigos, só R-4020); grupo_natureza_rendimento classifica os 11 grupos da Tabela 01 (10 a 20); codigo_ajuste_cprb classifica os 11 códigos de ajuste da CPRB do R-2060. Também na revisão 46, tipo_retencao_pagamento troca pis_cofins_csll_retido por csll, cofins, pis_pasep e agregado_csll_cofins_pis, porque o R-4020 informa base e valor de cada tributo ou do conjunto agregado. Revisão 47 (Bloco 5): categoria_dctfweb classifica as categorias da DCTFWeb (códigos 40, 41, 44, 45, 46, 50 e 51 do esquema de saída; o manual lista sete categorias --- Geral, Geral PF, 13º salário, 13º salário PF, Espetáculo Desportivo, Aferição e Reclamatória Trabalhista --- mas não diz qual código é qual, e a correspondência fica a confirmar com o primeiro XML real); qualificacao_pj_mit classifica as 12 qualificações da pessoa jurídica do MIT; motivo_suspensao classifica os 13 motivos de suspensão que o XML da DCTFWeb aceita (1, 2, 3, 4, 5, 8 a 15), dos quais o MIT usa 10 (1, 2, 4, 5, 8, 9, 10, 11, 12 e 13). Os domínios tipo_evento_esocial e meio_recolhimento_tributo ganham os eventos S-5011, S-5012 e S-5501 e o DARF da DCTFWeb, e campo_criterio_regra ganha natureza_titulo_folha. Revisão 48 (ajustes da Folha, NT 07/2026): motivo_afastamento_esocial classifica os motivos de afastamento da Tabela 18 do eSocial (codMotAfast), em Mov_Rh_Ficha_Evento. Os motivos 01 (acidente ou doença do trabalho) e 03 (acidente ou doença não relacionada ao trabalho) acionam o infoMesmoMtv do S-2230. A carga completa vem de Cad_Tabela_Oficial (esocial_tabela_18). Revisão 5: quatro domínios novos (situacao_cadastral_cnpj, situacao_solicitacao_cbs, tipo_operacao_integra_contador e situacao_apuracao_mit); os valores de origem_debito_cbs (8 para 13), excecao_reducao_lc224 (13 para 14) e segmento_contribuinte_csll (5 para 6) mudam na tabela de domínios da Fase 0, seção 16. Revisão 6: onze domínios novos da NF-e ABI (documento 62); os valores vêm do Anexo I do MOC, que ainda não chegou, e entram com vigência quando chegar. O domínio tipo_evento_dfe ganha as linhas de apropriação de créditos individuais e de pagamento de parcela da NF-e ABI (código a carregar). Revisão 7: nove domínios da NFAg (documento 60, só código e descrição do schema 1.00d) e quatro da transição de PIS/Cofins para a CBS (documento 61); abertos, com vigência. Revisão 9: cinco domínios novos (documento 67; PUC, estoque de abertura e bens usados); abertos, com vigência. Revisão 10: um domínio novo (documento 69, D-N183): tipo_hora_ponto, aberto, com vigência. Revisão 11: dois domínios novos (documento 72, D-N192): parametro_transicao (20 valores iniciais) e fase_transicao_tributaria, abertos, com vigência. Revisão 13: três domínios novos (documento 75, D-N221): tipo_admissao_esocial, tipo_provimento_esocial e treinamento_capacitacao_esocial, abertos, com vigência. Revisão 14: dois domínios novos (documento 76, D-N226 e D-N227): indicador_perfil_ecf e parametro_ecf, abertos, com vigência. Revisão 17: seis domínios novos (documentos 86 a 88): natureza_aliquota (D-N291), modo_composicao_noturna (D-N297), hipotese_legal_temporario, plano_rpps e regime_previdenciario (D-N305) e segmento_plano_referencial (D-N321); mais ampliação de indicador_perfil_ecf (D-N307) e parametro_ecf (D-N310). Revisão 18: dois domínios novos (documento 91): forma_tributacao_ecf (D-N329) e tipo_entidade_imune_ecf (D-N331). Revisão 19: cinco domínios novos (documento 90): tipo_lista_legal (D-N269), tipo_operacao_equiparada e efeito_credito_operacao e criterio_base_operacao (D-N285 a D-N290) e categoria_credito_presumido (D-N334); o domínio modo_composicao_noturna sai (D-N335, Q87-27). Revisão 22: um domínio novo, bloco_destino_baixa (D-N352, documento 111, Q111-14): o bloco para o qual a baixa de um tipo leva valor. Hoje só existe y520; um bloco novo é uma linha nova do domínio, sem tabela nova. Revisão 24: um domínio novo, indicador_aliquota_csll_ecf (D-N365, documento 93, Q93-5, respondida por Alberto em 22/10/2026): os valores do campo IND_ALIQ_CSLL do registro 0020 da ECF que o contador escolhe por ano (Mov_Ecf_Escolha_Contador_Ano). Domínio fechado com os cinco valores do leiaute 12: 1 (9%), 3 (20%), 4 (15%), 7 (9% e 12%) e 8 (15% e 17,5%), com a alíquota na descrição de cada valor. Os valores 5 e 6 (de 2021) não entram. Código novo da Receita é linha nova do domínio. Revisão 25: dois domínios novos. forma_origem_baixa (D-N367 a D-N370 e documento 123, Q113-5, respondida por Alberto em 27/10/2026): as formas de pagamento e de recebimento que vêm do banco ou da remessa e que Cad_Tipo_Baixa_Forma liga ao tipo da baixa; domínio aberto, com valores de partida na seção do anexo. processo_automatico (documento 123, Q113-11): os processos que rodam sozinhos e podem parar com erro ou pendência, usados por Mov_Processo_Inconsistencia; domínio aberto. Revisão 26: 15 domínios novos, todos abertos (o Portal pode ampliar os valores): os 14 do comércio exterior (documentos 142, 143 e 144: situacao_duimp, situacao_analise_retificacao, situacao_licenciamento, controle_carga, canal_analise_risco, resultado_tratamento_administrativo, situacao_conferencia_aduaneira, situacao_conferencia_anuente, resultado_analise_risco_rfb, resultado_analise_risco_anuente, situacao_pcce_icms, tipo_evento_pcce_icms, tipo_tratamento_icms e tipo_despesa_importacao) e qualificacao_cbs (documento 116, B2). Os valores de partida do comércio exterior, lidos nas especificações públicas do Portal em 28/10/2026, estão no anexo desta revisão; os 30 tipos de qualificacao_cbs (aprovados na Q116-2) só entram na carga depois da conferência do contador com cada artigo. O domínio uso_certificado_digital ganha o valor portal_unico (documento 144, Q143-3) e campo_criterio_regra ganha qualificacao_cbs_do_adquirente e qualificacao_cbs_do_fornecedor (documento 116, seção 5); são linhas de carga, sem campo novo. Revisão 27: um domínio novo, categoria_receita_tef (documento 147, Q147-2, aprovada): as 17 categorias de receita do art. 423 do Decreto 12.955 para a apuração do TEF da SAF; domínio aberto (D-N305), porque o regulamento pode ampliar a lista. Os 17 valores de partida estão no anexo desta revisão. Também na revisão 27: bloco_destino_baixa ganha a linha tef_saf (documento 149, Q149-3), o bloco do TEF; é linha de carga, sem campo novo. Revisão 29: 11 domínios novos, todos abertos. Os 4 do B0b-1 (documento 140, seção 5.6; D-N447): programa_conformidade (confia, sintonia, oea; LC 225, art. 18), classificacao_programa_conformidade (sem carga: o ato da RFB que regulamenta os programas não foi lido), motivo_exclusao_programa (7 valores) e motivo_cancelamento_selo (7 valores). Mais: tipo_documento_ajuste_ibs_cbs (documento 153, Q153-9 e Q153-11; valor de partida evento_nao_ocorrencia_fornecimento_pagamento_antecipado, item 4.4 da cartilha do CG-IBS), indicacao_registro_medicamento (documento 138, Q138-8 a Q138-10; doencas_raras, doencas_negligenciadas, oncologia, diabetes, hiv_aids_ist, cardiovasculares, farmacia_popular) meio_pagamento_vinculo_dfe (documento 162, Q162-1; códigos 15, 17, 18, 20, 23 e 24 do IT 2026.001) e, do documento 165, classificacao_item_nfgas e classificacao_item_nf3e (a tabela de classificação não chegou: entra só o código), motivo_substituicao_nfgas (01 a 06) e motivo_substituicao_nf3e (01 a 05). O domínio tipo_lista_legal ganha o valor medicamento_art146 e origem_parcelamento_tributario ganha confia_art_25 e sintonia_art_32. Os valores de partida estão no anexo do módulo 10 (seção 43). Revisão 30: 19 domínios novos, todos abertos. Do documento 156 (D-N463 e D-N465): grupo_criterio_uso_preponderante, hipotese_uso_consumo_pessoal, motivo_inelegibilidade_alienacao_uso_pessoal, componente_base_calculo_ibs_cbs, metodo_valor_mercado e hipotese_valor_mercado. Do documento 164 (D-N462, BP-e): tipo_viagem_bpe_rodoviario, tipo_viagem_bpe_aereo, tipo_desconto_bpe_rodoviario, tipo_desconto_bpe_aereo, tipo_servico_bpe, tipo_acomodacao_bpe, tipo_veiculo_travessia_bpe e forma_pagamento_bpe. Do documento 168 (D-N460 e D-N461): indicador_beneficio_icms, responsavel_retencao_icms_st, motivo_restituicao_complemento_icms_st, origem_processo_icms e tipo_frete_redespacho. Valores novos em domínios existentes (carga, sem mudança de estrutura): modulo_fiscal_opcional ganha efd_c176, efd_c180, efd_c181, efd_c185, efd_c186 e efd_1250_1255; situacao_documento_fiscal ganha 09 e 10; modelo_documento_fiscal ganha 63; tipo_operacao_equiparada ganha fornecimento_art5_i_a e fornecimento_art5_i_b; qualificacao_cbs ganha agente_ccee. Revisão 31: 5 domínios novos, todos abertos: modelo_intermediacao (documento 150: comissao, repasse_revenda, taxa_servico_propria), hipotese_fato_gerador (12 valores), tipo_ajuste_operacao_cbs (4) e hipotese_acrescimo_cbs (28) (documento 157) e agente_cadeia_combustiveis (documentos 170 e 173: 13 valores). Valores novos em domínios existentes (carga, sem mudança de estrutura): componente_base_calculo_ibs_cbs ganha gorjeta_bar_restaurante e intermediacao_plataforma_pedido (documento 150); campo_criterio_regra ganha 9 critérios do documento 150 e 3 do documento 170 (combustivel_do_item, agente_cadeia_do_emitente e agente_cadeia_do_destinatario); parametro_transicao ganha prazo_ressarcimento_transicao_2026 e prazo_suprimento_intimacao_2026, e o código reducao_cbs_art_585 passa a reducao_cbs_transicao (documento 157). Revisão 32 (documentos 172 e 175): saem da lista codigo_informacao_adicional_apuracao_icms (COD_INF_ADIC passa a ser a entidade Cad_Icms_Informacao_Adicional_Codigo, com UF e vigência; documento 172, seção 5.3) e motivo_restituicao_complemento_icms_st (a tabela 5.7 passa a ser Cad_Efd_Codigo_Estadual, tabela cod_mot_rest_compl_st; documento 172, seção 7): nenhum campo os usa mais. Revisão 32: 9 domínios novos, todos abertos: natureza_receita_icms_uf (19 valores), classe_enquadramento_ipi (31), selo_controle_ipi (50), classificacao_contribuinte_ipi (10) e tipo_documento_iss_df (8, o TAB_DOC_ISS do DF), do documento 172; tipo_dispositivo_documento_fiscal (6), tipo_transporte_carga_efd (7), tipo_assinante_comunicacao_efd (6) e tipo_servico_terminal_efd (6), do documento 175 (o tipo_conhecimento_embarque do documento 175 já existia desde o documento 43, com os mesmos 22 valores, e é reaproveitado). Valores novos em domínios existentes (carga, sem mudança de estrutura): bloco_destino_baixa ganha efd_1601 (documento 176) e modulo_fiscal_opcional ganha 13 valores de habilitação por empresa (documento 175). Revisão 34: 6 domínios novos, todos abertos: beneficio_zfm_alc (documento 158: 10 benefícios da Zona Franca de Manaus e das áreas de livre comércio); natureza_subconta_ecd (documento 184: 25 naturezas da subconta, com o número do manual como código); relacionamento_ecd (documento 184: 11 códigos do 0180); tipo_documento_ecd, motivo_substituicao_ecd e plano_referencial_ecd (documento 183: J800, J801 e COD_PLAN_REF do 0000). Valores novos em domínios existentes (carga, sem mudança de estrutura): tipo_regime_especial_federal ganha suframa_zfm_alc, tipo_lista_legal ganha zfm_alc_bens_excluidos, parametro_transicao ganha redutor_compras_governamentais e campo_criterio_regra ganha 7 critérios (documento 158); modulo_fiscal_opcional ganha ecd_moeda_funcional, ecd_subcontas_ras e ecd_consolidada (documento 184); classificacao_item_nfgas recebe os 46 códigos do cClass da NFGás (Q184-14). Revisão 35: 4 domínios novos, todos abertos: motivo_suspensao_cnpj (documento 190, Q190-1: 24 motivos do Anexo I da IN RFB 2.333/2026, Anexo VI da IN 2.119); ecf_situacao_inicio_periodo, ecf_situacao_especial e ecf_evento_scp (documento 192, Q192-2: 21 valores do registro 0000 da ECF, com o número do manual como código). Valores novos em domínios existentes (carga, sem mudança de estrutura): situacao_cadastral_cnpj (5), tipo_regime_especial_federal (+2), situacao_suspensao_regime_especial (+3), tipo_lista_legal (+autopecas_lei_10485), modulo_fiscal_opcional (+ipi_suspensao e ipi_apuracao), motivo_exclusao_programa (+4), origem_parcelamento_tributario (+plano_regularizacao_confia), parametro_ecf (+limite_moeda_exterior_anual) e classificacao_programa_conformidade (5 do Sintonia). Revisão 36: 9 domínios novos, todos abertos: instituto_beneficio_ibs_cbs (5), motivo_ineficacia_consulta (6), tipo_beneficio_programa_conformidade (7), tipo_penalidade_ibs_cbs (29) e hipotese_reducao_multa (4) (documento 159; D-N524, D-N525 e D-N526, Q196-2); hipotese_fato_gerador_is (8), tipo_contribuinte_is (5), tipo_base_calculo_is (7) e grupo_produto_is (7) (documento 196, Q196-7). Valores novos em domínios existentes (carga, sem mudança de estrutura): programa_conformidade (+pnct) e hipotese_valor_mercado (+imposto_seletivo_demais_hipoteses, art. 414, VI). Revisão 37: 2 domínios novos, abertos: base_regime_especifico (23 valores: as bases de cálculo da lei para os regimes específicos de serviços financeiros, seguro e plano de saúde) e tipo_relacao_dere (11 valores: os papéis da pessoa identificada na DeRE) (documento 198; D-N529 e D-N530, Q198-1 e Q198-7). Valor novo é carga, sem mudança de estrutura. Revisão 40: 5 domínios novos, todos abertos: tecnologia_propulsao_veiculo (14) e categoria_veiculo_eficiencia (8) (documento 204; D-N548, Q204-1); tipo_atividade_pd_mover (6) (documento 206; D-N548); destinacao_autopeca_venda (7) e tipo_perfil_autopecas (8) (documento 209; D-N548, Q209-1). Revisão 43: 9 domínios novos, todos abertos: acordo_st_icms (4), metodo_calculo_st_uf (5), perfil_remetente_st (4) e hipotese_nao_aplicacao_st (9) (documento 215; D-N571, Q215-2); condicao_produto_is (5), metodologia_valor_referencia_is (5), tipo_pequeno_produtor_is (5), destinacao_gas_natural_is (3) e modalidade_prognostico_is (6) (documento 216; D-N575, Q216-2). Revisão 45: 1 domínio novo, aberto: bandeira_cartao_dfe (28 valores, a tabela de bandeiras do Portal da NF-e; D-N588, Q221-11). Revisão 47: 3 domínios novos, abertos: categoria_veiculo_via (14), modalidade_passagem_via (5) e modalidade_pagamento_via (6) (NFS-e Via, schema v1.01 e NT 010; documento 227; D-N595, Q227-1). Revisão 49: 1 domínio novo, aberto: descricao_estoque_abertura_cbs (10 códigos provisórios da tabela da NT 13/2026; documento 226, D-N600: Q226-1). Revisão 56: 2 domínios novos, abertos: tipo_movimento_remessa_bancaria (13 comandos de cobrança da remessa, que cada driver traduz para o código do banco) e motivo_baixa_titulo_bancario (9 motivos da baixa do título, que separam o que paga do que só encerra a cobrança) (documento 250; D-N639 a D-N658: R107). Revisão 69: 5 domínios novos, abertos e provisórios (nomes meus): tipo_acao_auditoria (18), canal_acao_auditoria (7), tipo_relacao_rastreio (11), tipo_transmissao (23) e motivo_retificacao_transmissao (6) (documentos 282 e 283; D-N766 a D-N769). Revisão 75: 5 domínios novos, abertos e provisórios (nomes meus): grupo_exportacao_template, motivo_exclusao_template, tipo_agrupamento_bi, componente_resultado_venda e origem_componente_resultado (documento 294; D-N822). Revisão 77: 1 domínio novo, aberto e provisório (nome meu): sistema_origem_migracao (documento 298; D-N828), **sem valor inicial**: cada sistema de origem é cadastrado quando a migração é combinada. Revisão 79: 1 domínio novo, aberto e provisório (nome meu): `familia_plugin` (documento 303; D-N845), com 8 valores iniciais: `documento_fiscal`, `banco`, `mensagem`, `pagamento_loja`, `integra_contador`, `transmissao_obrigacao`, `consulta_cadastral` e `carga_tabela_oficial`. Revisão 81: 1 domínio novo, aberto e provisório (nome e valores meus): `provedor_email` (documento 317; D-N870 e D-N875), com 2 valores iniciais, `smtp` e `api_provedor`; define o plug-in da conta de e-mail (ME13). Revisão 96 (documento 355): sete domínios das tabelas do eSocial de segurança do trabalho. Revisão 97 (documento 360): classificação funcional da despesa pública. Revisão 97 (documento 361): listas do Comprev. Revisão 111 (documento 395): oito tabelas do PNCP, com os códigos dele. Revisão 114 (documento 408): domínio novo: `tipo_documento_ecf`. |
+| **Codigo** | *código (até 60) --- identidade* | Revisão 115 (documento 410): passa de 30 a 60 letras. 75 dos 258 nomes de parâmetro já escritos não cabiam em 30. |
 | **Codigo_Externo_Integra_Contador** | *código (até 40), opcional* | Novo na revisão 5 (documento 57, D-N139). O valor que a API do Integra Contador usa para aquele valor do domínio (por exemplo, o nome da categoria da DCTFWeb). Carga vazia em categoria_dctfweb até um XML real confirmar a correspondência; as dicas de dados de teste (40 e GERAL_MENSAL, 50 e PF_MENSAL) não foram carregadas. |
 | **Descricao** | *texto* | --- |
 | **ID_Tabela_Oficial** | *referência (Cad_Tabela_Oficial, opcional)* | Novo na revisão 3 (documento 43). A tabela oficial de que a linha veio; vazio nas linhas criadas pelo usuário. |
@@ -806,6 +922,8 @@ referenciou.*
 *Revisão 111 (revisão 75 do dicionário) --- valores de enumeração novos: Dominio (+grupo_exportacao_template, motivo_exclusao_template, tipo_agrupamento_bi, componente_resultado_venda, origem_componente_resultado); Cad_Permissao.Acao (+exportar_template, simular_template, aplicar_template).*
 
 *Revisão 113 (revisão 77 do dicionário) --- valores de enumeração novos: Dominio (+sistema_origem_migracao).*
+
+*Revisão 116 (revisão 81 do dicionário) --- valores de enumeração novos: Dominio (+provedor_email); Cad_Permissao.Acao (+gerir_conta_email, gerir_rota_email, reenviar_email); Cad_Classe_Sistema, domínio tipo_segredo_cofre (+credencial_email).*
 
 Cad_Pais
 
@@ -1138,17 +1256,19 @@ abrangência, estado e município.
 
 *Vigência: não --- cada linha é um dia; um feriado revogado é excluído da lista.*
 
+*Único: (Data, Abrangencia, ID_Estado, ID_Municipio, Descricao).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Feriado** | *identificador* | --- |
 | **Data** | *data* | O dia do feriado. |
 | **Descricao** | *texto (100)* | Nome do feriado. |
-| **Abrangencia** | *enumeração {nacional, estadual, municipal}* | Nacional vale para todo o país. Revisão 46 (documento 224; D-N590: C28): no cálculo de prazo de obrigação e tributo federal só vale `nacional`. |
+| **Abrangencia** | *enumeração {nacional, estadual, municipal}* | Nacional vale para todo o país. Revisão 46 (documento 224; D-N590: C28): no cálculo de prazo de obrigação e tributo federal só vale `nacional`. Revisão 95 (documento 353): no IBS e na CBS a regra é outra: conta também o feriado do Estado e do município da matriz (`Cad_Regra_Vencimento.Abrangencia_Feriado`). |
 | **ID_Estado** | *referência (Cad_Estado, opcional)* | Obrigatório quando Abrangencia = estadual. |
 | **ID_Municipio** | *referência (Cad_Municipio, opcional)* | Obrigatório quando Abrangencia = municipal. |
-| **Feriado_Bancario** | *booleano* | Verdadeiro quando não há expediente bancário no dia. Só os feriados bancários tornam o dia não útil para pagamento de tributo. Revisão 46 (documento 224; D-N590: C28): para obrigação e tributo federal conta **só feriado nacional**; feriado estadual ou municipal não muda a data (exemplo do contador: 25 de janeiro em São Paulo). Seguem abertos Carnaval e Corpus Christi na regra dos dez dias úteis e a carga de 2014 a 2026. |
+| **Feriado_Bancario** | *booleano* | Verdadeiro quando não há expediente bancário no dia. Só os feriados bancários tornam o dia não útil para pagamento de tributo. Revisão 46 (documento 224; D-N590: C28): para obrigação e tributo federal conta **só feriado nacional**; feriado estadual ou municipal não muda a data (exemplo do contador: 25 de janeiro em São Paulo). Seguem abertos Carnaval e Corpus Christi na regra dos dez dias úteis e a carga de 2014 a 2026. Revisão 95 (documento 353): no IBS e na CBS a regra é outra: conta também o feriado do Estado e do município da matriz (`Cad_Regra_Vencimento.Abrangencia_Feriado`). |
 | **Natureza** | *enumeração {civil, religioso}, opcional* | Adicionado na revisão 51. Obrigatório quando Vale_Descanso_Trabalhista é verdadeiro. Civil: lei federal, data magna do estado ou centenário do município (Lei 9.093/1995, art. 1º). Religioso: dia de guarda declarado em lei municipal, até quatro por município, incluída a Sexta-Feira da Paixão (art. 2º); passar de quatro gera aviso, sem bloqueio. |
-| **Vale_Descanso_Trabalhista** | ** | Adicionado na revisão 51. Verdadeiro quando o dia é feriado para o descanso semanal remunerado e para a folha (Lei 605/1949). Não é o mesmo que Feriado_Bancario: o Carnaval, por exemplo, é dia sem expediente bancário e não é feriado trabalhista. Para a Folha, o feriado municipal só conta para o vínculo cujo município de trabalho é o do feriado (Folha & RH, seção 6). |
+| **Vale_Descanso_Trabalhista** | *booleano* | Adicionado na revisão 51. Verdadeiro quando o dia é feriado para o descanso semanal remunerado e para a folha (Lei 605/1949). Não é o mesmo que Feriado_Bancario: o Carnaval, por exemplo, é dia sem expediente bancário e não é feriado trabalhista. Para a Folha, o feriado municipal só conta para o vínculo cujo município de trabalho é o do feriado (Folha & RH, seção 6). |
 | **Fonte** | *texto, opcional* | Calendário do Banco Central, ato legal ou lançamento manual. |
 
 *Revisão 46 --- campos alterados: Feriado_Bancario, Abrangencia.*
@@ -1338,18 +1458,24 @@ escrita no código.
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Regra_Vencimento** | *identificador* | --- |
 | **ID_Regra_Vencimento_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Regra_Vencimento_Versao). ID_Regra_Vencimento é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
-| **Finalidade** | *enumeração {pagamento, entrega_declaracao, opcao, cancelamento_opcao, comunicacao_cadastral}* | Alterado na revisão 3 (documento 43). O vencimento do DARF ou da guia, o prazo de entrega da declaração, ou o prazo de opção ou de cancelamento da opção (doc 46). Revisão 31 (documento 157, seção 8.2, Q157-13): comunicacao_cadastral é o prazo do art. 108 do Decreto 12.955 (último dia útil do mês seguinte ao ato), comparado com Mov_Filial_Evento_Cadastral.Data_Comunicacao; atraso gera aviso. |
-| **Origem_Declaracao** | *enumeração {esocial, reinf_cp, reinf_ret, mit, sero, fgts_digital, das, outra, iss_fixo_sociedade_profissionais, regime_ibs_cbs_simples, cooperativa_regime_especifico, subvencao_investimento}, opcional* | Alterado na revisão 3 (documento 43). A que fonte a regra se aplica. Vazio vale para qualquer origem. Os quatro valores finais são do doc 46: ISS fixo da SUP, regime regular de IBS/CBS no Simples, regime específico da cooperativa e subvenção para investimento. |
+| **Finalidade** | *enumeração {pagamento, entrega_declaracao, opcao, cancelamento_opcao, comunicacao_cadastral, pagamento_estimado}* | Alterado na revisão 3 (documento 43). O vencimento do DARF ou da guia, o prazo de entrega da declaração, ou o prazo de opção ou de cancelamento da opção (doc 46). Revisão 31 (documento 157, seção 8.2, Q157-13): comunicacao_cadastral é o prazo do art. 108 do Decreto 12.955 (último dia útil do mês seguinte ao ato), comparado com Mov_Filial_Evento_Cadastral.Data_Comunicacao; atraso gera aviso. **Revisão 106 (documento 382): ** `pagamento_estimado`: a estimativa da CBS e do IBS, de março a outubro de 2027 (AC1). |
+| **Origem_Declaracao** | *enumeração {esocial, reinf_cp, reinf_ret, mit, sero, fgts_digital, das, outra, iss_fixo_sociedade_profissionais, regime_ibs_cbs_simples, cooperativa_regime_especifico, subvencao_investimento, apuracao_ibs_cbs, dere}, opcional* | Alterado na revisão 3 (documento 43). A que fonte a regra se aplica. Vazio vale para qualquer origem. Os quatro valores finais são do doc 46: ISS fixo da SUP, regime regular de IBS/CBS no Simples, regime específico da cooperativa e subvenção para investimento. Revisão 95 (documento 353): apuracao_ibs_cbs: o saldo a recolher do IBS e da CBS (Decreto 12.955 e Resolução CGIBS 6, art. 45). Revisão 106 (documento 382): `dere`: os prazos da DeRE (AC24). |
 | **Periodicidade** | *enumeração {diaria, semanal, decendial, quinzenal, mensal, trimestral, anual}, opcional* | Periodicidade do débito. Vazio vale para qualquer uma. |
 | **ID_Codigo_Receita_Raiz** | *referência (Cad_Codigo_Receita_Raiz, opcional)* | Regra específica de uma raiz de código de receita; vence as de origem e periodicidade. |
+| **ID_Imposto** | *referência (Cad_Imposto), opcional* | Revisão 106 (documento 382): quando a data é de um tributo só: em 2027, a CBS e o IBS têm datas diferentes. Vazio: vale para qualquer um. |
 | **ID_Obrigacao** | *referência (Cad_Obrigacao_Acessoria, opcional)* | Novo na revisão 3 (documento 43). A obrigação a que a regra se aplica (por exemplo SPED_CONTRIBUICOES, ISS_FIXO_SUP); vazio vale para qualquer. |
-| **Referencia_Fim** | *enumeração {fim_do_mes, fim_do_trimestre, fim_do_decendio, fim_da_quinzena, fim_da_semana, dia_do_fato, ano_calendario}* | O ponto a partir do qual o prazo conta. |
+| **Referencia_Fim** | *enumeração {fim_do_mes, fim_do_trimestre, fim_do_decendio, fim_da_quinzena, fim_da_semana, dia_do_fato, ano_calendario, fim_da_faixa}* | O ponto a partir do qual o prazo conta. Revisão 106 (documento 382): `fim_da_faixa`: conta do último dia da faixa de `Dia_Fato_Inicial` a `Dia_Fato_Final`. |
 | **Meses_Deslocamento** | *número* | Quantos meses depois do ponto de referência (por exemplo 1 para o mês seguinte). |
-| **Tipo_Dia** | *enumeração {dia_fixo, ultimo_dia_util, dias_uteis_apos}* | Como o dia é escolhido dentro do mês. |
+| **Tipo_Dia** | *enumeração {dia_fixo, ultimo_dia_util, dias_uteis_apos, dias_uteis_apos_dia_fixo, dias_corridos_apos}* | Como o dia é escolhido dentro do mês. Revisão 95 (documento 353): dias_uteis_apos_dia_fixo: tantos dias úteis depois do dia fixo (primeiro dia útil após o dia 20, art. 312-A). Revisão 106 (documento 382): `dias_corridos_apos`: tantos dias corridos depois, no campo `Dias_Corridos_Apos`. |
 | **Dia_Fixo** | *número, opcional* | O dia do mês quando Tipo_Dia = dia_fixo. |
 | **Mes_Fixo** | *número, opcional* | O mês do ano quando o prazo cai em mês fixo (março no ajuste anual, dezembro no 13º). |
 | **Dias_Uteis_Apos** | *número, opcional* | Quando Tipo_Dia = dias_uteis_apos (por exemplo 2 no espetáculo desportivo). |
-| **Dia_Nao_Util** | *enumeração {antecipa, prorroga}* | Para onde vai a data quando cai em sábado, domingo ou feriado bancário. |
+| **Dias_Corridos_Apos** | *número, opcional* | Revisão 106 (documento 382): quando Tipo_Dia = dias_corridos_apos. |
+| **Dia_Nao_Util** | *enumeração {antecipa, prorroga, mantem}* | Para onde vai a data quando cai em sábado, domingo ou feriado bancário. Revisão 106 (documento 382): `mantem`: a data não muda, como na DeRE. |
+| **Abrangencia_Feriado** | *enumeração {nacional, local_matriz}* | Revisão 95 (documento 353): nacional: só feriado nacional muda a data (regra dos tributos federais, C28). local_matriz: contam também o feriado do Estado e do município da **matriz** e o dia sem expediente bancário. É a do IBS e da CBS (art. 45, parágrafo único). Padrão nacional. |
+| **Papel_Arranjo** | *enumeração {instituidor, emissor, credenciadora_sem_contrato_direto}, opcional* | Revisão 95 (documento 353): só nos arranjos de pagamento: o papel de quem presta o serviço (art. 312-A). |
+| **Dia_Fato_Inicial** | *número, opcional* | Revisão 95 (documento 353): quando o prazo depende do dia do fornecimento: primeiro dia da faixa (1, 11 ou 16). Revisão 106 (documento 382): número negativo conta do fim do mês: -1 é o último dia, -3 o antepenúltimo. |
+| **Dia_Fato_Final** | *número, opcional* | Revisão 95 (documento 353): último dia da faixa; 31 quando vai até o fim do mês. Revisão 106 (documento 382): número negativo conta do fim do mês: -1 é o último dia, -3 o antepenúltimo. |
 | **Dias_Antecedencia_Alerta** | *número, opcional* | Novo na revisão 3 (documento 43). Quantos dias antes do vencimento o aplicativo avisa; parâmetro, nunca valor fixo no código. |
 | **Fundamento_Legal** | *texto, opcional* | A norma que fixa o prazo. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga inicial sai provisória até o contador validar (mecanismo do Bloco 3). |
@@ -1431,6 +1557,8 @@ nomenclatura se aplica\".
 
 *Vigência: sim --- um país entra ou sai de um bloco com data (ex.:
 adesão à União Europeia).*
+
+*Único: (ID_Nomenclatura, ID_Pais, Vigencia_Inicio).*
 
   -------------------------- -------------------------------- ----------------------------------------
   **Campo**                  **Tipo lógico**                  **Descrição / regra**
@@ -1619,6 +1747,7 @@ por carga, com a forma de atualização de cada uma.
 | **Data_Publicacao_Guia** | *data, opcional* | Novo na revisão 3 (documento 43). Data de publicação da tabela no Portal do SPED. |
 | **Data_Proxima_Revalidacao** | *data, opcional* | Novo na revisão 10 (documento 69, D-N190). Calculada ao gravar cada carga (data da carga mais Periodicidade) e editável. Vencida, o sistema avisa o responsável; só avisa, não bloqueia o uso, até a decisão da Q69-13. |
 | **ID_Responsavel_Revalidacao** | *referência (Cad_Usuario, opcional)* | Novo na revisão 10 (documento 69, D-N190). Quem recebe o aviso de tabela vencida. |
+| **ID_Fonte_Externa** | *referência (Cad_Fonte_Externa), opcional* | Novo na revisão 79 (documento 303; Q303-3): o **registro de plug-in** da fonte desta tabela (família `carga_tabela_oficial`). `Fonte_Oficial` e `Familia_Fonte` continuam; o campo novo é a ponte, e a migração leva cada fonte a uma linha de `Cad_Fonte_Externa`. |
 
 *Revisão 3 --- campos novos (documento 43): Familia_Fonte, Codigo_Tabela_Fonte, Colunas_Esperadas, Numero_Tabela_Guia, Versao_Guia, Data_Publicacao_Guia.*
 
@@ -1715,11 +1844,13 @@ sintético.
 
 *Vigência: sim --- a alíquota e o alcance mudam por lei, com data.*
 
+*Único: (ID_Classificacao, Ex_Descricao, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_NCM_Imposto_Seletivo** | *identificador* | Único por (ID_Classificacao, Ex_Descricao, Vigencia_Inicio). |
 | **ID_Classificacao** | *referência (Cad_Classificacao_Mercadoria)* | Código da nomenclatura NCM, de qualquer nível --- vale para ele e para todos os descendentes. |
-| **Ex_Descricao** | *texto, opcional* | Quando a lei alcança só parte do código (ex.: só determinados veículos de uma posição). |
+| **Ex_Descricao** | *texto (400), opcional* | Quando a lei alcança só parte do código (ex.: só determinados veículos de uma posição). Revisão 88: tamanho escrito, porque o campo entra na unicidade. |
 | **Tipo_Aliquota** | *enumeração {ad_valorem, especifica, mista}* | Alíquota ad valorem, específica ou mista. Revisão 36 (documento 196, Q196-8; D-N526): para bens (NCM), esta tabela é a única fonte da alíquota e do grupo do Imposto Seletivo (o NCM é a base da segregação dos tributos, e o art. 409, § 1º, alcança os bens classificados nos códigos da NCM/SH); a lista legal do tipo imposto_seletivo guarda só a exceção da ZFM, sem ID_Aliquota para bens; para serviços (NBS, Anexo XVII), a lista legal com ID_Aliquota e Cad_Aliquota. Corrige a D-N295 só para bens. |
 | **Aliquota_Ad_Valorem** | *número, opcional* | Percentual sobre a base. |
 | **Valor_Especifico** | *número, opcional* | Valor por unidade (ex.: por maço, por litro). |
@@ -1733,7 +1864,7 @@ sintético.
 | **Tabela_Ajuste** | *enumeração {tabela_87_03, tabela_8704}, opcional* | Revisão 40 (documento 204, seção 5.3; D-N548: Q204-1 a Q204-10): Qual tabela de ajustes vale (só nos veículos). |
 | **Aliquota_Minima** | *número, opcional* | Revisão 40 (documento 204, seção 5.3; D-N548: Q204-1 a Q204-10): Piso depois dos ajustes (zero). |
 | **Exige_Ficha_Produto** | *booleano* | Revisão 43 (documento 216, seção 6.3; D-N575): Verdadeiro quando a linha só calcula com os dados de `Cad_Is_Produto_Ficha` (teor alcoólico, vintena, preço tabelado). Qualquer NCM que ganhe linha no futuro diz aqui se precisa de ficha; falso = a NCM e o valor da operação bastam. |
-| **Teor_Alcoolico_Minimo_Percentual** | *número, opcional* | Revisão 43 (documento 216, seção 6.3; D-N575): Teor alcoólico mínimo (exclusivo) da linha: 14 na bebida do código 2206.00.90 com teor acima de 14% (MP 1.399, Anexo IV). |
+| **Teor_Alcoolico_Minimo_Percentual** | *número, opcional* | Revisão 43 (documento 216, seção 6.3; D-N575): Teor alcoólico mínimo (exclusivo) da linha: 14 na bebida do código 2206.00.90 com teor acima de 14% (Lei 15.588/2026, Anexo IV). |
 | **Teor_Alcoolico_Maximo_Percentual** | *número, opcional* | Revisão 43 (documento 216, seção 6.3; D-N575): Teor alcoólico máximo (exclusivo) da linha: 8 na bebida refrescante do código 2208.90.00 (Anexo IV). |
 | **ID_Condicao_Produto_Is** | *referência (Cad_Classe_Sistema, domínio = condicao_produto_is), opcional* | Revisão 43 (documento 216, seção 6.3; D-N575): A condição do produto que esta linha trata (vinho da madeira, aguardente de melaço, cigarro feito à mão). O Ex da Tipi escolhe a linha; a condição e o teor da ficha são conferência. |
 | **Aliquota_Maxima_Percentual** | *número, opcional* | Revisão 43 (documento 216, seção 6.3; D-N575): O teto que a lei impõe à linha: 0,25% nos bens minerais extraídos (LC 214, art. 422, § 2º). |
@@ -2070,6 +2201,8 @@ com a empresa, em qualquer papel.
 corrigidos ou atualizados ao longo do tempo mantendo o mesmo
 ID_Participante.*
 
+*Único: (Documento_Principal) quando preenchido e versão vigente.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Participante** | *identificador* | Chave de negócio estável --- nunca muda, mesmo quando dados cadastrais mudam. |
@@ -2077,7 +2210,7 @@ ID_Participante.*
 | **Tipo_Pessoa** | *enumeração {PF, PJ}* | Determina quais campos e validações se aplicam adiante. |
 | **Nome_Razao_Social** | *texto* | Nome civil ou razão social. |
 | **Nome_Fantasia** | *texto, opcional* | Adicionado na revisão 41 --- já vem do cartão CNPJ no auto-cadastro. |
-| **Documento_Principal** | *código (14) --- CNPJ alfanumérico quando PJ* | CPF ou CNPJ, conforme Tipo_Pessoa; para participante internacional, o equivalente do país de origem. Revisão 41: quando PJ, segue o tipo lógico CNPJ (seção 2.5) --- letras e números nas 12 primeiras posições, 2 dígitos verificadores numéricos, sem máscara, com o novo cálculo do dígito verificador. |
+| **Documento_Principal** | *código (14), opcional --- CNPJ alfanumérico quando PJ* | **Só CPF ou CNPJ**, conforme Tipo_Pessoa, com o dígito verificador conferido; **vazio** para quem não tem nenhum dos dois. Revisão 41: quando PJ, segue o tipo lógico CNPJ (seção 2.5) --- letras e números nas 12 primeiras posições, 2 dígitos verificadores numéricos, sem máscara, com o novo cálculo do dígito verificador. Revisão 88 (documento 332; D-N907: Q332-4; D-N904): deixa de guardar o número do país de origem, que passa a Cad_Participante_Documento_Fiscal com o país emissor. O critério é **ter o documento**, não a residência: estrangeiro com CPF ou CNPJ preenche este campo. O residente continua obrigado a tê-lo, por regra do ERP (DP1). |
 | **ID_Pais_Origem** | *referência (Cad_Pais)* | Necessário para mercado nacional e internacional, inclusive tratamento fiscal diferenciado. |
 | **Condicao_Residencia** | *enumeração {residente, nao_residente}, opcional* | Revisão 21 (D-N345): Resposta à Q100-3: a condição **está no cadastro**. Quando vazio, o ERP **presume** não residente se o endereço principal é de outro país e o participante não tem documento brasileiro, e lista os presumidos para o contador confirmar. Não residente exige ID_Pais_Origem preenchido e diferente do Brasil; sem isso a classificação não se conclui (regra 3). O participante tem vigência, então o país vale pela data da operação. |
 | **ID_Grupo_Economico** | *referência (Cad_Grupo_Economico, opcional)* | Se o participante faz parte de um Grupo Econômico, e qual --- usado para consolidar exposição de crédito entre participantes do mesmo grupo. |
@@ -2085,7 +2218,7 @@ ID_Participante.*
 | **ID_Participante_Vendedor_Principal** | *referência (Cad_Participante, opcional)* | Adicionado nesta revisão (15), pedido pela especificação do módulo Fase 1 CRM & Vendas: aplicável quando este participante é cliente --- o vendedor de conta responsável por ele. Quando preenchido, uma nova cotação deste cliente já nasce atribuída a ele, em vez de cair na fila de cotações sem vendedor. Campo simples, sem vigência própria --- Alberto foi explícito que não há uma máquina de estados de titular/disponibilidade aqui (ver Vendedor_Suplente, abaixo). |
 | **ID_Participante_Vendedor_Suplente** | *referência (Cad_Participante, opcional)* | Adicionado nesta revisão (15): o vendedor substituto deste cliente, para cobertura em caso de falta/férias do principal. Não depende de nenhum evento formal de indisponibilidade registrado no sistema --- Alberto foi explícito: \"o suplente pode entrar a qualquer momento, uma demora do principal o suplente já pode atuar\". Na prática, principal e suplente têm visibilidade/permissão simultânea sobre o cliente, sem estado de titularidade exclusiva. |
 | **Origem_Cadastro** | *enumeração {manual, auto_receita, auto_jucesp, auto_jucerj, \...}* | Registra se o dado veio de busca automática em órgão oficial ou digitação manual. |
-| **CNPJ_Raiz** | *código (8), opcional, calculado* | Adicionado nesta revisão (17), pedido pela especificação do módulo Fase 2 Contas a Pagar/Receber: os 8 primeiros caracteres de Documento_Principal (\"caracteres\", e não \"dígitos\", desde a revisão 41 --- CNPJ alfanumérico) quando Tipo_Pessoa=PJ --- preenchido/recalculado automaticamente pelo sistema, nunca digitado nem exibido ao usuário; vazio para PF. Denormalizado especificamente para facilitar consulta/junção (mesmo padrão já usado em Mov_Lancamento.ID_Filial) --- identifica participantes que são matriz/filiais da mesma empresa, usado para consolidar crédito não-financeiro e limite de crédito entre CNPJs de uma mesma raiz quando não há Grupo Econômico cadastrado (Fase 2). |
+| **CNPJ_Raiz** | *código (8), opcional, calculado* | Adicionado nesta revisão (17), pedido pela especificação do módulo Fase 2 Contas a Pagar/Receber: os 8 primeiros caracteres de Documento_Principal (\"caracteres\", e não \"dígitos\", desde a revisão 41 --- CNPJ alfanumérico) quando Tipo_Pessoa=PJ --- preenchido/recalculado automaticamente pelo sistema, nunca digitado nem exibido ao usuário; vazio para PF. Denormalizado especificamente para facilitar consulta/junção (mesmo padrão já usado em Mov_Lancamento.ID_Filial) --- identifica participantes que são matriz/filiais da mesma empresa, usado para consolidar crédito não-financeiro e limite de crédito entre CNPJs de uma mesma raiz quando não há Grupo Econômico cadastrado (Fase 2). Revisão 88 (documento 332; D-N907: Q332-4): só é calculado quando Documento_Principal está preenchido com um CNPJ; o participante sem CNPJ não tem raiz e não se agrupa por ela. |
 | **Indicador_Matriz** | *booleano, opcional* | Novo na revisão 5 (documento 50, D-N117). Só para pessoa jurídica: indica o estabelecimento principal (matriz) da raiz do CNPJ. Nasce marcado quando a ordem do CNPJ é 0001; o usuário (ou a consulta cadastral, quando houver) corrige se a matriz mudou, porque a Receita diz que o 0001 só indica a matriz na geração e que uma filial pode virar matriz. Propagar_Limite_Credito e qualquer regra de matriz usam este indicador, e não o sufixo 0001. Não se infere UF, natureza jurídica nem matriz das letras ou do sufixo. |
 | **Propagar_Limite_Credito** | *booleano, opcional* | Adicionado na revisão 24, pedido pela consolidação do módulo Fase 2 Contas a Pagar/Receber: preenchido só na matriz (o participante com Indicador_Matriz verdadeiro; revisão 5, D-N117: antes era o que tinha a ordem "0001" no Documento_Principal), decide se o Limite_Credito dela é propagado ou somado às filiais de mesmo CNPJ_Raiz sem Grupo Econômico cadastrado. Antes da revisão 24 a propagação por CNPJ_Raiz era assumida automática; Alberto esclareceu que não é, e que o campo explícito decide. |
 | **Regime_Tributario** | *enumeração {lucro_real, lucro_presumido, simples_nacional, mei}, opcional* | Adicionado na revisão 23, pedido pela consolidação da Fase 2 Contabilidade & Fiscal (seção 7): aplicável quando este participante é a própria Mlegate ou um cliente/fornecedor cujo regime precisa ser conhecido para decidir a apuração de tributos. Confirmado por Alberto que Simples Nacional é necessidade real, não hipótese. Valor mei acrescentado nesta revisão (34), fechando uma lacuna já referenciada em prosa na Fase 2 Contabilidade & Fiscal (Split Payment e DeRE mencionam MEI, mas não havia como marcar estruturalmente um participante como MEI). Revisão 43 (Bloco 2): o regime continua sendo guardado só aqui, com vigência, e vale para a matriz e as filiais; o CRT da NF-e (1, 2, 3 ou 4) deixa de ser um dado e é derivado do regime mais o excesso de sublimite (Cad_Filial_Perfil_Fiscal, Contabilidade & Fiscal). |
@@ -2131,6 +2264,9 @@ vigente durante toda a sua janela.*
 | **Complemento** | *texto, opcional* | --- |
 | **Bairro** | *texto, opcional* | Obrigatório para endereço no Brasil. |
 | **ID_Municipio** | *referência (Cad_Municipio, opcional)* | Obrigatório para endereço no Brasil. O estado sai do município --- não há mais ID_Estado no endereço (revisão 41). |
+| **Latitude** | *número, opcional* | Revisão 115 (documento 415, versão 7): o ponto do endereço no mapa. Vazio: o ERP usa o do CEP (PE10). |
+| **Longitude** | *número, opcional* | Revisão 115 (documento 415, versão 7): --- |
+| **Origem_Localizacao** | *enumeração {entrega_confirmada, mapa, digitada}, opcional* | Revisão 115 (documento 415, versão 7): `entrega_confirmada`: veio do comprovante de uma entrega já feita. É a melhor. `mapa`: a pessoa marcou ou o serviço de mapa achou. |
 | **ID_Pais** | *referência (Cad_Pais)* | --- |
 | **Cidade_Exterior** | *texto, opcional* | Só para endereço fora do Brasil --- segue a regra da NF-e (município 9999999, \"EXTERIOR\", UF \"EX\"), sem cadastrar municípios estrangeiros. |
 | **Regiao_Exterior** | *texto, opcional* | Estado, província ou região no exterior. |
@@ -2258,10 +2394,10 @@ situação cadastral, sem trocar o participante.*
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Inscricao** | *identificador* | --- |
 | **ID_Participante** | *referência (Cad_Participante) --- identidade* | --- |
-| **Tipo_Inscricao** | *enumeração {estadual, estadual_substituto, municipal, suframa, nire, caepf, cnpj_pessoa_fisica, bacen, susep, cvm, antt, tse}* | Alterado na revisão 3 (documento 37). Tipo da inscrição; caepf é o cadastro de atividade econômica da pessoa física (produtor rural, LCDPR). O CNO não entra aqui: fica em Cad_Cno_Obra. Revisão 25 (D-N393, documento 116, Q116-5, respondida por Alberto em 27/10/2026): cnpj_pessoa_fisica guarda o CNPJ próprio que a pessoa física contribuinte terá a partir de 1º/1/2027 (art. 105, § 4º-A); o número cabe em Numero_Inscricao, com vigência, e o ERP guarda o CPF e o CNPJ da pessoa física. A data de início é parâmetro com vigência (B0a), e o formato do número ainda não foi publicado. Revisão 34 (documento 183, seção 4.1; D-N495): bacen, susep, cvm, antt e tse, para o registro 0007 da ECD (outras inscrições do participante). |
+| **Tipo_Inscricao** | *enumeração {estadual, estadual_substituto, municipal, suframa, nire, caepf, cnpj_pessoa_fisica, bacen, susep, cvm, antt, tse} --- identidade* | Alterado na revisão 3 (documento 37). Tipo da inscrição; caepf é o cadastro de atividade econômica da pessoa física (produtor rural, LCDPR). O CNO não entra aqui: fica em Cad_Cno_Obra. Revisão 25 (D-N393, documento 116, Q116-5, respondida por Alberto em 27/10/2026): cnpj_pessoa_fisica guarda o CNPJ próprio que a pessoa física contribuinte terá a partir de 1º/1/2027 (art. 105, § 4º-A); o número cabe em Numero_Inscricao, com vigência, e o ERP guarda o CPF e o CNPJ da pessoa física. A data de início é parâmetro com vigência (B0a), e o formato do número ainda não foi publicado. Revisão 34 (documento 183, seção 4.1; D-N495): bacen, susep, cvm, antt e tse, para o registro 0007 da ECD (outras inscrições do participante). Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **ID_Estado** | *referência (Cad_Estado, opcional) --- identidade* | UF da inscrição --- estadual, estadual_substituto e nire. |
 | **ID_Municipio** | *referência (Cad_Municipio, opcional) --- identidade* | Município da inscrição municipal. |
-| **Numero_Inscricao** | *código (até 15), opcional* | Vazio quando o participante é isento ou não contribuinte. |
+| **Numero_Inscricao** | *código (até 15), opcional --- identidade* | Vazio quando o participante é isento ou não contribuinte. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Indicador_IE** | *enumeração {contribuinte, isento, nao_contribuinte}, opcional* | Só em Tipo_Inscricao = estadual --- é o indicador da IE do destinatário na NF-e. |
 | **Situacao_Habilitacao_Icms** | *enumeração {habilitado, nao_habilitado, desconhecido}, opcional* | Revisão 50 (documento 234; D-N604): Q231-2 (a), NT 2026.007 v1.11: situação da inscrição estadual como contribuinte do ICMS na UF (cSitIE do Cadastro Centralizado de Contribuintes, CCC). Só em `Tipo_Inscricao` = estadual. Alimenta a decisão do contribuinte exclusivo do IBS/CBS (`Cad_Filial_Perfil_Fiscal.Contribuinte_Exclusivo_Ibs_Cbs`) e as conferências do local de retirada e do de entrega (5AF15-12 e 5BG15-12, rejeições 167 e 175: IE não ativa na UF). Vazio vale desconhecido. O CCC é base das SEFAZ e não tem serviço para o emitente: o valor vem da consulta de contribuinte (`Mov_Consulta_Cadastro_Externo`, fonte contribuinte_icms) ou de ajuste manual (leitura minha). |
 | **ID_Junta_Comercial** | *referência (Cad_Junta_Comercial, opcional)* | Só em Tipo_Inscricao = nire --- o NIRE, atribuído pela Junta Comercial, também alimenta o bloco de identificação da ECD. |
@@ -2323,10 +2459,13 @@ usuário fez com ele.
 | **ID_Usuario** | *referência (Cad_Usuario)* | --- |
 | **Situacao_Retorno** | *enumeração {sucesso, nao_encontrado, erro_fonte}* | --- |
 | **ID_Documento** | *referência (Cad_Documento, opcional)* | O retorno completo da fonte, guardado no GED (seção 11). |
+| **ID_Fonte_Externa** | *referência (Cad_Fonte_Externa), opcional* | Novo na revisão 79 (documento 303; Q303-3): o **registro de plug-in** da fonte consultada (família `consulta_cadastral`). A enumeração `Fonte` continua, para não quebrar o que já está aplicado; o campo novo é a ponte. |
 
 *Revisão 50 --- campos alterados: Fonte.*
 
 *Revisão 53 --- campos alterados: Chave_Consultada; valores de enumeração novos: Fonte (+ccg_gtin).*
+
+*Revisão 79 --- campo novo: ID_Fonte_Externa (documento 303; Q303-3).*
 
 Mov_Consulta_Cadastro_Externo_Campo
 
@@ -2377,6 +2516,8 @@ mais de um, cada um com sua própria vigência.
 *Vigência: sim --- mesmo padrão de Cad_Participante_Endereco: um e-mail
 antigo não é apagado quando um novo é cadastrado, só encerra sua
 vigência.*
+
+*Único: (ID_Participante, Email) quando versão vigente.*
 
   --------------------- --------------------- ----------------------------------------
   **Campo**             **Tipo lógico**       **Descrição / regra**
@@ -2485,6 +2626,8 @@ trocar de conta, o cadastro anterior não é apagado, só encerra sua
 vigência, preservando a rastreabilidade de remessas já geradas com os
 dados antigos.*
 
+*Único: (ID_Participante, ID_Instituicao_Financeira, Agencia, Conta, Digito_Conta, Tipo_Conta, Iban, Codigo_Roteamento, Chave_Pix, Vigencia_Inicio); (ID_Participante, Vigencia_Inicio) quando Principal igual a verdadeiro.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Dados_Bancarios** | *identificador* | --- |
@@ -2520,6 +2663,8 @@ participante pode ser cliente e fornecedor ao mesmo tempo.
 *Vigência: sim --- uma classe pode ser encerrada (ex.: deixou de ser
 fornecedor) sem apagar o histórico de que já foi.*
 
+*Único: (ID_Participante, Classe, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Participante_Classe** | *identificador* | Adicionado na revisão 41 (chave primária declarada). Único por (ID_Participante, Classe, Vigencia_Inicio). |
@@ -2543,13 +2688,16 @@ genérico de classes de sistema.
 
 *Vigência: sim.*
 
+*Único: (ID_Participante, ID_Tipo_Documento, ID_Pais_Emissor, ID_Estado_Emissor, Orgao_Emissor, Valor, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Documento_Fiscal** | *identificador* | --- |
 | **ID_Participante** | *referência (Cad_Participante)* | --- |
 | **ID_Tipo_Documento** | *referência (Cad_Classe_Sistema, domínio = tipo_documento_fiscal)* | Ex.: inscrição estadual, inscrição municipal, ou um equivalente próprio de outro país --- cresce conforme o país de operação exigir, sem alterar esta tabela. Revisão 45: ganha valores para os documentos pessoais do S-2200 (RG, CTPS, CNH, RIC, registro de classe, RNE ou CRNM). O nome do domínio continua; um documento pessoal também é documento de identificação para fins fiscais. |
-| **Valor** | *código (até 40)* | Alterado na revisão 3 (documento 34). Número do documento. Passa de 20 para 40 posições por causa do NIF (número de identificação fiscal estrangeiro, até 40 posições na NFS-e v1.01). |
-| **Orgao_Emissor** | *texto* | --- |
+| **Valor** | *código (até 40), opcional* | Alterado na revisão 3 (documento 34). Número do documento. Passa de 20 para 40 posições por causa do NIF (número de identificação fiscal estrangeiro, até 40 posições na NFS-e v1.01). Revisão 88 (documento 332; D-N907: Q332-4): vazio só quando o Motivo_Nao_Nif está preenchido. |
+| **Orgao_Emissor** | *texto (20), opcional* | Revisão 88 (documento 332; D-N907: Q332-4): vazio no NIF, que é identificado pelo país. Revisão 89 (documento 334; D-N911): tamanho dado porque o campo entra na chave. |
+| **ID_Pais_Emissor** | *referência (Cad_Pais), opcional* | Revisão 88 (documento 332; D-N907: Q332-4; D-N904): o país que emitiu o documento. **Obrigatório no nif e no documento estrangeiro.** O documento de fora é comparado por **país, tipo e número**, nunca só pelo número (DP3). |
 | **Data_Emissao** | *data, opcional* | Novo. |
 | **ID_Estado_Emissor** | *referência (Cad_Estado, opcional)* | Novo. |
 | **Data_Validade** | *data, opcional* | Novo. Usado na CNH e no registro de classe. |
@@ -2584,6 +2732,7 @@ com Tipo_Endereco = residencial.
 
 Cad_Participante_Dados_Pessoa_Fisica
 
+**Uma pessoa, um conjunto de dados vigente por vez** (revisão 89).
 Nova na revisão 45 (Bloco 3 da validação geral). Extensão 1:1 de
 Cad_Participante, só para pessoa física. Recebe Sexo e Cor_Raca, que
 saem de Cad_Participante.
@@ -2591,9 +2740,12 @@ saem de Cad_Participante.
 *Vigência: sim --- estado civil, grau de instrução e nome social mudam
 ao longo da vida.*
 
+*Único: (ID_Participante, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
-| **ID_Participante** | *referência (Cad_Participante) --- chave primária compartilhada* | Extensão 1:1. |
+| **ID_Dados_Pessoa_Fisica** | *identificador* | Revisão 89 (documento 334; D-N911: Q334-1): chave primária própria. Antes a chave era só a pessoa ou o par, e o banco recusava a segunda versão. |
+| **ID_Participante** | *referência (Cad_Participante)* | A pessoa. Um conjunto de dados vigente por vez. |
 | **Nome_Social** | *texto, opcional* | nmSoc do S-2200. |
 | **Sexo** | *enumeração {M, F}, opcional* | Movido de Cad_Participante. Alimenta a Lei 14.611/2023. Revisão 13 (documento 75, D-N222): obrigatório por validação quando a pessoa tem vínculo (S-2200); continua opcional para as demais pessoas. |
 | **Cor_Raca** | *enumeração {branca, preta, parda, amarela, indigena, nao_informada}, opcional* | Movido de Cad_Participante. Dado sensível (LGPD art. 11). Revisão 13 (documento 75, D-N222): obrigatório por validação quando a pessoa tem vínculo (S-2200); continua opcional para as demais pessoas. |
@@ -2671,9 +2823,12 @@ estrangeiro (trabEstrangeiro do S-2200).
 
 *Vigência: sim.*
 
+*Único: (ID_Participante, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
-| **ID_Participante** | *referência (Cad_Participante) --- chave primária compartilhada* | Extensão 1:1. |
+| **ID_Participante_Estrangeiro** | *identificador* | Revisão 89 (documento 334; D-N911: Q334-1): chave primária própria. Antes a chave era só a pessoa ou o par, e o banco recusava a segunda versão. |
+| **ID_Participante** | *referência (Cad_Participante)* | A pessoa. Um conjunto de dados vigente por vez. |
 | **Data_Chegada_Brasil** | *data, opcional* | --- Revisão 13 (documento 75, D-N222): obrigatória nas condições do S-2200 quando a pessoa é estrangeira com vínculo. |
 | **ID_Classe_Condicao** | *referência (Cad_Classe_Sistema, domínio = classe_condicao_estrangeiro)* | Condição de ingresso e permanência. |
 | **Tempo_Residencia** | *enumeração {indeterminado, determinado}, opcional* | Revisão 13 (D-N219): tmpResid do S-2200: 1 prazo indeterminado, 2 prazo determinado. Obrigatório para admissão a partir de 19/07/2021; com prazo indeterminado a condição de ingresso não pode ser 2 nem 5, e com prazo determinado não pode ser 1. |
@@ -2710,6 +2865,8 @@ de cargo não precisa coincidir com uma mudança salarial.
 
 *Vigência: sim --- vigência própria, independente das demais tabelas de
 histórico do colaborador.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
 
   ------------------------ ----------------------- ----------------------------------------
   **Campo**                **Tipo lógico**         **Descrição / regra**
@@ -2808,6 +2965,8 @@ do tempo própria, independente de cargo ou salário.
 *Vigência: sim --- vigência própria, independente das demais tabelas de
 histórico do colaborador.*
 
+*Único: (ID_Vinculo, Vigencia_Inicio).*
+
   ------------------------------- ------------------------------- ----------------------------------------
   **Campo**                       **Tipo lógico**                 **Descrição / regra**
 
@@ -2886,6 +3045,8 @@ transferência de filial não tinha onde nascer.
 *Vigência: sim --- vigência própria, independente das demais tabelas de
 histórico do colaborador.*
 
+*Único: (ID_Vinculo, Vigencia_Inicio).*
+
   ------------------------- ----------------------- ------------------------------------------------
   **Campo**                 **Tipo lógico**         **Descrição / regra**
 
@@ -2958,6 +3119,8 @@ retroativamente.
 histórico do colaborador; ver descrição acima sobre por que isso importa
 especificamente para comissão.*
 
+*Único: (ID_Participante, Vigencia_Inicio).*
+
   ------------------------------ ---------------------- ----------------------------------------
   **Campo**                      **Tipo lógico**        **Descrição / regra**
 
@@ -3001,6 +3164,8 @@ própria, independente de cargo ou departamento.
 
 *Vigência: sim --- vigência própria, independente das demais tabelas de
 histórico do colaborador.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
 
   ------------------------------- ------------------------------- ----------------------------------------
   **Campo**                       **Tipo lógico**                 **Descrição / regra**
@@ -3174,12 +3339,11 @@ ID_Produto_Servico.*
 | **Sujeito_Imposto_Seletivo** | *booleano, opcional* | Adicionado nesta revisão (23), pedido pela consolidação da Fase 2 Contabilidade & Fiscal (seção 5): indica se este produto/serviço está sujeito ao Imposto Seletivo (o \"imposto do pecado\" --- cigarros, bebidas alcoólicas, veículos a combustão, entre outros). Cadastro aberto em vez de lista fixa no código, já que a lei complementar pode ampliar/detalhar o rol de produtos alcançados ao longo do tempo. Desde a revisão 42, derivado do NCM (Cad_NCM_Imposto_Seletivo, seção 3): vazio = herda do NCM; preenchido = sobreposição no produto. Revisão 36 (documento 196, Q196-11; D-N526): passa a ser derivado do NCM (bens, pela tabela Cad_NCM_Imposto_Seletivo) ou da NBS (serviços do Anexo XVII, pela lista legal do tipo imposto_seletivo), e não digitado; o ERP avisa quando o NCM do produto não acha linha. Para fumígenos e bebidas alcoólicas, que só são tributados em embalagem primária (art. 409, § 2º), o Motor avisa para conferir a embalagem, sem campo. |
 | **ID_Cprb_Atividade** | *referência (Cad_Cprb_Atividade, Contabilidade & Fiscal, opcional)* | Adicionado na revisão 46 (Bloco 4). A atividade da Tabela 09 da Reinf em que a receita do produto ou serviço entra na contribuição previdenciária sobre a receita bruta (R-2060). |
 | **Tipo_Servico_Agencia** | *enumeração {intermediacao, fornecimento_direto}, opcional* | Revisão 31 (documento 150, seção 6.4, Q150-11; D-N468 e D-N469): Só nos serviços de agência de turismo. Resposta à Q94-4 (D-N389): o campo entra no cadastro, não no repasse. |
-| **Codigo_Item** | *código (até 60)* | Novo na revisão 3 (documento 44). Código do item na escrituração (0200.COD_ITEM): único por empresa e não reutilizável; fecha a lacuna 1 do doc 37. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
-*Revisão 3 --- campos novos (documento 44): Codigo_Item.*
+*Revisão 3 --- campos novos (documento 44): Codigo_Item.* *Revisão 88 --- campo que sai: Codigo_Item, que passa a Cad_Produto_Servico_Empresa (anexo, seção 60).*
 
 *Revisão 31 --- campos novos: Tipo_Servico_Agencia.*
 
@@ -3193,6 +3357,8 @@ por não ser um bem físico.
 *Vigência: sim --- NCM e unidade podem mudar sem trocar o
 ID_Produto_Servico.*
 
+*Único: (ID_Produto_Servico, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Dados_Produto** | *identificador* | Adicionado na revisão 41 (chave primária declarada). Único por (ID_Produto_Servico, Vigencia_Inicio). |
@@ -3202,14 +3368,15 @@ ID_Produto_Servico.*
 | **ID_Ex_Tipi** | *referência (Cad_NCM_Ex_Tipi, opcional)* | Novo na revisão 42: quando o produto se enquadra num Ex da TIPI do seu NCM. |
 | **ID_Lista_Legal_Item_Ex** | *referência (Cad_Lista_Legal_Item), opcional* | Revisão 51 (documento 235; D-N612): Q235-7: o Ex-tarifário de autopeça não produzida em que o produto se enquadra (item de `Cad_Lista_Legal_Item` do tipo `autopecas_nao_produzidas`), como `ID_Ex_Tipi` faz com a Tipi. Preenchido só nos produtos a que isso interessa (D-N608: o produto é um só, em `Cad_Produto_Servico`; para casos específicos como autopeças só entram atributos, nunca uma lista paralela de produtos). O NCM do produto (`ID_Classificacao_NCM`) tem que ser o do item da lista; senão o Motor avisa. Vazio: o Motor lista os Ex vigentes do NCM e o usuário escolhe na importação. Aponta para a identidade do item, que vale em toda versão; o Motor confere a vigência na data do fato. |
 | **ID_Origem_Mercadoria** | *referência (Cad_Classe_Sistema, domínio = origem_mercadoria)* | Adicionado na revisão 43 (Bloco 2). Tabela A do ICMS, de 0 a 8. Obrigatória em todo item; hoje está embutida no texto do CST --- passa a ser atributo do produto e do item da nota. |
-| **Gtin** | *código (até 14), opcional* | Adicionado na revisão 43 (Bloco 2). GTIN-8, 12, 13 ou 14. Vazio = a nota sai com \"SEM GTIN\". |
+| **Gtin** | *código (até 14), opcional* | Adicionado na revisão 43 (Bloco 2). GTIN-8, 12, 13 ou 14. Vazio = a nota sai com \"SEM GTIN\". Revisão 89 (documento 334; D-N911: Q334-7): cada embalagem é um produto e tem o seu. O ERP recusa o mesmo código em dois produtos da mesma empresa (EB4). |
 | **Gtin_Tributavel** | *código (até 14), opcional* | Adicionado na revisão 43 (Bloco 2). GTIN da unidade tributável, quando diferente da comercial. |
-| **Codigo_Barras_Comercial** | *código (até 30), opcional* | Revisão 49 (documento 229; D-N600): Q229-1: cBarra (NT 2020.005 v1.20): código de barras da unidade comercial que **não é GTIN**, de 3 a 30 caracteres, sem validação de dígito. `Gtin` guarda só o GTIN. Segue o campo de mesmo nome de `Mov_Nota_Fiscal_Saida_Item` (revisão 47). |
+| **Codigo_Barras_Comercial** | *código (até 30), opcional* | Revisão 49 (documento 229; D-N600): Q229-1: cBarra (NT 2020.005 v1.20): código de barras da unidade comercial que **não é GTIN**, de 3 a 30 caracteres, sem validação de dígito. `Gtin` guarda só o GTIN. Segue o campo de mesmo nome de `Mov_Nota_Fiscal_Saida_Item` (revisão 47). Revisão 89 (documento 334; D-N911: Q334-7): vale a mesma regra do Gtin (EB4). |
 | **Codigo_Barras_Tributavel** | *código (até 30), opcional* | Revisão 49 (documento 229; D-N600): Q229-1: cBarraTrib (NT 2020.005 v1.20): código de barras da unidade tributável que não é GTIN, de 3 a 30 caracteres, sem validação de dígito. `Gtin_Tributavel` guarda só o GTIN. |
 | **ID_Cest** | *referência (Cad_Cest, opcional)* | Adicionado na revisão 43 (Bloco 2). Obrigatório em item sujeito a substituição tributária. Sugerido pelo NCM (Cad_Cest_Classificacao). |
 | **ID_Produto_Anp** | *referência (Cad_Produto_Anp, opcional)* | Novo na revisão 3 (documento 43). Produto da ANP (combustíveis, lubrificantes, petróleo); casa com o Indicador_Combustivel do CFOP. |
 | **Peso_Liquido** | *número, opcional* | Adicionado na revisão 43 (Bloco 2). Em quilos --- volumes da NF-e e Expedição. |
 | **Peso_Bruto** | *número, opcional* | Adicionado na revisão 43 (Bloco 2). Em quilos. |
+| **Volume_M3** | *número, opcional* | Revisão 115 (documento 415, versão 7): quanto uma unidade ocupa no caminhão, com a embalagem. Vazio: a rota confere só o peso (PE13). |
 | **ID_Unidade_Tributavel** | *referência (Cad_Unidade_Medida, opcional)* | Adicionado na revisão 43 (Bloco 2). Vazio = a própria unidade comercial. Diferente = usar Cad_Produto_Servico_Conversao_Unidade. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
@@ -3232,6 +3399,8 @@ edição do SH diferente entre os países ou classificação divergente.
 
 *Vigência: sim --- a classificação muda com a edição do SH ou por
 reclassificação no país.*
+
+*Único: (ID_Produto_Servico, ID_Nomenclatura, Vigencia_Inicio).*
 
   ------------------------------- --------------------------------- ----------------------------------------
   **Campo**                       **Tipo lógico**                   **Descrição / regra**
@@ -3278,6 +3447,8 @@ seção 8 (Motor de regras) para a decisão que os substitui.
 
 *Vigência: sim --- NBS pode mudar sem trocar o ID_Produto_Servico.*
 
+*Único: (ID_Produto_Servico, Vigencia_Inicio).*
+
   --------------------------- ----------------------------------- ----------------------------------------
   **Campo**                   **Tipo lógico**                     **Descrição / regra**
 
@@ -3320,6 +3491,8 @@ municipal ↔ NBS).
 *Vigência: sim --- o código pode mudar por atualização da lista de
 serviços daquele município, independente do NBS.*
 
+*Único: (ID_Produto_Servico, ID_Municipio, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Codigo_Municipal** | *identificador* | Adicionado na revisão 41 (chave primária declarada). Único por (ID_Produto_Servico, ID_Municipio, Vigencia_Inicio). |
@@ -3345,7 +3518,9 @@ Cad_Produto_Servico_Conversao_Unidade
 Nova na revisão 43 (Bloco 2). Conversão entre a unidade comercial e a
 tributável de um produto --- registro 0220 da EFD ICMS/IPI.
 
-*Vigência: sim --- o fator pode mudar por embalagem ou fornecedor.*
+*Vigência: sim --- a conversão pode ser aberta e encerrada, mas **o fator de uma unidade não muda**: fator novo é unidade nova (revisão 89, regra EB5, anexo, seção 61).*
+
+*Único: (ID_Produto_Servico, ID_Unidade_Origem, ID_Unidade_Destino, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -3353,8 +3528,8 @@ tributável de um produto --- registro 0220 da EFD ICMS/IPI.
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
 | **ID_Unidade_Origem** | *referência (Cad_Unidade_Medida)* | --- |
 | **ID_Unidade_Destino** | *referência (Cad_Unidade_Medida)* | --- |
-| **Fator** | *número* | Quantidade na unidade de destino por unidade de origem. |
-| **Codigo_Barras** | *código (até 14), opcional* | Revisão 32 (documento 175, seção 8.1; D-N480; Q175-1 a Q175-9 pela recomendação): COD_BARRA do 0220: o código de barras da unidade convertida (a conversão não tinha GTIN próprio). |
+| **Fator** | *número* | Quantidade na unidade de destino por unidade de origem. Revisão 89 (documento 334; D-N911: Q334-6): caixa com 12 e caixa com 24 são unidades diferentes (CX12, CX24). A embalagem vendida ou estocada separadamente não entra aqui: é produto próprio (EB1). |
+| **Codigo_Barras** | *código (até 14), opcional* | Revisão 32 (documento 175, seção 8.1; D-N480; Q175-1 a Q175-9 pela recomendação): COD_BARRA do 0220: o código de barras da unidade convertida (a conversão não tinha GTIN próprio). Revisão 89 (documento 334; D-N911: Q334-6): não faz parte da chave; a mesma unidade não se repete no produto, nem com código de barras diferente. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -3407,6 +3582,8 @@ ser feito em qualquer nível da árvore do NCM e vale para todos os
 descendentes (mesmo critério do Imposto Seletivo, revisão 42).
 
 *Vigência: sim --- o convênio muda a lista por ato.*
+
+*Único: (ID_Cest, ID_Classificacao, Vigencia_Inicio).*
 
   --------------------------- --------------------------------- ----------------------------------------
   **Campo**                   **Tipo lógico**                   **Descrição / regra**
@@ -3473,12 +3650,15 @@ itens conforme a necessidade da empresa.
 histórico de vigência formal, diferente dos cadastros oficiais
 externos.*
 
+*Único: (Sigla, Origem_Tabela).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Unidade_Medida** | *identificador* | --- |
 | **Sigla** | *texto* | Desmembrado do antigo \"Sigla / Nome\" (revisão 41). Ex.: \"UN\", \"KG\", \"MT\", ou uma unidade própria que o usuário venha a cadastrar. |
 | **Nome** | *texto* | --- |
 | **Origem_Tabela** | *enumeração {comercial, utrib_comercio_exterior, ambas, propria}* | Revisão 45 (documento 222; D-N588): De qual tabela oficial a sigla vem (D-N588: Q221-9): a tabela de unidades comerciais da NF-e (61 siglas), a uTrib de comércio exterior (13), as duas (6 siglas coincidem: DUZIA, KG, M2, M3, PARES e TON) ou uma unidade própria cadastrada pelo usuário. As duas tabelas não são fundidas: UNID e UN, LITRO e LT, METRO e M, GRAMAS e G, K e QUILAT, MWH e MWHORA são a mesma coisa com siglas diferentes, e a equivalência é decisão do usuário. |
+| **ID_Unidade_Fci** | *referência (Cad_Classe_Sistema, domínio = unidade_fci), opcional* | Revisão 118 (documento 423): a abreviatura do manual da FCI. Vazio: o arquivo leva `99` (outras unidades), que a Fazenda aceita. |
 
 *Revisão 45 --- campos novos: Origem_Tabela.*
 
@@ -3490,6 +3670,8 @@ e sua hierarquia.
 
 *Vigência: não --- a estrutura de níveis é configuração, não histórico
 de valor.*
+
+*Único: (ID_Empresa, Nome_Nivel).*
 
   ------------------ -------------------------------------- ----------------------------------------
   **Campo**          **Tipo lógico**                        **Descrição / regra**
@@ -3746,9 +3928,10 @@ apenas o titular do ato.
 
 *Vigência: sim --- a habilitação tem início e fim. Para o REIDI, o
 início é a data da habilitação e o fim vem dos 5 anos do art. 5º,
-acrescidos do tempo entre a aprovação do projeto e a habilitação. Como a
-reforma tributária extingue PIS/COFINS em 2027, o fim de cada
-habilitação decide até quando o motor sugere a suspensão.*
+contados da habilitação do titular, sem acréscimo (IN RFB 2.121/2022,
+art. 660; revisão 93, documento 348). A suspensão é de PIS e Cofins até
+28/02/2027 (revisão 101; era 31/12/2026) e de CBS e IBS depois, com os mesmos 5 anos (LC 214, art.
+106). O fim de cada habilitação decide até quando o motor a sugere.*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -3758,16 +3941,17 @@ habilitação decide até quando o motor sugere a suspensão.*
 | **ID_Tipo_Regime_Especial** | *referência (Cad_Classe_Sistema, domínio = tipo_regime_especial_federal)* | REIDI, REPES e demais. |
 | **Numero_Habilitacao** | *código (até 30)* | O número do ato da Receita Federal que concedeu a habilitação ou a co-habilitação. A nota cita esse número. Revisão 35 (documento 189, Q189-3; D-N513): na suspensão do IPI da IN RFB 2.324/2026, o número do ADE da pessoa jurídica preponderantemente exportadora (arts. 10 a 17), emitido para o CNPJ do estabelecimento matriz e válido para todos os estabelecimentos; na informação do fabricante preponderante (arts. 6º, 7º, 9º e 19), o número do recibo de entrega da informação à DRF ou Derat. Revisão 39 (documento 202, seção 5.3, Q202-9; D-N541): no regime automotivo (tipo regime_automotivo), o número é o do ato concessório, que vem do MDIC e não da Receita Federal. Revisão 40 (documento 206, seção 5.6; D-N548): nos tipos mover e autopecas_nao_produzidas, o número é o do ato do MDIC (ato do Secretário; habilitação no Siscomex). |
 | **Tipo_Habilitacao** | *enumeração {habilitacao, co_habilitacao}* | Habilitação é do titular do projeto; co-habilitação é da empresa que executa a obra por empreitada contratada pelo titular (Decreto 6.144/2007, art. 5º, § 2º). |
-| **ID_Habilitacao_Principal** | *referência (Cad_Habilitacao_Regime_Especial, opcional)* | Na co-habilitação, a habilitação do titular do projeto. Obrigatória quando Tipo_Habilitacao = co_habilitacao. |
+| **ID_Habilitacao_Principal** | *referência (Cad_Habilitacao_Regime_Especial, opcional)* | Na co-habilitação, a habilitação do titular do projeto. Obrigatória quando Tipo_Habilitacao = co_habilitacao. Revisão 93 (documento 348): a co-habilitação tem o **prazo do próprio ato**, que não passa do prazo do titular. Cada prorrogação é uma versão nova. |
 | **ID_Contrato** | *referência (Cad_Gestao_Contrato, Fase 6, opcional)* | Na co-habilitação, o contrato de empreitada entre o titular e a executora. |
 | **ID_Setor_Infraestrutura** | *referência (Cad_Classe_Sistema, domínio = setor_infraestrutura_reidi, opcional)* | O setor da obra, conforme a lei e o decreto. Domínio aberto, porque a lista muda por lei. Só para o REIDI. |
 | **Situacao_Habilitacao** | *enumeração {ativa, suspensa, cancelada}* | Ativa é a única que aceita novas aquisições. Suspensa: os benefícios ficam suspensos para novas aquisições até a regularização. Cancelada: encerrada (a pedido ou de ofício). A mudança de situação abre nova linha de vigência. |
 | **Percentual_Minimo_Exportacao** | *número, opcional* | Só para o REPES: o percentual mínimo de exportação da receita bruta anual. 50 na Lei 11.196/2005 e na Lei 15.504/2026; o Decreto 5.712/2006 ainda cita 80 e 60, de redações antigas. Revisão 35 (documento 189, Q189-3; D-N513): passa a valer também para a pessoa jurídica preponderantemente exportadora da IN RFB 2.324/2026 (exportação superior a 50% da receita bruta total do ano anterior, art. 12); os 60% de preponderância do art. 21 ficam como regra de texto. O valor continua parâmetro com vigência. |
 | **Numero_Ato_Aprovacao** | *código (até 30), opcional* | Número da portaria do ministério que aprovou o projeto (REIDI), publicada no Diário Oficial. A nota cita esse número. |
-| **Data_Aprovacao_Projeto** | *data, opcional* | Entra no cálculo do prazo: o período entre a aprovação do projeto e a habilitação é acrescido aos 5 anos (art. 5º). |
-| **Data_Conclusao_Projeto** | *data, opcional* | Revisão 35 (documento 191, seção 5; D-N515: Q191-7): A conclusão do projeto: a prevista no ato de habilitação, atualizada pela real. O Motor avisa o prazo de 30 dias para pedir o cancelamento da habilitação ao REIDI depois do adimplemento (art. 3º do ADE de habilitação). O ERP não pede o cancelamento. |
+| **Data_Aprovacao_Projeto** | *data, opcional* | A data da portaria que aprovou o projeto. Revisão 93 (documento 348): **não acrescenta prazo**: o acréscimo só vale para quem já estava habilitado em dezembro de 2009 (Lei 11.488/2007, art. 5º, parágrafo único). |
+| **Data_Conclusao_Projeto** | *data, opcional* | Revisão 35 (documento 191, seção 5; D-N515: Q191-7): A conclusão do projeto: a prevista no ato de habilitação, atualizada pela real. O Motor avisa o prazo de 30 dias para pedir o cancelamento da habilitação ao REIDI depois do adimplemento (art. 3º do ADE de habilitação). O ERP não pede o cancelamento. Revisão 93 (documento 348): o prazo de 30 dias conta da **conclusão real**, e a multa pelo atraso é de R$ 5.000 por mês (RD5). |
 | **Texto_Nota_Fiscal_Bens** | *texto, opcional* | A frase que o decreto manda constar na venda de bens. Fica no cadastro, e não no código, para acompanhar o regime. |
 | **Texto_Nota_Fiscal_Servicos** | *texto, opcional* | A frase para a venda de serviços. |
+| **Texto_Nota_Fiscal_Locacao** | *texto, opcional* | Revisão 93 (documento 348): a frase para a locação de bens (IN RFB 2.121/2022, art. 659, III). |
 | **Descricao_Projeto** | *texto, opcional* | Nome do projeto habilitado, o \"onde será aplicado\". |
 | **Fundamento_Legal** | *texto, opcional* | Ex.: Lei 11.488/2007 e Decreto 6.144/2007, para o REIDI. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -3800,6 +3984,8 @@ credenciada) --- associação N:N, sem cadastro próprio para
 
 *Vigência: sim --- um produto pode ganhar ou perder transportadoras
 aptas ao longo do tempo.*
+
+*Único: (ID_Produto_Servico, ID_Participante_Transportadora, Vigencia_Inicio).*
 
   ------------------------------------ ------------------------ ----------------------------------------
   **Campo**                            **Tipo lógico**          **Descrição / regra**
@@ -3839,12 +4025,14 @@ mesmo princípio já usado em Valor_Total).
 *Vigência: não --- é um cadastro de configuração, sem histórico de
 vigência.*
 
+*Único: (Descricao).*
+
   ----------------- ----------------- ----------------------------------------
   **Campo**         **Tipo lógico**   **Descrição / regra**
 
   **ID_Condicao**   *identificador*   ---
 
-  **Descricao**     *texto*           Ex.: \"30/60/90\", \"à vista\",
+  **Descricao**     *texto (100)*     Ex.: \"30/60/90\", \"à vista\",
                                       \"entrada + 2x\".
   ----------------- ----------------- ----------------------------------------
 
@@ -3859,27 +4047,16 @@ valor definitivo.
 não afeta parcelamentos já negociados em transações anteriores, que já
 congelaram seus próprios valores.*
 
-  ------------------------- --------------------------- ----------------------------------------
-  **Campo**                 **Tipo lógico**             **Descrição / regra**
+*Único: (ID_Condicao, Numero_Parcela).*
 
-  **ID_Parcela_Template**   *identificador*             ---
-
-  **ID_Condicao**           *referência                 ---
-                            (Cad_Condicao_Pagamento)*   
-
-  **Numero_Parcela**        *número*                    ---
-
-  **Percentual**            *número*                    Referência/sugestão --- a soma das
-                                                        parcelas de uma condição fecha em 100%,
-                                                        mas o valor real de cada parcela, numa
-                                                        transação específica, é sempre um campo
-                                                        explícito, não derivado deste
-                                                        percentual.
-
-  **Prazo_Dias**            *número*                    Dias a partir da data base (ex.: emissão
-                                                        da nota) até o vencimento sugerido desta
-                                                        parcela.
-  ------------------------- --------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Parcela_Template** | *identificador* | --- |
+| **ID_Condicao** | *referência (Cad_Condicao_Pagamento)* | --- |
+| **Numero_Parcela** | *número* | --- |
+| **Percentual** | *número* | Referência/sugestão --- a soma das parcelas de uma condição fecha em 100%, mas o valor real de cada parcela, numa transação específica, é sempre um campo explícito, não derivado deste percentual. |
+| **Prazo_Dias** | *número* | Dias a partir da data base (ex.: emissão da nota) até o vencimento sugerido desta parcela. |
+| **Data_Vencimento_Fixa** | *data, opcional* | Revisão 115 (documento 411): vencimento num dia certo, seja qual for a data da nota. É a venda de safra: entrega em outubro e paga em fevereiro. Preenchida, vale no lugar do prazo em dias. |
 
 6\. Empresa, Grupo Econômico e Grupo Societário
 
@@ -3909,6 +4086,8 @@ de código oficial não-texto-livre já usado para Cad_Estado.
 UF não muda, só o registro de qual estabelecimento está registrado em
 qual Junta (Cad_Participante_Inscricao, Tipo_Inscricao = nire, seção 4
 --- revisão 41).*
+
+*Único: (Sigla).*
 
   ------------------------ ----------------- ----------------------------------------
   **Campo**                **Tipo lógico**   **Descrição / regra**
@@ -3947,6 +4126,7 @@ a ser o do participante da matriz).*
 | **ID_Natureza_Juridica** | *referência (Cad_Natureza_Juridica, opcional)* | Adicionado nesta revisão (34), pedido por Alberto: natureza jurídica oficial da empresa, conforme a tabela CONCLA/IBGE --- opcional para não travar o cadastro de empresas já existentes sem essa informação preenchida. Campo simples, sem vigência própria: uma mudança de natureza jurídica (ex.: transformação societária) é tratada como atualização do cadastro, mesmo critério já usado para os demais campos simples de Cad_Empresa. |
 | **ID_Moeda_Funcional** | *referência (Cad_Moeda)* | Moeda funcional da empresa --- usada para converter o valor de cada lançamento (Mov_Lancamento), de qualquer filial, da moeda de origem para a moeda funcional. |
 | **Modo_Custo_Medio** | *enumeração {diario, mensal}* | Política de recálculo do custo médio de estoque --- decidida a nível de empresa (não de filial), pedida pela especificação do módulo Fase 1 Estoque. \"diario\": cada movimento recalcula o médio no momento, na sequência de data/hora. \"mensal\": o médio do período fica provisório até o fechamento, que apura o valor final e ajusta retroativamente as saídas do próprio período (ver módulo de Estoque, seção Custo Médio). |
+| **Destino_Ociosidade** | *enumeração {despesa, custo}* | Revisão 115 (documento 411): para onde vai a ociosidade **acima** da normal. `despesa`: para o resultado do mês, como pede o CPC 16, item 13. `custo`: fica nas ordens. A área pode ter o seu (CI5). |
 | **Controla_Custo_Medio_Por_Lote** | *booleano* | Adicionado nesta revisão, pedido pela especificação do módulo Fase 1 Estoque: decide, a nível de empresa, se a apuração do custo médio desce também à granularidade de lote (Cad_Lote_Produto, Fase 1 --- Estoque) para produtos controlados, ou se permanece só por produto+filial mesmo quando o produto tem lote. Quando falso, Mov_Estoque_Custo_Medio.ID_Lote (Estoque, seção 7) fica sempre vazio, independente de o produto ter ou não controle de lote. |
 | **Meses_Limite_Curto_Prazo** | *número* | Adicionado nesta revisão (39), pedido pela especificação do módulo Fase 2 Contas a Pagar/Receber (\"o numero de meses para passar do longo prazo para curto teria que ser um parametro por empresa\"): quantos meses até o vencimento um título de Contas a Pagar/Receber ainda é considerado Longo Prazo --- acima deste limite é Longo Prazo, dentro dele é Curto Prazo (ver módulo de Contas a Pagar/Receber, seção 8, ponto 9 da revisão geral). Decidido a nível de empresa, não de filial, mesmo critério já usado por Modo_Custo_Medio, acima. Valor sugerido na implantação: 12. |
 | **Tipo_Pessoa** | *enumeração {juridica, fisica}* | Novo na revisão 3 (documento 37). Pessoa jurídica ou física; a empresa passa a aceitar produtor rural e outros declarantes pessoa física (Alberto, 05/10/2026). O CPF ou CNPJ continua no participante da matriz. |
@@ -4144,6 +4324,8 @@ confirmado por Alberto.
 mudar ao longo do tempo, sem apagar o histórico do que já foi
 declarado.*
 
+*Único: (ID_Filial, ID_CNAE, Vigencia_Inicio); (ID_Filial, Vigencia_Inicio) quando Principal igual a verdadeiro.*
+
   ------------------------- ----------------- ----------------------------------------
   **Campo**                 **Tipo lógico**   **Descrição / regra**
 
@@ -4182,6 +4364,8 @@ mudando só um campo específico do contador.
 estáticos\". Procuração/termo de responsabilidade anexados via GED
 (Cad_Documento_Vinculo, seção 11).*
 
+*Único: (ID_Empresa, ID_Filial, ID_Participante, Tipo_Papel, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Responsavel** | *identificador* | --- |
@@ -4218,6 +4402,8 @@ filial.
 (contrato social se altera, sócio entra/sai); contrato social em si já é
 coberto pelo GED em Cad_Participante (revisão 28) --- aqui é a estrutura
 tabular de quem é sócio e com que percentual, não o documento.*
+
+*Único: (ID_Empresa, ID_Participante, Vigencia_Inicio).*
 
   ----------------------------------------- ---------------------- ----------------------------------------
   **Campo**                                 **Tipo lógico**        **Descrição / regra**
@@ -4286,6 +4472,8 @@ bloco de exposição de crédito.
 
 *Vigência: não.*
 
+*Único: (Nome).*
+
   ------------------------ ----------------- ----------------------------------------
   **Campo**                **Tipo lógico**   **Descrição / regra**
 
@@ -4315,6 +4503,8 @@ Associação entre um participante e o Grupo Econômico ao qual pertence.
 
 *Vigência: sim --- um participante pode entrar ou sair de um grupo
 econômico ao longo do tempo.*
+
+*Único: (ID_Grupo_Economico, ID_Participante, Vigencia_Inicio).*
 
   ------------------------------- ------------------------ ----------------------------------------
   **Campo**                       **Tipo lógico**          **Descrição / regra**
@@ -4348,6 +4538,8 @@ podem consolidar ou compartilhar dados entre si.
 
 *Vigência: não.*
 
+*Único: (Nome).*
+
   ------------------------- ----------------- ----------------------------------------
   **Campo**                 **Tipo lógico**   **Descrição / regra**
 
@@ -4362,6 +4554,8 @@ Associação entre uma empresa do tenant e o Grupo Societário ao qual
 pertence.
 
 *Vigência: sim.*
+
+*Único: (ID_Grupo_Societario, ID_Empresa, Vigencia_Inicio).*
 
   -------------------------------- ------------------------- ----------------------------------------
   **Campo**                        **Tipo lógico**           **Descrição / regra**
@@ -4401,6 +4595,8 @@ Cad_Dimensao_Contabil_Empresa, seção 10).
 
 *Vigência: sim --- uma empresa pode passar a compartilhar um cadastro
 que antes mantinha próprio, ou o contrário.*
+
+*Único: (ID_Grupo_Societario, Tipo_Cadastro, Vigencia_Inicio) quando Tipo_Cadastro diferente de outro.*
 
   ------------------------- ------------------------- ----------------------------------------
   **Campo**                 **Tipo lógico**           **Descrição / regra**
@@ -4825,6 +5021,8 @@ pelo critério de otimização das consultas.
 
 *Vigência: não --- agregado recalculável.*
 
+*Único: (ID_Filial, ID_Tipo_Tratamento, Chave_Contexto, Codigo_Decidido).*
+
   ------------------------- ------------------------- ----------------------------------------
   **Campo**                 **Tipo lógico**           **Descrição / regra**
 
@@ -4941,6 +5139,8 @@ Cad_Motor_Aprendizado_Parametro
 Nova na revisão 43 (Bloco 2). Quando o sistema deve propor uma regra.
 
 *Vigência: sim.*
+
+*Único: (ID_Area_Negocio, ID_Tipo_Tratamento, Vigencia_Inicio).*
 
   ------------------------------------ ------------------------ ----------------------------------------
   **Campo**                            **Tipo lógico**          **Descrição / regra**
@@ -5109,7 +5309,7 @@ Unicidade: no máximo uma linha vigente por tributo, ente, UF, município, servi
 
 Variação por município a partir de 2027: em 2026 só há linhas gerais (as alíquotas de teste). A alíquota própria de um município nasce com vigência a partir de 01/01/2027 e cada ano seguinte pode trazer uma versão nova para o mesmo município; o município sem linha própria em determinado ano usa a geral desse ano. A carga inicial não traz município algum: as alíquotas próprias entram quando o Comitê Gestor e os municípios as publicarem. O percentual de transição de cada ano fica no calendário (Cad_Calendario_Transicao).
 
-Alíquotas de teste de 2026: linhas de carga com vigência de 01/01/2026 a 31/12/2026, CBS a 0,9% (ente uniao) e IBS a 0,1% em duas linhas gerais, uma do ente estado e outra do ente municipio, parâmetros: o estado não definiu a divisão dos 0,1% de IBS e ela é ajustada sempre que necessário, por versão nova da linha; entram provisórias na carga (Q72-4 respondida em 19/10/2026). A fase teste do calendário diz se há cobrança efetiva. A linha de Mov_Apuracao_Tributo_Item do IBS guarda uma alíquota só; guardar as duas partes é outro desenho.
+Alíquotas de teste de 2026: linhas de carga com vigência de 01/01/2026 a 31/12/2026, CBS a 0,9% (ente uniao) e IBS a 0,1% em duas linhas gerais, uma do ente estado e outra do ente municipio (revisão 101: em janeiro e fevereiro de 2027 há outra linha de teste, com as alíquotas de 2027), parâmetros: o estado não definiu a divisão dos 0,1% de IBS e ela é ajustada sempre que necessário, por versão nova da linha; entram provisórias na carga (Q72-4 respondida em 19/10/2026). A fase teste do calendário diz se há cobrança efetiva. A linha de Mov_Apuracao_Tributo_Item do IBS guarda uma alíquota só; guardar as duas partes é outro desenho.
 
 Busca do ISS por serviço (revisão 11, documento 72, D-N200 e D-N201), na data da operação, para o município de incidência e o serviço da nota. O primeiro nível que achar linha vigente decide:
 
@@ -5322,10 +5522,9 @@ cadastro.
                                  validacao_dado_legal,           consolidação encontrado na revisão geral
                                  decisao_risco_fiscal,           de módulos pedida por Alberto ---
                                  prognostico_processo,           aprovam, respectivamente, um contrato em
-                                 projeto_replanejamento, outro}*
-                                                                 que a Mlegate é contratante e um
-                                                                 contrato em que a Mlegate é contratada,
-                                                                 quando o valor ultrapassa a alçada da
+                                 projeto_replanejamento,         que a Mlegate é contratante e um
+                                 migracao_lote, outro,           contrato em que a Mlegate é contratada,
+                                 requisicao_compra}*             quando o valor ultrapassa a alçada da
                                                                  régua. \"aprovacao_orcamento\" (Fase 1
                                                                  --- Planejamento & Orçamento) é distinto
                                                                  de \"desvio_orcamento\": aprova o
@@ -5334,8 +5533,8 @@ cadastro.
                                                                  estouro durante a execução.
                                                                  \"pedido_compra\" (Fase 1 --- Compras)
                                                                  aprova o próprio pedido de compra ---
-                                                                 inclusive um Cad_Contrato_Fornecimento,
-                                                                 no caso de fornecimento contínuo.
+                                                                 inclusive o de fornecimento contínuo,
+                                                                 ligado a um Cad_Gestao_Contrato.
                                                                  \"cotacao_venda\" foi adicionado pela
                                                                  especificação do módulo Fase 1 CRM &
                                                                  Vendas: diferente de Compras, aqui a
@@ -5382,8 +5581,12 @@ cadastro.
                                                                  de prognóstico acima do limite da régua,
                                                                  Fase 8 --- Jurídico) acrescentados.
 
-  **ID_Origem**                  *referência genérica*           A transação de origem (ex.: pedido de
+  **ID_Origem**                  *referência genérica, opcional* A transação de origem (ex.: pedido de
                                                                  compra, revisão de limite de crédito).
+                                                                 Revisão 88 (documento 332; D-N907; F3):
+                                                                 passa a **opcional**: vazio quando a
+                                                                 origem não é um registro do ERP
+                                                                 (Origem_Tipo = outro).
 
   **Valor**                      *número*                        Usado para localizar a Cad_Regua_Faixa
                                                                  aplicável.
@@ -5488,6 +5691,8 @@ Cad_Dimensao_Contabil_Empresa, logo abaixo.
 vigência é o valor dela (Cad_Dimensao_Contabil_Valor) e o vínculo com a
 empresa (abaixo).*
 
+*Único: (Nome).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Dimensao** | *identificador* | --- |
@@ -5507,6 +5712,8 @@ abaixo.
 
 *Vigência: sim --- uma empresa pode passar a usar uma dimensão
 compartilhada do grupo, ou deixar de usar, ao longo do tempo.*
+
+*Único: (ID_Dimensao, ID_Empresa, Vigencia_Inicio).*
 
   ------------------------- -------------------------- ----------------------------------------
   **Campo**                 **Tipo lógico**            **Descrição / regra**
@@ -5542,6 +5749,8 @@ referencia para restringir a autoridade de um aprovador.
 *Vigência: sim --- um valor pode ser descontinuado sem apagar o
 histórico de lançamentos que o usaram.*
 
+*Único: (ID_Dimensao, Codigo) quando versão vigente.*
+
   --------------------- ------------------------------- ----------------------------------------
   **Campo**             **Tipo lógico**                 **Descrição / regra**
 
@@ -5561,6 +5770,13 @@ histórico de lançamentos que o usaram.*
                                                         Descricao\" (revisão 41).
 
   **Descricao**         *texto*                         ---
+
+  **Centro_Custo_Antt** *enumeração {via_permanente,    Revisão 108 (documento 386): só em
+                        locomotivas, vagoes_carros,     centro de custo de ferrovia: C1 a C8 do
+                        tracao, controle_operacional,   relatório de pessoal da ANTT.
+                        sinalizacao_telecom_eletrica,
+                        estacao_patio_terminal,
+                        outros}, opcional*
 
   **ID_Valor_Pai**      *referência                     Permite hierarquia dentro da dimensão,
                         (Cad_Dimensao_Contabil_Valor,   quando fizer sentido.
@@ -5609,6 +5825,8 @@ módulo).
 *Vigência: não --- catálogo estrutural; um bloco descontinuado é
 inativado, nunca apagado (preserva o histórico de períodos já fechados
 sob ele).*
+
+*Único: (Codigo).*
 
   ----------------- ----------------- ----------------------------------------
   **Campo**         **Tipo lógico**   **Descrição / regra**
@@ -5690,6 +5908,8 @@ filial passou para a nova Cad_Periodo_Fechamento_Filial, logo abaixo.
 vigência formal; um período reaberto é tratado como novo evento de
 mudança de status.*
 
+*Único: (ID_Bloco, ID_Empresa, Competencia).*
+
   --------------------------- ------------------------- ----------------------------------------
   **Campo**                   **Tipo lógico**           **Descrição / regra**
 
@@ -5744,6 +5964,8 @@ guardar o que pode ser derivado já usado em todo o dicionário.
 
 *Vigência: não --- mesmo padrão do período-mãe: o status muda por evento
 de fechamento/reabertura, não por vigência formal.*
+
+*Único: (ID_Periodo_Fechamento, ID_Filial).*
 
   --------------------------- --------------------------- ----------------------------------------
   **Campo**                   **Tipo lógico**             **Descrição / regra**
@@ -5836,12 +6058,14 @@ feito conta a conta.
 *Vigência: sim --- um plano pode ser reestruturado (nova versão de
 nome/escopo) ao longo do tempo.*
 
+*Único: (Nome_Plano) quando versão vigente.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Plano_de_Contas** | *identificador* | --- |
 | **ID_Plano_de_Contas_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Plano_de_Contas_Versao). ID_Plano_de_Contas é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **Nome_Plano** | *texto* | Ex.: \"Plano de Contas Grupo Mlegate\", \"Plano de Contas Empresa X\". |
-| **Finalidade** | *enumeração {individual, consolidado}* | Revisão 34 (documento 184, seção 7.2; D-N496 e D-N498): Revisão 34 (documento 184, seção 7.2; Q183-8): o plano consolidado do bloco K (K200) reaproveita plano e conta; a hierarquia, a natureza e o nível já existem. `individual` é o plano comum de cada empresa. Sem valor oculto: o plano diz qual é. |
+| **Finalidade** | *enumeração {individual, consolidado, setor_publico, regulatorio}* | Revisão 34 (documento 184, seção 7.2; D-N496 e D-N498): Revisão 34 (documento 184, seção 7.2; Q183-8): o plano consolidado do bloco K (K200) reaproveita plano e conta; a hierarquia, a natureza e o nível já existem. `individual` é o plano comum de cada empresa. Sem valor oculto: o plano diz qual é. Revisão 97 (documento 360): setor_publico: o plano do ente, que segue o PCASP. **Revisão 108 (documento 386): ** regulatorio: o plano de uma agência, como o Plano de Contas Padronizado da ANTT. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -5857,6 +6081,8 @@ para o seu próprio cabeçalho (não compartilhado).
 
 *Vigência: sim --- uma empresa pode migrar de um plano próprio para o
 plano único do grupo, ou o contrário, ao longo do tempo.*
+
+*Único: (ID_Plano_de_Contas, ID_Empresa, Vigencia_Inicio).*
 
   ------------------------ ------------------------ ----------------------------------------
   **Campo**                **Tipo lógico**          **Descrição / regra**
@@ -5896,6 +6122,8 @@ escolhidas em cada operação.
 *Vigência: sim --- mudança de parâmetro de CTA, de tipo de conta, ou de
 classificação segue o mesmo padrão de vigência das demais entidades.*
 
+*Único: (ID_Plano_de_Contas, Codigo) quando versão vigente.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Conta** | *identificador* | --- |
@@ -5913,6 +6141,7 @@ classificação segue o mesmo padrão de vigência das demais entidades.*
 | **ID_Bloco_Obrigacao** | *referência (Cad_Classe_Sistema, domínio = tipo_bloco_obrigacao, opcional)* | Adicionado nesta revisão (23), pedido pela consolidação da Fase 2 Contabilidade & Fiscal (seção 15): mapeia esta conta ao bloco da obrigação acessória que ela alimenta (SPED Fiscal, SPED Contribuições, ECD, ECF, Reinf, DCTFWeb, Escrituração IBS/CBS, entre outros), permitindo gerar os arquivos diretamente do plano de contas e do lançamento já existentes, sem redigitação. |
 | **ID_Dimensao_Abertura_Obrigatoria** | *referência (Cad_Dimensao_Contabil, opcional)* | Adicionado nesta revisão (28), pedido pela consolidação da Fase 5 Folha & RH: quando preenchido, todo lançamento nesta conta exige um valor da dimensão indicada em Mov_Lancamento_Dimensao (seção 10) --- Alberto foi explícito de que a abertura por centro de custo/departamento é propriedade de contas específicas, não de toda a folha; contas sem esta exigência seguem lançadas só no nível de conta, como hoje. |
 | **ID_Filial_Especifica** | *referência (Cad_Filial, opcional)* | Novo na revisão 3 (documento 44). Estabelecimento a que a conta é específica (0500.CNPJ_EST), quando não for da empresa toda. |
+| **Natureza_Nota_Despesa** | *enumeração {depreciacao, amortizacao, beneficio_empregado, perda_recuperavel, baixa_estoque}, opcional* | Revisão 101 (documento 370): os cinco valores que a nota única pede quando a DRE é por função (CPC 51, item 83). Vazio nas demais contas. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -5936,7 +6165,7 @@ fechado é feito por estorno, não por edição do lote.*
 | **Data_Lote** | *data* | Revisão 20 (D-N343, Q96-14, Alberto, 22/10/2026): o lote vale para um só tipo, um só período de referência e uma só data. Todas as linhas de Mov_Lancamento do lote têm o mesmo ID_Tipo_Lancamento, o mesmo ID_Periodo_Referencia e a mesma Data_Lancamento, e o ERP impede gravar o lote com linhas diferentes (a validação bloqueia, não só avisa). O tipo continua na linha, sem campo novo no lote. |
 | **Descricao** | *texto* | --- |
 | **Status** | *enumeração {aberto, fechado}* | --- |
-| **Origem_Tipo** | *enumeração {documento_fiscal, apuracao, fechamento_contabil, fechamento_estoque, provisao_comissao_venda, baixa_titulo, reversao_provisao_comissao_venda, reprogramacao_titulo, rendimento_financeiro, taxa_bancaria, emprestimo, provisao_devedor_duvidoso, reversao_devedor_duvidoso, variacao_cambial, compensacao_credito_fiscal, retencao_fonte_pagamento, retencao_fonte_recebimento, perda_credito_vencido, folha_pagamento, provisao_ferias_decimo_terceiro, depreciacao_ativo_imobilizado, manutencao_ativo_capitalizada, producao_consumo_material, producao_custo_indireto, producao_custo_mao_obra_direta, producao_custo_terceiro, producao_entrada_produto_acabado, reclassificacao_prazo_titulo, provisao_contingencia, reversao_provisao_contingencia, atualizacao_provisao_contingencia, deposito_judicial, atualizacao_deposito_judicial, levantamento_deposito_judicial, distribuicao_lucro, juros_capital_proprio, outro, reversao_provisao_encargos_folha, estorno_reversao_provisao_encargos_folha, encontro_contas, folha_externa, abertura_migracao, projeto_entregavel_custo, projeto_entregavel_conclusao}, opcional* | Formaliza, de forma consultável, o que a Descrição já dizia em texto livre --- mesmo padrão de referência genérica já usado em Mov_Aprovacao_Instancia.Origem_Tipo/ID_Origem. Sete valores novos nesta revisão (39), corrigindo bugs de consolidação encontrados na revisão geral de módulos pedida por Alberto: \"depreciacao_ativo_imobilizado\" e \"manutencao_ativo_capitalizada\" rotulam o lote de Mov_Ativo_Depreciacao e de Mov_Ativo_Manutencao (Classificacao_Contabil=capitalizavel) --- o cálculo e o ID_Lancamento já existiam desde a revisão 26, só faltava o mesmo rótulo consultável usado por todo o resto do dicionário (ver seção 12). \"producao_consumo_material\", \"producao_custo_indireto\", \"producao_custo_mao_obra_direta\" e \"producao_custo_terceiro\" são as quatro categorias de entrada em Estoque em Elaboração especificadas na revisão 11 do módulo de Produção (Fase 1): consumo de matéria-prima direta pela saída de estoque, transferência mensal do rateio de custo indireto, transferência da mão de obra direta apurada na área, e transferência do custo de serviço/industrialização de terceiro casada com o lançamento da própria nota fiscal --- cada uma com sua própria conta (categoria), nunca misturadas num lançamento único. \"producao_entrada_produto_acabado\" é o quinto e último elo dessa mesma cadeia, também da revisão 11 de Produção: na conclusão da ordem, a baixa do saldo acumulado nas quatro contas de Estoque em Elaboração contra a entrada em Estoque de Produto Acabado --- \"quando sai tem que baixar o elaboração e entrar no estoque de produtos acabados\", nas palavras de Alberto. \"reclassificacao_prazo_titulo\" é o lançamento de transferência entre a conta de Curto Prazo e a de Longo Prazo do mesmo título, quando sua classificação muda --- seja pela passagem do tempo (checada a cada fechamento periódico do bloco \"tesouraria\") seja por reprogramação imediata --- ver módulo de Contas a Pagar/Receber, seção 8 (ponto 9 da revisão geral). \"fechamento_estoque\" foi adicionado pedido pela especificação do módulo Fase 1 Estoque: o fechamento do período de custo médio gera um lote com esta origem. \"provisao_comissao_venda\" foi adicionado pedido pela especificação do módulo Fase 1 CRM & Vendas: o nascimento do pedido de venda (cotação aceita) gera um lote de provisão contábil pelo valor estimado de comissão/royalty. \"baixa_titulo\" e \"reversao_provisao_comissao_venda\" foram adicionados pedidos pela especificação do módulo Fase 2 Contas a Pagar/Receber: \"baixa_titulo\" é o lançamento da liquidação financeira em si (débito/crédito entre a conta de banco/caixa/aplicação e o título); \"reversao_provisao_comissao_venda\" é o lançamento que reverte a provisão registrada em \"provisao_comissao_venda\" e reconhece a obrigação efetiva a pagar, disparado pelo recebimento do cliente. \"reprogramacao_titulo\", \"rendimento_financeiro\" e \"taxa_bancaria\" foram adicionados na revisão 17, pedidos pela consolidação do mesmo módulo Fase 2 Contas a Pagar/Receber: \"reprogramacao_titulo\" é o lançamento (quando existir) do nascimento de um novo título a partir do saldo reprogramado de um título antigo; \"rendimento_financeiro\" e \"taxa_bancaria\" são, respectivamente, o crédito e o débito acessórios lançados direto numa conta de banco/aplicação, fora do fluxo normal de baixa de título. \"emprestimo\" foi adicionado na revisão 18, pedido pela mesma consolidação: o lançamento do valor recebido na contratação de um empréstimo bancário --- crédito na conta banco, contrapartida como obrigação (passivo). \"provisao_devedor_duvidoso\" e \"reversao_devedor_duvidoso\", \"variacao_cambial\", \"compensacao_credito_fiscal\", \"retencao_fonte_pagamento\" e \"retencao_fonte_recebimento\" foram adicionados nesta revisão (23), pedidos pela consolidação da Fase 2 Contabilidade & Fiscal: os dois primeiros lançam e revertem a provisão de PECLD, disparados por Mov_Titulo_Classificacao_Duvidoso (Fase 2 --- Tesouraria); \"variacao_cambial\" lança o ganho/perda cambial na liquidação de um título em moeda estrangeira; \"compensacao_credito_fiscal\" lança a aplicação de um crédito fiscal (Mov_Credito_Fiscal_Aplicacao) contra o tributo devido de um período; \"retencao_fonte_pagamento\" e \"retencao_fonte_recebimento\" lançam, respectivamente, a obrigação de recolher uma retenção que a Mlegate fez sobre um fornecedor e o crédito a compensar de uma retenção que um cliente fez sobre a Mlegate (Mov_Titulo_Retencao, Fase 2 --- Contabilidade & Fiscal, seção 11). \"perda_credito_vencido\" foi adicionado como addendum a esta mesma revisão (24), pedido pela consolidação da Fase 2 Contas a Pagar/Receber: quando Mov_Credito.Contabiliza_Na_Inclusao=true, o saldo não aplicado de um crédito é baixado automaticamente como perda contábil no momento em que sua Data_Validade vence --- mesmo padrão genérico já usado para os demais tipos de lote. \"folha_pagamento\" e \"provisao_ferias_decimo_terceiro\" foram adicionados nesta revisão (28), pedidos pela especificação do módulo Fase 5 Folha & RH: \"folha_pagamento\" é o lote gerado pela apuração de folha já contabilizada (Mov_Rh_Folha_Apuracao --- Fase 5, seção 5), com um Mov_Lancamento por perna de conta_contabil_debito/conta_contabil_credito resolvida pelo Motor de Regras (Cad_Motor_Regra_Resultado, acima); \"provisao_ferias_decimo_terceiro\" é o lote da provisão mensal desses encargos, mesmo padrão genérico já usado para \"provisao_comissao_venda\". Revisão 45 (Bloco 3): oito valores novos do Jurídico --- provisao_contingencia, reversao_provisao_contingencia e atualizacao_provisao_contingencia (provisão pelo CPC 25), deposito_judicial, atualizacao_deposito_judicial e levantamento_deposito_judicial (depósitos e garantias), distribuicao_lucro e juros_capital_proprio (deliberação de distribuição). Revisão 47 (Bloco 5): reversao_provisao_encargos_folha é a reversão da provisão de INSS e de IRRF retido da folha contra o contas a pagar, na chegada do S-5011 e do S-5012; estorno_reversao_provisao_encargos_folha é o estorno dessa reversão quando o totalizador é retificado, sempre com a descrição "Reversão de dados contabilizados". Em ambos, ID_Origem é o ID_Retorno_Cr de Mov_Esocial_Retorno_Cr (Folha & RH, revisão 18). Revisão 23 (D-N358, documento 114, Q114-3, respondida por Alberto em 26/10/2026): encontro_contas é o lote do encontro de contas entre um título a pagar e um a receber (Mov_Titulo_Encontro_Contas.ID_Lote), que até a revisão 22 usava outro; o contador acha os lançamentos de encontro e os relatórios os separam. O lote é compartilhado pelo encontro e pelas suas duas baixas (Mov_Titulo_Baixa.ID_Lote). A variação cambial realizada de um encontro em moeda continua em lote à parte, com variacao_cambial (Q114-2). Revisão 62 (documento 259; Q259-7 d, D-N712): novo valor `folha_externa`, o lote contábil de entrada da folha processada fora do ERP, gravado na confirmação do lote importado (R14); `ID_Origem` aponta `Mov_Rh_Folha_Externa_Lote`. Revisão 77 (documento 298; D-N828): novo valor `abertura_migracao`, o **lote contábil de abertura** da migração do sistema anterior, com o saldo de cada conta analítica na data de corte; **fecha** (débitos iguais a créditos) ou é barrado (regra M4 do anexo 48); `ID_Origem` aponta `Mov_Migracao_Lote`. Revisão 78 (documento 300; D-N835): dois valores novos, `projeto_entregavel_custo` (a transferência **mensal** do custo apurado de um entregável de projeto para a conta de destino) e `projeto_entregavel_conclusao` (a transferência da conclusão, que cria o ativo); `ID_Origem` aponta `Mov_Ordem_Producao_Entregavel`. **Só ligados, por conta, depois da resposta do contador (C385).** |
+| **Origem_Tipo** | *enumeração {documento_fiscal, apuracao, fechamento_contabil, fechamento_estoque, provisao_comissao_venda, baixa_titulo, reversao_provisao_comissao_venda, reprogramacao_titulo, rendimento_financeiro, taxa_bancaria, emprestimo, provisao_devedor_duvidoso, reversao_devedor_duvidoso, variacao_cambial, compensacao_credito_fiscal, retencao_fonte_pagamento, retencao_fonte_recebimento, perda_credito_vencido, folha_pagamento, provisao_ferias_decimo_terceiro, depreciacao_ativo_imobilizado, manutencao_ativo_capitalizada, producao_consumo_material, producao_custo_indireto, producao_custo_mao_obra_direta, producao_custo_terceiro, producao_entrada_produto_acabado, reclassificacao_prazo_titulo, provisao_contingencia, reversao_provisao_contingencia, atualizacao_provisao_contingencia, deposito_judicial, atualizacao_deposito_judicial, levantamento_deposito_judicial, distribuicao_lucro, juros_capital_proprio, outro, reversao_provisao_encargos_folha, estorno_reversao_provisao_encargos_folha, encontro_contas, folha_externa, abertura_migracao, projeto_entregavel_custo, projeto_entregavel_conclusao, caixa_aplicacao, caixa_resgate, caixa_transferencia, arrendamento, imposto_diferido, passivo_valor_presente, derivativo, hedge, concessao, esteril_mina, cfem, juros_obra, beneficio_pos_emprego, pagamento_em_acoes, receita_imobiliaria, resultado_obra, distrato_imovel, garantia_obra, garantia_produto, apropriacao_mensal, receita_em_transito, transferencia_filial}, opcional* | Formaliza, de forma consultável, o que a Descrição já dizia em texto livre --- mesmo padrão de referência genérica já usado em Mov_Aprovacao_Instancia.Origem_Tipo/ID_Origem. Sete valores novos nesta revisão (39), corrigindo bugs de consolidação encontrados na revisão geral de módulos pedida por Alberto: \"depreciacao_ativo_imobilizado\" e \"manutencao_ativo_capitalizada\" rotulam o lote de Mov_Ativo_Depreciacao e de Mov_Ativo_Manutencao (Classificacao_Contabil=capitalizavel) --- o cálculo e o ID_Lancamento já existiam desde a revisão 26, só faltava o mesmo rótulo consultável usado por todo o resto do dicionário (ver seção 12). \"producao_consumo_material\", \"producao_custo_indireto\", \"producao_custo_mao_obra_direta\" e \"producao_custo_terceiro\" são as quatro categorias de entrada em Estoque em Elaboração especificadas na revisão 11 do módulo de Produção (Fase 1): consumo de matéria-prima direta pela saída de estoque, transferência mensal do rateio de custo indireto, transferência da mão de obra direta apurada na área, e transferência do custo de serviço/industrialização de terceiro casada com o lançamento da própria nota fiscal --- cada uma com sua própria conta (categoria), nunca misturadas num lançamento único. \"producao_entrada_produto_acabado\" é o quinto e último elo dessa mesma cadeia, também da revisão 11 de Produção: na conclusão da ordem, a baixa do saldo acumulado nas quatro contas de Estoque em Elaboração contra a entrada em Estoque de Produto Acabado --- \"quando sai tem que baixar o elaboração e entrar no estoque de produtos acabados\", nas palavras de Alberto. \"reclassificacao_prazo_titulo\" é o lançamento de transferência entre a conta de Curto Prazo e a de Longo Prazo do mesmo título, quando sua classificação muda --- seja pela passagem do tempo (checada a cada fechamento periódico do bloco \"tesouraria\") seja por reprogramação imediata --- ver módulo de Contas a Pagar/Receber, seção 8 (ponto 9 da revisão geral). \"fechamento_estoque\" foi adicionado pedido pela especificação do módulo Fase 1 Estoque: o fechamento do período de custo médio gera um lote com esta origem. \"provisao_comissao_venda\" foi adicionado pedido pela especificação do módulo Fase 1 CRM & Vendas: o nascimento do pedido de venda (cotação aceita) gera um lote de provisão contábil pelo valor estimado de comissão/royalty. \"baixa_titulo\" e \"reversao_provisao_comissao_venda\" foram adicionados pedidos pela especificação do módulo Fase 2 Contas a Pagar/Receber: \"baixa_titulo\" é o lançamento da liquidação financeira em si (débito/crédito entre a conta de banco/caixa/aplicação e o título); \"reversao_provisao_comissao_venda\" é o lançamento que reverte a provisão registrada em \"provisao_comissao_venda\" e reconhece a obrigação efetiva a pagar, disparado pelo recebimento do cliente. \"reprogramacao_titulo\", \"rendimento_financeiro\" e \"taxa_bancaria\" foram adicionados na revisão 17, pedidos pela consolidação do mesmo módulo Fase 2 Contas a Pagar/Receber: \"reprogramacao_titulo\" é o lançamento (quando existir) do nascimento de um novo título a partir do saldo reprogramado de um título antigo; \"rendimento_financeiro\" e \"taxa_bancaria\" são, respectivamente, o crédito e o débito acessórios lançados direto numa conta de banco/aplicação, fora do fluxo normal de baixa de título. \"emprestimo\" foi adicionado na revisão 18, pedido pela mesma consolidação: o lançamento do valor recebido na contratação de um empréstimo bancário --- crédito na conta banco, contrapartida como obrigação (passivo). \"provisao_devedor_duvidoso\" e \"reversao_devedor_duvidoso\", \"variacao_cambial\", \"compensacao_credito_fiscal\", \"retencao_fonte_pagamento\" e \"retencao_fonte_recebimento\" foram adicionados nesta revisão (23), pedidos pela consolidação da Fase 2 Contabilidade & Fiscal: os dois primeiros lançam e revertem a provisão de PECLD, disparados por Mov_Titulo_Classificacao_Duvidoso (Fase 2 --- Tesouraria); \"variacao_cambial\" lança o ganho/perda cambial na liquidação de um título em moeda estrangeira; \"compensacao_credito_fiscal\" lança a aplicação de um crédito fiscal (Mov_Credito_Fiscal_Aplicacao) contra o tributo devido de um período; \"retencao_fonte_pagamento\" e \"retencao_fonte_recebimento\" lançam, respectivamente, a obrigação de recolher uma retenção que a Mlegate fez sobre um fornecedor e o crédito a compensar de uma retenção que um cliente fez sobre a Mlegate (Mov_Titulo_Retencao, Fase 2 --- Contabilidade & Fiscal, seção 11). \"perda_credito_vencido\" foi adicionado como addendum a esta mesma revisão (24), pedido pela consolidação da Fase 2 Contas a Pagar/Receber: quando Mov_Credito.Contabiliza_Na_Inclusao=true, o saldo não aplicado de um crédito é baixado automaticamente como perda contábil no momento em que sua Data_Validade vence --- mesmo padrão genérico já usado para os demais tipos de lote. \"folha_pagamento\" e \"provisao_ferias_decimo_terceiro\" foram adicionados nesta revisão (28), pedidos pela especificação do módulo Fase 5 Folha & RH: \"folha_pagamento\" é o lote gerado pela apuração de folha já contabilizada (Mov_Rh_Folha_Apuracao --- Fase 5, seção 5), com um Mov_Lancamento por perna de conta_contabil_debito/conta_contabil_credito resolvida pelo Motor de Regras (Cad_Motor_Regra_Resultado, acima); \"provisao_ferias_decimo_terceiro\" é o lote da provisão mensal desses encargos, mesmo padrão genérico já usado para \"provisao_comissao_venda\". Revisão 45 (Bloco 3): oito valores novos do Jurídico --- provisao_contingencia, reversao_provisao_contingencia e atualizacao_provisao_contingencia (provisão pelo CPC 25), deposito_judicial, atualizacao_deposito_judicial e levantamento_deposito_judicial (depósitos e garantias), distribuicao_lucro e juros_capital_proprio (deliberação de distribuição). Revisão 47 (Bloco 5): reversao_provisao_encargos_folha é a reversão da provisão de INSS e de IRRF retido da folha contra o contas a pagar, na chegada do S-5011 e do S-5012; estorno_reversao_provisao_encargos_folha é o estorno dessa reversão quando o totalizador é retificado, sempre com a descrição "Reversão de dados contabilizados". Em ambos, ID_Origem é o ID_Retorno_Cr de Mov_Esocial_Retorno_Cr (Folha & RH, revisão 18). Revisão 23 (D-N358, documento 114, Q114-3, respondida por Alberto em 26/10/2026): encontro_contas é o lote do encontro de contas entre um título a pagar e um a receber (Mov_Titulo_Encontro_Contas.ID_Lote), que até a revisão 22 usava outro; o contador acha os lançamentos de encontro e os relatórios os separam. O lote é compartilhado pelo encontro e pelas suas duas baixas (Mov_Titulo_Baixa.ID_Lote). A variação cambial realizada de um encontro em moeda continua em lote à parte, com variacao_cambial (Q114-2). Revisão 62 (documento 259; Q259-7 d, D-N712): novo valor `folha_externa`, o lote contábil de entrada da folha processada fora do ERP, gravado na confirmação do lote importado (R14); `ID_Origem` aponta `Mov_Rh_Folha_Externa_Lote`. Revisão 77 (documento 298; D-N828): novo valor `abertura_migracao`, o **lote contábil de abertura** da migração do sistema anterior, com o saldo de cada conta analítica na data de corte; **fecha** (débitos iguais a créditos) ou é barrado (regra M4 do anexo 48); `ID_Origem` aponta `Mov_Migracao_Lote`. Revisão 78 (documento 300; D-N835): dois valores novos, `projeto_entregavel_custo` (a transferência **mensal** do custo apurado de um entregável de projeto para a conta de destino) e `projeto_entregavel_conclusao` (a transferência da conclusão, que cria o ativo); `ID_Origem` aponta `Mov_Ordem_Producao_Entregavel`. **Só ligados, por conta, depois da resposta do contador (C385).** Revisão 79 (documento 302; Q302-7): três valores novos, `caixa_aplicacao`, `caixa_resgate` e `caixa_transferencia`, o lançamento gerado por `Mov_Caixa_Movimento_Proprio` (arquivo 09, seção 18); `ID_Origem` aponta o movimento. Revisão 86 (documento 328; D-N897; MG3): o lote `abertura_migracao` sai **um por filial** (o arquivo traz a filial de cada saldo) e, **ao fechar, a Contabilidade barra** se débito e crédito não fecharem em cada base; **os outros tipos de lote continuam só avisando**. Revisão 107 (documento 384): nove valores novos. `arrendamento` e `imposto_diferido` são das revisões 101 e 102, que criaram os lançamentos sem o rótulo. Revisão 108 (documento 386): dois valores novos: beneficio_pos_emprego e pagamento_em_acoes. Revisão 110 (documento 393): quatro valores novos: receita_imobiliaria, resultado_obra, distrato_imovel e garantia_obra. |
 | **ID_Origem** | *identificador do registro de origem, opcional* | Conforme Origem_Tipo --- ex.: o ID_Fechamento de Mov_Estoque_Fechamento_Custo_Medio (Fase 1 --- Estoque) quando Origem_Tipo=fechamento_estoque; o ID_Item de Mov_Pedido_Venda_Item (Fase 1 --- CRM & Vendas) quando Origem_Tipo=provisao_comissao_venda; o ID_Baixa de Mov_Titulo_Baixa (Fase 2 --- Contas a Pagar/Receber) quando Origem_Tipo=baixa_titulo; o ID_Item_Comissao de Mov_Pedido_Venda_Item_Comissao (ou o ID_Item, para royalty) quando Origem_Tipo=reversao_provisao_comissao_venda. Revisão 62 (documento 259): ID_Lote_Folha_Externa de Mov_Rh_Folha_Externa_Lote quando folha_externa. Revisão 63 (documento 259; R27): o lote contábil da folha externa é **um por filial** (o lote de lançamentos tem uma só filial); vários `Mov_Lote_Lancamento` apontam para o mesmo `Mov_Rh_Folha_Externa_Lote`, e o cancelamento do lote estorna todos. |
 | **ID_Lote_Estornado** | *referência (Mov_Lote_Lancamento, autorreferência, opcional)* | Adicionado na revisão 47 (Bloco 5). O lote que este estorna, quando Origem_Tipo = estorno_reversao_provisao_encargos_folha. |
 
@@ -5980,7 +6209,7 @@ estorno, não reescrever o lançamento.*
 | **Historico** | *texto* | Texto do lançamento --- descreve o fato que originou o lançamento. Revisão 34 (documento 184, seção 5; Q183-6): quando o lançamento escolhe um histórico padrão (`ID_Historico_Padrao`), este campo é o complemento (`TXT_COMPL_HIST` do I250). |
 | **Valor_Moeda_Nacional** | *número, opcional* | Revisão 34 (documento 184, seção 2.3; D-N496 e D-N498): Valor da partida **reconhecido e mensurado em reais** (IN RFB 1.700, arts. 286 e 287). Vai para `VL_DC` do I250. Pode ser zero onde só a contabilidade funcional tem o fato. Só em empresa com moeda funcional diferente do real (habilitação `ecd_moeda_funcional`). O ERP sugere o valor pela série de cotação e o contador confirma (Q184-1). |
 | **Valor_Funcional_Em_Reais** | *número, opcional* | Revisão 34 (documento 184, seção 2.3; D-N496 e D-N498): `Valor_Moeda_Funcional` convertido para reais pela regra societária. Vai para `VL_DC_MF` do I250. O ERP sugere pela série de cotação e o contador confirma. |
-| **Taxa_Conversao_Reais** | *número, opcional* | Revisão 34 (documento 184, seção 2.3; D-N496 e D-N498): A taxa usada na conversão para reais, para a auditoria do valor. Origem: `Cad_Serie_Cotacao` e `Mov_Serie_Cotacao_Valor`. Regra do Motor (aviso, nunca bloqueio): em cada lote, débitos e créditos fecham em cada base (moeda funcional, valor nacional e valor funcional em reais); `VL_LCTO_MF` do I200 é derivado da soma dos débitos da base funcional em reais. |
+| **Taxa_Conversao_Reais** | *número, opcional* | Revisão 34 (documento 184, seção 2.3; D-N496 e D-N498): A taxa usada na conversão para reais, para a auditoria do valor. Origem: `Cad_Serie_Cotacao` e `Mov_Serie_Cotacao_Valor`. Regra do Motor (aviso, nunca bloqueio): em cada lote, débitos e créditos fecham em cada base (moeda funcional, valor nacional e valor funcional em reais); `VL_LCTO_MF` do I200 é derivado da soma dos débitos da base funcional em reais. **Exceção (revisão 86; documento 328, MG3):** no lote de origem `abertura_migracao` o fechamento de débitos e créditos é **bloqueio**, não aviso. |
 | **ID_Historico_Padrao** | *referência (Cad_Historico_Padrao), opcional* | Revisão 34 (documento 184, seção 2.3; D-N496 e D-N498): `COD_HIST_PAD` do I250 (documento 184, seção 5; Q183-6). `Historico` passa a ser o complemento (`TXT_COMPL_HIST`). |
 
 *Revisão 20 --- campos alterados: ID_Tipo_Lancamento, ID_Periodo_Referencia.*
@@ -6065,6 +6294,8 @@ ECF. Nunca digitado nem editado; só regravado se o período for reaberto.
 *Vigência: não --- é o retrato de um período fechado; só é regravado se
 o período for reaberto.*
 
+*Único: (ID_Filial, ID_Conta, Competencia).*
+
   ------------------------------------ ---------------------------------- ----------------------------------------
   **Campo**                            **Tipo lógico**                    **Descrição / regra**
 
@@ -6111,6 +6342,8 @@ custo são os mais pesados de recalcular.
 
 *Vigência: não.*
 
+*Único: (ID_Saldo_Contabil, ID_Dimensao, ID_Valor).*
+
   ------------------------------------ -------------------------------- ----------------------------------------
   **Campo**                            **Tipo lógico**                  **Descrição / regra**
 
@@ -6150,44 +6383,20 @@ versionamento, se tem ciclo de vida, e o prazo de retenção padrão.
 *Vigência: não --- é configuração da classe; a vigência relevante é a do
 documento e da versão, abaixo.*
 
-  ---------------------------- ---------------------------- ----------------------------------------
-  **Campo**                    **Tipo lógico**              **Descrição / regra**
+*Único: (Nome).*
 
-  **ID_Documento_Classe**      *identificador*              ---
-
-  **Nome**                     *texto*                      Ex.: \"XML fiscal\", \"Contrato\",
-                                                            \"Desenho técnico\", \"Registro
-                                                            Fotográfico de Inspeção\" (adicionado
-                                                            nesta revisão --- 26 --- como exemplo,
-                                                            pedido pela especificação dos módulos
-                                                            Fase 1 Expedição e Compras, seção 14),
-                                                            \"Relatório\" (este último, por
-                                                            definição, não vira documento de GED).
-
-  **Retencao_Padrao_Anos**     *número*                     Ex.: 5 anos para XML.
-
-  **Tem_Versionamento**        *booleano*                   Verdadeiro para contrato e desenho
-                                                            técnico; falso para XML (que usa
-                                                            complemento, não versão).
-
-  **Tem_Ciclo_Vida**           *booleano*                   Verdadeiro quando faz sentido um status
-                                                            como rascunho/vigente/cancelado.
-
-  **Marco_Inicial_Retencao**   *enumeração {data_documento, De onde o prazo em anos passa a contar.
-                               inicio_exercicio_seguinte,   
-                               desligamento,                
-                               encerramento_contrato,       
-                               encerramento_processo,       
-                               encerramento_vigencia,       
-                               quitacao}*                   
-
-  **Fundamento_Legal**         *texto, opcional*            Norma que fixa o prazo.
-
-  **ID_Categoria_Sensivel**    *referência                  Classe de documento sensível (Fase 0,
-                               (Cad_Classe_Sistema, domínio seção 13).
-                               = categoria_dado_sensivel,   
-                               opcional)*                   
-  ---------------------------- ---------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Documento_Classe** | *identificador* | --- |
+| **Nome** | *texto* | Ex.: \"XML fiscal\", \"Contrato\", \"Desenho técnico\", \"Registro Fotográfico de Inspeção\" (adicionado nesta revisão --- 26 --- como exemplo, pedido pela especificação dos módulos Fase 1 Expedição e Compras, seção 14), \"Relatório\" (este último, por definição, não vira documento de GED). |
+| **Retencao_Padrao_Anos** | *número* | Ex.: 5 anos para XML. |
+| **Extensoes_Aceitas** | *texto (200), opcional* | Revisão 112 (documento 400): ex.: pdf, xml, jpg. Vazio: só o próprio ERP cria documento desta classe. |
+| **Tamanho_Maximo_Mb** | *inteiro, opcional* | Revisão 112 (documento 400): vale também para o conteúdo do arquivo compactado, aberto. |
+| **Tem_Versionamento** | *booleano* | Verdadeiro para contrato e desenho técnico; falso para XML (que usa complemento, não versão). |
+| **Tem_Ciclo_Vida** | *booleano* | Verdadeiro quando faz sentido um status como rascunho/vigente/cancelado. |
+| **Marco_Inicial_Retencao** | *enumeração {data_documento, inicio_exercicio_seguinte, desligamento, encerramento_contrato, encerramento_processo, encerramento_vigencia, quitacao}* | De onde o prazo em anos passa a contar. |
+| **Fundamento_Legal** | *texto, opcional* | Norma que fixa o prazo. |
+| **ID_Categoria_Sensivel** | *referência (Cad_Classe_Sistema, domínio = categoria_dado_sensivel, opcional)* | Classe de documento sensível (Fase 0, seção 13). |
 
 Cad_Documento
 
@@ -6196,23 +6405,17 @@ Um documento armazenado, de qualquer classe.
 *Vigência: não diretamente --- o versionamento, quando existe, vive em
 Cad_Documento_Versao.*
 
-  --------------------------- ------------------------- ----------------------------------------
-  **Campo**                   **Tipo lógico**           **Descrição / regra**
-
-  **ID_Documento**            *identificador*           ---
-
-  **ID_Documento_Classe**     *referência               ---
-                              (Cad_Documento_Classe)*   
-
-  **Status**                  *enumeração {rascunho,    ---
-                              vigente, cancelado} (só   
-                              quando a classe tem ciclo 
-                              de vida)*                 
-
-  **Data_Upload**             *data/hora*               ---
-
-  **Caminho_Armazenamento**   *texto*                   ---
-  --------------------------- ------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Documento** | *identificador* | --- |
+| **ID_Documento_Classe** | *referência (Cad_Documento_Classe)* | --- |
+| **Status** | *enumeração {rascunho, vigente, cancelado} (só quando a classe tem ciclo de vida)* | --- |
+| **Data_Upload** | *data/hora* | --- |
+| **Caminho_Armazenamento** | *texto* | --- |
+| **Nome_Original** | *texto (255), opcional* | Revisão 112 (documento 400): o nome que o arquivo tinha. **Nunca** vira caminho: o caminho é gerado pelo ERP. |
+| **Tamanho_Bytes** | *número (18,0), opcional* | Revisão 112 (documento 400): tamanho do arquivo. |
+| **Hash_Arquivo** | *código (64), opcional* | Revisão 112 (documento 400): SHA-256. As regras ME3 e MS5 já mandavam conferir, e não havia onde guardar. |
+| **Situacao_Antivirus** | *enumeração {nao_se_aplica, aguardando, limpo, recusado}* | Revisão 112 (documento 400): arquivo de fora só abre depois de **limpo**. |
 
 Cad_Documento_Versao
 
@@ -6222,6 +6425,8 @@ versão valia em cada período.
 
 *Vigência: sim --- é o exemplo direto de versionamento com vigência
 declarada, distinto de \"qual é a versão mais recente\".*
+
+*Único: (ID_Documento, Vigencia_Inicio).*
 
   ------------------------- -------------------- ----------------------------------------
   **Campo**                 **Tipo lógico**      **Descrição / regra**
@@ -6418,13 +6623,15 @@ seu próprio módulo.
 *Vigência: não --- o ativo nasce uma vez; correções de cadastro editam a
 própria linha.*
 
+*Único: (ID_Filial, Numero_Plaqueta) quando preenchido.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Ativo** | *identificador* | --- |
 | **ID_Ativo_Classe** | *referência (Cad_Ativo_Imobilizado_Classe)* | --- |
 | **ID_Filial** | *referência (Cad_Filial, opcional)* | --- |
 | **Descricao** | *texto* | Identificação livre --- placa do veículo, tag/número de patrimônio do equipamento. |
-| **ID_Conta_Contabil** | *referência (Cad_Conta_Contabil, ID_Tipo_Conta = Imobilizado)* | Mesma trava já existente em Cad_Conta_Contabil (seção 10): só uma conta do tipo Imobilizado pode ser escolhida aqui. |
+| **ID_Conta_Contabil** | *referência (Cad_Conta_Contabil, ID_Tipo_Conta = Imobilizado/Intangível)* | Mesma trava já existente em Cad_Conta_Contabil (seção 10): só uma conta do tipo Imobilizado pode ser escolhida aqui. Revisão 107 (documento 384): aceita também conta do tipo Intangível, conforme `Natureza_Ativo`. |
 | **Data_Aquisicao** | *data* | --- |
 | **Valor_Aquisicao** | *número* | A base original de depreciação --- nunca reescrita; um valor capitalizado depois (Mov_Ativo_Manutencao, abaixo) é uma base SEPARADA, não um ajuste deste campo. |
 | **Vida_Util_Meses** | *número, opcional* | Sobrescreve Cad_Ativo_Imobilizado_Classe.Vida_Util_Padrao_Meses quando preenchido. |
@@ -6438,6 +6645,15 @@ própria linha.*
 | **Data_Inicio_Depreciacao** | *data, opcional* | Revisão 55 (documento 247; D-N631 a D-N635): C365 e C368 (d): o parâmetro "depreciar a partir de": o mês em que o bem entra em uso (IN RFB 1.700/2017, art. 121, § 2º: instalado, posto em serviço ou em condições de produzir). O bem pode ser comprado e usado meses depois; **vazio usa `Data_Aquisicao`**. É o primeiro mês de quota (**cota cheia no mês**, sem proporção por dia; art. 123, § 2º) e a data pela qual vale a linha do grupo de bem (`Cad_Ativo_Imobilizado_Classe_Depreciacao`, vigente nesta data). Para o bem **componente** com bem principal (nota (3) do Anexo III, documento 248, C373 c): vazio significa que a parte avulsa ainda **não foi incorporada** e não deprecia; a data da incorporação o faz depreciar, pelo restante da vida do bem principal. |
 | **Coeficiente_Turnos** | *número, opcional* | Revisão 55 (documento 247; D-N631 a D-N635): C367: 1,5 (dois turnos) ou 2,0 (três turnos); vazio é um turno. Só os tipos de depreciação com cálculo "linear com turnos" o leem (por exemplo, a acelerada por turnos); o Motor avisa se o valor for outro. |
 | **ID_Taxa_Depreciacao_Cbs** | *referência (Cad_Taxa_Depreciacao_Cbs), opcional* | Revisão 55 (documento 247; D-N631 a D-N635): Q247-7: a linha do Anexo I do Decreto 12.955/2026 (art. 48, § 1º) que o ativo aponta, usada só no crédito de CBS do ativo da cooperativa (`Mov_Cooperativa_Transferencia_Credito.Valor_Creditos_Depreciacao_Ativo`): taxa anual dividida por 12 (regra provisória, C157, parte c). **Não é tipo de depreciação.** O Motor sugere pela NCM da nota de aquisição e o usuário confirma na linha (como na habilitação do REIDI, D-N269). |
+| **Numero_Plaqueta** | *código (30), opcional* | Revisão 103 (documento 375): o número de tombamento, único na empresa. O livro e o bem pequeno podem ter carimbo ou etiqueta. |
+| **Forma_Ingresso** | *enumeração {compra, construcao, doacao, permuta, desapropriacao, dacao, transferencia, cessao, achado_inventario}, opcional* | Revisão 103 (documento 375): como o bem entrou. Fora da compra e da construção, o valor inicial vem de avaliação. |
+| **Vida_Util_Indefinida** | *booleano, opcional* | Revisão 103 (documento 375): verdadeiro em terreno e em obra de arte ou prédio histórico: não deprecia e é testado todo ano. |
+| **Natureza_Ativo** | *enumeração {imobilizado, intangivel, direito_mineral, bem_concessao, esteril_mina}, opcional* | **Revisão 107 (documento 384): ** vazio vale imobilizado. O intangível usa este mesmo cadastro e o mesmo motor de depreciação (Q384-3). |
+| **Origem_Intangivel** | *enumeração {comprado, desenvolvido, combinacao_negocios, concessao}, opcional* | Revisão 107 (documento 384): só no intangível. desenvolvido exige a avaliação das seis condições (VL13). |
+| **Data_Fim_Direito** | *data, opcional* | Revisão 107 (documento 384): fim do contrato, da licença ou da concessão. A vida útil não passa dela (VL14). |
+| **ID_Mina_Area** | *referência (Cad_Mina_Area), opcional* | Revisão 107 (documento 384): a mina ou a área que o bem serve. Dela vêm a produção e a reserva da exaustão. |
+| **ID_Concessao** | *referência (Cad_Concessao), opcional* | Revisão 107 (documento 384): quando o bem é da concessão. |
+| **Producao_Total_Estimada** | *número, opcional* | Revisão 107 (documento 384): só no cálculo por unidades produzidas de bem sem mina: quanto a máquina vai produzir ou quantas horas vai rodar na vida toda. |
 
 *Revisão 3 --- campos novos (documento 37): Codigo_Individual_Bem, Identificacao_Bem, ID_Ativo_Principal, ID_Dimensao_Contabil_Valor_Centro_Custo, Funcao_Bem; campos novos (documento 44): ID_Item_Nota_Entrada_Origem.*
 
@@ -6474,33 +6690,19 @@ O ciclo de manutenção preventiva de um ativo --- km, horas, ou dias.
 *Vigência: sim --- um plano pode mudar de intervalo ao longo do tempo
 (ex.: fabricante revisa a recomendação), histórico preservado.*
 
-  --------------------- -------------------------- --------------------------------------------
-  **Campo**             **Tipo lógico**            **Descrição / regra**
+*Único: (ID_Ativo, Tipo_Ciclo, Descricao, Vigencia_Inicio).*
 
-  **ID_Plano**          *identificador*            ---
-
-  **ID_Ativo**          *referência                ---
-                        (Cad_Ativo_Imobilizado)*   
-
-  **Tipo_Ciclo**        *enumeração {km, horas,    km e horas exigem
-                        dias}*                     Cad_Ativo_Imobilizado_Classe.Tipo_Contador
-                                                   compatível e leituras em Mov_Ativo_Contador;
-                                                   dias não depende de contador, só de
-                                                   calendário.
-
-  **Intervalo**         *número*                   A cada quantos km/horas/dias.
-
-  **Descricao**         *texto, opcional*          Ex.: \"troca de óleo\", \"revisão geral\".
-
-  **Vigencia_Inicio**   *data*                     Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**      *data*                     Último dia em que esta versão vale
-                                                   (inclusive). Sempre preenchida: 31/12/9999
-                                                   quando o fim é indefinido (versão vigente)
-                                                   --- convenção da Fase 0, seção 2.
-
-  **Motivo_Vigencia**   *texto, opcional*          Por que esta versão foi criada.
-  --------------------- -------------------------- --------------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Plano** | *identificador* | --- |
+| **ID_Ativo** | *referência (Cad_Ativo_Imobilizado)* | --- |
+| **Tipo_Ciclo** | *enumeração {km, horas, dias}* | km e horas exigem Cad_Ativo_Imobilizado_Classe.Tipo_Contador compatível e leituras em Mov_Ativo_Contador; dias não depende de contador, só de calendário. |
+| **Intervalo** | *número* | A cada quantos km/horas/dias. |
+| **Duracao_Prevista_Horas** | *número, opcional* | Revisão 115 (documento 410): quantas horas a máquina fica parada. É o tamanho do bloco na agenda. |
+| **Descricao** | *texto (120), opcional* | Ex.: \"troca de óleo\", \"revisão geral\". Revisão 89 (documento 334; D-N911): tamanho dado porque o campo entra na chave. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 Mov_Ativo_Manutencao
 
@@ -6510,48 +6712,18 @@ planejado) ou corretiva (por um problema que aconteceu).
 *Vigência: não --- evento; uma correção de valor/classificação é um novo
 registro, não uma reescrita.*
 
-  ---------------------------- -------------------------- -------------------------------------------
-  **Campo**                    **Tipo lógico**            **Descrição / regra**
-
-  **ID_Manutencao**            *identificador*            ---
-
-  **ID_Ativo**                 *referência                ---
-                               (Cad_Ativo_Imobilizado)*   
-
-  **Tipo**                     *enumeração {preventiva,   ---
-                               corretiva}*                
-
-  **Data**                     *data*                     ---
-
-  **Descricao**                *texto*                    O serviço realizado (preventiva) ou o
-                                                          problema relatado (corretiva).
-
-  **Valor_Total**              *número*                   Informado diretamente nesta revisão --- não
-                                                          linkado item a item a
-                                                          Mov_Nota_Fiscal_Entrada_Item (Compras); ver
-                                                          Notas.
-
-  **Classificacao_Contabil**   *enumeração                Adicionado nesta revisão, pedido
-                               {capitalizavel, despesa}*  explicitamente por Alberto: capitalizavel
-                                                          quando o valor deve aumentar a base
-                                                          depreciável do ativo (abaixo); despesa
-                                                          quando é um custo/despesa do próprio
-                                                          período, sem afetar o valor contábil do
-                                                          ativo.
-
-  **ID_Lancamento**            *referência                O lançamento contábil gerado --- despesa
-                               (Mov_Lancamento,           direta quando
-                               opcional)*                 Classificacao_Contabil=despesa;
-                                                          contrapartida de capitalização quando
-                                                          =capitalizavel. Corrigido nesta revisão
-                                                          (39): o Mov_Lote_Lancamento que contém este
-                                                          lançamento carrega
-                                                          Origem_Tipo=manutencao_ativo_capitalizada
-                                                          --- antes deste rótulo existir, o lote
-                                                          nascia sem nenhuma origem consultável,
-                                                          mesmo bug encontrado na revisão geral de
-                                                          módulos pedida por Alberto (seção 10).
-  ---------------------------- -------------------------- -------------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Manutencao** | *identificador* | --- |
+| **ID_Ativo** | *referência (Cad_Ativo_Imobilizado)* | --- |
+| **Tipo** | *enumeração {preventiva, corretiva}* | --- |
+| **ID_Plano** | *referência (Cad_Ativo_Imobilizado_Plano_Manutencao), opcional* | Revisão 115 (documento 410): qual plano esta manutenção cumpriu. Sem ele, a troca de óleo contava como revisão geral. |
+| **Data** | *data* | --- |
+| **Valor_Contador** | *número, opcional* | Revisão 115 (documento 410): o que o horímetro ou o odômetro marcava. A regra do ciclo já pedia este valor, e não havia campo. |
+| **Descricao** | *texto* | O serviço realizado (preventiva) ou o problema relatado (corretiva). |
+| **Valor_Total** | *número* | Informado diretamente nesta revisão --- não linkado item a item a Mov_Nota_Fiscal_Entrada_Item (Compras); ver Notas. |
+| **Classificacao_Contabil** | *enumeração {capitalizavel, despesa}* | Adicionado nesta revisão, pedido explicitamente por Alberto: capitalizavel quando o valor deve aumentar a base depreciável do ativo (abaixo); despesa quando é um custo/despesa do próprio período, sem afetar o valor contábil do ativo. |
+| **ID_Lancamento** | *referência (Mov_Lancamento, opcional)* | O lançamento contábil gerado --- despesa direta quando Classificacao_Contabil=despesa; contrapartida de capitalização quando =capitalizavel. Corrigido nesta revisão (39): o Mov_Lote_Lancamento que contém este lançamento carrega Origem_Tipo=manutencao_ativo_capitalizada --- antes deste rótulo existir, o lote nascia sem nenhuma origem consultável, mesmo bug encontrado na revisão geral de módulos pedida por Alberto (seção 10). |
 
 Mov_Ativo_Depreciacao
 
@@ -6562,6 +6734,8 @@ capitalizada.
 *Vigência: não --- evento por período; uma correção é um lançamento de
 ajuste, não uma reescrita.*
 
+*Único: (ID_Ativo, ID_Manutencao_Origem, ID_Tipo_Depreciacao, Periodo).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Depreciacao** | *identificador* | --- |
@@ -6570,9 +6744,14 @@ ajuste, não uma reescrita.*
 | **ID_Tipo_Depreciacao** | *referência (Cad_Tipo_Depreciacao)* | Revisão 55 (documento 247; D-N631 a D-N635): **substitui o antigo `Tipo_Depreciacao`** (lista fixa {fiscal, acelerada, gerencial}) por uma referência ao catálogo `Cad_Tipo_Depreciacao`: a empresa cadastra quantos tipos quiser (fiscal, gerencial, acelerada, incentivada, de gestão), todos **correndo em paralelo e de forma independente** (vida útil, residual e saldo próprios), e cada tipo decide se lança na contabilidade (`Cad_Tipo_Depreciacao.Gera_Lancamento`; só o gerencial lança na carga inicial, os demais ficam sem `ID_Lancamento`). O registro continua único por ativo, base (aquisição ou manutenção), tipo e período. A quota do mês é o saldo depreciável dividido pelos meses que faltam, em cota cheia; mês fechado não muda (correção é lançamento de ajuste). As três depreciações simultâneas do Documento Analítico viram três linhas do catálogo. |
 | **Periodo** | *competência* | --- |
 | **Valor_Depreciado** | *número* | --- |
+| **Quantidade_Produzida** | *número, opcional* | Revisão 107 (documento 384): a produção do mês usada na conta, no cálculo por unidades produzidas. |
+| **Quantidade_Restante_Inicio** | *número, opcional* | Revisão 107 (documento 384): quanto faltava produzir no início do mês. |
 | **ID_Lancamento** | *referência (Mov_Lancamento, opcional)* | O lançamento contábil gerado numa conta de Imobilizado (Tipo_Saldo_CTA=Histórico, seção 10) --- a réplica em cada moeda de CTA é automática, mesmo mecanismo (Mov_Lancamento_CTA) já usado para toda conta desse tipo, sem estrutura nova aqui. Corrigido nesta revisão (39): o Mov_Lote_Lancamento que contém este lançamento carrega Origem_Tipo=depreciacao_ativo_imobilizado --- mesmo bug de rótulo ausente encontrado na revisão geral de módulos pedida por Alberto (seção 10). |
+| **Origem** | *enumeração {calculo, migracao}* | Revisão 86 (documento 328; D-N897: Q328-5, opção (a); MG5): `calculo` é a depreciação calculada pelo motor mensal (**padrão**); `migracao` é a **depreciação acumulada trazida do sistema anterior**, **uma linha por bem e por tipo de depreciação**, na **competência da data de corte**, ligada ao lançamento do lote de abertura (`abertura_migracao`). Os relatórios e os cálculos da **depreciação do mês ignoram `migracao`**; o **saldo acumulado** a soma. |
 
 *Revisão 55 --- campos renomeados: Tipo_Depreciacao para ID_Tipo_Depreciacao.*
+
+*Revisão 86 --- campos novos: Origem (valores calculo e migracao).*
 
 *Comportamento de aplicação --- fechamento de período (revisão 37):
 Ativo Imobilizado ganha seu próprio bloco
@@ -6627,21 +6806,28 @@ por cada módulo depois.
 
 Cad_Usuario
 
-O usuário que efetivamente acessa o sistema --- login, senha e demais
-mecanismos de autenticação ficam na camada de aplicação, fora deste
-dicionário.
+O usuário que efetivamente acessa o sistema. **Revisão 112 (documento 398):** a senha, o segundo fator, o login único, a sessão e as tentativas passam a ter tabela (anexo, seção 84). Antes ficavam fora do dicionário.
 
 *Vigência: não --- Status já cobre ativo/inativo; o histórico de qual
 perfil o usuário teve, e quando, fica em Cad_Usuario_Perfil, que tem
 vigência própria.*
 
+*Único: (Login).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Usuario** | *identificador* | --- |
 | **ID_Participante** | *referência (Cad_Participante), opcional* | Vincula o usuário ao cadastro de negócio --- normalmente um funcionário, mas a referência em si não impõe isso. **Revisão 69 (documento 282): passa a opcional**: só a pessoa e o usuário do portal têm participante; o agente automático não tem. |
-| **Login** | *texto* | E-mail ou nome de usuário --- identificador de acesso. |
+| **Login** | *texto (200)* | E-mail ou nome de usuário --- identificador de acesso. Revisão 88 (documento 332; F7): único no ERP, sem diferenciar maiúsculas de minúsculas (o ERP grava em minúsculas). |
+| **Email** | *texto (254), opcional* | Revisão 112 (documento 398): para onde vão o convite, a troca de senha e os avisos. Obrigatório para pessoa. |
+| **Email_Confirmado** | *booleano* | Revisão 112 (documento 398): só e-mail confirmado recebe pedido de troca de senha. |
 | **Status** | *enumeração {ativo, inativo}* | Controla se o usuário pode logar, sem precisar excluir o cadastro nem seu histórico de perfis. |
+| **Data_Hora_Inativacao** | *data/hora, opcional* | Revisão 112 (documento 398): quando perdeu o acesso. |
+| **Motivo_Inativacao** | *enumeração {desligamento, afastamento, sem_uso, pedido_do_gestor, fim_de_contrato, incidente}, opcional* | Revisão 112 (documento 398): por que perdeu. |
 | **Tipo_Agente** | *enumeração {pessoa, rotina_interna, integracao_externa, motor_de_regras, importacao, portal_externo}* | **Revisão 69 (documento 282, Q282-9).** Quem é o autor: uma pessoa ou um **agente automático**. Todo campo `ID_Usuario…` do dicionário passa a aceitar um agente, porque o agente é uma linha de `Cad_Usuario`. |
+| **Publico** | *enumeração {interno, administrador, portal_cliente, portal_colaborador, suporte_fornecedor, sistema}* | Revisão 112 (documento 398): decide qual política de acesso vale (`Cad_Acesso_Politica`). |
+| **Conta_Emergencia** | *booleano* | Revisão 112 (documento 398): a conta que entra quando o login único cai (SA13). |
+| **Selo_Seguranca** | *código (64)* | Revisão 112 (documento 398): muda quando a senha, um fator ou a situação mudam. Sessão com selo antigo cai (SA8). |
 | **Nome_Agente** | *texto, opcional* | **Revisão 69.** Nome legível do agente que não é pessoa («Retorno bancário», «Distribuição de DF-e», «Apuração automática»). |
 | **ID_Usuario_Responsavel** | *referência (Cad_Usuario), opcional* | **Revisão 69.** A pessoa responsável pelo agente automático (quem responde por ele). **Obrigatório** nos agentes que não são pessoa. |
 
@@ -6655,12 +6841,15 @@ conceder permissão usuário a usuário.
 
 *Vigência: não.*
 
+*Único: (Nome_Perfil).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Perfil** | *identificador* | --- |
 | **Nome_Perfil** | *texto* | Ex.: "Financeiro", "Comprador", "Administrador". |
 | **Descricao** | *texto* | --- |
 | **Acesso_Total** | *booleano* | **Revisão 69 (documento 282, Q282-10).** Perfil com `Acesso_Total` vê **todos os nós** da rastreabilidade, em ambos os sentidos, todo o histórico e o dado sensível, sem depender das ações de rastreio. **Toda consulta dele fica registrada** em `Mov_Auditoria_Consulta` (`Como_Administrador`) e o dado sensível em `Mov_Acesso_Dado_Sensivel`: acesso total não é acesso invisível. |
+| **Exige_Segundo_Fator** | *booleano* | Revisão 112 (documento 398): verdadeiro nos perfis de risco (administrador, financeiro, folha). Vale mesmo que a política do público não exija. |
 
 *Revisão 69 --- campos novos: Acesso_Total.*
 
@@ -6672,6 +6861,8 @@ A associação entre um usuário e um perfil.
 (associação N:N), e os perfis de um usuário mudam ao longo do tempo
 (ex.: promoção); a vigência preserva quem teve qual perfil e quando,
 mesmo padrão já usado no restante do dicionário.*
+
+*Único: (ID_Usuario, ID_Perfil, Vigencia_Inicio).*
 
   ----------------------- ----------------- ----------------------------------------
   **Campo**               **Tipo lógico**   **Descrição / regra**
@@ -6703,12 +6894,14 @@ O que cada perfil pode fazer.
 
 *Vigência: não.*
 
+*Único: (ID_Perfil, Modulo, Acao).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Permissao** | *identificador* | --- |
 | **ID_Perfil** | *referência (Cad_Perfil)* | --- |
-| **Modulo** | *texto* | Ex.: "Planejamento & Orçamento", "Compras" --- texto livre, não enumeração fechada, porque novos módulos entram a cada fase. |
-| **Acao** | *enumeração {visualizar, criar, editar, aprovar, excluir, ver_dado_sensivel, rastrear_origem, rastrear_consequencia, ver_historico_alteracao, restaurar_registro, reverter_alteracao, gerir_segredo, gerir_canal_mensagem, enviar_mensagem, gerir_pagamento_loja, estornar_pagamento_loja, exportar_template, simular_template, aplicar_template}* | O nível de ação permitido àquele perfil, naquele módulo. Revisão 45: ver_dado_sensivel acrescentado. Sem essa permissão, o valor de um campo do catálogo Cad_Dado_Sensivel aparece mascarado e o acesso vira uma linha de log; com ela, aparece e vira linha de log de qualquer forma. **Revisão 69 (documentos 282 e 283):** rastrear_origem e rastrear_consequencia (os dois sentidos da consulta do grafo), ver_historico_alteracao (a trilha do registro; o valor cifrado só com ver_dado_sensivel), restaurar_registro e reverter_alteracao (restauração do que foi apagado ou alterado, por módulo, com motivo). **Revisão 72 (documento 288):** gerir_canal_mensagem (cadastrar e trocar o canal e os modelos de mensagem), enviar_mensagem (pedir envio), gerir_pagamento_loja (cadastrar canal, taxa e regra de comissão) e estornar_pagamento_loja (pedir estorno de cobrança de loja). **Revisão 75 (documento 294):** exportar_template (gerar o pacote de configuração), simular_template (ver o que a aplicação do pacote faria) e aplicar_template (aplicar o pacote, com a aprovação da régua), todas no módulo `template_configuracao`; o módulo `bi` usa só `visualizar` (a margem exige essa permissão). |
+| **Modulo** | *texto (60)* | Ex.: "Planejamento & Orçamento", "Compras" --- texto livre, não enumeração fechada, porque novos módulos entram a cada fase. |
+| **Acao** | *enumeração {visualizar, criar, editar, aprovar, excluir, ver_dado_sensivel, rastrear_origem, rastrear_consequencia, ver_historico_alteracao, restaurar_registro, reverter_alteracao, gerir_segredo, gerir_canal_mensagem, enviar_mensagem, gerir_pagamento_loja, estornar_pagamento_loja, exportar_template, simular_template, aplicar_template, gerir_conta_email, gerir_rota_email, reenviar_email, gerir_usuario, gerir_politica_acesso, gerir_chave_api, autorizar_suporte, encerrar_sessao}* | O nível de ação permitido àquele perfil, naquele módulo. Revisão 45: ver_dado_sensivel acrescentado. Sem essa permissão, o valor de um campo do catálogo Cad_Dado_Sensivel aparece mascarado e o acesso vira uma linha de log; com ela, aparece e vira linha de log de qualquer forma. **Revisão 69 (documentos 282 e 283):** rastrear_origem e rastrear_consequencia (os dois sentidos da consulta do grafo), ver_historico_alteracao (a trilha do registro; o valor cifrado só com ver_dado_sensivel), restaurar_registro e reverter_alteracao (restauração do que foi apagado ou alterado, por módulo, com motivo). **Revisão 72 (documento 288):** gerir_canal_mensagem (cadastrar e trocar o canal e os modelos de mensagem), enviar_mensagem (pedir envio), gerir_pagamento_loja (cadastrar canal, taxa e regra de comissão) e estornar_pagamento_loja (pedir estorno de cobrança de loja). **Revisão 75 (documento 294):** exportar_template (gerar o pacote de configuração), simular_template (ver o que a aplicação do pacote faria) e aplicar_template (aplicar o pacote, com a aprovação da régua), todas no módulo `template_configuracao`; o módulo `bi` usa só `visualizar` (a margem exige essa permissão). **Revisão 81 (documento 317):** `gerir_conta_email` (cadastrar e trocar a conta emissora de e-mail), `gerir_rota_email` (montar a rota e a reserva de cada caso) e `reenviar_email` (pedir o reenvio de uma mensagem; ME12). Revisão 112 (documento 398): cinco ações do acesso. |
 
 *Revisão 69 --- campos alterados: Acao (+rastrear_origem, rastrear_consequencia, ver_historico_alteracao, restaurar_registro, reverter_alteracao).*
 
@@ -6752,6 +6945,8 @@ registros dos tipos indicados.
 *Vigência: sim --- o escopo muda com a função do usuário e o histórico
 serve à auditoria de acesso.*
 
+*Único: (ID_Usuario, Modulo, ID_Tipo_Restricao, ID_Valor_Restricao, ID_Aprovador, Vigencia_Inicio).*
+
   ------------------------ ------------------------- ----------------------------------------
   **Campo**                **Tipo lógico**           **Descrição / regra**
 
@@ -6760,8 +6955,11 @@ serve à auditoria de acesso.*
   **ID_Usuario**           *referência               ---
                            (Cad_Usuario)*            
 
-  **Modulo**               *texto*                   Mesmo valor de Cad_Permissao.Modulo.
+  **Modulo**               *texto (60)*              Mesmo valor de Cad_Permissao.Modulo.
                                                      "aprovacao" para as restrições da régua.
+                                                     Revisão 89 (documento 334; D-N911):
+                                                     tamanho dado porque o campo entra na
+                                                     chave.
 
   **ID_Tipo_Restricao**    *referência               filial, departamento, area_rh,
                            (Cad_Classe_Sistema,      local_estoque, produto,
@@ -6928,38 +7126,27 @@ revisão (36) para só o que é dado próprio da obra, não do contrato.
 atualização do próprio registro, sem histórico dedicado (a obra em si
 não é reaberta/refeita).*
 
-  ------------------------ ----------------------------- ----------------------------------------
-  **Campo**                **Tipo lógico**               **Descrição / regra**
+*Único: (ID_Empresa, Codigo).*
 
-  **ID_Obra**              *identificador*               ---
-
-  **ID_Contrato**          *referência                   O contrato ao qual esta obra pertence
-                           (Cad_Gestao_Contrato, Fase 6  --- substitui os campos de
-                           --- Gestão de Contratos)*     participante/filial/datas que existiam
-                                                         aqui antes desta revisão (36), todos
-                                                         migrados para Cad_Gestao_Contrato, já
-                                                         que a obra é, estruturalmente, mais um
-                                                         contrato (posição Contratado quando a
-                                                         Mlegate constrói para um cliente; a
-                                                         classificação PAIC normalmente só se
-                                                         aplica nesse sentido, já que é a empresa
-                                                         executora quem responde à pesquisa do
-                                                         IBGE).
-
-  **Natureza**             *enumeração {publica,         ---
-                           privada}*                     
-
-  **Tipo_Obra**            *enumeração                   A classificação exigida pelo PAIC.
-                           {edificacao_residencial,      
-                           edificacao_nao_residencial,   
-                           obra_infraestrutura}*         
-
-  **Modalidade**           *enumeração {empreitada,      Incorporação é o caso que o PAIC trata
-                           administracao,                como atividade distinta de prestação de
-                           incorporacao_imobiliaria}*    serviço de construção.
-
-  **Area_Construida_M2**   *número, opcional*            ---
-  ------------------------ ----------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Obra** | *identificador* | --- |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato, Fase 6 --- Gestão de Contratos), opcional* | O contrato ao qual esta obra pertence --- substitui os campos de participante/filial/datas que existiam aqui antes desta revisão (36), todos migrados para Cad_Gestao_Contrato, já que a obra é, estruturalmente, mais um contrato (posição Contratado quando a Mlegate constrói para um cliente; a classificação PAIC normalmente só se aplica nesse sentido, já que é a empresa executora quem responde à pesquisa do IBGE). Revisão 110 (documento 393): passa a **opcional**. Vazio na obra própria, que a empresa constrói para vender ou para usar (Q392-3). |
+| **ID_Empresa** | *referência (Cad_Empresa)* | Revisão 110 (documento 393): quem executa. |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | Revisão 110 (documento 393). |
+| **Codigo** | *código (30)* | Revisão 110 (documento 393): único por empresa. |
+| **Nome** | *texto (200)* | Revisão 110 (documento 393). |
+| **Posicao** | *enumeração {de_cliente, propria}* | Revisão 110 (documento 393): de_cliente exige o contrato. |
+| **ID_Dimensao_Contabil_Valor** | *referência (Cad_Dimensao_Contabil_Valor), opcional* | Revisão 110 (documento 393): o centro de custo da obra. A Receita exige centro de custo separado por obra (IN 2.021, art. 12, I). |
+| **ID_Ordem_Producao** | *referência (Mov_Ordem_Producao), opcional* | Revisão 110 (documento 393): o projeto, com o cronograma. |
+| **Data_Inicio_Prevista** | *data, opcional* | Revisão 110 (documento 393). |
+| **Data_Fim_Prevista** | *data, opcional* | Revisão 110 (documento 393). |
+| **Data_Habite_Se** | *data, opcional* | Revisão 110 (documento 393). |
+| **Situacao** | *enumeração {estudo, orcamento, em_andamento, paralisada, concluida, cancelada}* | Revisão 110 (documento 393). |
+| **Natureza** | *enumeração {publica, privada}* | --- |
+| **Tipo_Obra** | *enumeração {edificacao_residencial, edificacao_nao_residencial, obra_infraestrutura}* | A classificação exigida pelo PAIC. |
+| **Modalidade** | *enumeração {empreitada, administracao, incorporacao_imobiliaria}* | Incorporação é o caso que o PAIC trata como atividade distinta de prestação de serviço de construção. |
+| **Area_Construida_M2** | *número, opcional* | --- |
 
 *Mov_Obra_Medicao e Mov_Obra_Medicao_Item, que existiam aqui, foram
 APOSENTADOS nesta revisão (36) --- a medição em si (avanço físico, valor
@@ -7011,6 +7198,8 @@ Mov_Serie_Cotacao_Valor, abaixo.
 *Vigência: não --- cadastro simples, sem vigência própria; o histórico
 de VALOR por data vive em Mov_Serie_Cotacao_Valor, abaixo, nunca aqui.*
 
+*Único: (Nome).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Serie** | *identificador* | --- |
@@ -7018,10 +7207,11 @@ de VALOR por data vive em Mov_Serie_Cotacao_Valor, abaixo, nunca aqui.*
 | **Tipo** | *enumeração {indice_financeiro, taxa_cambio}* | Decide o preenchimento de ID_Moeda_Origem/ID_Moeda_Destino, abaixo. |
 | **ID_Moeda_Origem** | *referência (Cad_Moeda, opcional)* | Preenchido só quando Tipo=taxa_cambio --- a moeda estrangeira do par. |
 | **ID_Moeda_Destino** | *referência (Cad_Moeda, opcional)* | Preenchido só quando Tipo=taxa_cambio --- tipicamente a moeda funcional da empresa (Cad_Empresa.ID_Moeda_Funcional), mas a estrutura não impõe isso; qualquer par de moedas é um par válido. |
-| **Fonte** | *enumeração {ibge, banco_central, receita_federal, outro}* | O órgão emissor de referência desta série --- base para a futura busca/atualização automática (ver Comportamento de aplicação, abaixo). |
+| **Fonte** | *enumeração {ibge, banco_central, receita_federal, outro, fgv}* | O órgão emissor de referência desta série --- base para a futura busca/atualização automática (ver Comportamento de aplicação, abaixo). Revisão 110 (documento 393): fgv: o INCC e o IGP-M. |
 | **Referencia_Fonte** | *texto, opcional* | Revisão 22 (D-N355): onde se pega a cotação quando a moeda não é divulgada pelo Banco Central (nome do órgão ou endereço da página). Obrigatório quando Fonte = outro (Q112-5 e Q112-7, respondidas por Alberto em 26/10/2026). Serve de guia a quem digita a cotação e, no futuro, de base para outra busca automática. |
 | **Ativo** | *booleano* | Permite desativar uma série sem apagar seu histórico de valores já lançados. |
-| **Uso_Fechamento** | *booleano* | Revisão 22 (D-N355): marca a série usada na reavaliação mensal dos títulos em moeda estrangeira (Q112-3). No máximo uma série ativa marcada por par de moedas. Só vale para Tipo = taxa_cambio. A série marcada é, em regra, a PTAX de venda do Banco Central (Q112-1; o contador confirma o critério). |
+| **Uso_Fechamento** | *booleano* | Revisão 22 (D-N355): marca a série usada na reavaliação mensal dos títulos em moeda estrangeira (Q112-3). No máximo uma série ativa marcada por par de moedas. Só vale para Tipo = taxa_cambio. A série marcada é, em regra, a PTAX de venda do Banco Central (Q112-1; o contador confirma o critério). Revisão 103 (documento 376): (Q376-2) no máximo uma série ativa marcada por par de moedas **e por lado**: a de compra e a de venda. |
+| **Lado_Cotacao** | *enumeração {compra, venda, media}, opcional* | Revisão 103 (documento 376): (Q376-2) o lado da cotação. Obrigatório quando Uso_Fechamento é verdadeiro. |
 | **Uso_Legal_Cbs** | *enumeração {selic_diaria, di_futuro}, opcional* | Revisão 38 (documento 200, seção 5.3; D-N533 e D-N534: Q200-3 e Q200-6): Marca a série usada pela lei: a Selic média das compromissadas de um dia (LC 214, art. 194, II) ou um contrato de DI futuro (arts. 196 e 219, § 5º). Vazio nas demais. |
 | **Data_Vencimento_Contrato** | *data, opcional* | Revisão 38 (documento 200, seção 5.3; D-N533 e D-N534: Q200-3 e Q200-6): O vencimento do contrato de DI futuro; só quando Uso_Legal_Cbs = di_futuro. O Motor escolhe a série de vencimento mais próximo do recebível. |
 
@@ -7039,12 +7229,16 @@ de câmbio (tipicamente um valor por dia).
 nunca sobrescrita --- mesmo princípio de nunca perder o valor histórico
 já usado no restante do dicionário.*
 
+*Único: (ID_Serie, Data_Referencia).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Valor** | *identificador* | --- |
 | **ID_Serie** | *referência (Cad_Serie_Cotacao)* | --- |
 | **Data_Referencia** | *data* | Para taxa de câmbio, tipicamente diária; para índice financeiro, tipicamente o primeiro dia do período mensal a que o índice se refere --- mesmo campo, granularidade diferente por natureza da série, não por estrutura. |
 | **Valor** | *número* | Revisão 24 (D-N360, documento 119, Q101-1e, respondida por Alberto em 26/10/2026): o valor da cotação tem **8 casas decimais** (numeric(19,8) no DDL, por exceção no gerador, que dá 4 casas aos demais campos chamados Valor). Vale também para as séries de índice, que usam o mesmo campo. Não é decisão sobre o mapa de precisão numérica inteiro (D-5, documento 31), que segue sem resposta. |
+| **Situacao_Valor** | *enumeração {oficial, provisorio}* | Revisão 106 (documento 382): provisorio: o IBGE atrasou, e o valor é a média das 12 últimas variações (AC28). |
+| **Valor_Provisorio** | *número (19,8), opcional* | Revisão 106 (documento 382): a média usada antes do índice oficial. Fica guardada quando o oficial chega. |
 | **Origem** | *enumeração {manual, automatico}* | Se este valor foi digitado por um usuário ou trazido pela busca automática no órgão emissor (ver Comportamento de aplicação, abaixo). |
 
 *Revisão 24 --- campos alterados: Valor.*
@@ -7369,8 +7563,8 @@ Fase 1.
     módulo+ação, mas não a granularidade fina de permissão por
     tela/campo dentro de cada módulo, que fica para quando cada módulo
     da Fase 1+ for detalhado. Um usuário pode ter mais de um perfil ao
-    mesmo tempo (N:N com vigência); autenticação em si (senha, MFA, SSO)
-    fica na camada de aplicação, fora do escopo deste dicionário.
+    mesmo tempo (N:N com vigência). A autenticação em si entrou na revisão
+    112 (anexo, seção 84).
 
 -   Cad_CFOP entrou nesta revisão --- pequena extensão pedida pela
     especificação do módulo Fase 1 Compras, que guarda tanto o CFOP de
@@ -7642,7 +7836,7 @@ Fase 1.
     entre recolhimento unificado e regime regular de IBS/CBS. Quando a
     Fase 2 Contabilidade & Fiscal detalhou o tema a fundo (Revisão 4,
     seção 7), ficou claro que a opção é SEMESTRAL por CNPJ, com janelas
-    específicas (set/2026→1º sem/2027 e mar/2027→2º sem/2027) e trava de
+    específicas (Cad_Simples_Janela_Opcao, revisão 101) e trava de
     retorno de dois anos se o participante tomar crédito de bem de
     capital no regime híbrido --- muito mais rico que um booleano solto.
     Cad_Participante_Regime_Ibs_Cbs (Fase 2 --- Contabilidade & Fiscal)
@@ -8308,7 +8502,7 @@ Quem recebe o documento: SEFAZ de uma UF, SEFAZ Virtual (SVRS, SVAN), Ambiente N
 
 Cad_Autoridade_Fiscal_Atendimento
 
-Quem atende cada UF ou município, para cada modelo, tipo de emissão e perfil de contribuinte. Permite atender todas as UFs por cadastro (uma UF que passa a usar a SVRS é uma linha nova) e rotear São Paulo: optantes do Simples, MEI e autônomos pelo Emissor Nacional, os demais pelo sistema paulistano.
+Quem atende cada UF ou município, para cada modelo, tipo de emissão e perfil de contribuinte. Permite atender todas as UFs por cadastro (uma UF que passa a usar a SVRS é uma linha nova) e rotear São Paulo: optantes do Simples, MEI e autônomos pelo Emissor Nacional, os demais pelo sistema paulistano. Revisão 82 (documento 320; D-N882 e D-N883): o cadastro é **consultado pelo emissor fiscal**, que **escolhe a autoridade** e entrega o `ID_Autoridade` pronto; o driver **nunca roteia** (FD2).
 
 *Vigência: sim.*
 
@@ -8317,9 +8511,9 @@ Quem atende cada UF ou município, para cada modelo, tipo de emissão e perfil d
 | **ID_Autoridade_Fiscal_Atendimento** | *identificador* | --- |
 | **ID_Estado** | *referência (Cad_Estado, opcional) --- identidade* | UF atendida; vazio quando o atendimento é municipal. Exatamente um entre ID_Estado e ID_Municipio é preenchido. |
 | **ID_Municipio** | *referência (Cad_Municipio, opcional) --- identidade* | Município atendido (NFS-e); vazio quando o atendimento é por UF. |
-| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal)* | Modelo do documento fiscal atendido (55, 65, NFS-e etc.). |
+| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal) --- identidade* | Modelo do documento fiscal atendido (55, 65, NFS-e etc.). Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Tipo_Emissao** | *enumeração {normal, contingencia} --- identidade* | Autoridade da emissão normal ou da contingência (ex.: SVC no lugar da SEFAZ de origem). |
-| **Perfil_Contribuinte** | *enumeração {todos, simples_nacional, mei, profissional_liberal_autonomo, demais, sociedade_uniprofissional, simples_damsp, entidade_imune, exclusivo_ibs_cbs}* | Perfil do contribuinte que decide a autoridade de atendimento. O perfil sociedade_uniprofissional é derivado de Cad_Empresa_Regime_Iss (regime fixo_sociedade_profissionais vigente na data), não digitado de novo. Valores simples_damsp e entidade_imune: doc 35. |
+| **Perfil_Contribuinte** | *enumeração {todos, simples_nacional, mei, profissional_liberal_autonomo, demais, sociedade_uniprofissional, simples_damsp, entidade_imune, exclusivo_ibs_cbs} --- identidade* | Perfil do contribuinte que decide a autoridade de atendimento. O perfil sociedade_uniprofissional é derivado de Cad_Empresa_Regime_Iss (regime fixo_sociedade_profissionais vigente na data), não digitado de novo. Valores simples_damsp e entidade_imune: doc 35. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **ID_Autoridade** | *referência (Cad_Autoridade_Fiscal)* | A autoridade que atende esta combinação. |
 | **Motivo_Rota** | *enumeração {optante, opcao_pendente, discussao_administrativa, impedimento}, opcional* | Motivo pelo qual o contribuinte do Simples emite pelo Emissor Nacional (Resolução CGSN 189, §§ 1º e 1º-A): optante, opção pendente, discussão administrativa que possa gerar inclusão retroativa ou sob efeito de impedimento (art. 12). |
 | **Veda_Documento_Somente_Icms** | *booleano, opcional* | Verdadeiro quando é vedado à ME e à EPP emitir NFS-e em operação sujeita apenas ao ICMS (§ 1º-B): regra de validação na emissão. |
@@ -8337,8 +8531,8 @@ Endereços e operações de cada autoridade, por modelo e ambiente: autorizaçã
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Autoridade_Fiscal_Servico** | *identificador* | --- |
 | **ID_Autoridade** | *referência (Cad_Autoridade_Fiscal) --- identidade* | Autoridade dona do serviço. |
-| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal)* | Modelo do documento a que o serviço se aplica. |
-| **Tipo_Servico** | *enumeração {autorizacao, consulta_recibo, consulta_protocolo, status_servico, evento, inutilizacao, distribuicao_dfe, consulta_dps, emissao_dps, emissao_decisao, consulta_nfse, verificacao_dps, registro_evento, consulta_eventos, distribuicao_nsu, consulta_dfe_nsu, danfse, parametros_municipais, envio_nfts, envio_lote_nfts, teste_lote_nfts, consulta_nfts, consulta_lote, consulta_info_lote, cancelamento_nfts, consulta_emissao, envio_rps, envio_lote_rps, teste_envio_lote_rps, consulta_nfse_recebidas, consulta_nfse_emitidas, consulta_informacoes_lote, cancelamento_nfse, consulta_cnpj, envio_lote_async, consulta_situacao_lote, emissao_guia_async, consulta_situacao_guia, consulta_guia, obter_token, apuracao_cbs_debitos, apuracao_cbs_creditos, apuracao_cbs_pagamentos, apuracao_cbs_recolhimentos, apuracao_cbs_situacao, calculadora_tributos_local} --- identidade* | Tipo de serviço da autoridade (autorização, consulta, evento, inutilização, distribuição, NFTS, canal paulistano, APIs da Plataforma da CBS e Calculadora de Tributos local). |
+| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal) --- identidade* | Modelo do documento a que o serviço se aplica. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
+| **Tipo_Servico** | *enumeração {autorizacao, consulta_recibo, consulta_protocolo, status_servico, evento, inutilizacao, distribuicao_dfe, consulta_dps, emissao_dps, emissao_decisao, consulta_nfse, verificacao_dps, registro_evento, consulta_eventos, distribuicao_nsu, consulta_dfe_nsu, danfse, parametros_municipais, envio_nfts, envio_lote_nfts, teste_lote_nfts, consulta_nfts, consulta_lote, consulta_info_lote, cancelamento_nfts, consulta_emissao, envio_rps, envio_lote_rps, teste_envio_lote_rps, consulta_nfse_recebidas, consulta_nfse_emitidas, consulta_informacoes_lote, cancelamento_nfse, consulta_cnpj, envio_lote_async, consulta_situacao_lote, emissao_guia_async, consulta_situacao_guia, consulta_guia, obter_token, apuracao_cbs_debitos, apuracao_cbs_creditos, apuracao_cbs_pagamentos, apuracao_cbs_recolhimentos, apuracao_cbs_situacao, calculadora_tributos_local, qrcode_nfce, consulta_chave_nfce} --- identidade* | Tipo de serviço da autoridade (autorização, consulta, evento, inutilização, distribuição, NFTS, canal paulistano, APIs da Plataforma da CBS e Calculadora de Tributos local). Revisão 81 (documento 316; D-N869, L3): `qrcode_nfce` (o endereço do QR Code da NFC-e de cada UF) e `consulta_chave_nfce` (o endereço da consulta pela chave de acesso), **cadastrados com vigência** e nunca no código; reaproveitam `Url`, `Ambiente` e `ID_Autoridade`. |
 | **Ambiente** | *enumeração {producao, homologacao} --- identidade* | Ambiente do serviço (produção ou homologação). |
 | **Versao_Servico** | *código (até 10)* | Versão do serviço publicada pela autoridade (ex.: 4.00). |
 | **Url** | *texto* | Endereço do serviço (WSDL ou rota da API), cadastrado e nunca fixo no código. |
@@ -8357,6 +8551,10 @@ Endereços e operações de cada autoridade, por modelo e ambiente: autorizaçã
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
+*Revisão 81 --- valores de enumeração novos: Tipo_Servico (+qrcode_nfce, consulta_chave_nfce).*
+
+*Revisão 82 --- campos alterados (só texto): Cad_Dfe_Codigo_Retorno.Acao_Padrao, Mov_Dfe_Tarefa.Status, Mov_Dfe_Transmissao.Transacao_Atomica.*
+
 Cad_Dfe_Leiaute
 
 Versão do leiaute de cada modelo de documento fiscal e a nota técnica que a tornou obrigatória. A troca de versão (como as NTs 2026.002 a 2026.010) é uma linha nova. Guarda só versão e datas; alíquotas e calendário de transição ficam em Cad_Aliquota e Cad_Calendario_Transicao (D-N95; revisão 11).
@@ -8366,7 +8564,7 @@ Versão do leiaute de cada modelo de documento fiscal e a nota técnica que a to
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Leiaute** | *identificador* | --- |
-| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal)* | Modelo a que a versão do leiaute se aplica. |
+| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal) --- identidade* | Modelo a que a versão do leiaute se aplica. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **ID_Autoridade** | *referência (Cad_Autoridade_Fiscal, opcional) --- identidade* | Autoridade a que esta versão do leiaute se aplica. Vazio quando a versão vale para todas as autoridades do modelo (NF-e, NFC-e, CT-e, MDF-e); preenchido na NFS-e, onde o Ambiente Nacional e a Prefeitura de São Paulo têm versões próprias (a paulistana tem duas linhas: versão 1, ISS, e versão 2, IBS/CBS). Suspeita S-3 do documento 45, confirmada na consolidação. |
 | **Versao_Leiaute** | *código (até 10) --- identidade* | Versão do leiaute (ex.: 4.00 da NF-e). |
 | **Nota_Tecnica** | *texto, opcional* | Nota técnica (ou ato) que tornou a versão obrigatória, ex.: NT 2026.004. |
@@ -8389,12 +8587,12 @@ Catálogo dos códigos de retorno das autoridades (cStat e equivalentes) com a a
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Dfe_Codigo_Retorno** | *identificador* | --- |
-| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal)* | Modelo a que o código pertence. |
+| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal) --- identidade* | Modelo a que o código pertence. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **ID_Autoridade** | *referência (Cad_Autoridade_Fiscal) --- identidade* | Autoridade que emite o código; passa a fazer parte da identidade junto com o modelo, o código e a natureza. |
 | **Codigo** | *código (até 10) --- identidade* | Código de retorno publicado pela autoridade (cStat, código de erro). |
 | **Descricao** | *texto* | Descrição oficial do código (xMotivo). |
 | **Natureza** | *enumeração {autorizado, rejeitado, denegado, em_processamento, erro_transitorio, alerta} --- identidade* | Natureza do código; 'alerta' não rejeita o documento e entra na identidade porque o mesmo código pode existir como erro e como alerta. Revisão 50 (documento 234; D-N604: Q231-2 (d)): a rejeição 301 (Uso Denegado: irregularidade fiscal do emitente, regra 1C17-40) deixa de existir em 04/09/2023 (NT 2023.002 v1.00 e Ajuste SINIEF 10/2023): o emitente em situação irregular passa a receber a **rejeição 781** (regra 1C17-38, "Emissor não habilitado para emissão da NF-e/NFC-e") e a nota não fica denegada. A tabela da NT diz modelos 55 e 65, e o texto fala só da NFC-e (Q234-2). A denegação por irregularidade do destinatário não muda. |
-| **Acao_Padrao** | *enumeração {nenhuma, reenviar, consultar_recibo, corrigir, contingencia}* | O que o framework faz por padrão com este retorno (nenhuma quando o documento foi autorizado). |
+| **Acao_Padrao** | *enumeração {nenhuma, reenviar, consultar_recibo, corrigir, contingencia}* | O que o framework faz por padrão com este retorno (nenhuma quando o documento foi autorizado). **Revisão 82 (documento 320; D-N883: Q320-3 e Q320-4):** `reenviar` e `consultar_recibo` o **framework faz**; `corrigir` e `contingencia` são **sinal ao emissor fiscal**, que corrige o documento ou decide a contingência (FD1 e FD3). Nenhum valor sai. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -8411,7 +8609,7 @@ Como cada filial emite cada modelo em cada ambiente: certificado, responsável t
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Dfe_Emitente_Configuracao** | *identificador* | --- |
 | **ID_Filial** | *referência (Cad_Filial) --- identidade* | Filial emitente. |
-| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal)* | Modelo emitido pela filial. |
+| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal) --- identidade* | Modelo emitido pela filial. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Ambiente** | *enumeração {producao, homologacao} --- identidade* | Ambiente de emissão. |
 | **ID_Certificado** | *referência (Cad_Certificado_Digital)* | Certificado digital usado na assinatura e na transmissão deste modelo. |
 | **ID_Participante_Responsavel_Tecnico** | *referência (Cad_Participante, opcional)* | Pessoa jurídica responsável técnica pelo sistema emissor (grupo infRespTec da NF-e). |
@@ -8420,9 +8618,16 @@ Como cada filial emite cada modelo em cada ambiente: certificado, responsável t
 | **Identificador_Csc** | *código (até 6), opcional* | Identificador do CSC da NFC-e (idToken) cadastrado na SEFAZ; vazio nos demais modelos e quando o QR Code v3 dispensa o CSC. |
 | **ID_Segredo_Csc** | *referência (Cad_Cofre_Segredo), opcional* | Revisão 70 (documento 284, Q284-2; D-N771): o CSC da NFC-e guardado **cifrado** no cofre (tipo `csc`). **Substitui** `Referencia_Cofre_Csc` (texto). |
 | **Envio_Sincrono** | *booleano* | Sim = autorização síncrona (indSinc); não = envio em lote com consulta de recibo. |
+| **Guarda_Eletronica_Contingencia** | *booleano, opcional* | Revisão 81 (documento 316; D-N869: Q316-1 a Q316-4, L2): a filial **optou pela guarda eletrônica** do XML da NFC-e em contingência, no lugar da segunda via impressa. Fica **por filial, modelo e ambiente, com vigência** (a vigência desta entidade). É a prova perante a fiscalização, junto com o termo. Vazio vale falso. |
+| **ID_Documento_Termo_Guarda** | *referência (Cad_Documento), opcional* | Revisão 81 (documento 316; D-N869, L2): o termo da opção pela guarda eletrônica (livro modelo 6 ou declaração da UF), arquivado no GED. Só vale com `Guarda_Eletronica_Contingencia` verdadeiro. |
+| **Entrada_Contingencia_Automatica** | *booleano, opcional* | Revisão 82 (documento 320; D-N882 e D-N883): Q320-4: se a filial **entra sozinha em contingência** quando o framework avisa que a autoridade está `paralisada` (`Mov_Dfe_Status_Servico`). **A decisão é do emissor fiscal** (FD3), não do framework. Por filial, modelo e ambiente, com a vigência desta entidade. Leitura minha: **ligada na NFC-e** (o varejo não vende sem documento fiscal, NC7) e **desligada nos demais modelos**, até o Fiscal decidir. Vazio vale falso. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 81 --- campos novos: Guarda_Eletronica_Contingencia, ID_Documento_Termo_Guarda.*
+
+*Revisão 82 --- campos novos: Entrada_Contingencia_Automatica.*
 
 Cad_Serie_Documento_Fiscal
 
@@ -8434,7 +8639,7 @@ Séries por filial, modelo e ambiente. Cobre a série da NF-e, a série da DPS e
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Serie** | *identificador* | --- |
 | **ID_Filial** | *referência (Cad_Filial) --- identidade* | Filial dona da série. |
-| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal)* | Modelo a que a série se aplica. |
+| **ID_Modelo_Documento** | *referência (Cad_Modelo_Documento_Fiscal) --- identidade* | Modelo a que a série se aplica. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Ambiente** | *enumeração {producao, homologacao} --- identidade* | Ambiente da série; produção e homologação numeram separadas. |
 | **Serie** | *código (até 5) --- identidade* | Série do documento (serie da NF-e, da DPS ou do RPS). |
 | **Numero_Inicial** | *número* | Primeiro número a ser reservado na série (contador). |
@@ -8460,6 +8665,8 @@ Mov_Documento_Fiscal
 O documento fiscal em si, de qualquer modelo (NF-e, NFC-e, NFS-e, CT-e, MDF-e, NFCom...), emitido ou recebido, eletrônico ou não. É a fonte de chave, protocolo, status e arquivos. A nota de negócio aponta para ele e guarda cópia (snapshot) da chave, do protocolo e da autorização, gravada no momento da autorização (D-N1).
 
 *Vigência: não.*
+
+*Único: (ID_Serie, Numero) quando preenchido.*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -8488,7 +8695,7 @@ O documento fiscal em si, de qualquer modelo (NF-e, NFC-e, NFS-e, CT-e, MDF-e, N
 | **Url_Qrcode** | *texto, opcional* | URL do QR Code (NFC-e, NFCom e demais), calculada e guardada. |
 | **Nsu** | *código (até 15), opcional* | NSU do documento na distribuição DF-e (só recebidos). |
 | **ID_Distribuicao** | *referência (Mov_Dfe_Distribuicao, opcional)* | Consulta de distribuição que trouxe o documento (só recebidos). |
-| **ID_Documento_Fiscal_Substituido** | *referência (Mov_Documento_Fiscal, autorreferência, opcional)* | No documento substituto, aponta o documento que ele substituiu (NFS-e substituída). |
+| **ID_Documento_Fiscal_Substituido** | *referência (Mov_Documento_Fiscal, autorreferência, opcional)* | No documento substituto, aponta o documento que ele substituiu (NFS-e substituída). Revisão 81 (documento 316; D-N869: Q316-1 a Q316-4, ajuste L4): vale também para a **NFC-e emitida em contingência** que substitui a NFC-e normal cancelada por substituição (evento 110112); o `Status` `substituido` já existia e **nenhum campo novo** entra por este ajuste. |
 | **Tipo_Conteudo** | *enumeração {resumo, completo}, opcional* | DistDFe: resNFe (resumo, chega antes do XML) ou procNFe (completo, depois da ciência da operação). |
 | **Situacao_Informada_Autoridade** | *enumeração {autorizada, denegada, cancelada}, opcional* | resNFe/cSitNFe: situação do documento informada pela autoridade no resumo. |
 | **Valor_Total_Informado** | *número, opcional* | resNFe/vNF: valor total da nota informado no resumo. |
@@ -8503,6 +8710,7 @@ O documento fiscal em si, de qualquer modelo (NF-e, NFC-e, NFS-e, CT-e, MDF-e, N
 | **ID_Formato_Impressao** | *referência (Cad_Classe_Sistema, domínio = formato_impressao_dfe), opcional* | ide/tpImp: formato de impressão do DANFE; 6 (DANFE Simplificado Tipo 2) dispara cerca de 60 regras e é pré-requisito de tpEmis = 9 na NF-e 55 (NT 2026.002). |
 | **Site_Autorizador** | *código (1), opcional* | ide/nSiteAutoriz: número do site do autorizador que recebeu a nota (0 autorizador com um só site; 1 a 9 o site). Posição da chave da NFCom e da NF-e ABI; vazio nos modelos sem a posição. |
 | **Cnpj_Provedor_Paa** | *código (14), opcional* | infPAA/CNPJPAA: CNPJ do provedor de assinatura e autorização quando Processo_Emissao é paa. O ERP guarda o dado e não implementa a assinatura do PAA. |
+| **ID_Dfe_Contingencia** | *referência (Mov_Dfe_Contingencia, opcional)* | Revisão 81 (documento 316; D-N869: Q316-1 a Q316-4, L1): liga a **NFC-e** (e a NF-e com `tpEmis` 2, 4, 5 ou 9) ao **período de contingência** em que foi emitida. O `dhCont` e o `xJust` saem do período, **iguais para todos os documentos dele**, e ninguém os altera depois; sem o vínculo só dá para adivinhar o período pela data. Vazio no documento emitido em emissão normal. |
 
 *Revisão 6 --- campos alterados: ID_Origem; valores de enumeração novos: Origem_Tipo (+operacao_imobiliaria, aquisicao_imovel).*
 
@@ -8511,6 +8719,8 @@ O documento fiscal em si, de qualquer modelo (NF-e, NFC-e, NFS-e, CT-e, MDF-e, N
 *Revisão 35 --- campos novos: Situacao_Idoneidade_Federal, Origem_Dados_Entrada.*
 
 *Revisão 41 --- campos alterados: ID_Participante_Emitente.*
+
+*Revisão 81 --- campos novos: ID_Dfe_Contingencia; campos alterados (só texto): ID_Documento_Fiscal_Substituido.*
 
 Mov_Dfe_Transmissao
 
@@ -8537,7 +8747,7 @@ Cada tentativa de comunicação com uma autoridade (lote, consulta, evento). Mes
 | **ID_Documento_Xml_Retorno** | *referência (Cad_Documento, opcional)* | XML de retorno da autoridade. |
 | **ID_Certificado** | *referência (Cad_Certificado_Digital, opcional)* | Certificado usado na comunicação (TLS mútuo e assinatura); o remetente deve coincidir com o CNPJ do certificado. |
 | **ID_Transmissao_Anterior** | *referência (Mov_Dfe_Transmissao, autorreferência, opcional)* | Tentativa anterior que esta reenvia ou consulta. |
-| **Transacao_Atomica** | *booleano, opcional* | Opção transacao do cabeçalho do lote e do cancelamento: verdadeiro = nenhum RPS vira NFS-e se houver erro (padrão); falso = aceita parcial; vazio nas autoridades sem esse conceito. |
+| **Transacao_Atomica** | *booleano, opcional* | Opção transacao do cabeçalho do lote e do cancelamento: verdadeiro = nenhum RPS vira NFS-e se houver erro (padrão); falso = aceita parcial; vazio nas autoridades sem esse conceito. Revisão 82: o valor **vem do pedido do emissor** (FD1); o mensageiro só o leva. |
 | **Periodo_Inicio** | *data, opcional* | Início do período de emissão dos RPS do lote ou da consulta (dtInicio); cada DataEmissao deve estar dentro (erro 207). |
 | **Periodo_Fim** | *data, opcional* | Fim do período do lote ou da consulta (dtFim); no máximo 31 dias nas consultas (erro 1403). |
 
@@ -8578,6 +8788,7 @@ Um registro por evento do documento: cancelamento, carta de correção, manifest
 | **Protocolo_Evento** | *código (até 20), opcional* | Protocolo de registro do evento; vazio até registrar. |
 | **Status** | *enumeração {pendente, enviado, registrado, rejeitado}* | Estado do evento. |
 | **Codigo_Retorno** | *código (até 10), opcional* | Código de retorno da autoridade para o evento. |
+| **Valor_Documento_Evento** | *número, opcional* | Revisão 114 (documento 407): o valor total da nota que foi no EPEC. O aviso MU08 compara com a nota definitiva. |
 | **ID_Transmissao** | *referência (Mov_Dfe_Transmissao, opcional)* | Transmissão que levou o evento. |
 | **ID_Documento_Xml** | *referência (Cad_Documento, opcional)* | XML do evento registrado. |
 | **Codigo_Motivo** | *código (até 2), opcional* | cMotivo do evento (cancelamento 1, 2 ou 9; rejeição 1 a 5 ou 9; substituição 01 a 05 ou 99; insucesso de entrega etc.); os motivos válidos ficam em Cad_Dfe_Evento_Motivo. Revisão 47 (documento 227; D-N595: Q227-3): NFS-e Via: cancelamento 2 (serviço não prestado); substituição 1 (erro na emissão); rejeição pelo adquirente 1 a 8 e 99 (duplicidade, não ocorrência da passagem, data da passagem, categoria do veículo, placa, valor do serviço, modo de pagamento, valor das deduções, outros). Revisão 53 (documento 241; D-N621: Q241-4): também o `justStatus` da resposta do Fisco ao cancelamento do pedido de prorrogação (1 a 5). Na resposta ao pedido em si o `justStatus` (1 a 8) fica por item, em `Mov_Dfe_Evento_Item.Codigo_Justificativa_Status`. |
@@ -8585,7 +8796,7 @@ Um registro por evento do documento: cancelamento, carta de correção, manifest
 | **Prazo_Cumprido** | *booleano, opcional* | Revisão 53 (documento 241; D-N621): Q241-4: `statPrazo` da resposta do Fisco ao pedido de prorrogação (eventos 411500 a 411503): verdadeiro quando o pedido foi feito dentro do prazo (valor 1 do esquema; 0 = fora do prazo; leitura minha). |
 | **Numero_Processo_Administrativo** | *código (até 30), opcional* | nProcAdm: número do processo administrativo (análise fiscal, cancelamento por ofício). |
 | **Cpf_Agente_Tributario** | *código (11), opcional* | CPFAgTrib: CPF do agente tributário que registrou o evento (eventos do município). |
-| **ID_Evento_Referenciado** | *referência (Mov_Dfe_Evento, opcional)* | Evento a que este se refere: idEvManifRej, idBloqOfic, idPedidoCancelado, nProtEvento (cancelamento de evento). |
+| **ID_Evento_Referenciado** | *referência (Mov_Dfe_Evento, opcional)* | Evento a que este se refere: idEvManifRej, idBloqOfic, idPedidoCancelado, nProtEvento (cancelamento de evento). Revisão 94 (documento 351): também o idEvento dos estornos 211118, 211144 e 211154. |
 | **Protocolo_Evento_Referenciado** | *código (até 20), opcional* | nProtEvento: protocolo do evento cancelado ou referenciado. |
 | **Chave_Documento_Referenciado** | *código (até 50), opcional* | chNFeRef ou chSubstituta: chave do documento substituto ou referenciado. |
 | **Data_Hora_Fato** | *data/hora, opcional* | dhEntrega, dhTentativaEntrega ou dPrevEntrega: data e hora do fato que o evento comprova. Revisão 53 (documento 241; D-N621: Q241-3): também o `dVistoria` dos eventos Suframa 990900 e 990910 (data da vistoria). |
@@ -8638,7 +8849,7 @@ Inutilização de faixa de numeração (NF-e e NFC-e), com a justificativa e o p
 
 Mov_Dfe_Contingencia
 
-Período em que uma filial emitiu em contingência, com o motivo. Quando acaba, os documentos emitidos nele precisam ser regularizados.
+Período em que uma filial emitiu em contingência, com o motivo. Quando acaba, os documentos emitidos nele precisam ser regularizados. Revisão 82 (documento 320; D-N882 e D-N883): quem **abre** o período é o **emissor fiscal** (FD3), por decisão ou, com `Cad_Dfe_Emitente_Configuracao.Entrada_Contingencia_Automatica`, sozinho quando o framework avisa.
 
 *Vigência: não.*
 
@@ -8690,6 +8901,8 @@ Fila de trabalho do framework: transmitir, consultar retorno, enviar evento, con
 
 *Vigência: não.*
 
+*Único: (Chave_Idempotencia).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Dfe_Tarefa** | *identificador* | --- |
@@ -8699,12 +8912,12 @@ Fila de trabalho do framework: transmitir, consultar retorno, enviar evento, con
 | **Prioridade** | *número* | Prioridade de execução (menor número, mais urgente). |
 | **Tentativas** | *número* | Quantas vezes a tarefa já foi executada. |
 | **Proxima_Execucao** | *data/hora* | Quando a tarefa pode ser executada de novo, com espera crescente entre tentativas. |
-| **Status** | *enumeração {pendente, executando, concluida, falha, cancelada, represada}* | Estado da tarefa. 'represada': na SVC não há inutilização nem carta de correção, e as ações sobre notas de outra origem ficam represadas até a SEFAZ de origem voltar. |
+| **Status** | *enumeração {pendente, executando, concluida, falha, cancelada, represada}* | Estado da tarefa. 'represada': na SVC não há inutilização nem carta de correção, e as ações sobre notas de outra origem ficam represadas até a SEFAZ de origem voltar. **Revisão 82 (documento 320):** `represada` é só **autoridade ou origem fora do ar**; que não existe inutilização nem carta de correção na SVC é regra do **emissor**, que nem cria a tarefa (FD4). |
 | **Ultimo_Erro** | *texto, opcional* | Mensagem do último erro de execução. |
 
 Mov_Dfe_Status_Servico
 
-Histórico de disponibilidade de cada autoridade. Alimenta a decisão de entrar em contingência e o painel de monitoramento.
+Histórico de disponibilidade de cada autoridade. Alimenta a decisão de entrar em contingência e o painel de monitoramento. Revisão 82 (documento 320; D-N882 e D-N883): o histórico **só informa** a saúde do serviço; **entrar em contingência é decisão do emissor fiscal** (FD3).
 
 *Vigência: não.*
 
@@ -8727,6 +8940,8 @@ Itens listados por evento (até 990 por evento): perecimento, imobilização, cr
 
 *Vigência: não.*
 
+*Único: (ID_Dfe_Evento, Numero_Item).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Dfe_Evento_Item** | *identificador* | --- |
@@ -8737,8 +8952,8 @@ Itens listados por evento (até 990 por evento): perecimento, imobilização, cr
 | **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida, opcional)* | Unidade da quantidade informada no evento (unidade do gPerecimento, gImobilizacao, gConsumo e equivalentes). |
 | **Valor_Ibs** | *número, opcional* | vIBS do item no evento (perecimento, importação em ZFM, fornecimento não realizado, imobilização, consumo de combustível). |
 | **Valor_Cbs** | *número, opcional* | vCBS do item no evento. |
-| **Valor_Credito_Ibs** | *número, opcional* | gCredito/vCredIBS: crédito de IBS apropriado ou estornado pelo item (eventos 211150 e de perecimento). |
-| **Valor_Credito_Cbs** | *número, opcional* | gCredito/vCredCBS: crédito de CBS apropriado ou estornado pelo item. |
+| **Valor_Credito_Ibs** | *número, opcional* | gCredito/vCredIBS: crédito de IBS apropriado ou estornado pelo item (eventos 211150 e de perecimento). Revisão 94 (documento 351): também o crédito a estornar do 211154, do 211158 e do 211190. |
+| **Valor_Credito_Cbs** | *número, opcional* | gCredito/vCredCBS: crédito de CBS apropriado ou estornado pelo item. Revisão 94 (documento 351): também o do 211122, 211154, 211158 e 211190. |
 | **Numero_Due** | *código (até 14), opcional* | itensAverbados/nDue (evento 790700): número da DU-E averbada. |
 | **Numero_Item_Due** | *número, opcional* | itensAverbados/nItemDue: número do item da DU-E. |
 | **Data_Hora_Embarque** | *data/hora, opcional* | itensAverbados/dhEmbarque: data e hora do embarque. |
@@ -8752,13 +8967,13 @@ Itens listados por evento (até 990 por evento): perecimento, imobilização, cr
 | **Campo_Alterado** | *texto, opcional* | infCorrecao/campoAlterado: campo alterado pela carta de correção. |
 | **Valor_Alterado** | *texto, opcional* | infCorrecao/valorAlterado: novo valor do campo. |
 | **Numero_Item_Alterado** | *número, opcional* | infCorrecao/nroItemAlterado: número do item alterado, quando houver. |
-| **Chave_Documento** | *código (44), opcional* | infEntrega/chNFe (eventos 110180 e 110190): chave da NF-e entregue. |
+| **Chave_Documento** | *código (44), opcional* | infEntrega/chNFe (eventos 110180 e 110190): chave da NF-e entregue. Revisão 94 (documento 351): no 112160, a nota do adiantamento; um registro por item e nota. |
 | **ID_Credito_Presumido_Ibs_Cbs** | *referência (Cad_Credito_Presumido_Ibs_Cbs, opcional)* | cCredPres do evento 211110: código do crédito presumido apropriado. |
 | **Base_Credito_Presumido** | *número, opcional* | vBCCredPres: valor da base de cálculo da operação do crédito presumido. |
 | **Percentual_Credito_Presumido_Ibs** | *número, opcional* | gIBSCredPres/pCredPres: percentual do crédito presumido de IBS. |
-| **Valor_Credito_Presumido_Ibs** | *número, opcional* | gIBSCredPres/vCredPres: valor do crédito presumido de IBS (base vezes percentual, tolerância R$ 0,01). |
+| **Valor_Credito_Presumido_Ibs** | *número, opcional* | gIBSCredPres/vCredPres: valor do crédito presumido de IBS (base vezes percentual, tolerância R$ 0,01). Revisão 94 (documento 351): também o valor a estornar do 211114 e do 211118. |
 | **Percentual_Credito_Presumido_Cbs** | *número, opcional* | gCBSCredPres/pCredPres: percentual do crédito presumido de CBS. |
-| **Valor_Credito_Presumido_Cbs** | *número, opcional* | gCBSCredPres/vCredPres: valor do crédito presumido de CBS (base vezes percentual, tolerância R$ 0,01). |
+| **Valor_Credito_Presumido_Cbs** | *número, opcional* | gCBSCredPres/vCredPres: valor do crédito presumido de CBS (base vezes percentual, tolerância R$ 0,01). Revisão 94 (documento 351): também o valor a estornar do 211114 e do 211118. |
 
 *Revisão 53 --- campos novos: Codigo_Justificativa_Status; campos alterados: Justificativa_Status.*
 
@@ -8946,6 +9161,7 @@ Código ou descrição anterior de um item (registro 0205): o código de negóci
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Produto_Servico_Codigo_Anterior** | *identificador* | --- |
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | Item cujo código ou descrição mudou. |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Revisão 88 (documento 332; D-N907: Q332-7; D-N906): a empresa dona do código anterior. Obrigatória quando Codigo_Item_Anterior está preenchido. Esta entidade fica para o código de **antes do ERP** e para a descrição anterior; a troca feita no ERP sai das versões de Cad_Produto_Servico_Empresa. |
 | **Codigo_Item_Anterior** | *código (até 60), opcional* | COD_ANT_ITEM: código anterior do item; excludente com a descrição anterior no arquivo. |
 | **Descricao_Anterior** | *texto, opcional* | DESCR_ANT_ITEM: descrição anterior do item. |
 | **Data_Inicio_Uso** | *data, opcional* | DT_INI do 0205: início do uso do código ou da descrição anterior. |
@@ -8953,7 +9169,7 @@ Código ou descrição anterior de um item (registro 0205): o código de negóci
 
 Cad_Produto_Servico_Atomico
 
-Correlação entre itens comercializados e seus itens atômicos (registro 0221): quantidade do item atômico contida em cada unidade do item comercializado. Só para itens do tipo mercadoria para revenda; a obrigatoriedade a partir de 2024 depende da UF.
+Correlação entre itens comercializados e seus itens atômicos (registro 0221): quantidade do item atômico contida em cada unidade do item comercializado. Só para itens do tipo mercadoria para revenda; a obrigatoriedade a partir de 2024 depende da UF. **Revisão 89 (documento 334; D-N911: Q334-7):** é também a ligação entre a **embalagem** e o **produto unitário** (regras EB1 a EB6, anexo, seção 61): a caixa com 12 é um produto que contém 12 do unitário. Vale para **qualquer tipo de item**; no registro 0221 só sai a mercadoria para revenda. O unitário não precisa de linha apontando para si mesmo: na geração do 0221 o ERP a deriva, com quantidade 1.
 
 *Vigência: sim.*
 
@@ -8963,7 +9179,7 @@ Correlação entre itens comercializados e seus itens atômicos (registro 0221):
 | **ID_Produto_Servico_Atomico_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Produto_Servico_Atomico_Versao). ID_Produto_Servico_Atomico é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico) --- identidade* | Item comercializado (TIPO_ITEM 00). |
 | **ID_Produto_Servico_Contido** | *referência (Cad_Produto_Servico) --- identidade* | COD_ITEM_ATOMICO: item atômico contido no comercializado. |
-| **Quantidade_Contida** | *número* | QTD_CONTIDA: quantidade do item atômico em uma unidade do item comercializado, com 6 decimais. |
+| **Quantidade_Contida** | *número* | QTD_CONTIDA: quantidade do item atômico em uma unidade do item comercializado, com 6 decimais. Revisão 89 (documento 334; D-N911: Q334-7): na embalagem, quantas unidades ela tem (12, 24). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -9166,14 +9382,14 @@ O domínio é um valor de Cad_Classe_Sistema.Dominio: um domínio novo não exig
 
 | **Domínio** | **Ação** | **Valores (código: descrição)** | **Documento** |
 |--------------------|------------|----------------------------------------|----------|
-| tipo_evento_dfe | novo | 110110: NF-e: carta de correção; 110111: NF-e: cancelamento; 110112: NF-e: cancelamento por substituição (NFC-e); 110130: NF-e: comprovante de entrega; 110131: NF-e: cancelamento do comprovante de entrega; 110140: NF-e: EPEC; 110150: NF-e: ator interessado (transportador); 110192: NF-e: insucesso na entrega; 110193: NF-e: cancelamento do insucesso na entrega; 110750: NF-e: ECONF (conciliação financeira); e mais 81 (lista completa no documento de origem) | 33, 41, 42 |
+| tipo_evento_dfe | novo | 110110: NF-e: carta de correção; 110111: NF-e: cancelamento; 110112: NF-e: cancelamento por substituição (NFC-e); 110130: NF-e: comprovante de entrega; 110131: NF-e: cancelamento do comprovante de entrega; 110140: NF-e: EPEC; 110150: NF-e: ator interessado (transportador); 110192: NF-e: insucesso na entrega; 110193: NF-e: cancelamento do insucesso na entrega; 110750: NF-e: ECONF (conciliação financeira); e mais 81 (lista completa no documento de origem); revisão 94 (documento 351): 211122: NF-e: Solicitação de Apropriação de Crédito de CBS relativo a bens recebidos em devolução de vendas anteriores a janeiro/2027; 211134: NF-e: Aceite de crédito na apuração por emissão de nota de débito; 412150: NF-e: Apresentação para Desembaraço Fiscal em área incentivada; 412154: NF-e: Conclusão do Desembaraço Fiscal em área incentivada; 112124: NF-e: Declaração de tributo de bem não internalizado em área incentivada; 112160: NF-e: Informação de Pagamento Antecipado; 211114: NF-e: Solicitação de Estorno de Crédito Presumido apropriado via nota; 211118: NF-e: Solicitação de Estorno de Crédito Presumido apropriado via evento; 211144: NF-e: Solicitação de Estorno de Apropriação de Crédito de Combustível; 211154: NF-e: Solicitação de Estorno de Crédito para bens e serviços que dependem de atividade do adquirente (apropriado por solicitação); 211158: NF-e: Solicitação de Estorno de Crédito para bens e serviços que dependem de atividade do adquirente (apropriado automaticamente); 211170: NF-e: Declaração de IBS incidente sobre entrada de bem em área incentivada; 211180: NF-e: Percentuais de participação na aquisição de consórcio; 211190: NF-e: Solicitação de Estorno de Crédito (Genérico) | 33, 41, 42 |
 | forma_pagamento_dfe | novo | 01: Dinheiro; 02: Cheque; 03: Cartão de crédito; 04: Cartão de débito; 05: Crédito loja; 10: Vale alimentação; 11: Vale refeição; 12: Vale presente; 13: Vale combustível; 14: Duplicata mercantil; e mais 10 (lista completa no documento de origem) | 33 |
 | uso_certificado_digital | valores acrescentados | assinatura_dfe: Assinatura digital de documento fiscal eletrônico pelo framework DF-e; transmissao_dfe: Transmissão (TLS mútuo) de documento fiscal eletrônico pelo framework DF-e | 33 |
 | motivo_inventario | novo | 01: No final do período; 02: Na mudança de forma de tributação da mercadoria (ICMS); 03: Na solicitação da baixa cadastral, paralisação temporária e outras situações; 04: Na alteração de regime de pagamento - condição do contribuinte; 05: Por determinação dos fiscos; 06: Para controle da mercadoria sujeita ao regime de substituição tributária (exige o registro H030) | 33 |
 | motivo_ressarcimento_icms_st | novo | 1: Saída para outra Unidade da Federação; 2: Saída amparada por isenção ou não incidência; 3: Perda ou deterioração; 4: Furto ou roubo; 5: Exportação; 6: Venda interna para Simples Nacional; 9: Outros | 33 |
 | tipo_evento_especial_escrituracao | novo | extincao: Extinção; fusao: Fusão; incorporacao: Incorporação (da empresa incorporada); cisao_total: Cisão total | 33 |
-| tipo_nota_debito | novo | 01: Tipo 01 da nota de débito (ide/tpNFDebito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 02: Tipo 02 da nota de débito (ide/tpNFDebito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 03: Tipo 03 da nota de débito (ide/tpNFDebito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 04: Tipo 04 da nota de débito (ide/tpNFDebito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 05: Tipo 05 da nota de débito (ide/tpNFDebito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 06: Tipo 06 da nota de débito (ide/tpNFDebito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 07: Tipo 07 da nota de débito (ide/tpNFDebito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 08: Tipo 08 da nota de débito (ide/tpNFDebito, NT 2025.002); descrição oficial a carregar do schema da PL_010f | 34 |
-| tipo_nota_credito | novo | 01: Tipo 01 da nota de crédito (ide/tpNFCredito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 02: Tipo 02 da nota de crédito (ide/tpNFCredito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 03: Tipo 03 da nota de crédito (ide/tpNFCredito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 04: Tipo 04 da nota de crédito (ide/tpNFCredito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 05: Tipo 05 da nota de crédito (ide/tpNFCredito, NT 2025.002); descrição oficial a carregar do schema da PL_010f; 06: Tipo 06 da nota de crédito (ide/tpNFCredito, NT 2025.002); descrição oficial a carregar do schema da PL_010f | 34 |
+| tipo_nota_debito | novo | 01: Transferência de créditos para cooperativas; 02: Anulação de crédito por saídas imunes ou isentas; 03: Débitos de notas fiscais não processadas na apuração; 04: Multa e juros; 05: Transferência de crédito na sucessão; 06: Pagamento antecipado; 07: Perda em estoque (perecimento, perda, furto ou roubo); 08: Desenquadramento do Simples Nacional; 09: Retorno por recusa parcial na entrega (emitida pelo destinatário) (nomes oficiais da NT 2025.002 v1.61; revisão 94, documento 351; o 09 é novo) | 34 |
+| tipo_nota_credito | novo | 01: Multa e juros; 02: Apropriação de crédito presumido de IBS sobre o saldo devedor na Zona Franca de Manaus (LC 214, art. 450, § 1º); 03: Retorno por recusa total na entrega ou por não localização do destinatário; 04: Redução de valores ou quantidades; 05: Transferência de crédito na sucessão; 06: Retorno por recusa parcial na entrega (nomes oficiais da NT 2025.002 v1.61; revisão 94, documento 351) | 34 |
 | formato_impressao_dfe | novo | 0: Sem DANFE; 1: DANFE Retrato; 2: DANFE Paisagem; 3: DANFE Simplificado; 4: DANFE NFC-e; 5: DANFE NFC-e em mensagem eletrônica; 6: DANFE Simplificado Tipo 2 (Ajuste SINIEF 13/26; pré-requisito de tpEmis = 9 na NF-e 55) | 34 |
 | modo_prestacao_nfse | novo | 0: Desconhecido (tipo não informado na nota de origem); 1: Transfronteiriço; 2: Consumo no Brasil; 3: Movimento temporário de pessoas físicas; 4: Consumo no exterior; 5: Consumo concomitante no país e no exterior (doc 41, D-N60: exige NFS-e regular para a parcela consumida no país) | 34 |
 | vinculo_prestacao_nfse | novo | 0: Sem vínculo com o tomador/prestador; 1: Controlada; 2: Controladora; 3: Coligada; 4: Matriz; 5: Filial ou sucursal; 6: Outro vínculo; 9: Desconhecido (tipo não informado na nota de origem) | 34 |
@@ -9291,7 +9507,7 @@ Revisão 4 do dicionário: este documento não ganha entidades novas; as altera�
 | **Domínio** | **Ação** | **Valores** | **Origem** |
 |--------------------|------------|----------------------------------------|----------|
 | excecao_reducao_lc224 | novo | imunidade; zona_franca_e_livre_comercio; cesta_basica_e_anexo_xv_lc214; condicao_onerosa_cumprida; entidade_sem_fins_lucrativos; simples_art_146; teto_global_com_habilitacao; minha_casa_minha_vida; prouni; aliquota_ad_rem; horario_gratuito_eleitoral; cprb; tecnologia_informacao_e_semicondutores | D-N120 (art. 4º, § 8º, da LC 224; texto do inciso V na redação da LC 235/2026) |
-| segmento_contribuinte_csll | novo | seguros_e_lc105_ii_iii_v_vi_vii_ix_x (15%); bancos_lc105_i (20%); pagamento_e_lc105_viii_xi_xii_xiii (12% até 31/12/2027, 15% depois); lc105_iv_e_capitalizacao (17,5% até 31/12/2027, 20% depois); vazio = demais pessoas jurídicas | D-N122 (art. 7º da LC 224; a descrição dos incisos do § 1º do art. 1º da LC 105 precisa de conferência) |
+| segmento_contribuinte_csll | novo | seguros_e_lc105_ii_iii_v_vi_vii_ix_x (15%); bancos_lc105_i (20%; 25% desde 01/04/2027, Lei 15.588/2026, revisão 101); pagamento_e_lc105_viii_xi_xii_xiii (12% até 31/12/2027, 15% depois); lc105_iv_e_capitalizacao (17,5% até 31/12/2027, 20% depois); vazio = demais pessoas jurídicas | D-N122 (art. 7º da LC 224; a descrição dos incisos do § 1º do art. 1º da LC 105 precisa de conferência) |
 
 
 
@@ -9426,7 +9642,7 @@ Revisão 11 do dicionário: calendário único da transição tributária e alí
 | **Domínio** | **Ação** | **Valores** | **Origem** |
 |--------------------|------------|----------------------------------------|--------------------|
 | fase_transicao_tributaria | novo | teste, transicao_federal, transicao_estadual_municipal, pleno | D-N192 (documento 72) |
-| parametro_transicao | novo | fase_transicao, cobranca_efetiva, percentual_icms_iss_vigente, percentual_credito_zfm, fator_deducao_imobiliaria, reducao_cbs_transicao (revisão 31: antes reducao_cbs_art_585), percentual_cbs_vigente, percentual_ibs_vigente, extincao_pis_cofins, corte_regra_contribuicoes, inventario_estoque_cbs, base_estoque_cbs, limite_apropriacao_estoque_cbs, corte_lucro_transicao, limite_deliberacao_lucro_transicao, limite_pagamento_lucro_transicao, inicio_utilizacao_deducao_imobiliaria, limite_opcao_regime_imobiliario, limite_locacao_residencial, limite_registro_locacao_nao_residencial, inicio_cbs, inicio_ibs, inicio_is, extincao_icms, extincao_iss, extincao_ipi, limite_assinatura_contrato_locacao (sete valores da revisão 12, documento 74: entrada e extinção de cada tributo e o limite do art. 463), prazo_ressarcimento_transicao_2026 e prazo_suprimento_intimacao_2026 (revisão 31, documento 157, Q157-10) e redutor_compras_governamentais (revisão 34, documento 158: percentual do redutor da compra governamental, de 2027 a 2033, tipo percentual, carga vazia até a resolução do Senado, Q158-2) | D-N192 (documento 72); D-N202 e D-N210 (documento 74) |
+| parametro_transicao | novo | fase_transicao, cobranca_efetiva, percentual_icms_iss_vigente, percentual_credito_zfm, fator_deducao_imobiliaria, fator_bem_usado_ibs (revisão 94), reducao_cbs_transicao (revisão 31: antes reducao_cbs_art_585), percentual_cbs_vigente, percentual_ibs_vigente, extincao_pis_cofins, corte_regra_contribuicoes, inventario_estoque_cbs, base_estoque_cbs, limite_apropriacao_estoque_cbs, corte_lucro_transicao, limite_deliberacao_lucro_transicao, limite_pagamento_lucro_transicao, inicio_utilizacao_deducao_imobiliaria, limite_opcao_regime_imobiliario, limite_locacao_residencial, limite_registro_locacao_nao_residencial, inicio_cbs, inicio_ibs, inicio_is, extincao_icms, extincao_iss, extincao_ipi, inicio_cobranca_cbs, inicio_cobranca_ibs, fim_ipi_geral e fim_iof_seguros (revisão 101, documento 369), limite_assinatura_contrato_locacao (sete valores da revisão 12, documento 74: entrada e extinção de cada tributo e o limite do art. 463), prazo_ressarcimento_transicao_2026 e prazo_suprimento_intimacao_2026 (revisão 31, documento 157, Q157-10) e redutor_compras_governamentais (revisão 34, documento 158: percentual do redutor da compra governamental, de 2027 a 2033, tipo percentual, carga vazia até a resolução do Senado, Q158-2), inicio_dfe_geral, inicio_nfse_iss_e_nfcom, inicio_nfe_nao_contribuinte_icms, inicio_dere_mensal, inicio_dere_transacional, inicio_dere_deducoes, inicio_nfgas_nfag_duimp, inicio_nfe_combustivel, inicio_nfse_demais_servicos, inicio_nfse_aluguel_condominio_imaterial, inicio_nfse_plataforma_software_transporte, inicio_bpe_aereo_metropolitano, inicio_nfeabi, inicio_dfe_simples, fim_dispensa_cnpj_pessoa_fisica (revisão 106, documento 382) | D-N192 (documento 72); D-N202 e D-N210 (documento 74) |
 
 
 
@@ -9499,7 +9715,7 @@ Revisão 19 do dicionário: cinco domínios novos entram em Cad_Classe_Sistema.D
 | ecf_situacao_especial | novo (revisão 35) | 0 normal; 1 extinção; 2 fusão; 3 incorporação (incorporada); 4 incorporação (incorporadora); 5 cisão total; 6 cisão parcial; 7 mudança de qualificação da pessoa jurídica; 8 desenquadramento de imune ou isenta; 9 inclusão no Simples Nacional (0000, campo 7; domínio aberto) | documento 192, D-N519 |
 | ecf_evento_scp | novo (revisão 35) | 0 normal; 1 alteração do sócio ostensivo (0000, campo 16; domínio aberto) | documento 192, D-N519 |
 | situacao_cadastral_cnpj | carga (revisão 35) | ativa; suspensa; inapta; baixada; nula (art. 9º da IN RFB 2.119/2022; provisória) | documento 189, D-N513 |
-| tipo_regime_especial_federal | ampliado (revisão 35) | ipi_pj_preponderantemente_exportadora; ipi_informacao_preponderante | documento 189, D-N513 |
+| tipo_regime_especial_federal | ampliado (revisão 35) | ipi_pj_preponderantemente_exportadora; ipi_informacao_preponderante; revisão 106: reporto, drawback_suspensao, comercial_exportadora, central_petroquimica | documento 189, D-N513 |
 | situacao_suspensao_regime_especial | ampliado (revisão 35) | extinta_exportacao; extinta_venda_mercado_interno; extinta_sinistro (IN RFB 2.324/2026, art. 18) | documento 189, D-N513 |
 | tipo_lista_legal | ampliado (revisão 35) | autopecas_lei_10485 (Anexos I e II da Lei 10.485/2002: 51 + 15 linhas provisórias, vigência inicial 01/11/2002; IPI e PIS/Cofins) | documento 190, D-N513 |
 | modulo_fiscal_opcional | ampliado (revisão 35) | ipi_suspensao; ipi_apuracao (liga e desliga a partir de uma data) | documento 191, D-N515 |
@@ -9528,6 +9744,7 @@ Revisão 19 do dicionário: cinco domínios novos entram em Cad_Classe_Sistema.D
 | acordo_st_icms | novo (revisão 43) | protocolo_icms_41_08; protocolo_icms_97_10; convenio_icms_142_18; legislacao_propria_uf (domínio aberto) | documento 215, D-N571 |
 | metodo_calculo_st_uf | novo (revisão 43) | mva_do_protocolo; mva_da_legislacao_uf; iva_st_divulgado_pela_uf; aliquota_fixa_sobre_documento_entrada; percentual_na_antecipacao_entrada (domínio aberto) | documento 215, D-N571 |
 | perfil_remetente_st | novo (revisão 43) | fabricante_indice_fidelidade; distribuicao_exclusiva_contrato; atacadista_controlado; demais (domínio aberto) | documento 215, D-N571 |
+| perfil_destinatario_st | novo (revisão 104) | optante_credito_outorgado; simples_nacional; atacadista_substituto_credenciado; demais (domínio aberto: cada Estado cria os seus) | documento 378, D-N984 |
 | hipotese_nao_aplicacao_st | novo (revisão 43) | destinatario_industrial; mesmo_titular_nao_varejista; destino_fabricante_veiculo_ou_autopecas; remessa_industrial_insumo; retorno_encomendante; destinatario_regime_especial_substituto; item_com_isencao_interna; escala_industrial_nao_relevante; uso_nao_automotivo (domínio aberto) | documento 215, D-N571 |
 | condicao_produto_is | novo (revisão 43) | vinho_madeira_porto_xerez; aguardente_cana_nao_melaco; aguardente_melaco; bebida_refrescante_menos_8; cigarro_feito_a_mao (domínio aberto) | documento 216, D-N575 |
 | metodologia_valor_referencia_is | novo (revisão 43) | percentual_preco_varejo; valor_liquido_primeira_operacao; cotacao_bolsa_ou_agencia; valor_mercado; valor_informado (domínio aberto) | documento 216, D-N575 |
@@ -9595,20 +9812,24 @@ A área de inconsistências, transversal (D-N367 e D-N368; documento 123, Q113-1
 
 *Vigência: não.*
 
+*Único: (ID_Aviso_Motor, Origem_Tipo, ID_Origem, Competencia) quando ID_Aviso_Motor preenchido e Data_Tratamento vazio.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Inconsistencia** | *identificador* | --- |
 | **ID_Empresa** | *referência (Cad_Empresa)* | A empresa do processo. |
 | **ID_Filial** | *referência (Cad_Filial), opcional* | A filial, quando o processo é por filial. |
 | **ID_Processo** | *referência (Cad_Classe_Sistema, domínio = processo_automatico)* | Qual processo parou. Domínio aberto: novo processo é linha nova. |
-| **Tipo_Registro** | *enumeração {erro, pendencia}* | erro: o processo falhou; pendencia: ficou esperando uma informação ou decisão (por exemplo, a taxa que falta). |
+| **Tipo_Registro** | *enumeração {erro, pendencia, aviso}* | erro: o processo falhou; pendencia: ficou esperando uma informação ou decisão (por exemplo, a taxa que falta). Revisão 113 (documento 405): `aviso`: nada parou, mas o Motor achou algo a olhar (`Cad_Aviso_Motor`). |
+| **ID_Aviso_Motor** | *referência (Cad_Aviso_Motor), opcional* | Revisão 113 (documento 405): qual aviso. Obrigatório quando o tipo é `aviso`. |
+| **Competencia** | *competência, opcional* | Revisão 113 (documento 405): o mês a que o aviso se refere. |
 | **Descricao** | *texto* | O que aconteceu, em linguagem do usuário. |
 | **Origem_Tipo** | *código (60), opcional* | O nome da entidade do registro que parou (por exemplo, Mov_Titulo_Baixa), como texto, no mesmo sentido da referência genérica das outras entidades do dicionário. Texto, e não enumeração fechada, porque a área é transversal a todos os módulos. |
 | **ID_Origem** | *identificador do registro de origem, opcional* | O identificador do registro que parou, conforme Origem_Tipo. |
 | **Data_Hora_Ocorrencia** | *data/hora* | Quando o processo parou. |
 | **Data_Tratamento** | *data, opcional* | Quando o usuário tratou. Vazia = aberta. |
 | **ID_Participante_Tratamento** | *referência (Cad_Participante), opcional* | Quem tratou, no mesmo padrão de Mov_Retorno_Bancario_Item. |
-| **Tipo_Tratamento** | *enumeração {corrigido_e_reprocessado, descartado}, opcional* | O que foi feito: corrigido e reprocessado, ou descartado. |
+| **Tipo_Tratamento** | *enumeração {corrigido_e_reprocessado, descartado, aceito_com_justificativa, deixou_de_existir}, opcional* | O que foi feito: corrigido e reprocessado, ou descartado. Revisão 113 (documento 405): `aceito_com_justificativa`: a pessoa leu e mantém; a observação é obrigatória. `deixou_de_existir`: o Motor conferiu de novo e a condição sumiu; é ele que fecha. |
 | **Observacao_Tratamento** | *texto, opcional* | Motivo ou observação do tratamento. |
 
 **Domínios novos de `Cad_Classe_Sistema.Dominio`**
@@ -9616,7 +9837,7 @@ A área de inconsistências, transversal (D-N367 e D-N368; documento 123, Q113-1
 | **Domínio** | **Ação** | **Valores de partida (a confirmar na implantação)** | **Origem** |
 |--------------------|------------|----------------------------------------|----------|
 | forma_origem_baixa | novo, aberto | pagar: credito_em_conta, doc, ted, pix, cartao_salario, boleto, tributo_codigo_barras, transferencia_internacional; receber: boleto, pix, ted, doc, cartao, dinheiro, cheque | Documento 123, Q113-5 |
-| processo_automatico | novo, aberto | carga_cotacao, geracao_y520, importacao_arquivo, fechamento_mensal (proposta minha; cada processo que rode sozinho e possa parar entra como linha nova) | Documento 123, Q113-11 |
+| processo_automatico | novo, aberto | avisos_do_motor (revisão 113), carga_cotacao, geracao_y520, importacao_arquivo, fechamento_mensal (proposta minha; cada processo que rode sozinho e possa parar entra como linha nova) | Documento 123, Q113-11 |
 
 
 
@@ -9641,11 +9862,12 @@ Revisão 31 (documento 170, Q170-1, "Sim para Todos" de Alberto em 04/11/2026; D
 | **Inciso_Art_259** | *código (até 4)* | O inciso do art. 259 do Decreto (I a XII); o mesmo do art. 172 da LC. |
 | **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida)* | A unidade da base de cálculo: litro, quilograma ou metro cúbico (Decreto, art. 260, § 3º). O documento fiscal sai com ela (art. 261, § 2º). |
 | **Origem_Combustivel** | *enumeração {fossil, biocombustivel}* | Decide se a faixa de 40% a 90% se aplica. |
-| **ID_Combustivel_Fossil_Comparado** | *referência (Cad_Combustivel_Regime), opcional* | Só no biocombustível: o fóssil com que se compara (EAC com a gasolina, EHC com a gasolina e B100 com o diesel; Decreto, art. 472, parágrafo único, I). |
+| **ID_Combustivel_Fossil_Comparado** | *referência (Cad_Combustivel_Regime), opcional* | Só no biocombustível: o fóssil com que se compara (Decreto, art. 472). O tipo exato vai em `Fossil_Comparado_Tipo`. |
+| **Fossil_Comparado_Tipo** | *enumeração {gasolina_a, gasolina_c, diesel_a}, opcional* | Revisão 105 (documento 380): EAC com a gasolina A, EHC com a gasolina C e B100 com o diesel A (Decreto 12.955, art. 472). O biometano não tem par. |
 | **Percentual_Minimo_Sobre_Fossil** | *número, opcional* | 40 nos biocombustíveis (LC, art. 175, § 1º; Decreto, art. 476). |
 | **Percentual_Maximo_Sobre_Fossil** | *número, opcional* | 90 nos biocombustíveis. |
 | **Fator_Equivalencia_Energetica** | *número, opcional* | O fator de equivalência energética contra o fóssil comparado (LC, art. 175, § 2º, I). Vazio até o ato dizer qual; sem ele o ERP não confere a faixa (Q170-C2). |
-| **Inicio_Regime** | *data* | Quando o regime específico passa a valer para o combustível: 01/01/2027 nos oito primeiros e 01/01/2033 no gás natural processado, no biometano e no GNV (Decreto, art. 259, § 4º). |
+| **Inicio_Regime** | *data* | Quando o regime específico passa a valer para o combustível: 01/03/2027 (revisão 101; era 01/01/2027) nos oito primeiros e 01/01/2033 no gás natural processado, no biometano e no GNV (Decreto, art. 259, § 4º). |
 | **Origem_Regra** | *enumeração {lei, decreto, ato_conjunto}* | decreto no início de 2033 (a LC, art. 172, § 3º, só permite adiar por ato conjunto do CGIBS e do Poder Executivo). |
 | **Fundamento_Legal** | *texto* | LC, art. 172 e Decreto, art. 259. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar. |
@@ -9824,7 +10046,7 @@ Revisão 31 (documento 173, Q173-10, "sim" de Alberto em 04/11/2026; D-N473 a D-
 | **ID_Classificacao_Mercadoria** | *referência (Cad_Classificacao_Mercadoria) --- identidade* | A NCM, de qualquer nível (vale para os descendentes): 2709 e 2710.19.21. |
 | **Descricao_Produto** | *texto* | O produto como o ato descreve. |
 | **Aliquota_Percentual** | *número* | A alíquota sobre o valor da exportação (12 e 50). |
-| **ID_Combustivel_Programa_Apoio** | *referência (Cad_Combustivel_Programa_Apoio), opcional* | O programa cuja duração limita a alíquota (a subvenção da MP 1.340 no diesel). |
+| **ID_Combustivel_Programa_Apoio** | *referência (Cad_Combustivel_Programa_Apoio), opcional* | O programa cuja duração limita a alíquota (a subvenção da MP 1.340 no diesel). Revisão 105 (documento 380): vazio nas linhas do petróleo, que não dependem mais da subvenção. |
 | **Condicao_Vigencia** | *texto, opcional* | A condição escrita no ato, por exemplo "enquanto perdurar a subvenção econômica de que trata o art. 1º". |
 | **Pode_Ser_Reduzida_Por_Ato** | *booleano* | Verdadeiro quando o ato permite que um órgão reduza a alíquota (12%: sim; 50%: o texto lido não prevê). |
 | **Orgao_Que_Reduz** | *texto, opcional* | O órgão, quando há: "Comitê-Executivo de Gestão da Câmara de Comércio Exterior" (art. 11). |
@@ -9851,7 +10073,7 @@ Revisão 31 (documento 173, Q173-10, "sim" de Alberto em 04/11/2026; D-N473 a D-
 | **Regra** | **Conteúdo** |
 |---|---|
 | Só com cliente (D-N68; Q173-8) | As cinco entidades de quem recebe o apoio (66 campos) e o critério do Motor adesao_programa_do_emitente não entram no dicionário; ficam desenhadas no documento 173 |
-| Dedução do IBS dos combustíveis na CBS (LC 214, art. 347, § 2º) | Decidida no desenho do regime de combustíveis; a exceção do regime específico à redução de 0,1 ponto fica em Cad_Cclasstrib.Aplica_Reducao_Transicao_Cbs por ora (Q157-C11) |
+| Dedução do IBS dos combustíveis na CBS (LC 214, art. 347, § 2º) | Decidida no desenho do regime de combustíveis; a exceção do regime específico à redução de 0,1 ponto fica em Cad_Cclasstrib.Aplica_Reducao_Transicao_Cbs por ora (Q157-C11). Revisão 93 (documento 347): regra IB2 do arquivo 10, anexo 69 |
 
 
 
@@ -9996,7 +10218,7 @@ Revisão 55 (documento 247; D-N632 e D-N633): **catálogo dos tipos de deprecia�
 | **Codigo** | *código (até 30) --- identidade* | Ex.: GERENCIAL, FISCAL, ACELERADA, INCENTIVADA_RURAL. |
 | **Nome** | *texto* | O nome que o usuário vê. |
 | **Finalidade** | *enumeração {fiscal, gerencial, outra}* | A quem o tipo serve. Pode haver vários tipos com a mesma finalidade; o principal é o do grupo de bem. O e-Lalur compara cada tipo de finalidade fiscal com o gerencial principal. |
-| **Tipo_Calculo** | *enumeração {linear, linear_com_turnos, integral_no_ano, linear_com_multiplicador}* | **Linear:** saldo depreciável dividido pelos meses que faltam. **Com turnos:** quota do tipo-base vezes o `Coeficiente_Turnos` do ativo. **Integral no ano:** toda a base no mês de início (incentivada rural). **Com multiplicador:** quota do tipo-base vezes `Multiplicador` (outras acelerações). Domínio aberto: o cálculo por unidades produzidas entra depois como valor novo. |
+| **Tipo_Calculo** | *enumeração {linear, linear_com_turnos, integral_no_ano, linear_com_multiplicador, unidades_produzidas}* | **Linear:** saldo depreciável dividido pelos meses que faltam. **Com turnos:** quota do tipo-base vezes o `Coeficiente_Turnos` do ativo. **Integral no ano:** toda a base no mês de início (incentivada rural). **Com multiplicador:** quota do tipo-base vezes `Multiplicador` (outras acelerações). Domínio aberto: o cálculo por unidades produzidas entra depois como valor novo. Revisão 107 (documento 384): **Unidades produzidas** (o valor previsto acima, agora em uso): saldo depreciável vezes a produção do mês, dividido pelo que falta produzir no início do mês (VL20). |
 | **ID_Tipo_Depreciacao_Base** | *referência (Cad_Tipo_Depreciacao), opcional* | Obrigatório nos cálculos com turnos e com multiplicador: o tipo que dá a quota normal. Tipo-base e tipo acelerado somados nunca passam do custo. |
 | **Multiplicador** | *número, opcional* | Só no cálculo com multiplicador. |
 | **Usa_Valor_Residual** | *booleano* | Verdadeiro na gerencial (CPC 27); falso na fiscal. |
@@ -10034,6 +10256,8 @@ Revisão 55 (documento 247; D-N634 e C373): **exceção por ativo e tipo**: sobr
 
 *Vigência: não.*
 
+*Único: (ID_Ativo, ID_Tipo_Depreciacao).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Ativo_Imobilizado_Depreciacao_Parametro** | *identificador* | --- |
@@ -10042,6 +10266,8 @@ Revisão 55 (documento 247; D-N634 e C373): **exceção por ativo e tipo**: sobr
 | **Aplica** | *booleano* | Padrão verdadeiro; falso exclui o tipo para este ativo (por exemplo, bem fora da atividade rural). |
 | **Vida_Util_Meses** | *número, opcional* | Sobrepõe a vida do grupo para este ativo e tipo (bem usado: o maior prazo entre metade da vida útil e o restante, informado pelo contador). |
 | **Valor_Residual** | *número, opcional* | Sobrepõe o residual do grupo, em valor. |
+| **Numero_Ato_Autorizativo** | *código (40), opcional* | Revisão 108 (documento 386): o ato da ANTT que autorizou taxa diferente da tabela dela. Sai no relatório de composição do ativo. |
+| **Item_Ato_Autorizativo** | *código (20), opcional* | Revisão 108 (documento 386): o item do ato em que o bem aparece. |
 
 Mov_Ativo_Ajuste_Valor
 
@@ -10053,7 +10279,8 @@ Revisão 55 (documento 247; Q247-11 e Q247-12): **ajuste do valor contábil do a
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Ajuste_Valor** | *identificador* | --- |
 | **ID_Ativo** | *referência (Cad_Ativo_Imobilizado)* | O ativo. |
-| **Tipo_Ajuste** | *enumeração {reducao_valor_recuperavel, reversao_reducao_valor_recuperavel, reavaliacao_aumento, reavaliacao_reducao}* | A reversão não pode passar da perda acumulada ainda não revertida (aviso do Motor). |
+| **Tipo_Ajuste** | *enumeração {reducao_valor_recuperavel, reversao_reducao_valor_recuperavel, reavaliacao_aumento, reavaliacao_reducao, desmobilizacao_aumento, desmobilizacao_reducao, juros_capitalizados, hedge_fluxo_caixa}* | A reversão não pode passar da perda acumulada ainda não revertida (aviso do Motor). Revisão 107 (documento 384): os quatro valores novos somam ao custo na contabilidade **sem mudar `Valor_Aquisicao`**: assim a depreciação fiscal e o crédito de PIS e Cofins não os enxergam (VL6 e VL27). |
+| **Considera_No_Fiscal** | *booleano, opcional* | Revisão 107 (documento 384): verdadeiro só nos juros da obra que a empresa preferiu deixar no custo também para o imposto de renda. Nunca vale para PIS e Cofins. |
 | **Data_Ajuste** | *data* | Data do teste, do laudo ou da reavaliação. |
 | **Valor_Contabil_Antes** | *número* | O valor contábil na data (cálculo do Motor, que o usuário confere). |
 | **Valor_Referencia** | *número, opcional* | Valor recuperável (teste) ou valor justo (laudo), **como informado**. |
@@ -10117,6 +10344,8 @@ Revisão 68 (documento 276, seção 3.1; D-N752 e D-N754): **uma entidade genér
 | **ID_Parametro_Vigente_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Parametro_Vigente_Versao). ID_Parametro_Vigente é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Parametro** | *referência (Cad_Classe_Sistema, domínio = parametro_vigente) --- identidade* | **O nome do parâmetro** (por exemplo `esocial_tempo_parcial_limite_horas`). Domínio **aberto**: parâmetro novo é **linha nova** no domínio, sem mudar estrutura. O dono do parâmetro (RH, fiscal, contábil ou TI), quem o atualiza, está na descrição do valor do domínio. |
 | **Chave** | *código (até 60), opcional --- identidade* | Qualifica o parâmetro: o código ao qual o valor se aplica (tempo parcial `1`, `2`, `3`), o item de uma lista (a natureza `119-8`) ou o ambiente e serviço (`producao.envio`). Vazio quando o parâmetro tem **um valor só**. |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional --- identidade* | Revisão 115 (documento 415, versão 8): vazio: a linha vale para todas as empresas. Antes, cada parâmetro tinha um valor só para o ERP inteiro. |
+| **ID_Filial** | *referência (Cad_Filial), opcional --- identidade* | Revisão 115 (documento 415, versão 8): vazio: vale para todas as filiais. A filial da capital e a do interior podem ter valores diferentes. |
 | **Tipo_Valor** | *enumeração {inteiro, decimal, data, texto, booleano}* | O mesmo tipo em **todas** as linhas do mesmo parâmetro. **Só o campo de valor desse tipo pode estar preenchido.** (Enumeração de comportamento interno do sistema: não é validade nem código oficial.) |
 | **Valor_Inteiro** | *inteiro, opcional* | O valor, quando `Tipo_Valor` = inteiro. |
 | **Valor_Decimal** | *decimal, opcional* | O valor, quando `Tipo_Valor` = decimal. |
@@ -10129,7 +10358,7 @@ Revisão 68 (documento 276, seção 3.1; D-N752 e D-N754): **uma entidade genér
 | **Vigencia_Fim** | *data* | Fim da vigência; `31/12/9999` quando aberta. |
 | **Motivo_Vigencia** | *texto* | Padrão da Fase 0: por que esta versão nasceu. |
 
-**Regras.** (1) **Identidade = parâmetro + chave + vigência, sem sobreposição.** (2) O motor lê o valor vigente **na data de referência do fato**. (3) **Sem linha vigente na data: ocorrência “parâmetro sem valor na data”**, nunca padrão escondido no código. (4) **Mudança = linha nova**, com a vigência da norma; a linha antiga fecha. (5) **Exatamente um** dos cinco campos `Valor_*` preenchido, o do `Tipo_Valor`. (6) Cada parâmetro tem **dono** na descrição do domínio `parametro_vigente`. (7) Parâmetro `provisorio` **não bloqueia o fechamento** de uma folha ou de um envio, mas **gera aviso** com a fonte a conferir.
+**Regras.** (1) **Identidade = parâmetro + chave + empresa + filial + vigência, sem sobreposição** (revisão 115). Vale a primeira linha que existir: a da filial, a da empresa, a geral. A linha da filial não preenche a empresa. **Valor de lei só tem a linha geral**: empresa e filial são para os parâmetros de operação. (2) O motor lê o valor vigente **na data de referência do fato**. (3) **Sem linha vigente na data: ocorrência “parâmetro sem valor na data”**, nunca padrão escondido no código. (4) **Mudança = linha nova**, com a vigência da norma; a linha antiga fecha. (5) **Exatamente um** dos cinco campos `Valor_*` preenchido, o do `Tipo_Valor`. (6) Cada parâmetro tem **dono** na descrição do domínio `parametro_vigente`. (7) Parâmetro `provisorio` **não bloqueia o fechamento** de uma folha ou de um envio, mas **gera aviso** com a fonte a conferir.
 
 *Revisão 68 --- entidade nova: Cad_Parametro_Vigente.*
 
@@ -10206,11 +10435,11 @@ Revisão 68 (documentos 276 e 277): **104 linhas, 48 parâmetros**. Datas de in�
 | `repouso_compensatorio_media_dias_mes` | --- | inteiro | 2 | 16/12/2026 | 31/12/9999 | EC 141/2026, art. 7º, § 2º da CF na redação da Emenda (início por confirmar) | provisorio |
 | `repouso_compensatorio_maximo_dias_semana_sem_gozo` | --- | inteiro | 7 | 16/12/2026 | 31/12/9999 | EC 141/2026, art. 7º, § 2º da CF na redação da Emenda (início por confirmar) | provisorio |
 | `ec141_art8_multiplo_teto_rgps` | --- | decimal | 2,5 | 16/10/2026 | 31/12/9999 | EC 141/2026, art. 8º | validado |
-| `esocial_regime_jornada_por_motivo` | atividade_externa | inteiro | 2 | 16/12/2026 | 31/12/9999 | MOS S-2200 item 10.10 (tpRegJor); nomes do mapeamento são meus | provisorio |
-| `esocial_regime_jornada_por_motivo` | cargo_confianca | inteiro | 3 | 16/12/2026 | 31/12/9999 | MOS S-2200 item 10.10 (tpRegJor); mapeamento meu | provisorio |
-| `esocial_regime_jornada_por_motivo` | teletrabalho_tarefa | inteiro | 4 | 16/12/2026 | 31/12/9999 | MOS S-2200 item 10.10 (tpRegJor); mapeamento meu | provisorio |
+| `esocial_regime_jornada_por_motivo` | atividade_externa | inteiro | 2 | 27/12/1994 | 31/12/9999 | CLT art. 62, I (Lei 8.966/1994); tpRegJor do leiaute; nomes do mapeamento são meus. Revisão 90: o início era 16/12/2026 e deixava a admissão anterior sem código | provisorio |
+| `esocial_regime_jornada_por_motivo` | cargo_confianca | inteiro | 3 | 27/12/1994 | 31/12/9999 | CLT art. 62, II (Lei 8.966/1994); tpRegJor do leiaute; mapeamento meu. Revisão 90: início corrigido | provisorio |
+| `esocial_regime_jornada_por_motivo` | teletrabalho_tarefa | inteiro | 4 | 05/09/2022 | 31/12/9999 | CLT art. 62, III (Lei 14.442/2022); tpRegJor do leiaute; mapeamento meu. Revisão 90: início corrigido | provisorio |
 | `esocial_regime_jornada_por_motivo` | ec141_art8 | inteiro | 3 | 16/12/2026 | 31/12/9999 | MOS S-2200 item 10.10, b (art. 8º da EC 141: tpRegJor 3) | validado |
-| `esocial_s2206_transicao_jornada_prazo` | --- | data | 15/01/2027 | 01/12/2026 | 31/12/9999 | MOS S-2200 item 10.12 | validado |
+| `esocial_s2206_transicao_jornada_prazo` | --- | data | 15/01/2027 | 01/12/2026 | 31/12/9999 | Perguntas 5.9 e 5.10 do eSocial (25/11/2026) e MOS S-2200 item 10.12. Revisão 90: vale para os contratos que já existiam, e não só para os admitidos de 01 a 15/12/2026 | validado |
 | `esocial_dscjorn_texto_padrao_transicao` | --- | texto | Horário de trabalho durante período de transição - EC 141/2026 | 16/12/2026 | 31/12/9999 | Portaria 2041/2026, art. 18 | validado |
 | `esocial_tempo_parcial_limite_horas` | 1 | inteiro | 25 | 23/11/2026 | 31/12/9999 | NT 07/2026 (tmpParc 1) | validado |
 | `esocial_tempo_parcial_limite_horas` | 2 | inteiro | 30 | 23/11/2026 | 31/12/9999 | NT 07/2026 (tmpParc 2) | validado |
@@ -10411,11 +10640,13 @@ Seção 43.3. **Uma linha por relação entre duas entidades**: «`Mov_Titulo` n
 | **ID_Rastreio_Relacao_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Rastreio_Relacao_Versao). ID_Rastreio_Relacao é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **Entidade_Origem** | *texto (200) --- identidade* | A entidade de onde o dado vem (a **precedente**). |
 | **Entidade_Derivada** | *texto (200) --- identidade* | A entidade que nasce, é calculada ou muda por causa dela (a **dependente**). |
-| **Campo_Ligacao** | *texto (200), opcional --- identidade* | O campo da derivada que aponta para a origem. Vazio quando a ligação é por tabela de origem ou informada pelo módulo. |
+| **Campo_Ligacao** | *texto (200), opcional --- identidade* | O campo da derivada que aponta para a origem. Vazio quando a ligação é por tabela de origem ou informada pelo módulo. Revisão 113 (documento 405): com `campo_na_origem`, é o campo da origem que aponta para a derivada. |
+| **Campo_Discriminador** | *texto (200), opcional* | Revisão 113 (documento 405): quando `Campo_Ligacao` é uma referência genérica, o campo ao lado que diz de que entidade se trata (`Origem_Tipo`). |
+| **Valor_Discriminador** | *texto (200), opcional --- identidade* | Revisão 113 (documento 405): o valor daquele campo a que esta linha se aplica (`nota_fiscal_entrada`). Vazio na referência comum. |
 | **Modulo_Origem** | *texto* | O módulo da origem, para a permissão. |
 | **Modulo_Derivada** | *texto* | O módulo da derivada, para a permissão. |
 | **ID_Tipo_Relacao** | *referência (Cad_Classe_Sistema, domínio = tipo_relacao_rastreio)* | A natureza da relação. |
-| **Forma_Ligacao** | *enumeração {campo_de_referencia, tabela_de_origem, informada_pelo_modulo}* | **Como o motor descobre a aresta** (não onde a consulta a lê): pelo campo `Campo_Ligacao`; por uma tabela de origem que já existe (por exemplo `Mov_Reinf_Evento_Origem`); ou informada pelo módulo quando o dado é calculado (apuração que soma 300 notas, rateio). |
+| **Forma_Ligacao** | *enumeração {campo_de_referencia, campo_na_origem, tabela_de_origem, informada_pelo_modulo}* | **Como o motor descobre a aresta** (não onde a consulta a lê): pelo campo `Campo_Ligacao`; por uma tabela de origem que já existe (por exemplo `Mov_Reinf_Evento_Origem`); ou informada pelo módulo quando o dado é calculado (apuração que soma 300 notas, rateio). Revisão 113 (documento 405): `campo_na_origem`: o campo está no registro que veio antes e aponta para o que nasceu dele (a baixa guarda o número do lote contábil que ela gerou). O motor inverte a leitura. |
 | **Entidade_Ligacao** | *texto, opcional* | A tabela de origem usada, quando `Forma_Ligacao` = `tabela_de_origem`. |
 | **Rotulo** | *texto* | Como a relação aparece na tela de rastreio («Título a pagar gerado pela nota de entrada»). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -10504,8 +10735,8 @@ Revisão 69 (documentos 280, 282 e 283): **5 domínios, todos abertos e provisó
 |---|---|
 | `tipo_acao_auditoria` (20) | `criou`, `alterou`, `estornou`, `cancelou`, `aprovou`, `reprovou`, `importou`, `gerou_automaticamente`, `transmitiu`, `reabriu`, `excluiu_logicamente`, `substituiu_vigencia`, `excluiu`, `tratar_ocorrencia`, `receber_retorno`, `restaurar_registro`, `reverter_alteracao`, `reverter_operacao`, `gerir_segredo`, `usar_segredo` |
 | `canal_acao_auditoria` (7) | `tela`, `api`, `importacao`, `lote_agendado`, `portal_externo`, `motor_de_regras`, `integracao_externa` |
-| `tipo_relacao_rastreio` (11) | `origem_do_dado`, `gera`, `calcula`, `estorna`, `substitui`, `retifica`, `agrupa`, `rateia`, `comprova`, `transmite`, `decide` |
-| `tipo_transmissao` (23) | `nfe`, `nfce`, `cte`, `mdfe`, `nfse_nacional`, `nfse_municipal`, `nfcom`, `evento_dfe`, `esocial`, `reinf`, `dctfweb`, `desif`, `dere`, `efd_contribuicoes`, `efd_icms_ipi`, `ecd`, `ecf`, `simples_nacional`, `integra_contador`, `plataforma_cbs_ibs`, `remessa_bancaria`, `mit`, `fgts_digital` |
+| `tipo_relacao_rastreio` (12) | `compoe` (revisão 113: é parte do registro maior), `origem_do_dado`, `gera`, `calcula`, `estorna`, `substitui`, `retifica`, `agrupa`, `rateia`, `comprova`, `transmite`, `decide` |
+| `tipo_transmissao` (43) | `nfe`, `nfce`, `cte`, `mdfe`, `nfse_nacional`, `nfse_municipal`, `nfcom`, `evento_dfe`, `esocial`, `reinf`, `dctfweb`, `desif`, `dere`, `efd_contribuicoes`, `efd_icms_ipi`, `ecd`, `ecf`, `simples_nacional`, `integra_contador`, `plataforma_cbs_ibs`, `remessa_bancaria`, `mit`, `fgts_digital`; revisão 113: `inutilizacao_dfe`, `reinf_lote`, `destda`, `doi`, `dimob`, `lcdpr`, `api_bancaria`, `dirbi`, `perdcomp`, `cooperativa_listagem`, `mover`, `antt`, `pncp`, `tribunal_contas`, `msc`, `siafic`, `comprev`, `cobranca_divida_ativa`, `repasse_prestacao`, `sero` |
 | `motivo_retificacao_transmissao` (6) | `erro_de_dado`, `mudanca_de_calculo`, `mudanca_de_base_legal`, `solicitacao_da_autoridade`, `decisao_administrativa_ou_judicial`, `outro` |
 
 43.6. Parâmetros novos (`parametro_vigente`, Carga69)
@@ -10579,7 +10810,8 @@ Seção 44.2. **O cofre de segredos cifrado**: o certificado A1 (arquivo), as se
 | **ID_Segredo** | *identificador* | --- |
 | **ID_Segredo_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Cofre_Segredo_Versao). ID_Segredo é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência. |
 | **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | Empresa dona do segredo. A chave de dados é **uma por empresa**. |
-| **ID_Tipo_Segredo** | *referência (Cad_Classe_Sistema, domínio = tipo_segredo_cofre) --- identidade* | O que é o segredo: `certificado_pfx` (o arquivo do certificado A1), `senha_certificado` (a senha do arquivo ou o PIN do A3), `client_secret` (também a senha de acesso do canal bancário), `csc`, `csrt`, `chave_aplicacao` (a chave da aplicação que o banco exige em toda chamada), `segredo_callback` (o segredo que o ERP dá ao banco no retorno por webhook), `credencial_pfe` (o login do PFE e a credencial do Integra Contador) ou `token_api` (o token de acesso de uma API, como o do WhatsApp). Revisão 71: três valores novos; **revisão 72: +`token_api`**. |
+| **Codigo** | *texto (40) --- identidade* | Revisão 88 (documento 332; D-N907: Q332-2): nome curto do segredo, **único por empresa** («ecnpj-matriz-2027», «csc-nfce-filial-2»), como na conta de e-mail. É o que distingue dois segredos do mesmo tipo; o certificado renovado é um registro novo, com código novo. Nunca o valor nem pedaço dele. |
+| **ID_Tipo_Segredo** | *referência (Cad_Classe_Sistema, domínio = tipo_segredo_cofre)* | O que é o segredo: `certificado_pfx` (o arquivo do certificado A1), `senha_certificado` (a senha do arquivo ou o PIN do A3), `client_secret` (também a senha de acesso do canal bancário), `csc`, `csrt`, `chave_aplicacao` (a chave da aplicação que o banco exige em toda chamada), `segredo_callback` (o segredo que o ERP dá ao banco no retorno por webhook), `credencial_pfe` (o login do PFE e a credencial do Integra Contador) ou `token_api` (o token de acesso de uma API, como o do WhatsApp). Revisão 71: três valores novos; **revisão 72: +`token_api`**. **Revisão 81: +`credencial_email`** (a senha do servidor de e-mail, a chave da API do provedor, o segredo do cliente OAuth ou o token de atualização; documento 317, ME8). Revisão 88 (documento 332; D-N907: Q332-2): sai da identidade; a empresa pode ter vários segredos do mesmo tipo. |
 | **Descricao** | *texto* | Nome para quem administra («e-CNPJ A1 da matriz», «CSC da NFC-e da filial 2»). **Nunca** o valor nem pedaço dele. |
 | **Conteudo_Cifrado** | *texto longo* | O segredo **cifrado**, em base64. Nenhuma consulta, relatório, log, evento da trilha ou resposta de API o devolve; só o assinador (ou o módulo dono do segredo) o decifra, **em memória**, na hora de usar. |
 | **Algoritmo_Cifra** | *enumeração {aes_256_gcm}* | Algoritmo de cifra. Valor inicial único; outro algoritmo é valor novo da enumeração. |
@@ -10634,25 +10866,25 @@ Revisão 71 do dicionário (consolidação de 04/12/2026, «consolidar» de Albe
 
 45\. Anexo --- Documento 288: motor de mensagens (nº 62), entidades novas da revisão 72
 
-Revisão 72 do dicionário (consolidação de 07/12/2026, «consolidar» de Alberto, depois da D-N785): o **motor de mensagens** (WhatsApp) do documento 288, versão 6, hoje no destino MO-03. **8 entidades e 109 campos**; **2 são mestres com versão** (`Cad_Msg_Canal` e `Cad_Msg_Modelo`). O WhatsApp começa pela Meta direta, com a conta **no nome da empresa** (MS12); o motor nunca manda texto livre e **sem consentimento não envia** (MS1 e MS3). Os números de seção citados nas regras abaixo são os do documento 288.
+Revisão 72 do dicionário (consolidação de 07/12/2026, «consolidar» de Alberto, depois da D-N785): o **motor de mensagens** (WhatsApp) do documento 288, versão 6, hoje no destino MO-03. **8 entidades e 109 campos**; **2 são mestres com versão** (`Cad_Msg_Canal` e `Cad_Msg_Modelo`). O WhatsApp começa pela Meta direta, com a conta **no nome da empresa** (MS12); o motor nunca manda texto livre (MS3). **Revisão 81 (documento 318; D-N878 e D-N880): consentimento, horário e conteúdo sensível são regras do emissor, não do motor** (MS1, MS2, MS4 e MS6 reescritas; o campo `Cad_Msg_Modelo.Contem_Dado_Sensivel` saiu). Os números de seção citados nas regras abaixo são os do documento 288.
 
 45.1. Regras (documento 288, seção 3.4)
 
 | **Regra** | **Efeito** |
 |---|---|
-| **MS1 (consentimento)** | **Sem consentimento vigente do destinatário para aquela finalidade, a mensagem nasce `barrada`** (`sem_consentimento`) e **não sai**. O consentimento é o `Mov_Lgpd_Consentimento` já existente (nenhuma entidade de aceite nova): o domínio `Meio_Coleta` ganha `whatsapp` e `contrato`, e a Fase 8 ganha a linha de tratamento «comunicação por WhatsApp». |
-| **MS2 (saída da lista)** | Quando o cliente responde com a palavra de saída (parâmetro, valor inicial `PARAR`), o motor **revoga** o consentimento (`Data_Revogacao`) e confirma. Vale para todas as finalidades daquele número. |
+| **MS1 (consentimento; v3, documento 318)** | **O motor não confere consentimento nem barra por falta dele.** Quem confere o `Mov_Lgpd_Consentimento` vigente, **antes** de pedir o envio, é o **emissor** (FE3, anexo 52); o motor **só guarda** o `ID_Consentimento` que veio no pedido. O consentimento é o `Mov_Lgpd_Consentimento` já existente (nenhuma entidade de aceite nova): o domínio `Meio_Coleta` ganha `whatsapp` e `contrato`, e a Fase 8 ganha a linha de tratamento «comunicação por WhatsApp». **O código `sem_consentimento` deixou de existir no motor.** |
+| **MS2 (saída da lista; v3, documento 318)** | Quando o cliente responde com a palavra de saída (parâmetro, valor inicial `PARAR`), o motor **registra a mensagem recebida** e a entrega ao **módulo de privacidade (Fase 8)**, que **reconhece a palavra, revoga** o consentimento (`Data_Revogacao`) e **pede a confirmação** ao motor como qualquer emissor (FE6). Vale para todas as finalidades daquele número. |
 | **MS3 (modelo)** | Mensagem iniciada pelo ERP **só com modelo `aprovado`** e vigente. O motor **nunca** manda texto livre por conta própria (Q288-4). |
-| **MS4 (o que nunca vai; v2, Q288-2)** | **Nada de holerite do colaborador por WhatsApp.** Só **comunicado básico**, do tipo «seu holerite está pronto para consulta na plataforma». O modelo de **folha** é cadastrado **sem anexo** (`Tipo_Cabecalho` nenhum) e **sem variável com valor** (salário, líquido, desconto) ou dado pessoal sensível; o cadastro **recusa** o modelo que descumprir. Modelo com `Contem_Dado_Sensivel` verdadeiro **não envia**. Vale também para dado de saúde e qualquer dado marcado em `Cad_Dado_Sensivel`. |
+| **MS4 (o que nunca vai; v3, documento 318)** | **A regra é da folha, não do motor.** A folha **não pede** envio de holerite nem de dado sensível por **canal nenhum** (FE1); a resposta da Q288-2 («nada de holerite, só comunicado básico, do tipo «seu holerite está pronto para consulta na plataforma»») **continua valendo, agora na folha**. O motor **não recusa** modelo por conteúdo e o campo `Contem_Dado_Sensivel` **saiu**; o WhatsApp aguenta um anexo ou um valor, quem decide que não vai é o emissor. |
 | **MS5 (anexo)** | O anexo é sempre um **documento do GED**, com o hash conferido no envio. O **boleto** vai pelo PDF A4 do item de cobrança (`ID_Documento_Boleto_Pdf`, R123); o motor **não gera nem recalcula** o boleto. |
-| **MS6 (horário; v2, Q288-6)** | A mensagem só sai **dentro de uma janela** de `Cad_Msg_Janela_Envio` (a de maior prioridade que vale para a finalidade e o país), **na hora do fuso escolhido**. Fora dela, o motor **espera** e preenche `Data_Agendada` com a próxima abertura. Aviso urgente **ignora** a janela quando a janela permitir. **Sem janela cadastrada, a mensagem não sai** (o motor não inventa horário): a carga inicial traz uma janela geral provisória das 08:00 às 20:00 no fuso da empresa. |
+| **MS6 (horário; v3, documento 318)** | O horário é **decisão do emissor** (FE5): ele **consulta** `Cad_Msg_Janela_Envio` (a de maior prioridade que vale para a finalidade e o país, na hora do fuso escolhido), **calcula** o momento e passa `Data_Agendada`; o motor **envia na hora marcada** e **não bloqueia** nem inventa horário. Aviso urgente: o emissor ignora a janela quando `Permite_Urgente` permitir. Sem janela cadastrada o emissor decide (a carga inicial traz uma janela geral provisória das 08:00 às 20:00 no fuso da empresa). A janela e o fuso **servem a todos os canais**, também ao e-mail. |
 | **MS7 (idempotência e tentativas)** | Repetir o pedido com a mesma `Chave_Idempotencia` **não cria mensagem nova**. Falha de rede tenta de novo até o parâmetro (valor inicial 3, com espera crescente); falha **definitiva** (número sem WhatsApp, modelo recusado) **não repete** e vira `falhou`. |
 | **MS8 (aviso do provedor)** | O aviso de entrega chega por **endereço fixo** do ERP; o motor **confere a assinatura** com o segredo do cofre e grava o evento **mesmo se a conferência falhar** (`Assinatura_Valida` falso, sem efeito sobre a mensagem). Como nem todo provedor reenvia o aviso, o motor também **consulta** o que ficou sem resposta. |
 | **MS9 (segredo)** | Token e segredo do aviso ficam **no cofre cifrado** (documento 285). O uso gera o evento `usar_segredo`, sem o valor. |
 | **MS10 (histórico no título)** | O histórico de envios do título, do boleto ou do documento (**Q250-57, item b: sim**) é a **consulta** de `Mov_Msg_Mensagem` pela origem. **Nenhum campo novo** no título. |
 | **MS11 (mensagem recebida; v2, Q288-3)** | Só serve para a palavra de saída, para abrir a janela de 24 horas e para **registrar** a resposta. **O tempo de guarda do texto bruto é do usuário**: o parâmetro `msg_retencao_texto_recebido_dias` é editável pela empresa, **sem teto fixo no desenho** (valor inicial provisório de 30 dias, que você troca); vencido o prazo, o texto bruto é **apagado** e ficam os dados do evento. |
 | **MS12 (a conta é da empresa; v2, Q288-1)** | A conta do WhatsApp e o portfólio da Meta ficam **no nome da Mlegate** (ou da empresa do cliente), **nunca do provedor** (`Titular_Conta` = `empresa`). É o que permite **trocar de provedor sem perder o número**: a Meta **não move o número entre parceiros** nas contas do modelo novo, só deixa **compartilhar a conta** com outro parceiro (seção 3.5). Os **modelos ficam no ERP** (`Cad_Msg_Modelo`), para recriar no destino, já que a migração da Meta **recria** os modelos, não os move. |
-| **MS13 (canal aberto; v2, Q288-1)** | O `Tipo_Canal` é domínio aberto: SMS, e-mail ou outro canal entram depois como **plug-ins do mesmo motor**, com os mesmos modelos, consentimento, janela e histórico. **Agora só o WhatsApp.** |
+| **MS13 (canal aberto; v3, documento 318)** | O `Tipo_Canal` é domínio aberto: **SMS ou outro canal** entram depois como **plug-ins do mesmo motor**, com os mesmos modelos, janela e histórico. **O e-mail não entra aqui: tem motor próprio** (anexo 52; D-N870). **Agora só o WhatsApp.** |
 
 45.2. Entidades (documento 288, seção 3.3)
 
@@ -10667,7 +10899,7 @@ Seção 45.2. **O canal de mensagens**: a conta de WhatsApp de uma empresa, no p
 | **ID_Msg_Canal** | *identificador* | --- |
 | **ID_Msg_Canal_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Msg_Canal_Versao). ID_Msg_Canal é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | A empresa dona do número. |
-| **Tipo_Canal** | *enumeração {whatsapp}* | Valor inicial único. SMS, e-mail ou outro canal entram depois como **valor novo** da enumeração, plug-in do mesmo motor, com os mesmos modelos, consentimento, janela e histórico (MS13). |
+| **Tipo_Canal** | *enumeração {whatsapp}* | Valor inicial único. SMS ou outro canal entram depois como **valor novo** da enumeração, plug-in do mesmo motor, com os mesmos modelos, janela e histórico (MS13). **Revisão 81:** o e-mail **não** entra aqui, tem motor próprio (anexo 52). |
 | **ID_Provedor** | *referência (Cad_Classe_Sistema, domínio = provedor_mensagem)* | Define o plug-in: `meta_cloud_api` (a Meta direta, valor inicial) ou `provedor_terceiro`. Domínio aberto e provisório. |
 | **Ambiente** | *enumeração {homologacao, producao}* | O ambiente do canal. |
 | **Numero_Remetente** | *texto (20) --- identidade* | O número da empresa, no formato internacional. |
@@ -10707,18 +10939,21 @@ Seção 45.2. **O modelo de mensagem** aprovado pelo provedor. O motor **só env
 | **Situacao_Aprovacao** | *enumeração {rascunho, enviado_aprovacao, aprovado, rejeitado, pausado, desativado}* | A situação do modelo no provedor. Só `aprovado` envia. |
 | **ID_Modelo_Externo** | *texto (100), opcional* | O identificador do modelo no provedor. |
 | **Motivo_Rejeicao** | *texto, opcional* | O motivo da recusa, quando o provedor recusou. |
-| **Contem_Dado_Sensivel** | *booleano* | Verdadeiro: o modelo leva dado sensível; **modelo marcado como sensível não envia** (MS4). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 *Revisão 72 --- entidade nova: Cad_Msg_Modelo.*
 
+*Revisão 81 --- campo que sai: Contem_Dado_Sensivel (documento 318; D-N880: Q318-2). A recusa do modelo sensível era regra do motor; passa a ser regra da folha (FE1).*
+
 Cad_Msg_Modelo_Variavel
 
-Seção 45.2. **As variáveis do modelo** (`{{1}}`, `{{2}}`…): a ordem, o nome, de onde vem o valor e o formato. O modelo de **folha** é cadastrado **sem variável com valor** de salário, líquido ou desconto, e o cadastro recusa o que descumprir (MS4).
+Seção 45.2. **As variáveis do modelo** (`{{1}}`, `{{2}}`…): a ordem, o nome, de onde vem o valor e o formato. O modelo de **folha** é cadastrado **sem variável com valor** de salário, líquido ou desconto, e quem recusa o que descumprir é a **folha** (FE1; documento 318), não o cadastro do motor.
 
 *Vigência: não.*
+
+*Único: (ID_Msg_Modelo, Ordem).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -10734,7 +10969,7 @@ Seção 45.2. **As variáveis do modelo** (`{{1}}`, `{{2}}`…): a ordem, o nome
 
 Mov_Msg_Mensagem
 
-Seção 45.2. **Toda mensagem, enviada ou recebida**: é o pedido e o histórico ao mesmo tempo. O **histórico de envios de um título, boleto ou documento** é a consulta desta entidade pela origem, sem campo novo no título (MS10). Sem consentimento vigente a mensagem nasce `barrada` (MS1); repetir o pedido com a mesma `Chave_Idempotencia` não cria mensagem nova (MS7).
+Seção 45.2. **Toda mensagem, enviada ou recebida**: é o pedido e o histórico ao mesmo tempo. O **histórico de envios de um título, boleto ou documento** é a consulta desta entidade pela origem, sem campo novo no título (MS10). A mensagem nasce `barrada` só por **motivo técnico do canal** (modelo não aprovado, canal inativo, anexo inválido ou fora da janela de 24 horas sem modelo; MS3, MS5 e MS11): consentimento e horário são do emissor (MS1 e MS6); repetir o pedido com a mesma `Chave_Idempotencia` não cria mensagem nova (MS7).
 
 *Vigência: não.*
 
@@ -10749,19 +10984,19 @@ Seção 45.2. **Toda mensagem, enviada ou recebida**: é o pedido e o histórico
 | **ID_Telefone** | *referência (Cad_Participante_Telefone), opcional* | O telefone cadastrado (tipo celular). |
 | **Numero_Destino** | *texto (20)* | O número **no momento do envio**, em formato internacional: o histórico não muda se o cadastro mudar. |
 | **ID_Tipo_Notificacao** | *referência (Cad_Classe_Sistema, domínio = tipo_notificacao_sistema), opcional* | A finalidade da mensagem. |
-| **ID_Consentimento** | *referência (Mov_Lgpd_Consentimento), opcional* | O consentimento usado como prova (nenhuma entidade de aceite nova, MS1). |
+| **ID_Consentimento** | *referência (Mov_Lgpd_Consentimento), opcional* | O consentimento que o **emissor usou como prova** (nenhuma entidade de aceite nova); o motor **só guarda**, não confere (MS1; revisão 81, documento 318). |
 | **Origem_Tipo** | *enumeração {titulo_cobranca, boleto, aviso_sistema, documento, portal, aprovacao, outro}* | De onde veio o pedido; é o que mostra o histórico no título (Q250-57, item b). |
 | **ID_Origem** | *referência genérica, opcional* | O registro de origem, conforme `Origem_Tipo`. |
 | **Chave_Idempotencia** | *texto (80) --- identidade* | **Única**: o mesmo pedido repetido não envia duas vezes (MS7). |
 | **Valores_Variaveis** | *texto longo, opcional* | Os valores das variáveis usados no envio. |
 | **Texto_Enviado** | *texto longo, opcional* | O texto final enviado. |
 | **Situacao** | *enumeração {pendente, enviando, enviada, entregue, lida, falhou, barrada, expirada, cancelada}* | A situação **vem dos avisos do provedor** (`Mov_Msg_Status_Evento`). |
-| **Codigo_Erro** | *texto (60), opcional* | O código do motivo da falha ou do bloqueio (por exemplo `sem_consentimento`). |
+| **Codigo_Erro** | *texto (60), opcional* | O código do motivo da falha ou do bloqueio **técnico** (por exemplo `modelo_nao_aprovado`, `canal_inativo`, `anexo_invalido` ou `fora_da_janela_de_24h_sem_modelo`). Revisão 81 (documento 318): o código `sem_consentimento` deixou de existir, porque o motor não confere consentimento (MS1). |
 | **Mensagem_Erro** | *texto, opcional* | O texto do motivo da falha ou do bloqueio. |
 | **ID_Mensagem_Externo** | *texto (100), opcional* | O identificador da mensagem no provedor. |
 | **Tentativas** | *inteiro* | Quantas vezes o motor tentou (o teto é o parâmetro `msg_max_tentativas`). |
 | **Data_Solicitacao** | *data/hora* | Quando o pedido foi feito. |
-| **Data_Agendada** | *data/hora, opcional* | A próxima abertura da janela de envio, quando a mensagem espera (MS6). |
+| **Data_Agendada** | *data/hora, opcional* | A hora marcada para o envio: o **emissor** a calcula consultando as janelas e o motor envia nela (MS6 e FE5; revisão 81, documento 318). |
 | **Data_Envio** | *data/hora, opcional* | Quando saiu. |
 | **Data_Entrega** | *data/hora, opcional* | Quando o provedor avisou a entrega. |
 | **Data_Leitura** | *data/hora, opcional* | Quando o provedor avisou a leitura. |
@@ -10812,9 +11047,11 @@ Seção 45.2. **Cada aviso que o provedor manda** (enviada, entregue, lida, falh
 
 Cad_Msg_Janela_Envio
 
-Seção 45.2. **Quando cada tipo de mensagem pode sair** (Q288-6): há mensagem que só pode sair à noite e há destinatários em outros países com outro fuso. **Substitui os dois parâmetros de horário** da primeira versão. **Sem janela cadastrada a mensagem não sai** (MS6); havendo duas janelas que valem, vence a de maior `Prioridade`.
+Seção 45.2. **Quando cada tipo de mensagem pode sair** (Q288-6): há mensagem que só pode sair à noite e há destinatários em outros países com outro fuso. **Substitui os dois parâmetros de horário** da primeira versão. **Revisão 81 (documento 318): a janela é consultada pelo emissor** (MS6 e FE5), que calcula a hora do envio; o motor **não a aplica** e a janela vale para **todos os canais**. Sem janela cadastrada, o emissor decide; havendo duas janelas que valem, vence a de maior `Prioridade`.
 
 *Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Tipo_Notificacao, ID_Pais, Prioridade, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -10841,6 +11078,8 @@ Seção 45.2. **O fuso de cada região**, **com vigência** porque os países mu
 
 *Vigência: sim.*
 
+*Único: (ID_Pais, Sigla_Uf, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Fuso_Horario_Regiao** | *identificador* | --- |
@@ -10863,7 +11102,7 @@ Revisão 72 (D-N785): **3 domínios novos, abertos e provisórios** (nomes e val
 | `msg_max_tentativas` | TI | Quantas vezes o motor tenta de novo uma mensagem com falha de rede. |
 | `msg_palavra_saida` | Jurídico | A palavra com que o destinatário sai da lista. |
 | `msg_retencao_texto_recebido_dias` | Jurídico | Por quantos dias o texto bruto recebido é guardado (editável pela empresa). |
-| `pgto_loja_expiracao_minutos` | Financeiro | A validade inicial da cobrança de loja. |
+| `pgto_loja_expiracao_minutos` | CRM & Vendas | A validade inicial da cobrança de loja. Revisão 87 (PE6): é o padrão que **Vendas** define e que a **venda online usa sempre**; o dono era o Financeiro. |
 | `pgto_loja_estorno_aprovacao_valor` | Financeiro | O valor acima do qual o estorno passa pela régua de aprovação. |
 | `pgto_loja_consulta_intervalo_segundos` | TI | O intervalo da consulta da cobrança aguardando pagamento. |
 | `comissao_prazo_alerta_dias` | Financeiro | O prazo, em dias, para a comissão prevista sem crédito virar `sem_credito`. |
@@ -10889,6 +11128,12 @@ Revisão 72 (D-N785): **3 domínios novos, abertos e provisórios** (nomes e val
 45.4. Texto em chave única (Q287-1)
 
 Revisão 72 (D-N776): **13 campos de texto** que estão em chave única passam a `texto (200)`, para o dicionário e o DDL dizerem a mesma coisa (não muda nenhuma coluna do banco): `Cad_Imposto.Sigla`, `Cad_Dado_Sensivel.Entidade` e `.Campo`, `Cad_Parametro_Efeito_Obrigacao.Quando_Valor`, `Cad_Lmc_Bomba.Numero_Serie`, `Cad_Lgpd_Tratamento.Nome`, `Cad_Politica_Uso_Equipamento.Nome`, `Cad_Conta_Consolidada_Mapa.Codigo_Conta_Empresa`, `Cad_Rastreio_Relacao` (3 campos), `Cad_Transmissao_Familia.Nome` e `Cad_Transmissao_Resultado_Mapa.Valor_Local`.
+
+45.5. Revisão 81 --- a regra no emissor (documento 318; D-N878 a D-N880)
+
+**Princípio (D-N878):** as regras de negócio e as legais ficam **sempre no módulo emissor**, nunca no mensageiro; o mensageiro **confere só o que o canal físico não aguenta** (modelo aprovado pela Meta, janela de 24 horas, tamanho, conexão, autenticação, integridade do anexo) e **registra** o que o emissor declara. Das 13 regras, **8 ficam como estão** (MS3, MS5, MS7 a MS12), **4 mudam de lado** (MS1, MS4, MS6 e a revogação da MS2) e **1 só muda de texto** (MS13). **Nenhuma entidade muda e nenhum campo novo nasce; 1 campo sai** (`Cad_Msg_Modelo.Contem_Dado_Sensivel`). `Cad_Msg_Janela_Envio` e `Cad_Fuso_Horario_Regiao` **ficam** e passam a ser consultadas pelo emissor. As regras que passam aos emissores (FE1, FE3, FE5 e FE6) estão no anexo 52, seção 52.4.
+
+*Revisão 81 --- campo que sai: Cad_Msg_Modelo.Contem_Dado_Sensivel; texto novo: MS1, MS2, MS4, MS6 e MS13, e as descrições de Tipo_Canal, ID_Consentimento, Codigo_Erro, Data_Agendada, da variável do modelo, da mensagem e da janela de envio.*
 
 46\. Anexo --- Documento 291: certificado de procurador (revisão 73)
 
@@ -10939,7 +11184,7 @@ Revisão 75 do dicionário (consolidação de 08/12/2026, «consolidar» de Albe
 | R12 | **O BI só enxerga o seu tenant** e, dentro dele, só o que o usuário pode ver (`Cad_Usuario_Escopo`: filial, produto, classificação do produto). Não há comparação entre tenants. |
 | R13 | **O razão de resultado só recebe lançamento novo.** Corrigir um componente é estornar e lançar o novo; nunca alterar. |
 | R14 | **Devolução** gera um `Mov_Resultado_Venda_Item` próprio (`Origem_Tipo = devolucao_venda_item`, lido de `Mov_Devolucao_Venda_Item`: `ID_Nota_Item`, `Quantidade_Devolvida`, `Valor_Devolvido`), com quantidade e componentes negativos, na data da devolução; não mexe no resultado da venda original. A nota **cancelada** gera o estorno dos componentes do item (Q294-8). |
-| R15 | **Quando nasce o resultado e de onde vem cada componente** (Q296-1, Q296-2). O item nasce na **autorização da nota de saída**, com: a `receita_liquida` (o valor do item da nota, **incluindo** o frete, o seguro e as outras despesas cobrados do cliente na nota, e **sem** os tributos sobre a venda); o `tributo_sobre_venda` (de `Mov_Apuracao_Tributo_Item`: ICMS, PIS, Cofins, ISS, CBS e IBS; IPI, ICMS-ST e Imposto Seletivo ficam **fora** até o contador responder, C383 do documento 188); o `custo_produto` (o `Valor_Total` do `Mov_Estoque_Movimento_Item` da saída; o processo que gera a baixa **grava o par** nota-movimento em `ID_Origem_Componente` **no nascimento**, e o razão nunca tenta descobri-lo depois); a `comissao` e o `royalty` (**calculados no nascimento**, com os percentuais **congelados no item do pedido**, sobre o valor do item da nota; a venda avulsa, sem pedido, sai **sem** esses dois componentes e o BI **avisa**; o recebimento **não corrige** o componente). Os outros componentes chegam quando acontecem: o frete no rateio do CT-e (R18), a taxa de cartão (R19) e o ajuste no fechamento do custo (só no modo mensal; é componente novo, a diferença entre o valor ajustado e o que já estava no razão). |
+| R15 | **Quando nasce o resultado e de onde vem cada componente** (Q296-1, Q296-2). O item nasce na **autorização da nota de saída**, com: a `receita_liquida` (o valor do item da nota, **incluindo** o frete, o seguro e as outras despesas cobrados do cliente na nota, e **sem** os tributos sobre a venda); o `tributo_sobre_venda` (de `Mov_Apuracao_Tributo_Item`: ICMS, PIS, Cofins e ISS. **Revisão 103 (Q376-4):** IPI, ICMS-ST, **IBS e CBS** são cobrados à parte do cliente, não entram na receita e por isso não se deduzem (Decreto-Lei 1.598/1977, art. 12, §§ 1º e 4º); o Imposto Seletivo espera o contador, C383); o `custo_produto` (o `Valor_Total` do `Mov_Estoque_Movimento_Item` da saída; o processo que gera a baixa **grava o par** nota-movimento em `ID_Origem_Componente` **no nascimento**, e o razão nunca tenta descobri-lo depois); a `comissao` e o `royalty` (**calculados no nascimento**, com os percentuais **congelados no item do pedido**, sobre o valor do item da nota; a venda avulsa, sem pedido, sai **sem** esses dois componentes e o BI **avisa**; o recebimento **não corrige** o componente). Os outros componentes chegam quando acontecem: o frete no rateio do CT-e (R18), a taxa de cartão (R19) e o ajuste no fechamento do custo (só no modo mensal; é componente novo, a diferença entre o valor ajustado e o que já estava no razão). |
 | R16 | **Venda em moeda estrangeira:** os valores ficam na **moeda funcional** da empresa; a conversão é a do fato gerador, como no lançamento contábil. Para somar empresas do mesmo Grupo Societário, o BI converte pela cotação do dia da competência (Q294-12). |
 | R17 | **A margem é sensível ao negócio.** Ver o resultado exige a permissão `bi` (ação `visualizar`); quem só tem o painel do seu papel **não vê** margem (Q294-13). Serviço ou produto sem custo apurado fica **sem custo** e o BI **avisa**; nunca assume zero em silêncio (Q294-10). |
 | R18 | **Frete (Q296-3).** O custo do frete é **por embarque** (o item de nota de entrada do CT-e, ligado por `Mov_Expedicao_Saida_Custo_Frete`) e é **rateado entre os itens do embarque** (`Mov_Expedicao_Saida_Item`, que liga ao item da nota de saída) pelo critério do parâmetro `bi_frete_criterio_rateio`: `valor` (o valor do item da nota de saída; **é a carga**), `quantidade` ou `peso`. O custo chega depois da venda, como componente novo. **Frete com contrato** (`ID_Contrato`, Gestão de Contratos) **não tem origem automática** até a conferência da Fase 6. |
@@ -10952,6 +11197,8 @@ Cad_Template_Entidade_Exportavel
 Seção 47.2. **A lista do que pode sair no pacote de configuração** (R1: **o que não está na lista não sai**). Em vez de classificar as 1.326 entidades e esquecer uma, o catálogo diz só o que **pode** sair, no mesmo padrão do `Cad_Dado_Sensivel`. A lista muda com as revisões do dicionário, por isso tem vigência.
 
 *Vigência: sim.*
+
+*Único: (Entidade, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -11066,6 +11313,8 @@ Seção 47.2. **Uma visão do BI de ganho ou perda**: uma lista ordenada de nív
 
 *Vigência: não.*
 
+*Único: (Codigo).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Bi_Visao** | *identificador* | --- |
@@ -11081,6 +11330,8 @@ Cad_Bi_Visao_Nivel
 Seção 47.2. **Os níveis de agrupamento de uma visão**, do de cima para o de baixo. As medidas (resultado, receita líquida, margem em % e participação no mix) são **fixas na aplicação**, não entidade.
 
 *Vigência: não.*
+
+*Único: (ID_Bi_Visao, Ordem).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -11198,24 +11449,24 @@ Revisão 77 do dicionário (consolidação de 08/12/2026, «consolidar» de Albe
 
 | **Nº** | **Regra** |
 |---|---|
-| M1 | **Um corte por empresa e por área.** A data de corte é o **último dia de um mês**. Depois da aplicação, o período anterior ao corte **fica fechado** (`Cad_Periodo_Fechamento`): nada nasce antes dele. |
+| M1 | **Um corte por empresa e por área.** A data de corte é o **último dia de um mês**. Depois da aplicação, o período anterior ao corte **fica fechado** (`Cad_Periodo_Fechamento`): nada nasce antes dele. Revisão 86 (documento 328; D-N897; MG2): o corte único e a data são da carga; **fechar o período é ato de uma pessoa do dono de cada bloco**, **depois de aplicar e conferir** (a migração lista os blocos que faltam fechar e não escreve no fechamento). Revisão 105 (documento 380): o corte pode ser no meio do ano (TC9, no arquivo 10). |
 | M2 | **Saldo de corte, não histórico.** Entra o **saldo** na data de corte e o **histórico só quando uma regra depende dele** (as férias gozadas e as bases acumuladas do RH, já desenhadas na Fase 5). Nota fiscal histórica **não é recriada**: o XML pode ir ao GED como documento, sem virar `Mov_Nota_Fiscal`. |
 | M3 | **Chave natural e de-para.** Cada registro entra pela chave natural; o código do sistema anterior vai para o `Cad_Migracao_De_Para`. A migração **cria** os cadastros que traz (participante, produto, conta), mas **nunca cria um registro só para resolver a referência de outro**: a referência que não acha é **conflito** e o registro fica de fora, como na R5 do anexo 47. |
-| M4 | **O lote contábil de abertura fecha.** Débitos iguais a créditos, ou o lote **é barrado**; o saldo de cada conta analítica vira uma linha (`Mov_Lote_Lancamento.Origem_Tipo = abertura_migracao`). Os saldos de `Mov_Saldo_Contabil` são **calculados** dele, como de qualquer lote. |
-| M5 | **O título em aberto não gera lançamento próprio.** O saldo das contas de clientes e de fornecedores já está no lote de abertura; o título (`Mov_Titulo.Origem_Tipo = migracao`) **só detalha**. A conferência exige que a **soma dos títulos abertos por conta seja igual ao saldo da conta**. |
-| M6 | **Estoque:** um movimento de entrada por produto, local e lote (`Mov_Estoque_Movimento.Origem_Tipo = migracao`), com a quantidade, o valor e o **custo médio de partida**; a conferência compara com a conta de estoque. |
-| M7 | **Ativo imobilizado:** cadastro do bem, valor de aquisição e a **depreciação acumulada** na data de corte; a depreciação do mês seguinte segue o motor normal. **A conferir** no módulo de Ativo como a depreciação acumulada entra em `Mov_Ativo_Depreciacao` (que não tem origem): a proposta é uma linha na competência da data de corte, ligada ao lançamento de abertura. |
-| M8 | **Saldos fiscais** (crédito de PIS e Cofins, de ICMS e de CIAP, parte B do LALUR, prejuízo fiscal) entram com a origem `migracao` (hoje só em `Mov_Credito_Fiscal.Origem`), o valor e a data; o que cada saldo **significa** na norma é matéria do contador (C384). |
-| M9 | **Aplicar exige aprovação** pela régua (`Mov_Aprovacao_Instancia`); **validar e simular não exigem**, como no template (R10). |
+| M4 | **O lote contábil de abertura fecha.** Débitos iguais a créditos, ou o lote **é barrado**; o saldo de cada conta analítica vira uma linha (`Mov_Lote_Lancamento.Origem_Tipo = abertura_migracao`). Os saldos de `Mov_Saldo_Contabil` são **calculados** dele, como de qualquer lote. Revisão 86 (documento 328; D-N897; MG3): quem **barra** é a **Contabilidade**, ao fechar o lote de abertura; o lote sai **um por filial**; a conta com dimensão obrigatória exige a dimensão (a linha sem ela é recusada pela Contabilidade). A conferência `balancete_fecha` só registra a resposta dela. |
+| M5 | **O título em aberto não gera lançamento próprio.** O saldo das contas de clientes e de fornecedores já está no lote de abertura; o título (`Mov_Titulo.Origem_Tipo = migracao`) **só detalha**. A conferência exige que a **soma dos títulos abertos por conta seja igual ao saldo da conta**. Revisão 86 (documento 328; D-N897; MG4): a soma dos títulos abertos por conta é **consulta do Contas a Pagar e Receber**, pela regra de contabilização do módulo. |
+| M6 | **Estoque:** um movimento de entrada por produto, local e lote (`Mov_Estoque_Movimento.Origem_Tipo = migracao`), com a quantidade, o valor e o **custo médio de partida**; a conferência compara com a conta de estoque. Revisão 86 (documento 328; D-N897; MG1 e MG4): o movimento nasce **pelo caminho do Estoque** e o valor por conta é **consulta do Estoque**. |
+| M7 | **Ativo imobilizado:** cadastro do bem, valor de aquisição e a **depreciação acumulada** na data de corte; a depreciação do mês seguinte segue o motor normal. **Fechado na revisão 86 (documento 328; MG5):** a depreciação acumulada entra como **uma linha de `Mov_Ativo_Depreciacao` por bem e por tipo de depreciação**, na competência da data de corte, com **`Origem = migracao`**, ligada ao lançamento de abertura; a conferência `ativo_x_conta` usa a **consulta do Ativo** (custo menos depreciação acumulada, por tipo). |
+| M8 | **Saldos fiscais** (crédito de PIS e Cofins, de ICMS e de CIAP, parte B do LALUR, prejuízo fiscal) entram com a origem `migracao` (hoje só em `Mov_Credito_Fiscal.Origem`), o valor e a data; o que cada saldo **significa** na norma é matéria do contador (C384). Revisão 105 (documento 380): os saldos da ECF passam pelos dois arquivos da ECD (TC9). A memória dos créditos segue com o contador (C384). |
+| M9 | **Aplicar exige aprovação** pela régua (`Mov_Aprovacao_Instancia`); **validar e simular não exigem**, como no template (R10). Revisão 86 (documento 328; D-N897; MG6): **o dono da área aprova**, pelo gatilho `migracao_lote` da régua; a **reversão** também exige aprovação. |
 | M10 | **Tudo vai para a auditoria:** receber, validar, aplicar e reverter são eventos em `Mov_Auditoria_Evento`, e cada registro criado tem o seu em `Mov_Auditoria_Alteracao`. |
-| M11 | **Reverter o lote inteiro**, desfazendo item por item pelos eventos, **só enquanto nada posterior usou** o registro (senão, conflito). **Corrigir** um lote aplicado é **um lote novo de ajuste**, nunca a edição do original. |
+| M11 | **Reverter o lote inteiro**, desfazendo item por item pelos eventos, **só enquanto nada posterior usou** o registro (senão, conflito). **Corrigir** um lote aplicado é **um lote novo de ajuste**, nunca a edição do original. Revisão 86 (documento 328; D-N897; MG7): **quem sabe se o registro foi usado é o dono**: a migração pergunta «pode desfazer?» registro por registro; registro de período fechado pede **reabrir o bloco** pela régua (`reabertura_periodo`). |
 | M12 | **O dado migrado é identificável:** todo registro que veio da carga tem a origem `migracao` (ou `abertura_migracao`, no lote contábil), e o relatório pode filtrar ou somar à parte. |
 
 48.2. Entidades novas
 
 Mov_Migracao_Lote
 
-Seção 48.2. **Uma carga de migração**: o que se trouxe do sistema anterior para uma empresa, numa área, na **data de corte** (M1). O arquivo recebido vai para o GED com o hash. A situação anda só para a frente (recebido, validado, aprovado, aplicado), com `revertido` e `cancelado` como saídas. **Corrigir** um lote aplicado é um **lote novo de ajuste** (M11), nunca a edição do original.
+Seção 48.2. **Uma carga de migração** (revisão 86, documento 328: **cada dono recebe e valida o que é seu**, MG1 a MG7, anexo 58; o lote contábil de abertura sai **um por filial**): o que se trouxe do sistema anterior para uma empresa, numa área, na **data de corte** (M1). O arquivo recebido vai para o GED com o hash. A situação anda só para a frente (recebido, validado, aprovado, aplicado), com `revertido` e `cancelado` como saídas. **Corrigir** um lote aplicado é um **lote novo de ajuste** (M11), nunca a edição do original.
 
 *Vigência: não.*
 
@@ -11225,7 +11476,7 @@ Seção 48.2. **Uma carga de migração**: o que se trouxe do sistema anterior p
 | **ID_Empresa** | *referência (Cad_Empresa)* | A empresa de destino. |
 | **ID_Sistema_Origem** | *referência (Cad_Classe_Sistema, domínio = sistema_origem_migracao)* | O sistema anterior (domínio aberto, sem valor inicial). |
 | **Area** | *enumeração {cadastros, contabil, financeiro, estoque, ativo, fiscal, rh}* | A área da carga: cada área tem o seu corte (M1). |
-| **Data_Corte** | *data* | O **último dia de um mês** (M1); de preferência o fim do ano fiscal (C384 do documento 188). |
+| **Data_Corte** | *data* | O **último dia de um mês** (M1); de preferência o fim do ano fiscal (M1). Revisão 105 (documento 380): corte no meio do ano está **liberado** (TC9). |
 | **Tipo_Lote** | *enumeração {carga, ajuste}* | `ajuste` corrige um lote já aplicado (M11). |
 | **ID_Migracao_Lote_Ajustado** | *referência (Mov_Migracao_Lote), opcional* | Só quando o tipo é `ajuste`: o lote que este corrige. |
 | **ID_Documento** | *referência (Cad_Documento)* | O arquivo recebido, no GED. |
@@ -11278,7 +11529,7 @@ Seção 48.2. **O de-para de códigos**: liga o código do sistema anterior ao r
 
 Mov_Migracao_Conferencia
 
-Seção 48.2. **A conferência de abertura** de um lote: compara o valor do sistema anterior com o valor no ERP. **Sem ela batendo, com diferença zero, o lote não é aprovado** (Q298-4). Arredondamento vira ajuste explícito, nunca tolerância silenciosa.
+Seção 48.2. **A conferência de abertura** de um lote (revisão 86, MG4: **o valor de cada lado vem de uma consulta do dono**, a migração só compara e registra): compara o valor do sistema anterior com o valor no ERP. **Sem ela batendo, com diferença zero, o lote não é aprovado** (Q298-4). Arredondamento vira ajuste explícito, nunca tolerância silenciosa.
 
 *Vigência: não.*
 
@@ -11309,7 +11560,7 @@ Revisão 77 (D-N828): **1 domínio novo, aberto e provisório** (nome meu) em `C
 
 **Carga:** nenhuma linha. Os sistemas de origem são cadastrados quando a migração é combinada, e o de-para nasce das cargas.
 
-*Revisão 77 --- valores de enumeração: `Mov_Titulo.Origem_Tipo` (+migracao), `Mov_Lote_Lancamento.Origem_Tipo` (+abertura_migracao), `Mov_Estoque_Movimento.Origem_Tipo` (+migracao), `Mov_Credito_Fiscal.Origem` (+migracao) e `Cad_Classe_Sistema.Dominio` (+sistema_origem_migracao).* **Não entraram nesta revisão (ficam para a conferência):** como a depreciação acumulada entra em `Mov_Ativo_Depreciacao` (M7), o que fazer com a dimensão contábil das contas migradas (a dimensão é dado da empresa e a conta cuja dimensão o destino não tem dá conflito), as ações de permissão da migração (importar, validar, aplicar e reverter: leitura minha, a decidir), os adaptadores por sistema de origem (dependem do sistema e de uma amostra) e a resposta do contador sobre o ano da virada (C384).
+*Revisão 77 --- valores de enumeração: `Mov_Titulo.Origem_Tipo` (+migracao), `Mov_Lote_Lancamento.Origem_Tipo` (+abertura_migracao), `Mov_Estoque_Movimento.Origem_Tipo` (+migracao), `Mov_Credito_Fiscal.Origem` (+migracao) e `Cad_Classe_Sistema.Dominio` (+sistema_origem_migracao).* **Não entraram nesta revisão (ficam para a conferência; os dois primeiros foram fechados na revisão 86, documento 328: a depreciação acumulada pela MG5 e a dimensão contábil pela MG3):** como a depreciação acumulada entra em `Mov_Ativo_Depreciacao` (M7), o que fazer com a dimensão contábil das contas migradas (a dimensão é dado da empresa e a conta cuja dimensão o destino não tem dá conflito), as ações de permissão da migração (importar, validar, aplicar e reverter: leitura minha, a decidir), os adaptadores por sistema de origem (dependem do sistema e de uma amostra) e a resposta do contador sobre o ano da virada (C384).
 
 49\. Anexo --- Documento 300: valores de enumeração e parâmetros da gestão de projetos (revisão 78)
 
@@ -11342,3 +11593,2890 @@ Revisão 78 do dicionário (consolidação de 08/12/2026, «consolidar» de Albe
 | `projeto_folga_quase_critica_dias` | * | número | 1 | 08/12/2026 | 31/12/9999 | Documento 300 (PJ4; Q300-9): valor inicial meu, recomendação aprovada | provisorio |
 
 *Revisão 78 --- valores de enumeração: `Mov_Lote_Lancamento.Origem_Tipo` (+projeto_entregavel_custo, +projeto_entregavel_conclusao) e `Mov_Aprovacao_Instancia.Origem_Tipo` (+projeto_replanejamento).* *Revisão 78 --- carga: 5 valores novos em `parametro_vigente` e 5 linhas de `Cad_Parametro_Vigente`.* **Não entraram nesta revisão:** a resposta do contador sobre o custo do entregável (C385) e a decisão sobre a origem do `Custo_Hora_Planejado`.
+
+50\. Anexo --- Documento 303: contrato comum dos plug-ins (motor nº 13), revisão 79
+
+Revisão 79 do dicionário (consolidação de 09/12/2026, «consolidar» de Alberto, depois da D-N845: as sete perguntas do documento 303 aprovadas). O que todo plug-in de integração externa tem de cumprir: **doze regras (PI1 a PI12)**, que as oito famílias já aplicavam em parte e passam a aplicar todas; **2 entidades novas**, **2 campos opcionais** e **1 domínio aberto**. **Nenhuma entidade existente é trocada nem renomeada.** **Fica de fora:** a camada de acesso ao banco de dados (D-12), que continua decisão de Alberto; uma fila única; trocar o `Mov_Dfe_Status_Servico` pelo `Mov_Plugin_Saude`; e desenhar um provedor novo (SMS, e-mail), que é só valor novo do domínio. Os **quatro parâmetros** estão no anexo 51.
+
+50.1. Regras (PI1 a PI12)
+
+| **Nº** | **Regra** |
+|---|---|
+| PI1 (família e registro) | Toda integração externa pertence a uma **família** do domínio aberto `familia_plugin` e tem **registro** com código, versão e vigência. Trocar a versão é **versão nova do registro**, nunca mudança de código dos módulos (como já é no `Cad_Dfe_Driver` e no `Cad_Banco_Driver`). Família nova (SMS, e-mail, outro) é **valor novo do domínio**, sem entidade nova (como a MS13). |
+| PI2 (segredo) | O registro **nunca** guarda segredo: só a referência ao `Cad_Cofre_Segredo`. Cada uso gera o evento `usar_segredo`, sem o valor (revisão 70). |
+| PI3 (idempotência) | Toda operação com efeito fora do ERP leva uma `Chave_Idempotencia` **única**, criada pelo ERP quando o provedor não dá uma. Repetir o pedido devolve o existente. |
+| PI4 (tentativas) | Falha de rede repete com **espera crescente** até um teto em parâmetro; falha **definitiva** (recusa do provedor) **não repete**. |
+| PI5 (limite de taxa) | O plug-in respeita o intervalo mínimo entre chamadas do canal e **nunca dispara em rajada**; o valor é dado do registro ou da capacidade, não do código. |
+| PI6 (aviso de entrada) | O aviso do provedor (webhook) chega por endereço fixo do ERP; o motor **confere a assinatura com o segredo do cofre** e **grava o evento mesmo se a conferência falhar** (`Assinatura_Valida` falso, sem efeito). Quando o provedor não reenvia, o motor **consulta** o que ficou sem resposta (como na MS8). |
+| PI7 (saúde) | Cada falha de chamada, cada consulta de status e cada aviso de indisponibilidade grava uma linha em `Mov_Plugin_Saude`. `plugin_falhas_para_instavel` falhas seguidas marcam o plug-in **instável**; `plugin_falhas_para_pausar` marcam **paralisado** e acionam a pausa (PI8). A **janela cadastrada** do banco (`Indisponivel_De` e `_Ate`) entra como `janela_cadastrada` e **não conta como falha**. |
+| PI8 (pausa) | Plug-in paralisado **não recebe chamadas** por `plugin_pausa_minutos`; os pedidos **ficam na fila** (como o estado `represada` dos documentos fiscais) e **nada se perde**. Passada a pausa, o ERP faz **uma sondagem**: se responder, volta a `operacao` e a fila anda na ordem, respeitando a idempotência; se não, nova pausa. |
+| PI9 (erro vira inconsistência) | Falha definitiva ou pausa que passa de um limite abre uma linha em `Mov_Processo_Inconsistencia`, com o plug-in no texto, para o usuário tratar (revisão 25). **Onde existe canal manual** (o portal do Integra Contador, o upload do arquivo ao banco), a inconsistência **oferece o canal manual**. |
+| PI10 (trilha sem segredo) | A trilha da chamada guarda o que foi enviado e recebido **sem segredo** (cabeçalho de autorização e token mascarados); o corpo vai ao GED. O prazo de guarda segue a regra de cada família (a transmissão de obrigações segue `Cad_Obrigacao_Guarda_Arquivo`) e, para a saúde, o parâmetro `plugin_saude_retencao_dias`. |
+| PI11 (a conta é da empresa) | O que identifica a empresa no provedor (conta, número, convênio, credencial) é **da empresa**, nunca do provedor: é o que permite **trocar de provedor sem perder o histórico** (a MS12 vale para todas as famílias). |
+| PI12 (painel único) | Uma **consulta** (não uma entidade) junta, por família: o último estado em `Mov_Plugin_Saude`, a fila parada, as tentativas esgotadas, o segredo que vence e a **versão do plug-in cuja vigência acaba**. É o painel «o que está fora do ar» (cálculo de tela, como o painel de caixa). |
+
+50.2. Entidades novas
+
+Cad_Fonte_Externa
+
+Seção 50.2. **O registro de plug-in** para as **duas famílias que não tinham** (consulta cadastral externa e carga de tabela oficial). As outras seis famílias **mantêm** o registro que já têm. Trocar de fonte ou de versão é **linha nova**, nunca mudança de código (PI1).
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fonte_Externa** | *identificador* | --- |
+| **ID_Fonte_Externa_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Fonte_Externa_Versao). ID_Fonte_Externa é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **Codigo** | *código (30) --- identidade* | Por exemplo `RECEITA_CNPJ`, `VIACEP`, `SEFAZ_CCC`, `GS1_CCG`, `PORTAL_SPED`. |
+| **Nome** | *texto* | Para tela e log. |
+| **ID_Familia** | *referência (Cad_Classe_Sistema, domínio = familia_plugin)* | `consulta_cadastral` ou `carga_tabela_oficial`. |
+| **Tipo_Canal** | *enumeração {rest, soap, arquivo}* | Como o plug-in busca. |
+| **Url_Base** | *texto, opcional* | **Dado da fonte, não do código.** |
+| **Versao_Driver** | *código (20)* | A versão do plug-in. |
+| **ID_Segredo** | *referência (Cad_Cofre_Segredo), opcional* | A credencial, quando a fonte exige; **nunca** o segredo no registro (PI2). |
+| **Intervalo_Minimo_Entre_Chamadas_Segundos** | *número, opcional* | Limite de taxa (PI5). |
+| **Ativa** | *booleano* | Fonte desligada não é consultada. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 79 --- entidade nova: Cad_Fonte_Externa.*
+
+Mov_Plugin_Saude
+
+Seção 50.2. **O histórico de disponibilidade de todas as famílias** de integração externa. Generaliza o `Mov_Dfe_Status_Servico` **sem substituí-lo** (ele continua como está, e o painel único junta os dois, PI12). Cada falha de chamada, cada consulta de status e cada aviso de indisponibilidade grava uma linha (PI7); a janela cadastrada do banco entra como `janela_cadastrada` e **não conta como falha**.
+
+*Vigência: não --- registra um evento.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Plugin_Saude** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio quando o plug-in é do sistema (fonte pública). |
+| **ID_Familia** | *referência (Cad_Classe_Sistema, domínio = familia_plugin)* | A família. |
+| **Codigo_Plugin** | *código (40)* | O código do registro da família, como texto (o padrão de referência genérica do dicionário). |
+| **Ambiente** | *enumeração {producao, homologacao}* | O ambiente. |
+| **Data_Hora_Verificacao** | *data/hora* | Quando foi verificado. |
+| **Situacao** | *enumeração {operacao, instavel, paralisado, pausado_pelo_erp}* | `pausado_pelo_erp` = o ERP parou de chamar (PI8). |
+| **Origem_Verificacao** | *enumeração {consulta_de_status, falha_de_chamada, aviso_do_provedor, janela_cadastrada, sondagem_de_retomada}* | O que gerou a linha. |
+| **Falhas_Consecutivas** | *número* | A contagem no momento. |
+| **Codigo_Retorno** | *código (20), opcional* | --- |
+| **Tempo_Resposta_Ms** | *número, opcional* | --- |
+| **Mensagem** | *texto, opcional* | Sem segredo (PI10). |
+
+*Revisão 79 --- entidade nova: Mov_Plugin_Saude.*
+
+50.3. Campos novos em entidades que existem
+
+| **Entidade** | **Campo** | **O que é** |
+|---|---|---|
+| `Mov_Consulta_Cadastro_Externo` | `ID_Fonte_Externa` | Referência opcional ao registro da fonte; a enumeração `Fonte` continua |
+| `Cad_Tabela_Oficial` | `ID_Fonte_Externa` | Referência opcional ao registro da fonte da tabela |
+
+50.4. Domínio novo
+
+`familia_plugin` (em `Cad_Classe_Sistema`, aberto e provisório): `documento_fiscal`, `banco`, `mensagem`, `pagamento_loja`, `integra_contador`, `transmissao_obrigacao`, `consulta_cadastral`, `carga_tabela_oficial`.
+
+*Revisão 79 --- campos novos: `Mov_Consulta_Cadastro_Externo` (+ID_Fonte_Externa) e `Cad_Tabela_Oficial` (+ID_Fonte_Externa); domínio novo: `familia_plugin`.*
+
+51\. Anexo --- Documentos 302, 303 e 304: valores de enumeração e parâmetros (revisão 79)
+
+Revisão 79 do dicionário (consolidação de 09/12/2026, «consolidar» de Alberto). As entidades, os campos e as regras estão no arquivo 09 (seção 18, gestão de caixa), no anexo 50 (plug-ins) e no arquivo 06 (seção 16, capacidade e agenda da produção). Aqui ficam o que é da Fase 0: **três valores de enumeração** em `Mov_Lote_Lancamento.Origem_Tipo` (`caixa_aplicacao`, `caixa_resgate` e `caixa_transferencia`, documento 302; Q302-7) e **24 parâmetros com vigência**: o domínio `parametro_vigente` (de `Cad_Classe_Sistema`) passa a ter 24 nomes a mais. O domínio `familia_plugin` está no anexo 50.
+
+51.1. Parâmetros novos (`parametro_vigente`, Carga79)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `caixa_horizonte_dias` | Tesouraria | O horizonte padrão da projeção do caixa, em dias; o usuário escolhe outro na tela (CX13). |
+| `caixa_horizonte_max_dias` | Tesouraria | O teto do horizonte que o usuário pode escolher na tela (CX13). |
+| `caixa_prazo_contratacao_credito_dias_uteis` | Tesouraria | O prazo, em dias úteis bancários, para contratar crédito: o dia limite para decidir é o primeiro dia de saldo negativo menos este prazo (CX13). |
+| `caixa_sobra_horizonte_minimo_dias` | Tesouraria | O menor horizonte, em dias, usado para a sobra sugerida de uma aplicação (CX8). |
+| `caixa_camadas_sobra` | Tesouraria | Quais camadas da projeção entram na sobra: `1` (só o firme) ou `1+2` (firme e provável) (CX1). |
+| `caixa_prazo_compensacao_boleto_dias_uteis` | Tesouraria | Dias úteis de compensação somados ao vencimento do título a receber (CX5). |
+| `caixa_pagar_dia_nao_util` | Tesouraria | Quando o vencimento a pagar cai em dia não útil bancário: `anterior` (conservador) ou `posterior` (CX5). |
+| `caixa_receber_vencido_max_dias` | Tesouraria | Até quantos dias de vencido um título a receber ainda entra na projeção, a partir de hoje; o vencido há mais tempo e o devedor duvidoso saem (CX5). |
+| `caixa_ajuste_atraso_historico` | Tesouraria | Se a data do recebimento é deslocada pelo atraso médio ponderado do participante nos últimos 12 meses (CX5). |
+| `caixa_folha_estimativa` | Tesouraria | Como estimar a folha ainda não apurada: `ultimo_fechado` (a última mensal fechada da filial) (CX11). |
+| `caixa_folha_dia_util_pagamento` | Tesouraria | O dia útil do mês seguinte em que a folha mensal é paga (CX11). |
+| `caixa_folha_13_primeira_data` | Tesouraria | Dia e mês da primeira parcela do 13º, antecipando para o dia útil anterior (CX11). |
+| `caixa_folha_13_segunda_data` | Tesouraria | Dia e mês da segunda parcela do 13º, antecipando para o dia útil anterior (CX11). |
+| `caixa_folha_ferias_dias_antes` | Tesouraria | Quantos dias antes do início do gozo as férias confirmadas são pagas (CX11). |
+| `caixa_tributo_estimativa` | Tesouraria | Como estimar o tributo da venda ainda não apurado: `apuracao_previa` (líquida de créditos) ou `ultimo_fechado` (CX12). |
+| `caixa_split_estimar` | Tesouraria | Se a entrada esperada desconta o IBS e a CBS do split payment (Pix, boleto, TED e TEF) quando o calendário de transição o põe em vigor (CX12). |
+| `caixa_retencao_cliente_estimar` | Tesouraria | Se a entrada esperada desconta a retenção do cliente que retém, pela tabela de retenção federal (CX12). |
+| `plugin_falhas_para_instavel` | TI | Quantas falhas seguidas marcam o plug-in como instável (PI7). |
+| `plugin_falhas_para_pausar` | TI | Quantas falhas seguidas pausam o plug-in (PI7 e PI8). |
+| `plugin_pausa_minutos` | TI | Por quantos minutos o plug-in paralisado não recebe chamadas (PI8). |
+| `plugin_saude_retencao_dias` | TI | Por quantos dias o histórico de saúde dos plug-ins é guardado; editável pela empresa (PI10). |
+| `capacidade_horizonte_dias` | Produção | O horizonte do cálculo de capacidade e agenda, em dias a partir de hoje (CP12). |
+| `capacidade_alerta_ocupacao_percentual` | Produção | A ocupação, em por cento, acima da qual a área ou a máquina aparece em alerta (CP4). |
+| `capacidade_area_sem_turno` | Produção | O que fazer com área sem turno cadastrado: `usa_expediente` ou `sem_capacidade` (CP2). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `caixa_horizonte_dias` | * | número | 30 | 09/12/2026 | 31/12/9999 | Documento 302 (CX7 e CX13; Q302-5 e Q302-13): valor inicial meu, recomendação aprovada | provisorio |
+| `caixa_horizonte_max_dias` | * | número | 180 | 09/12/2026 | 31/12/9999 | Documento 302 (CX13; Q302-13): valor inicial meu, recomendação aprovada | provisorio |
+| `caixa_prazo_contratacao_credito_dias_uteis` | * | número | 10 | 09/12/2026 | 31/12/9999 | Documento 302 (CX13; Q302-13): palpite meu, a confirmar com o banco; recomendação aprovada | provisorio |
+| `caixa_sobra_horizonte_minimo_dias` | * | número | 0 | 09/12/2026 | 31/12/9999 | Documento 302 (CX8; Q302-5): valor inicial meu, recomendação aprovada | provisorio |
+| `caixa_camadas_sobra` | * | texto | 1+2 | 09/12/2026 | 31/12/9999 | Documento 302 (CX1; Q302-1): recomendação aprovada, com o orçado fora | provisorio |
+| `caixa_prazo_compensacao_boleto_dias_uteis` | * | número | 1 | 09/12/2026 | 31/12/9999 | Documento 302 (CX5; Q302-4): valor inicial meu, recomendação aprovada | provisorio |
+| `caixa_pagar_dia_nao_util` | * | texto | anterior | 09/12/2026 | 31/12/9999 | Documento 302 (CX5; Q302-4): leitura conservadora minha, recomendação aprovada | provisorio |
+| `caixa_receber_vencido_max_dias` | * | número | 30 | 09/12/2026 | 31/12/9999 | Documento 302 (CX5; Q302-4): valor inicial meu, recomendação aprovada | provisorio |
+| `caixa_ajuste_atraso_historico` | * | booleano | falso | 09/12/2026 | 31/12/9999 | Documento 302 (CX5; Q302-4): desligado no início, recomendação aprovada | provisorio |
+| `caixa_folha_estimativa` | * | texto | ultimo_fechado | 09/12/2026 | 31/12/9999 | Documento 302 (CX11; Q302-11): recomendação aprovada; datas e critérios na C386 do documento 188 | provisorio |
+| `caixa_folha_dia_util_pagamento` | * | número | 5 | 09/12/2026 | 31/12/9999 | Documento 302 (CX11; Q302-11): do art. 459 da CLT, escrito de memória; a confirmar com o contador (C386) | provisorio |
+| `caixa_folha_13_primeira_data` | * | texto | 30/11 | 09/12/2026 | 31/12/9999 | Documento 302 (CX11; Q302-11): Lei 4.749/1965, escrita de memória; a confirmar com o contador (C386) | provisorio |
+| `caixa_folha_13_segunda_data` | * | texto | 20/12 | 09/12/2026 | 31/12/9999 | Documento 302 (CX11; Q302-11): Lei 4.749/1965, escrita de memória; a confirmar com o contador (C386) | provisorio |
+| `caixa_folha_ferias_dias_antes` | * | número | 2 | 09/12/2026 | 31/12/9999 | Documento 302 (CX11; Q302-11): art. 145 da CLT, escrito de memória; a confirmar com o contador (C386) | provisorio |
+| `caixa_tributo_estimativa` | * | texto | apuracao_previa | 09/12/2026 | 31/12/9999 | Documento 302 (CX12; Q302-12): recomendação aprovada; critérios na C387 do documento 188 | provisorio |
+| `caixa_split_estimar` | * | booleano | verdadeiro | 09/12/2026 | 31/12/9999 | Documento 302 (CX12; Q302-12): recomendação aprovada; calendário no motor de transição | provisorio |
+| `caixa_retencao_cliente_estimar` | * | booleano | verdadeiro | 09/12/2026 | 31/12/9999 | Documento 302 (CX12; Q302-12): recomendação aprovada; cliente privado na C387 do documento 188 | provisorio |
+| `plugin_falhas_para_instavel` | * | número | 3 | 09/12/2026 | 31/12/9999 | Documento 303 (PI7; Q303-4): valor inicial meu, recomendação aprovada | provisorio |
+| `plugin_falhas_para_pausar` | * | número | 5 | 09/12/2026 | 31/12/9999 | Documento 303 (PI7; Q303-4): valor inicial meu, recomendação aprovada | provisorio |
+| `plugin_pausa_minutos` | * | número | 15 | 09/12/2026 | 31/12/9999 | Documento 303 (PI8; Q303-4): valor inicial meu, recomendação aprovada | provisorio |
+| `plugin_saude_retencao_dias` | * | número | 90 | 09/12/2026 | 31/12/9999 | Documento 303 (PI10; Q303-6): valor inicial meu, recomendação aprovada | provisorio |
+| `capacidade_horizonte_dias` | * | número | 90 | 09/12/2026 | 31/12/9999 | Documento 304 (CP12; Q304-1): valor inicial meu, recomendação aprovada | provisorio |
+| `capacidade_alerta_ocupacao_percentual` | * | número | 90 | 09/12/2026 | 31/12/9999 | Documento 304 (CP4; Q304-1): valor inicial meu, recomendação aprovada | provisorio |
+| `capacidade_area_sem_turno` | * | texto | usa_expediente | 09/12/2026 | 31/12/9999 | Documento 304 (CP2; Q304-9): recomendação aprovada | provisorio |
+
+*Revisão 79 --- valores de enumeração novos: `Mov_Lote_Lancamento.Origem_Tipo` (+caixa_aplicacao, +caixa_resgate, +caixa_transferencia).* *Revisão 79 --- carga: 24 valores novos em `parametro_vigente` e 24 linhas de `Cad_Parametro_Vigente`; 8 valores do domínio `familia_plugin`.* **Não entraram nesta revisão:** as respostas do contador às C386 e C387 (documento 188) e a D-12 (camada de acesso ao banco de dados).
+
+52\. Anexo --- Documentos 317 e 318: motor de e-mail (nº 65), entidades novas da revisão 81
+
+Revisão 81 do dicionário (consolidação de 11/12/2026, «consolidar» de Alberto, depois das D-N870 a D-N880): o **motor de e-mail** do documento 317, versão 7, **motor nº 65** do inventário (número provisório meu, que entra no documento 246 nesta revisão). **7 entidades e 111 campos**; **1 é mestre com versão** (`Cad_Email_Conta`). É um motor **independente**, como o de WhatsApp (anexo 45), por decisão de Alberto (D-N870): **recebe o texto e os anexos de cada caso do módulo que pede** (D-N874) e tem **o cadastro do emissor** (a conta). Substitui a entidade `Mov_Dfe_Envio_Email` do documento 316, que **deixou de existir**: o envio do documento fiscal é **um pedido a este motor**. Os números de seção citados nas regras são os do documento 317.
+
+52.1. O princípio: a regra fica no emissor, nunca no mensageiro (D-N878)
+
+O motor é **só o mensageiro**. Quem **emite** o pedido (folha, faturamento, cobrança, tela do usuário) é quem **sabe e decide** se pode mandar aquele conteúdo, para aquele destinatário, com aquele anexo, naquela hora. O mensageiro **entrega** e **registra**. **Confere só o técnico do canal:** existe conta emissora ativa e vigente; o anexo existe no GED e o hash confere; a soma dos anexos cabe no limite do fornecedor; o endereço tem forma válida; limites de envio, idempotência, tentativas, reserva e pausa da conta. **Não decide** o que é regra do emissor: se o conteúdo pode ir por e-mail (dado sensível, holerite), se o tipo de anexo é permitido, se há base legal ou consentimento, quando pode sair, se a comunicação é comercial. O critério: **se a regra existisse sem o e-mail** («a folha não manda holerite por canal nenhum»), ela é do emissor; só é do mensageiro o que **o canal físico não aguenta**.
+
+52.2. Regras (ME1 a ME17)
+
+| **Nº** | **Regra** |
+|---|---|
+| ME1 (o conteúdo é de quem pede) | O motor **recebe** assunto, texto e anexos **de cada caso** e **não gera** XML, DANFE nem boleto, nem escolhe o texto. O módulo que pede (ou o usuário na tela) é o dono do conteúdo **e da regra do caso** (Q317-1, D-N874; exemplos na seção 5.1) |
+| ME2 (emissor; v3) | A conta sai da **rota do caso** (seção 4.6); a conta que o módulo indicar **vai na frente** da rota. **Sem rota, vale a `Padrao_Empresa`** do ambiente. **Sem conta `ativa` vigente a mensagem nasce `barrada`** (`sem_conta_emissora`). O «De» é **sempre o da conta usada**, nunca o e-mail do usuário; a resposta vai para `Endereco_Resposta` |
+| ME3 (anexo; v6) | O anexo é sempre um **documento do GED**, com o **hash conferido no envio** (como a MS5). **Soma dos anexos acima de `Tamanho_Maximo_Mensagem_Mb`** (limite do fornecedor) barra a mensagem (`anexo_excede_limite`): o motor **nunca corta nem retira um anexo em silêncio**. **Quais tipos de arquivo** o caso aceita é **regra do emissor** (a lista de extensões bloqueadas **saiu do motor**) |
+| ME4 (base do envio; v6) | Toda mensagem traz a `Base_Envio` que o **emissor** declara (`pedido_do_titular`, `obrigacao_legal`, `execucao_contrato` ou `consentimento`) e, quando for consentimento, o `ID_Consentimento`. **O motor registra; não confere nem barra.** Conferir o consentimento, o pedido do titular e o limite entre «pedido do titular» e «aviso comercial» é **regra do emissor**; a base legal de cada caso **vai ao jurídico (Fase 8)** |
+| ME5 (só envio transacional) | O motor é para **mensagem pedida ou devida**: documento fiscal, boleto, aviso do sistema, resposta ao usuário. **Comunicação comercial** (régua, promoção, link de saída) **não é desenhada** neste motor (Q317-3); o motor **não julga** se o pedido é comercial, apenas **não tem** esses recursos |
+| ME6 (destinatário) | O e-mail **cadastrado** vem de `Cad_Participante_Email` conforme a finalidade (`Cad_Participante_Email_Tipo_Notificacao`); o informado no balcão vem da E1. O motor **valida a forma** do endereço e **não altera** o cadastro do participante |
+| ME7 (idempotência e tentativas; v3) | A mesma `Chave_Idempotencia` **não cria mensagem nova**. **Falha passageira** (rede, servidor ocupado) tenta de novo **na mesma conta** até o parâmetro `email_tentativas_conta_max` (valor inicial 3, espera crescente); esgotado, **passa à próxima conta da rota** (ME15). **Falha definitiva do destinatário** (endereço inexistente, caixa recusa) **não repete em conta nenhuma** e vira `devolvida`/`falhou` |
+| ME8 (segredo) | Senha e chave ficam **no cofre cifrado** (documento 285); cada uso gera o evento `usar_segredo`, sem o valor. A tela **nunca mostra** a senha |
+| ME9 (histórico por origem) | O histórico de envios de um documento, título ou boleto é a **consulta** de `Mov_Email_Mensagem` pela origem. **Nenhum campo novo** no documento fiscal nem no título |
+| ME10 (guarda do texto) | O **texto enviado** é guardado pelo prazo do parâmetro `email_retencao_texto_dias` (**editável pela empresa, sem teto no desenho**, como a MS11; valor inicial **provisório de 90 dias**, que você troca). Vencido o prazo, o texto é **apagado** e ficam os dados, os destinatários, os anexos (referências) e os eventos. Os arquivos **não se apagam por aqui**: seguem a regra de guarda do GED |
+| ME11 (documento fiscal; regra FE2 do emissor) | O módulo fiscal **só pede o envio do XML depois da autorização**. Em **contingência** da NFC-e, o pedido com XML **nasce depois da autorização** e o DANFE «pendente de autorização» pode ir antes, se o consumidor pedir (**a NC12 do documento 316 passa a ser isto**). Falha de envio **nunca altera a nota** (NC15): a mensagem fica `falhou`, com nova tentativa até o teto, e o DANFE impresso continua valendo |
+| ME12 (reenvio) | Reenviar cria **mensagem nova** com `ID_Email_Mensagem_Original`, nova chave de idempotência e a ação `reenviar_email`; a original **não muda** |
+| ME13 (provedor por plug-in) | O envio é feito por **plug-in do provedor** da conta (`provedor_email`). **Primeiro o SMTP genérico**, que serve a qualquer servidor; as APIs de provedores entram depois como outros plug-ins, **sem mudar as entidades** (Q317-2, respondida: o motor aceita **vários fornecedores ao mesmo tempo**) |
+| ME14 (a regra é da folha; v6, D-N878) | O motor **não bloqueia** anexo nem texto de módulo nenhum. **Quem proíbe é o módulo da folha**: ele **não permite** anexar **holerite** nem **dado sensível** em e-mail (regra **FE1**, seção 5.2). Continuam permitidos o aviso de holerite disponível no portal, o cartão de Natal e o documento para assinatura eletrônica. O destinatário é o e-mail cadastrado do colaborador (`Cad_Participante`, classe funcionário; `Base_Envio = execucao_contrato`, leitura minha) |
+| ME15 (rota e reserva; v3, Q317-2) | A mensagem tenta a conta de `Ordem` 1; **falha da conta** (autenticação recusada, limite estourado, servidor fora do ar, conta pausada) **passa à `Ordem` seguinte**, e assim até esgotar a rota; esgotada, a mensagem fica `falhou`. **Falha do destinatário não troca de conta** (o problema não é do fornecedor). Cada passagem gera uma linha em `Mov_Email_Tentativa`. Se `Permite_Reserva` é falso, **só a primeira conta** é usada. A troca de conta **muda o «De»**: a reserva deve ter `Dominio_Autenticado` verdadeiro para a mensagem não cair em spam |
+| ME16 (pausa da conta; v3) | Depois de `Falhas_Para_Pausar` falhas **da conta** seguidas, o motor **pausa a conta** por `Minutos_Pausa` e **não tenta** nela nesse tempo (vai direto à reserva); passada a pausa, uma tentativa de teste decide se volta. A pausa é **estado de execução** lido das tentativas, **sem campo novo**; a tela de contas mostra «pausada até…» |
+| ME17 (duplicar em vez de perder; v3, aprovada na Q317-5) | Quando a conta responde **sem certeza** (a conexão cai depois do envio, sem confirmação), o motor **passa à reserva** e o destinatário **pode receber a mensagem duas vezes**. **Leitura minha:** para documento fiscal e aviso, **receber duas vezes é melhor que não receber** |
+
+52.3. Entidades novas
+
+Cad_Email_Conta
+
+Seção 52.3. **O cadastro do emissor**: a conta de e-mail que **assina** a mensagem. A empresa pode ter várias (fiscal, cobrança, avisos do sistema). A conta é o que muda de fornecedor para fornecedor (servidor, autenticação, limites); um mesmo fornecedor pode ter várias contas e cada caso usa a sua pela rota (`Cad_Email_Rota`). **Senha, chave de API e token ficam no cofre cifrado** (ME8). Só uma conta `Padrao_Empresa` ativa por empresa e ambiente.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Email_Conta** | *identificador* | --- |
+| **ID_Email_Conta_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Email_Conta_Versao). ID_Email_Conta é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | A empresa dona da conta. |
+| **Codigo** | *texto (40) --- identidade* | Nome curto, único por empresa; é o que a tela mostra («fiscal», «cobranca»). |
+| **Nome_Remetente** | *texto (120)* | O nome que aparece ao destinatário. |
+| **Endereco_Remetente** | *texto (254)* | O e-mail de **origem**, o que vai no campo «De». É **sempre o da conta usada**, nunca o e-mail do usuário (ME2). |
+| **Endereco_Resposta** | *texto (254), opcional* | Para onde vai a resposta do destinatário; vazio responde ao remetente. |
+| **ID_Provedor** | *referência (Cad_Classe_Sistema, domínio = provedor_email)* | Define o plug-in da conta: `smtp` (genérico, primeiro) ou `api_provedor` (ME13). Domínio aberto e provisório. |
+| **Ambiente** | *enumeração {homologacao, producao}* | O ambiente da conta. |
+| **Servidor_Smtp** | *texto (254), opcional* | Endereço do servidor; só com o plug-in SMTP. |
+| **Porta_Smtp** | *inteiro, opcional* | Porta do servidor; só SMTP. |
+| **Seguranca_Conexao** | *enumeração {nenhuma, starttls, tls_implicito}, opcional* | Segurança da conexão; só SMTP. |
+| **Tipo_Autenticacao** | *enumeração {senha, chave_api, oauth2, nenhuma}* | Como a conta se identifica no servidor ou na API. |
+| **Usuario_Autenticacao** | *texto (254), opcional* | O usuário de acesso ao servidor ou à API. |
+| **ID_Segredo_Credencial** | *referência (Cad_Cofre_Segredo), opcional* | A senha do servidor, a chave da API ou o segredo do cliente OAuth, **no cofre** (tipo `credencial_email`), nunca em texto. |
+| **ID_Segredo_Token_Atualizacao** | *referência (Cad_Cofre_Segredo), opcional* | O token de atualização do OAuth, no cofre; o motor renova o token de acesso e **grava o novo no cofre**. |
+| **Id_Cliente_Oauth** | *texto (200), opcional* | Identificador do cliente OAuth; só com `oauth2`. Os campos do OAuth seguem o desenho geral do protocolo, **não um fornecedor conferido** (documento 317, seção 9). |
+| **Url_Token_Oauth** | *texto, opcional* | Endereço de emissão do token OAuth. |
+| **Escopo_Oauth** | *texto, opcional* | Os escopos pedidos no OAuth. |
+| **Timeout_Segundos** | *inteiro* | Tempo limite da conexão e do envio; valor inicial provisório 30 (meu). |
+| **Endereco_Retorno_Erro** | *texto (254), opcional* | Para onde o servidor devolve o erro de entrega (o «Return-Path»). |
+| **Copia_Oculta_Fixa** | *texto (254), opcional* | E-mail que recebe cópia oculta de tudo que sai da conta (guarda interna). |
+| **Rodape_Texto** | *texto longo, opcional* | Rodapé fixo da conta (por exemplo, aviso de confidencialidade), acrescentado pelo motor. |
+| **Rodape_Html** | *texto longo, opcional* | O mesmo rodapé em HTML. |
+| **Url_Base_Api** | *texto, opcional* | Endereço da API do provedor. **Dado da conta, não do código.** |
+| **Limite_Envios_Hora** | *inteiro, opcional* | Teto de envios por hora imposto pelo provedor. Passou do teto, a conta **não envia** e a mensagem segue para a próxima da rota (ME15). |
+| **Limite_Envios_Dia** | *inteiro, opcional* | Teto de envios por dia, com o mesmo efeito. |
+| **Falhas_Para_Pausar** | *inteiro* | Depois de tantas falhas **da conta** seguidas, o motor pausa a conta (ME16); valor inicial provisório 5 (meu). |
+| **Minutos_Pausa** | *inteiro* | Por quantos minutos a conta pausada não recebe tentativa; valor inicial provisório 15 (meu). |
+| **Tamanho_Maximo_Mensagem_Mb** | *inteiro* | Teto do tamanho da mensagem com os anexos (limite do fornecedor); valor inicial provisório 20 (leitura minha: quem sabe é o contrato). |
+| **Dominio_Autenticado** | *booleano* | O responsável confirma que o domínio do remetente tem **SPF, DKIM e DMARC** no provedor. **O ERP não assina o e-mail**; é declaração, não conferência. |
+| **Padrao_Empresa** | *booleano* | É a conta usada quando o pedido não indica uma e não há rota (ME2). |
+| **Situacao** | *enumeração {ativo, suspenso, encerrado}* | A situação da conta. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 81 --- entidade nova: Cad_Email_Conta.*
+
+Cad_Email_Rota
+
+Seção 52.3. **Quais contas atendem cada caso, em ordem.** Uma linha por **conta numa rota**: a de `Ordem` 1 é a **principal**; as seguintes são a **reserva** (a redundância de fornecedor, ME15). **Qual rota vale:** a mais **específica** (caso e origem juntos, depois só o caso, depois só a origem, depois a geral da empresa); **sem rota**, vale a conta `Padrao_Empresa`. O cadastro **avisa**, sem bloquear, quando uma conta da rota tem `Dominio_Autenticado` falso. **Duas contas com a mesma `Ordem` não valem** na mesma rota.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Tipo_Notificacao, Origem_Tipo, Ordem, Vigencia_Inicio); (ID_Empresa, ID_Tipo_Notificacao, Origem_Tipo, ID_Email_Conta, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Email_Rota** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa. |
+| **ID_Tipo_Notificacao** | *referência (Cad_Classe_Sistema, domínio = tipo_notificacao_sistema), opcional* | O **caso**; vazio vale para todos. |
+| **Origem_Tipo** | *enumeração {documento_fiscal, titulo_cobranca, boleto, folha_pagamento, aviso_sistema, documento, portal, aprovacao, tela_usuario, outro}, opcional* | A origem do pedido; vazio vale para todas. |
+| **ID_Email_Conta** | *referência (Cad_Email_Conta)* | A conta desta linha. |
+| **Ordem** | *inteiro* | 1 é a principal; 2 em diante são reserva. |
+| **Situacao** | *enumeração {ativa, suspensa}* | A situação da linha. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 81 --- entidade nova: Cad_Email_Rota.*
+
+Mov_Email_Mensagem
+
+Seção 52.3. **O pedido, a fila e o histórico** de cada e-mail. **O motor não decide o conteúdo** (ME1): quem pede entrega o assunto, o texto e os anexos de cada caso. O **histórico de envios** de um documento, título ou boleto é a **consulta** desta entidade pela origem, sem campo novo no documento (ME9). A situação da mensagem **resume** a dos destinatários: `entregue` quando todos foram entregues, `devolvida` quando todos foram devolvidos; mistura fica `enviada`.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Email_Mensagem** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa que envia. |
+| **ID_Email_Conta** | *referência (Cad_Email_Conta)* | A conta emissora **usada**: a que **aceitou** o envio (ou, enquanto não saiu, a última tentada); o caminho todo está em `Mov_Email_Tentativa`. |
+| **Permite_Reserva** | *booleano* | Valor inicial verdadeiro. Se o módulo **proíbe** trocar de conta, o motor não usa a reserva (por exemplo, quando só o domínio de uma conta pode assinar a mensagem; ME15). |
+| **Endereco_Remetente** | *texto (254)* | O remetente **no momento do envio**: o histórico não muda se a conta mudar. |
+| **Origem_Tipo** | *enumeração {documento_fiscal, titulo_cobranca, boleto, folha_pagamento, aviso_sistema, documento, portal, aprovacao, tela_usuario, outro}* | De onde veio o pedido; é o que dá o histórico por origem. |
+| **ID_Origem** | *referência genérica, opcional* | O registro de origem, conforme `Origem_Tipo`. |
+| **ID_Tipo_Notificacao** | *referência (Cad_Classe_Sistema, domínio = tipo_notificacao_sistema), opcional* | O **caso**; é o mesmo domínio do WhatsApp e do cadastro de e-mails do participante. |
+| **Base_Envio** | *enumeração {pedido_do_titular, obrigacao_legal, execucao_contrato, consentimento}* | **Por que** o envio é permitido, **como o emissor declarou**. **O motor registra; não confere nem barra** (ME4). A base legal de cada caso vai ao jurídico (Fase 8). |
+| **ID_Consentimento** | *referência (Mov_Lgpd_Consentimento), opcional* | O consentimento que o **emissor** usou como prova; o motor só guarda, quem confere é o emissor (FE3). |
+| **Origem_Texto** | *enumeração {informado_pelo_usuario, montado_pelo_modulo}* | Quem escreveu o texto. |
+| **Assunto** | *texto (200)* | O assunto. |
+| **Texto_Corpo** | *texto longo, opcional* | O texto puro enviado; **apagado depois do prazo de guarda** (ME10). |
+| **Texto_Corpo_Html** | *texto longo, opcional* | A versão em HTML, quando houver; mesmo prazo. |
+| **ID_Email_Mensagem_Original** | *referência (Mov_Email_Mensagem), opcional* | Em **reenvio**, a mensagem que está sendo repetida (ME12). |
+| **Chave_Idempotencia** | *texto (80) --- identidade* | **Única**: o mesmo pedido repetido não envia duas vezes (ME7). |
+| **Situacao** | *enumeração {pendente, enviando, enviada, entregue, devolvida, falhou, barrada, cancelada}* | `barrada` só por motivo **técnico** do canal (sem conta emissora, anexo que excede o limite ou não confere). |
+| **Codigo_Erro** | *texto (60), opcional* | O motivo da falha ou do bloqueio. |
+| **Mensagem_Erro** | *texto, opcional* | O texto do motivo. |
+| **ID_Mensagem_Externo** | *texto (100), opcional* | O identificador da mensagem no provedor. |
+| **Tentativas** | *inteiro* | Quantas vezes tentou. |
+| **Data_Solicitacao** | *data/hora* | Quando o pedido foi feito. |
+| **Data_Agendada** | *data/hora, opcional* | A hora marcada pelo **emissor** (FE4 e FE5); o motor envia nela. |
+| **Data_Envio** | *data/hora, opcional* | Quando saiu. |
+| **Data_Entrega** | *data/hora, opcional* | Quando o provedor avisou a entrega. |
+| **ID_Usuario_Solicitante** | *referência (Cad_Usuario), opcional* | Quem pediu, quando foi um usuário. |
+
+*Revisão 81 --- entidade nova: Mov_Email_Mensagem.*
+
+Mov_Email_Tentativa
+
+Seção 52.3. **Cada tentativa de envio, em cada conta**: é o que mostra **por onde a mensagem passou** (a redundância, ME15). A **pausa da conta** (ME16) é estado de execução **lido** destas linhas, sem campo próprio.
+
+*Vigência: não.*
+
+*Único: (ID_Email_Mensagem, Numero_Tentativa).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Email_Tentativa** | *identificador* | --- |
+| **ID_Email_Mensagem** | *referência (Mov_Email_Mensagem)* | A mensagem. |
+| **ID_Email_Conta** | *referência (Cad_Email_Conta)* | A conta usada nesta tentativa. |
+| **Numero_Tentativa** | *inteiro* | A posição na sequência da mensagem. |
+| **Endereco_Remetente** | *texto (254)* | O «De» **desta** tentativa (a reserva pode ter outro remetente). |
+| **Situacao** | *enumeração {em_andamento, aceita, falha_conta, falha_destinatario, falha_temporaria}* | `falha_conta` passa à próxima conta da rota; `falha_destinatario` não repete em conta nenhuma (ME7 e ME15). |
+| **Codigo_Erro** | *texto (60), opcional* | O que o provedor respondeu. |
+| **Mensagem_Erro** | *texto, opcional* | O texto da resposta. |
+| **ID_Mensagem_Externo** | *texto (100), opcional* | O identificador da mensagem no provedor, quando aceita. |
+| **Data_Inicio** | *data/hora* | Quando começou. |
+| **Data_Fim** | *data/hora, opcional* | Quando terminou. |
+
+*Revisão 81 --- entidade nova: Mov_Email_Tentativa.*
+
+Mov_Email_Destinatario
+
+Seção 52.3. **Um destinatário por linha**, porque entrega e devolução acontecem **por destinatário**. O e-mail **cadastrado** vem de `Cad_Participante_Email` conforme a finalidade; o motor **valida a forma** do endereço e **não altera** o cadastro do participante (ME6).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Email_Destinatario** | *identificador* | --- |
+| **ID_Email_Mensagem** | *referência (Mov_Email_Mensagem)* | A mensagem. |
+| **Papel** | *enumeração {para, copia, copia_oculta}* | O papel na mensagem. |
+| **Endereco_Email** | *texto (254)* | O e-mail **no momento do envio**. |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | O participante, quando cadastrado. |
+| **ID_Participante_Email** | *referência (Cad_Participante_Email), opcional* | O e-mail cadastrado. |
+| **Origem_Endereco** | *enumeração {cadastro_participante, informado_na_venda, informado_pelo_solicitante}* | `informado_na_venda` é o e-mail do consumidor da NFC-e (`Mov_Nota_Fiscal_Saida_Consumidor`, arquivo 05, seção 16). |
+| **Situacao** | *enumeração {pendente, aceito, entregue, devolvido, recusado, reclamacao}* | A situação **sai dos eventos** do provedor. |
+| **Codigo_Erro** | *texto (60), opcional* | O motivo da devolução ou da recusa. |
+| **Ordem** | *inteiro* | A posição na lista. |
+
+*Revisão 81 --- entidade nova: Mov_Email_Destinatario.*
+
+Mov_Email_Anexo
+
+Seção 52.3. **Os anexos da mensagem**, como no WhatsApp (`Mov_Msg_Anexo`): o anexo é sempre um **documento do GED**, com o hash conferido no envio; o motor **não guarda arquivo próprio** e **nunca corta nem retira um anexo em silêncio** (ME3).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Email_Anexo** | *identificador* | --- |
+| **ID_Email_Mensagem** | *referência (Mov_Email_Mensagem)* | A mensagem. |
+| **ID_Documento** | *referência (Cad_Documento)* | O arquivo, **que já está no GED** (XML autorizado, DANFE, boleto). |
+| **Nome_Arquivo** | *texto (200)* | O nome com que o anexo vai. |
+| **Tipo_Midia** | *texto (100)* | O tipo de mídia (MIME). |
+| **Tamanho_Bytes** | *inteiro* | O tamanho do arquivo. |
+| **Hash_Sha256** | *código (64)* | O hash conferido no envio; o que não confere **barra** a mensagem. |
+| **Ordem** | *inteiro* | A posição entre os anexos. |
+
+*Revisão 81 --- entidade nova: Mov_Email_Anexo.*
+
+Mov_Email_Evento
+
+Seção 52.3. **Cada aviso que o provedor manda** (aceito, entregue, adiado, devolvido, reclamação), como o `Mov_Msg_Status_Evento`: **imutável**, é a prova do que o provedor disse, e a situação do destinatário sai daqui. **Provedor SMTP simples não manda aviso**: só há o evento `aceito`, e a devolução que volta como e-mail de erro **não é lida pelo motor** (documento 317, seção 9). **Trilha de auditoria: nenhuma.**
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Email_Evento** | *identificador* | --- |
+| **ID_Email_Mensagem** | *referência (Mov_Email_Mensagem)* | A mensagem. |
+| **ID_Email_Destinatario** | *referência (Mov_Email_Destinatario), opcional* | O destinatário a que o aviso se refere. |
+| **Tipo_Evento** | *enumeração {aceito, entregue, adiado, devolvido, reclamacao, outro}* | O que o provedor avisou. |
+| **Data_Evento** | *data/hora* | Quando o provedor diz que aconteceu. |
+| **Data_Recebimento** | *data/hora* | Quando o ERP recebeu o aviso. |
+| **Codigo_Erro** | *texto (60), opcional* | O código de erro do provedor. |
+| **Mensagem_Erro** | *texto, opcional* | O texto de erro do provedor. |
+| **Corpo_Bruto** | *texto longo* | O corpo do aviso, como chegou. |
+| **Assinatura_Valida** | *booleano* | Se a assinatura conferiu com o segredo do cofre. |
+
+*Revisão 81 --- entidade nova: Mov_Email_Evento.*
+
+52.4. Regras que ficam nos emissores (FE1 a FE6)
+
+Cada linha é uma regra **do módulo que pede**, não do motor (D-N878 e D-N880). **FE1** entra no arquivo 11 (seção 37) e **FE3 e FE6**, no arquivo 21 (seção 21); **FE2, FE4 e FE5** valem para **qualquer emissor** e ficam descritas aqui, para cada módulo aplicá-las quando for desenhado ou revisado.
+
+| **Nº** | **Emissor** | **Regra** |
+|---|---|---|
+| FE1 | Folha de pagamento | **Não permite** anexar **holerite** nem **dado sensível** (salário, líquido, desconto, dado de saúde) em **e-mail nem em WhatsApp** (**canal nenhum**); o texto também não leva valor. Permite aviso de disponibilidade, comunicados e documento para assinatura eletrônica. O holerite continua **autoacesso** no portal do colaborador (documento 11, seção 18) |
+| FE2 | Faturamento (fiscal) | O XML **só é pedido depois da autorização**; em contingência, o DANFE «pendente de autorização» pode ir antes se o consumidor pedir (ME11, NC12) |
+| FE3 | Qualquer emissor | Quando a base do envio é **consentimento**, **confere** o `Mov_Lgpd_Consentimento` vigente **antes** de pedir o envio, e passa o `ID_Consentimento` |
+| FE4 | Qualquer emissor | Escolhe **quais tipos de arquivo** o caso aceita e **a hora** em que o envio pode sair, se houver restrição (o motor tem só `Data_Agendada`) |
+| FE5 | Qualquer emissor | **Escolhe o horário** do envio consultando as janelas (`Cad_Msg_Janela_Envio`) e passa a hora marcada; o motor só envia na hora (documento 318, MS6) |
+| FE6 | Módulo de privacidade (Fase 8) | **Reconhece a palavra de saída** nas mensagens recebidas, revoga o consentimento e pede a confirmação ao motor (documento 318, MS2) |
+
+52.5. Dados novos em estruturas que já existem
+
+| **Onde** | **O que entra** |
+|---|---|
+| `Cad_Classe_Sistema.Dominio` | **1 domínio novo**: `provedor_email` (`smtp`, `api_provedor`), aberto e provisório (nome e valores meus) |
+| `tipo_segredo_cofre` | **1 valor novo**: `credencial_email` |
+| `Cad_Permissao.Acao` | **3 ações novas**: `gerir_conta_email`, `gerir_rota_email` e `reenviar_email` |
+| `tipo_notificacao_sistema` | **Valores novos como dado, não estrutura** (carga): por exemplo `envio_documento_fiscal`; a lista exata sai da carga |
+| `Mov_Lgpd_Consentimento.Meio_Coleta` | **Nada muda**: o domínio **já tem** `email` (conferido na revisão 81) |
+
+*Revisão 81 --- 7 entidades novas: Cad_Email_Conta, Cad_Email_Rota, Mov_Email_Mensagem, Mov_Email_Tentativa, Mov_Email_Destinatario, Mov_Email_Anexo e Mov_Email_Evento (111 campos); 1 domínio novo (provedor_email); valores de enumeração novos: tipo_segredo_cofre (+credencial_email) e Cad_Permissao.Acao (+gerir_conta_email, gerir_rota_email, reenviar_email).* **Não entraram nesta revisão:** a **carga** dos valores de `tipo_notificacao_sistema` e da conta e da rota iniciais; o **plug-in** de cada provedor (só o SMTP genérico vem primeiro, ME13); a **base legal** de cada caso, que vai ao jurídico; e a leitura de qualquer fornecedor (limites, OAuth, SPF, DKIM e DMARC **não foram conferidos**).
+
+
+53\. Anexo --- Documentos 315, 316, 317 e 318: parâmetros e carga (revisão 81)
+
+Revisão 81 do dicionário (consolidação de 11/12/2026, «consolidar» de Alberto). As entidades, os campos e as regras estão no anexo 52 (motor de e-mail), no arquivo 05 (seção 16, preço de gôndola e consumidor da NFC-e) e na seção 45 (WhatsApp, revisão do documento 318). Aqui ficam o que é da Fase 0: **4 parâmetros com vigência**: o domínio `parametro_vigente` (de `Cad_Classe_Sistema`) passa a ter 4 nomes a mais. Os campos `Timeout_Segundos` (30), `Falhas_Para_Pausar` (5), `Minutos_Pausa` (15) e `Tamanho_Maximo_Mensagem_Mb` (20) da conta de e-mail são **valores iniciais por conta**, não parâmetros.
+
+53.1. Parâmetros novos (`parametro_vigente`, Carga81)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `danfe_imprime_valor_gondola` | Fiscal | O DANFE da NF-e e da NFC-e imprime o preço de gôndola no valor unitário e no valor total do item, enquanto o leiaute não tiver campo próprio dos valores finais (GD6). |
+| `gondola_regra_formacao` | Fiscal | A fórmula de formação do preço de gôndola: `icms_por_dentro` (a ida e a volta, com o ICMS ou o ISS por dentro) ou `tributos_novos_por_fora` (líquido mais IBS, CBS e IS por quantidade, sem ICMS por dentro) (GD2). |
+| `email_tentativas_conta_max` | TI | Quantas vezes o motor de e-mail tenta de novo **na mesma conta** antes de passar à próxima da rota (ME7). |
+| `email_retencao_texto_dias` | Jurídico | Por quantos dias o texto enviado do e-mail é guardado; editável pela empresa, sem teto fixo no desenho (ME10). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `danfe_imprime_valor_gondola` | * | booleano | verdadeiro | 01/01/2027 | 31/12/9999 | Documento 315 (GD6; NT 2026.010 v1.10, «implantação até 01/2027»): valor inicial meu; a data da NFC-e depende do manual do DANFE v6.1, ainda proposta | provisorio |
+| `gondola_regra_formacao` | * | texto | icms_por_dentro | 11/12/2026 | 31/12/9999 | Documento 315 (GD2; D-N871 e D-N872): as fórmulas que Alberto colou, **provisórias até a C388** do documento 188 | provisorio |
+| `email_tentativas_conta_max` | * | número | 3 | 11/12/2026 | 31/12/9999 | Documento 317 (ME7; D-N875): valor inicial meu; a espera entre tentativas cresce | provisorio |
+| `email_retencao_texto_dias` | * | número | 90 | 11/12/2026 | 31/12/9999 | Documento 317 (ME10): valor inicial provisório meu, que Alberto troca | provisorio |
+
+*Revisão 81 --- carga: 4 valores novos em `parametro_vigente` e 4 linhas de `Cad_Parametro_Vigente`; 1 valor novo (`provedor_email`) na lista de domínios e 2 valores iniciais dele (`smtp`, `api_provedor`).* **Para a carga (leitura minha, a conferir):** (a) as regras `W60-05`, `W60-10` e `VB01-05` da NT 2025.002 v1.60 têm **29/03/2027 (homologação)** e **26/04/2027 (produção)**, e a carga da revisão 49 deu **01/01/2027**; **reli a NT na v1.61 e corrigi a carga na revisão 94** (documento 351; Q316-4); (b) os valores de `tipo_notificacao_sistema` do e-mail (`envio_documento_fiscal` e outros); (c) a linha de `Cad_Lgpd_Tratamento` do e-mail, que vai ao jurídico. **Não entraram nesta revisão:** as respostas do contador às **C388** (fórmula do preço de gôndola) e **C389** (documento 188); a base legal de cada caso de e-mail (Fase 8); a regra `FE6` no módulo de privacidade.
+
+54\. Anexo --- Documento 320: a regra no emissor, no envio bancário e na transmissão fiscal (revisão 82)
+
+Revisão 82 do dicionário (consolidação de 18/12/2026, «consolidar» de Alberto, depois das D-N882 e D-N883). **Nenhuma entidade nova.** Alberto decidiu (D-N878) que **a regra fica no emissor e nunca no mensageiro**; o documento 320 leu o motor bancário (documento 250, 174 regras) e a transmissão de documentos fiscais (motor nº 17) por esse critério: **152 regras do banco ficam**, **22 têm a decisão passada ao emissor** (BE1 a BE7, nos arquivos 08, 09 e 11) e **6 pontos do fiscal** passam ao emissor fiscal (FD1 a FD4, abaixo). O contrato PI1 a PI12 dos plug-ins e a transmissão independente **ficam como estão**. O motor nº 17 fica **em duas faixas**: o **emissor fiscal** (regras do MOC e das notas técnicas antes de `assinado`, escolha da autoridade, contingência, pré-condições de evento) e o **mensageiro** (esquema XSD, assinatura, certificado, envio, consulta de recibo, limite de chamadas, fila e pausa) (Q320-3).
+
+54.1. Regras do emissor fiscal (FD1 a FD4)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **FD1** | Emissor fiscal (o documento antes de `assinado`) | Aplica as **regras do MOC e das notas técnicas** (`Cad_Dfe_Parametro_Regra`): prazo de cancelamento, inutilização por UF, justificativa, CFOP, item e imposto contra base (NC8). Define `Transacao_Atomica`. **O mensageiro valida só XSD, assinatura e certificado** | NC8, `Cad_Dfe_Parametro_Regra` |
+| **FD2** | Emissor fiscal | **Escolhe a autoridade** pelo cadastro de atendimento (perfil do contribuinte, Simples em SP, `Veda_Documento_Somente_Icms`) e a entrega na tarefa | `Cad_Autoridade_Fiscal_Atendimento` |
+| **FD3** | Emissor fiscal | **Decide a contingência:** tipo de emissão, justificativa, número novo em sequência, data-hora que não muda no reenvio, DANFE «pendente de autorização», substituição em até 168 horas, não inutilizar número de contingência. **Entra sozinho** se `Entrada_Contingencia_Automatica` da filial estiver ligada (Q320-4) | NC1 a NC5, `Acao_Padrao` |
+| **FD4** | Emissor fiscal | **Confere antes de pedir** o evento ou a inutilização: na SVC não há inutilização nem carta de correção; a inutilização está desativada em AC, BA e SP; prazo e motivo do evento. A fila **só segura** o que a autoridade não atende | `Mov_Dfe_Tarefa`, `Cad_Dfe_Parametro_Regra` |
+
+54.2. Dados novos
+
+| **Onde** | **O que entra** |
+|---|---|
+| `Cad_Dfe_Emitente_Configuracao.Entrada_Contingencia_Automatica` | **Campo novo** (booleano, opcional): a filial entra sozinha em contingência quando o framework avisa `paralisado` (Q320-4) |
+| `parametro_vigente` | **1 nome novo**: `pagamento_tolerancia_diferenca_valor` (dono Financeiro; valor inicial R$ 0,00) |
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `pagamento_tolerancia_diferenca_valor` | Financeiro | A diferença, em reais, aceita entre o **total que o banco calculou** na consulta antes de pagar e o valor do título; acima dela o item **para** e pede aprovação (BE2). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `pagamento_tolerancia_diferenca_valor` | * | número | 0,00 | 18/12/2026 | 31/12/9999 | Documento 320 (R87; D-N883: Q320-2): valor inicial **leitura minha, a confirmar com o Financeiro**; a R87 falava em «tolerância do canal», que não existia | provisorio |
+
+*Revisão 82 --- campo novo: Cad_Dfe_Emitente_Configuracao.Entrada_Contingencia_Automatica; carga: 1 valor novo em `parametro_vigente` e 1 linha de `Cad_Parametro_Vigente`; campos alterados (só texto): Cad_Dfe_Codigo_Retorno.Acao_Padrao, Mov_Dfe_Tarefa.Status, Mov_Dfe_Transmissao.Transacao_Atomica; descrições alteradas: Cad_Autoridade_Fiscal_Atendimento, Mov_Dfe_Status_Servico e Mov_Dfe_Contingencia.* **Não entraram nesta revisão:** a leitura **inteira** dos documentos 33, 34, 40, 41, 42 e 292 e dos motores de eSocial, EFD, Reinf e Integra Contador (podem ter regra de emissor escrita no mensageiro); o valor da tolerância e a contingência automática só na NFC-e são **leituras minhas** a confirmar com o Financeiro e o Fiscal. **Risco que o desenho assume:** sem a trava no motor, **se o emissor esquecer a regra, o motor envia**.
+
+55\. Anexo --- Documento 322: a regra no emissor nas obrigações e no pagamento de loja (revisão 83)
+
+Revisão 83 do dicionário (consolidação de 18/12/2026, «consolidar» de Alberto, depois das D-N885 e D-N886). **Nenhuma entidade e nenhum campo novo.** Pelo princípio da D-N878 (**a regra fica no emissor e nunca no mensageiro**), o documento 322 leu a **transmissão de obrigações** (eSocial, EFD-Reinf, DCTFWeb, MIT, Simples Nacional, Integra Contador e escriturações) e o **pagamento de loja** (motor nº 63, documento 288). **Obrigações:** nenhuma regra sai do mensageiro, porque o estado de negócio já mora na entidade de cada módulo; escrevem-se duas regras nos emissores, **FO1** (arquivo 10, anexo 64) e **FO2** (arquivo 11, seção 39). **Pagamento de loja:** das 18 regras (PL1 a PL18), **6 ficam no motor**, **4 são divididas** (PL4, PL6, PL7 e PL18) e **8 são do emissor**; passam aos emissores como **PE1 a PE4** (Venda, arquivo 05, anexo 17; Contas a Receber, arquivo 08, anexo 20; Tesouraria e Contas a Pagar, arquivo 09, anexo 20). O contrato PI1 a PI12 dos plug-ins e a transmissão independente **ficam como estão**.
+
+55.1. Dados novos
+
+| **Onde** | **O que entra** |
+|---|---|
+| `parametro_vigente` | **1 nome novo**: `transmissao_tentativas_max` (dono TI; valor inicial 3) |
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `transmissao_tentativas_max` | TI | O **teto de tentativas** de uma transmissão (DF-e, EFD-Reinf, eSocial, Integra Contador, Simples Nacional e escriturações) com erro de comunicação, antes de ir ao **canal manual** ou à **pausa** (PI4). Vale para todas as transmissões; o do WhatsApp e o do e-mail seguem os seus próprios parâmetros. |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `transmissao_tentativas_max` | * | número | 3 | 18/12/2026 | 31/12/9999 | Documento 322 (PI4; D-N886: Q322-3): valor inicial **leitura minha, igual ao do WhatsApp e do e-mail, a confirmar com a TI** | provisorio |
+
+*Revisão 83 --- carga: 1 valor novo em `parametro_vigente` e 1 linha de `Cad_Parametro_Vigente`; campos alterados (só texto): `Mov_Simples_Transmissao.Situacao` e `Mov_Integra_Contador_Chamada.Situacao` (arquivo 10), `Mov_Escrituracao_Arquivo.Resultado_Validador` (arquivo 10), `Mov_Esocial_Evento.Status` (arquivo 11) e cinco campos do pagamento de loja (arquivo 09).* **Não entraram nesta revisão:** a leitura **inteira** dos documentos de desenho do eSocial (263 a 277), da Reinf (210), do Integra Contador (57) e das escriturações (59), nem o texto de cada plug-in de pagamento de loja (podem ter regra de emissor escrita no mensageiro); o valor **3** do teto e a **divisão** das regras PL4, PL6, PL7 e PL18 são **leituras minhas**. **Risco que o desenho assume:** sem a trava no motor, **se o emissor esquecer a regra, a transmissão ou o pagamento sai**.
+
+56\. Anexo --- Documento 324: a regra no emissor no Open Finance e no Portal do Cliente (revisão 84)
+
+Revisão 84 do dicionário (consolidação de 18/12/2026, «consolidar» de Alberto, depois das D-N888 e D-N889). **Nenhuma entidade, nenhum campo e nenhum parâmetro novo.** O documento 324 leu o **Open Finance**, a **Celcoin como agregador** (R114) e o **Portal do Cliente** pelo princípio da D-N878 (**a regra fica no emissor e nunca no mensageiro**). **Celcoin e Open Finance:** nada sai do canal (os nove itens da R114 são do canal; a devolução já está na BE5 e o saldo da conta BaaS, na CX10). **Portal:** duas regras de emissor estavam escritas **dentro do portal** (PC1 e PC2).
+
+| **Regra** | **Onde ficou escrita** | **O que decide** |
+|---|---|---|
+| **OF1** | Arquivo 08, anexo 21 (Contas a Pagar e Cobrança); texto em `Mov_Remessa_Bancaria_Item.Status_Autorizacao_Api` (arquivo 09) | Item sem consentimento aprovado (`aguardando_autorizacao`, `recusado` ou vencido) não conta como pago; o título fica aberto e abre tratamento por pessoa |
+| **PC1** | Arquivo 05 (anexo 18, nota de saída), arquivo 12 (anexo 10, contrato) e arquivo 13 (seção 6 e anexo 11) | Quem decide o que o cliente vê é o módulo dono do documento; o que não está escrito não aparece; classe com `ID_Categoria_Sensivel` nunca aparece |
+| **PC2** | Arquivo 06 (anexo 17, Produção) e arquivo 13 (seções 5 e 7.1) | O portal mostra, nunca calcula; a garantia antes da inspeção aparece como «a confirmar» |
+
+*Revisão 84 --- sem entidade, sem campo e sem parâmetro novo.* **Não entraram:** a gestão do consentimento do Open Finance (validade, limite; Q250-40), a escolha do agregador (Q250-3 e Q250-52) e a regra de a nota cancelada ou denegada aparecer ou não no portal (decisão de CRM & Vendas). **Risco que o desenho assume:** sem a trava no portal, **se o módulo dono esquecer a regra, o documento ou a informação aparece**.
+
+57\. Anexo --- Documento 326: quem libera a transmissão das obrigações e o aviso ao assinador (revisão 85)
+
+Revisão 85 do dicionário (consolidação de 18/12/2026, «consolidar» de Alberto, depois das D-N891 a D-N894). **1 entidade nova e 1 valor de enumeração novo; nenhum parâmetro novo.** O documento 326 leu os documentos de desenho das obrigações (Reinf, MIT, DCTFWeb, eSocial, Integra Contador e escriturações) pelo princípio da D-N878 (**a regra fica no emissor e nunca no mensageiro**). **Nenhuma regra de negócio estava dentro do mensageiro**; o que **não achei escrito** foi **quem libera a transmissão** nos motores que não são de escrituração: a FO1 (revisão 83) só vale para `Mov_Escrituracao_Arquivo`. Entram **FO3** (Reinf), **FO4** (declarações pelo Integra Contador, Simples, MIT e DCTFWeb) e **FO5** (relatório de conferência), e a regra **AS1** do assinador (Q326-4 e Q326-5), com **1 entidade nova** (`Mov_Assinatura_Restricao_Procuracao`, arquivo 21, anexo 22) e **1 valor de enumeração novo** (`validada` em `Mov_Simples_Declaracao_Anual.Status`). **Catálogo de Serviços do Integra Contador:** não pôde ser lido (site da Serpro bloqueia a leitura automática); a P46-05 continua aberta.
+
+| **Regra** | **Onde ficou escrita** | **O que decide** |
+|---|---|---|
+| **FO3** | Arquivo 10, anexo 65; texto em `Mov_Reinf_Evento.Status` | O evento da Reinf só entra em lote por ato do Fiscal (`pendente` = liberado, sem estado novo); o fechamento é ato de uma pessoa, depois da conciliação |
+| **FO4** | Arquivo 10, anexo 65; texto no `Status` do PGDAS-D, da declaração anual (valor `validada`), do MIT e da DCTFWeb e na `Situacao` de `Mov_Integra_Contador_Chamada` | O motor só chama serviço que declara com a obrigação liberada por uma pessoa pela régua de aprovação; consulta e leitura não precisam |
+| **FO5** | Arquivo 10, anexo 65; texto em `ID_Documento_Envio` | O relatório de conferência e o de digitação são montados pelo módulo dono; o motor só anexa |
+| **AS1** | Arquivo 21, anexo 22 e regra (11) do assinador | O módulo avisa o assinador de que o evento não está habilitado para a procuração; o assinador registra (`Mov_Assinatura_Restricao_Procuracao`) e recusa o próximo pedido até o usuário corrigir a procuração |
+
+*Revisão 85 --- 1 entidade nova (Mov_Assinatura_Restricao_Procuracao); 1 valor de enumeração novo; sem parâmetro novo.* **Não entraram:** a transmissão dos eventos do trabalhador do eSocial (S-2xxx, ainda sem desenho) e o Catálogo de Serviços do Integra Contador (não lido; P46-05). **Risco que o desenho assume:** sem a trava no motor, **se o módulo esquecer a regra, a obrigação sai**.
+
+58\. Anexo --- Documento 328: a migração do sistema anterior e a regra no dono (revisão 86)
+
+Revisão 86 do dicionário (consolidação de 22/12/2026, «consolidar» de Alberto, depois das D-N896 e D-N897). **Nenhuma entidade nova; 1 campo novo; 1 valor de enumeração novo; nenhum parâmetro novo.** O documento 328 leu o desenho da migração (anexo 48) pelo princípio da D-N878 (**a regra fica no dono**): o **motor** (lote, itens, de-para, auditoria, identificação do dado migrado, sequência de situações, corte único, diferença zero) **está certo e não muda**; **sete pontos eram regra de dono escrita dentro da migração** e passam a ser escritos no dono.
+
+58.1. Regras (MG1 a MG7)
+
+| **Nº** | **Dono** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **MG1** | Cada módulo que recebe (Cadastros, Contas a Pagar e Receber, Estoque, Fiscal, Contabilidade, RH) | **A migração só cria registro pelo caminho de criação do dono**, com as validações do dono (participante, produto, título, movimento de estoque, saldo fiscal como o `cadastro_manual`). O que o dono recusar vira `Resultado = erro` do item, **com a mensagem do dono**. `conflito` continua só para a referência que não se acha (M3) | M3, M6, M8 |
+| **MG2** | Dono de cada bloco de fechamento | **Ordem: aplicar, conferir (diferença zero), fechar.** Os registros nascem datados no último dia do mês do corte. **Fechar o período do bloco é ato de uma pessoa do dono**; a migração lista **os blocos que faltam fechar** e **não escreve** em `Cad_Periodo_Fechamento` | M1; Fase 0, seção 10 |
+| **MG3** | Contabilidade | O lote de abertura (`abertura_migracao`) é **um por filial** (o arquivo traz a filial de cada saldo). Ao **fechar**, a Contabilidade **barra** se débito e crédito não fecharem em cada base (os outros tipos de lote **só avisam**). Conta com dimensão obrigatória **exige a dimensão**, como sempre: a linha sem ela é recusada pela Contabilidade (`erro` do item) | M4; `Mov_Lote_Lancamento`; `ID_Dimensao_Abertura_Obrigatoria` |
+| **MG4** | Contas a Pagar e Receber, Estoque, Ativo e Contabilidade | Cada dono **responde, por consulta (sem entidade nova), o valor do que é seu por conta contábil**: CP/CR a soma dos títulos abertos, Estoque o valor em estoque, Ativo o custo menos a depreciação acumulada (por tipo de depreciação), Contabilidade o saldo da conta. **A conta vem da regra de contabilização do dono, não do arquivo.** A migração compara, registra em `Mov_Migracao_Conferencia` e **não aprova com diferença** (Q298-4) | M5, M6, M7; `Mov_Migracao_Conferencia` |
+| **MG5** | Ativo | A **depreciação acumulada** vem **por bem e por tipo de depreciação** e entra como **uma linha de `Mov_Ativo_Depreciacao` na competência da data de corte**, com **`Origem = migracao`** (campo novo, padrão `calculo`), ligada ao lançamento do lote de abertura. A **depreciação do mês** ignora `migracao`; o **saldo acumulado** a soma | M7 (a conferir da revisão 77) |
+| **MG6** | Dono da área do lote | **O dono da área aprova** o lote **e a reversão** pela régua de aprovação, com o gatilho novo `migracao_lote` em `Mov_Aprovacao_Instancia.Origem_Tipo` (Contabilidade para `contabil`, Contas a Pagar e Receber para `financeiro`, Estoque para `estoque`, Ativo para `ativo`, Fiscal para `fiscal`, RH para `rh`; configuração da régua por área). O tipo de gatilho não muda o mecanismo da régua | M9, M11 |
+| **MG7** | Dono do registro | **Reverter pergunta ao dono «pode desfazer?»**, registro por registro, com a regra que ele já usa para cancelar ou excluir; o que o dono recusar fica `conflito` e **o lote não reverte inteiro**. Registro de **período fechado** pede **reabrir o bloco** pela régua que já existe (`reabertura_periodo`) antes | M11 |
+
+**Já estavam certos e foram confirmados:** o corte por empresa e por área; a data no último dia do mês; a migração do **RH** ficar como está (a área `rh`, com as regras da Fase 5); o **significado dos saldos fiscais** ficar com o contador (C384); o lote de **ajuste** em vez de editar o original (M11); a trilha sem histórico anterior.
+
+58.2. Onde ficou o texto
+
+| **Onde** | **O que entrou** |
+|---|---|
+| Anexo 48 (arquivo 01) | Texto das regras **M1, M4, M5, M6, M7 (fechada), M9 e M11**, do `Mov_Migracao_Lote` e da `Mov_Migracao_Conferencia` |
+| `Mov_Lote_Lancamento` e `Mov_Lancamento` (arquivo 01) | Lote de abertura **um por filial** e **bloqueio** só nele (MG3) |
+| `Mov_Ativo_Depreciacao` (arquivo 01) | **Campo novo `Origem`** {`calculo`, `migracao`} (MG5) |
+| `Mov_Aprovacao_Instancia.Origem_Tipo` (arquivo 01) | **Valor novo `migracao_lote`** (MG6) |
+| `Mov_Titulo` (arquivo 08), `Mov_Estoque_Movimento` (arquivo 04), `Mov_Credito_Fiscal` (arquivo 10) | Criação pelo caminho do dono e, em CP/CR e Estoque, a **consulta de saldo por conta** (MG1 e MG4) |
+
+*Revisão 86 --- campo novo: Mov_Ativo_Depreciacao.Origem; valor de enumeração novo: Mov_Aprovacao_Instancia.Origem_Tipo (+migracao_lote); campos alterados (só texto): Origem_Tipo de Mov_Lote_Lancamento, Taxa_Conversao_Reais de Mov_Lancamento; sem entidade nova e sem parâmetro novo.* **Não entraram:** os **adaptadores por sistema de origem** (falta o sistema e uma amostra da exportação, Q298-1), as **ações de permissão** da migração (importar, validar, aplicar e reverter: leitura minha, a decidir) e a resposta do contador sobre o ano da virada (**C384**). **Risco que o desenho assume** (o mesmo das revisões 81 a 85): a migração **não barra por conta própria** o que o dono deveria barrar; **se o dono esquecer a regra, o dado migrado entra**; a **diferença zero** na conferência continua sendo o critério da carga.
+
+59\. Anexo --- Documento 330: o parâmetro do pagamento de loja (revisão 87)
+
+Revisão 87 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N899 a D-N901; documento 330). **Nenhuma entidade e nenhum campo novo neste arquivo; 1 parâmetro novo.** As regras PE5 a PE10 estão no arquivo 09 (anexo 21), no arquivo 05 (anexo 19) e no arquivo 08 (anexo 22).
+
+59.1. Dados novos
+
+| **Onde** | **O que entra** |
+|---|---|
+| `parametro_vigente` | **1 nome novo**: `pgto_loja_cartao_tentativas_max` (dono Financeiro; valor inicial 3) |
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `pgto_loja_cartao_tentativas_max` | Financeiro | O **teto de tentativas de cartão** por cobrança de loja, quando o provedor permite tentar de novo (PL12, PE7); esgotado, a Venda oferece outro meio. |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `pgto_loja_cartao_tentativas_max` | * | inteiro | 3 | 22/12/2026 | 31/12/9999 | Documento 330 (PE7; D-N901: Q330-3): valor inicial **meu**, aprovado na recomendação; sem norma externa | provisorio |
+
+*Revisão 87 --- carga: 1 valor novo em `parametro_vigente` e 1 linha de `Cad_Parametro_Vigente`.*
+
+
+60\. Anexo --- Documento 332: as definições corrigidas, a troca de vigência, o documento do participante e o código do produto (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+60.1. Troca de vigência (VG1 a VG7)
+
+| **Nº** | **Regra** |
+|---|---|
+| **VG1** | **Uma rotina só.** Nenhuma tela, importação, carga ou migração grava Vigencia_Inicio ou Vigencia_Fim direto: todas chamam a rotina de troca de vigência da camada, **numa transação só**. |
+| **VG2** | **A ordem é sempre a mesma:** (1) reservar o registro; (2) encolher ou encerrar as versões que ficam menores; (3) estender as que ficam maiores; (4) gravar as novas; (5) confirmar. Se algo falhar, tudo é desfeito. |
+| **VG3** | **Reserva-se só o registro**, pela linha da identidade (ou pela chave de negócio, na entidade sem versão separada), nunca a tabela, e **só na hora de gravar**, nunca enquanto o usuário digita. |
+| **VG4** | **Vários registros na mesma operação** são reservados em **ordem crescente de ID**. |
+| **VG5** | **A espera tem limite** (valor inicial de 10 segundos, meu, provisório). Passado o limite, o ERP avisa que o registro está em uso. |
+| **VG6** | **O banco é a última barreira:** recusa a janela sobreposta do mesmo registro. No PostgreSQL, restrição de exclusão; no SQL Server, gatilho que confere só os registros alterados, a cada comando. |
+| **VG7** | **Consulta não espera gravação.** No SQL Server, o banco é criado com `READ_COMMITTED_SNAPSHOT` ligado. |
+
+60.2. Documento do participante (DP1 a DP4)
+
+| **Nº** | **Regra** |
+|---|---|
+| **DP1** | `Documento_Principal` guarda **só CPF ou CNPJ válido**. Quem não tem fica com o campo **vazio**, e o vazio nunca é comparado. O residente no Brasil é obrigado a ter, por regra do ERP. |
+| **DP2** | **O banco recusa** dois participantes com o mesmo CPF ou CNPJ na versão vigente. O ERP mostra o cadastro que já existe. |
+| **DP3** | **Documento de fora** vai para `Cad_Participante_Documento_Fiscal` com `ID_Pais_Emissor` e é comparado por **país, tipo e número**. A repetição **avisa**, não bloqueia: para seguir, a pessoa escreve o motivo. |
+| **DP4** | **Sem documento nenhum** (`Motivo_Nao_Nif` preenchido): o ERP procura **nome parecido no mesmo país**, mostra o que achou, e uma pessoa decide. |
+
+60.3. Código do produto por empresa (CI1 a CI6)
+
+| **Nº** | **Regra** |
+|---|---|
+| **CI1** | **O código do produto é da empresa.** O mesmo código pode ser um produto numa empresa e outro em outra. As filiais da empresa usam o mesmo código. |
+| **CI2** | **Na mesma empresa, um código é de um produto só, para sempre:** código encerrado não volta em outro produto (exigência da escrituração, registro 0200). |
+| **CI3** | Cada produto tem **um código por vez** em cada empresa. |
+| **CI4** | **A empresa só usa o produto se tiver código para ele.** Isso define os produtos que cada empresa enxerga. |
+| **CI5** | A mesma mercadoria em duas empresas pode ser **um cadastro com dois códigos** ou **dois cadastros**; a empresa escolhe. |
+| **CI6** | **Trocar o código** é encerrar um e gravar outro, pela rotina VG2; o registro 0205 sai das versões. |
+
+Cad_Produto_Servico_Empresa
+
+Seção 60.3. O código do produto ou serviço em cada empresa (Q332-7; D-N906): é o código que vai na nota e na escrituração (0200.COD_ITEM). Ter código é o que permite à empresa usar o produto.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Codigo_Item); (ID_Produto_Servico, ID_Empresa, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Produto_Servico_Empresa** | *identificador* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | O produto ou serviço. |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa dona do código. |
+| **Codigo_Item** | *código (até 60)* | O código do item nesta empresa (0200.COD_ITEM). Substitui Cad_Produto_Servico.Codigo_Item, que valia para todas as empresas. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que o código vale. |
+| **Vigencia_Fim** | *data* | Último dia em que o código vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que o código foi criado ou trocado. |
+
+*Revisão 88 --- entidade nova: Cad_Produto_Servico_Empresa.*
+
+60.4. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Serie_Documento_Fiscal.ID_Modelo_Documento` | entra na **identidade** (F1) |
+| `Cad_Dfe_Emitente_Configuracao.ID_Modelo_Documento` | entra na **identidade** (F1) |
+| `Cad_Autoridade_Fiscal_Servico.ID_Modelo_Documento` | entra na **identidade** (F1) |
+| `Cad_Autoridade_Fiscal_Atendimento.ID_Modelo_Documento` | entra na **identidade** (F1) |
+| `Cad_Autoridade_Fiscal_Atendimento.Perfil_Contribuinte` | entra na **identidade** (F1) |
+| `Cad_Dfe_Leiaute.ID_Modelo_Documento` | entra na **identidade** (F1) |
+| `Cad_Dfe_Codigo_Retorno.ID_Modelo_Documento` | entra na **identidade** (F1) |
+| `Cad_Participante_Inscricao.Tipo_Inscricao` | entra na **identidade** (F1) |
+| `Cad_Participante_Inscricao.Numero_Inscricao` | entra na **identidade** (F1) |
+| `Cad_Cofre_Segredo.ID_Tipo_Segredo` | sai da identidade (Q332-2) |
+| `Cad_Cofre_Segredo.Codigo` | **campo novo** |
+| `Mov_Aprovacao_Instancia.ID_Origem` | passa a **opcional** (F3) |
+| `Cad_Feriado.Vale_Descanso_Trabalhista` | tipo escrito: booleano (F14) |
+| `Cad_Participante.Documento_Principal` | **opcional** e só CPF ou CNPJ (Q332-4) |
+| `Cad_Participante.CNPJ_Raiz` | só quando há CNPJ (Q332-4) |
+| `Cad_Participante` | único: (Documento_Principal) quando preenchido e versão vigente |
+| `Cad_Participante_Documento_Fiscal.Valor` | passa a **opcional** (Q332-4) |
+| `Cad_Participante_Documento_Fiscal.Orgao_Emissor` | passa a **opcional** (Q332-4) |
+| `Cad_Participante_Documento_Fiscal.ID_Pais_Emissor` | **campo novo** |
+| `Cad_Produto_Servico.Codigo_Item` | **sai**: o código passa a ser por empresa (Q332-7) |
+| `Cad_Produto_Servico_Codigo_Anterior.ID_Empresa` | **campo novo** |
+| `Mov_Aprovacao_Instancia.Origem_Tipo` | texto (F13) |
+| `Cad_Nomenclatura_Mercadoria_Pais` | único: (ID_Nomenclatura, ID_Pais, Vigencia_Inicio) |
+| `Cad_Produto_Servico_Classificacao_Exterior` | único: (ID_Produto_Servico, ID_Nomenclatura, Vigencia_Inicio) |
+| `Cad_Produto_Servico_Dados_Servico` | único: (ID_Produto_Servico, Vigencia_Inicio) |
+| `Cad_Produto_Servico_Dados_Produto` | único: (ID_Produto_Servico, Vigencia_Inicio) |
+| `Cad_Produto_Servico_Transportadora` | único: (ID_Produto_Servico, ID_Participante_Transportadora, Vigencia_Inicio) |
+| `Cad_Produto_Servico_Codigo_Municipal` | único: (ID_Produto_Servico, ID_Municipio, Vigencia_Inicio) |
+| `Cad_Grupo_Economico_Membro` | único: (ID_Grupo_Economico, ID_Participante, Vigencia_Inicio) |
+| `Cad_Grupo_Societario_Membro` | único: (ID_Grupo_Societario, ID_Empresa, Vigencia_Inicio) |
+| `Cad_Dimensao_Contabil_Empresa` | único: (ID_Dimensao, ID_Empresa, Vigencia_Inicio) |
+| `Cad_Plano_de_Contas_Empresa` | único: (ID_Plano_de_Contas, ID_Empresa, Vigencia_Inicio) |
+| `Cad_Usuario_Perfil` | único: (ID_Usuario, ID_Perfil, Vigencia_Inicio) |
+| `Cad_NCM_Imposto_Seletivo` | único: (ID_Classificacao, Ex_Descricao, Vigencia_Inicio) |
+| `Cad_Participante_Classe` | único: (ID_Participante, Classe, Vigencia_Inicio) |
+| `Mov_Decisao_Motor_Precedente` | único: (ID_Filial, ID_Tipo_Tratamento, Chave_Contexto, Codigo_Decidido) |
+| `Mov_Saldo_Contabil` | único: (ID_Filial, ID_Conta, Competencia) |
+| `Mov_Saldo_Contabil_Dimensao` | único: (ID_Saldo_Contabil, ID_Dimensao, ID_Valor) |
+| `Mov_Ativo_Depreciacao` | único: (ID_Ativo, ID_Manutencao_Origem, ID_Tipo_Depreciacao, Periodo) |
+| `Cad_Usuario` | único: (Login) |
+| `Cad_Periodo_Fechamento` | único: (ID_Bloco, ID_Empresa, Competencia) |
+| `Cad_Periodo_Fechamento_Filial` | único: (ID_Periodo_Fechamento, ID_Filial) |
+| `Mov_Dfe_Tarefa` | único: (Chave_Idempotencia) |
+| `Mov_Documento_Fiscal` | único: (ID_Serie, Numero) quando preenchido |
+| `Cad_NCM_Imposto_Seletivo.Ex_Descricao` | tamanho 400 |
+| `Cad_Usuario.Login` | tamanho 200 |
+
+
+61\. Anexo --- Documento 334: embalagens do mesmo produto e chave das entidades com vigência (revisão 89)
+
+Revisão 89 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N909 a D-N911; documento 334).
+
+61.1. Embalagens do mesmo produto (EB1 a EB6)
+
+| **Nº** | **Regra** |
+|---|---|
+| **EB1** | **Embalagem vendida ou estocada separadamente é produto próprio**, com código, código de barras, preço, custo, saldo e estoque mínimo próprios. |
+| **EB2** | Ela se liga ao produto unitário por `Cad_Produto_Servico_Atomico`, com a quantidade contida. O ERP mostra o saldo de cada embalagem, as unidades soltas e o **total em unidades**, que é **calculado, nunca gravado**. |
+| **EB3** | **Abrir** uma caixa é uma reclassificação de estoque (`abertura_embalagem`): sai a caixa e entram as unidades, com o mesmo valor total. **Montar** é o contrário (`montagem_embalagem`). O ERP pode sugerir abrir uma caixa quando faltar unidade solta; **quem confirma é o usuário**. |
+| **EB4** | **Um código de barras aponta para um só produto em cada empresa.** O ERP recusa o mesmo código em dois. A regra é do ERP, e não do banco, porque o cadastro do produto é comum às empresas. |
+| **EB5** | `Cad_Produto_Servico_Conversao_Unidade` fica só para a embalagem de **compra** que não se controla no estoque: o fornecedor manda caixa e a empresa guarda unidades. Cada quantidade tem a sua unidade (CX12, CX24), e o **fator de uma unidade não muda**: se mudou, é unidade nova (registro 0220). |
+| **EB6** | Ao criar a embalagem, o ERP **copia do produto unitário** o NCM, o CEST e os demais dados fiscais, para não digitar de novo. |
+
+61.2. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Participante_Dados_Pessoa_Fisica.ID_Dados_Pessoa_Fisica` | **campo novo**: chave primária própria (Q334-1) |
+| `Cad_Participante_Dados_Pessoa_Fisica.ID_Participante` | deixa de ser chave primária; vira referência comum (Q334-1) |
+| `Cad_Participante_Estrangeiro.ID_Participante_Estrangeiro` | **campo novo**: chave primária própria (Q334-1) |
+| `Cad_Participante_Estrangeiro.ID_Participante` | deixa de ser chave primária; vira referência comum (Q334-1) |
+| `Cad_Usuario_Escopo.Modulo` | tamanho 60 (entra na chave) |
+| `Cad_Ativo_Imobilizado_Plano_Manutencao.Descricao` | tamanho 120 (entra na chave) |
+| `Cad_Participante_Documento_Fiscal.Orgao_Emissor` | tamanho 20 (entra na chave) |
+| `Cad_Participante_Historico_Cargo` | único: (ID_Vinculo, Vigencia_Inicio) |
+| `Cad_Participante_Historico_Departamento` | único: (ID_Vinculo, Vigencia_Inicio) |
+| `Cad_Participante_Historico_Filial` | único: (ID_Vinculo, Vigencia_Inicio) |
+| `Cad_Participante_Historico_Hierarquia_Comercial` | único: (ID_Participante, Vigencia_Inicio) |
+| `Cad_Participante_Historico_Salario` | único: (ID_Vinculo, Vigencia_Inicio) |
+| `Cad_Cest_Classificacao` | único: (ID_Cest, ID_Classificacao, Vigencia_Inicio) |
+| `Cad_Filial_Atividade` | único: (ID_Filial, ID_CNAE, Vigencia_Inicio); (ID_Filial, Vigencia_Inicio) quando Principal igual a verdadeiro |
+| `Cad_Empresa_Socio` | único: (ID_Empresa, ID_Participante, Vigencia_Inicio) |
+| `Cad_Grupo_Societario_Cadastro_Compartilhado` | único: (ID_Grupo_Societario, Tipo_Cadastro, Vigencia_Inicio) quando Tipo_Cadastro diferente de outro |
+| `Cad_Motor_Aprendizado_Parametro` | único: (ID_Area_Negocio, ID_Tipo_Tratamento, Vigencia_Inicio) |
+| `Cad_Documento_Versao` | único: (ID_Documento, Vigencia_Inicio) |
+| `Cad_Ativo_Imobilizado_Plano_Manutencao` | único: (ID_Ativo, Tipo_Ciclo, Descricao, Vigencia_Inicio) |
+| `Cad_Usuario_Escopo` | único: (ID_Usuario, Modulo, ID_Tipo_Restricao, ID_Valor_Restricao, ID_Aprovador, Vigencia_Inicio) |
+| `Cad_Participante_Dados_Bancarios` | único: (ID_Participante, ID_Instituicao_Financeira, Agencia, Conta, Digito_Conta, Tipo_Conta, Iban, Codigo_Roteamento, Chave_Pix, Vigencia_Inicio); (ID_Participante, Vigencia_Inicio) quando Principal igual a verdadeiro |
+| `Cad_Participante_Documento_Fiscal` | único: (ID_Participante, ID_Tipo_Documento, ID_Pais_Emissor, ID_Estado_Emissor, Orgao_Emissor, Valor, Vigencia_Inicio) |
+| `Cad_Participante_Dados_Pessoa_Fisica` | único: (ID_Participante, Vigencia_Inicio) |
+| `Cad_Participante_Estrangeiro` | único: (ID_Participante, Vigencia_Inicio) |
+| `Cad_Produto_Servico_Conversao_Unidade` | único: (ID_Produto_Servico, ID_Unidade_Origem, ID_Unidade_Destino, Vigencia_Inicio) |
+| `Cad_Empresa_Responsavel` | único: (ID_Empresa, ID_Filial, ID_Participante, Tipo_Papel, Vigencia_Inicio) |
+| `Cad_Msg_Janela_Envio` | único: (ID_Empresa, ID_Tipo_Notificacao, ID_Pais, Prioridade, Vigencia_Inicio) |
+| `Cad_Fuso_Horario_Regiao` | único: (ID_Pais, Sigla_Uf, Vigencia_Inicio) |
+| `Cad_Template_Entidade_Exportavel` | único: (Entidade, Vigencia_Inicio) |
+| `Cad_Email_Rota` | único: (ID_Empresa, ID_Tipo_Notificacao, Origem_Tipo, Ordem, Vigencia_Inicio); (ID_Empresa, ID_Tipo_Notificacao, Origem_Tipo, ID_Email_Conta, Vigencia_Inicio) |
+| `Cad_Produto_Servico_Conversao_Unidade.Fator` | regra do fator (EB5) |
+| `Cad_Produto_Servico_Conversao_Unidade.Codigo_Barras` | fora da chave (EB5) |
+| `Cad_Produto_Servico_Atomico` | passa a ligar a embalagem ao produto unitário, em qualquer tipo de item (EB2) |
+| `Cad_Produto_Servico_Atomico.Quantidade_Contida` | quantidade da embalagem (EB2) |
+| `Cad_Produto_Servico_Dados_Produto.Gtin` | um código, um produto por empresa (EB4) |
+| `Cad_Produto_Servico_Dados_Produto.Codigo_Barras_Comercial` | um código, um produto por empresa (EB4) |
+
+62\. Anexo --- Documentos 336 e 337: parâmetros e domínios do trabalhador e do benefício público (revisão 90)
+
+Revisão 90 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N912 a D-N917; documentos 336 e 337). **Nenhuma entidade nem campo novo neste arquivo.** As entidades e as regras AT1 a AT16 e IN1 a IN8 estão no arquivo 11, anexos 42 e 43.
+
+62.1. Parâmetros novos (`parametro_vigente`, Carga90)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `clt_prazo_determinado_maximo_meses` | RH | Prazo máximo do contrato por prazo determinado, em meses (AT15). |
+| `clt_experiencia_maximo_dias` | RH | Prazo máximo da experiência, em dias, com a prorrogação (AT15). |
+| `clt_prorrogacoes_maximo` | RH | Quantas vezes o contrato por prazo determinado pode ser prorrogado sem virar indeterminado (AT15). |
+| `clt_sucessao_contrato_meses` | RH | Meses em que um contrato novo depois de outro por prazo determinado é, em regra, por prazo indeterminado (AT15). |
+| `clt_aprendiz_prazo_maximo_meses` | RH | Prazo máximo da aprendizagem, em meses; não vale para a pessoa com deficiência (AT15). |
+| `clt_aprendiz_idade_minima` | RH | Idade mínima do aprendiz (AT15). |
+| `clt_aprendiz_idade_maxima` | RH | Idade em que a aprendizagem termina; não vale para a pessoa com deficiência (AT15). |
+| `clt_teletrabalho_retorno_dias` | RH | Dias de transição na volta ao presencial por ordem da empresa (AT15). |
+| `clt_gerente_acrescimo_minimo_percentual` | RH | Acréscimo mínimo do cargo de confiança sobre o salário efetivo para ficar sem controle de jornada (AT15). |
+| `clt_transferencia_adicional_percentual` | RH | Adicional mínimo na transferência por necessidade do serviço, com mudança de domicílio (AT15). |
+| `clt_menor_noturno_inicio` | RH | Início do horário proibido ao menor de 18 anos (AT15). |
+| `clt_menor_noturno_fim` | RH | Fim do horário proibido ao menor de 18 anos (AT15). |
+| `esocial_prazo_evento` | RH | Prazo de cada evento (AT11 e IN5). A chave é o caso e a unidade, separados por ponto: `dias_antes`, `dias_uteis_depois`, `dia_mes_seguinte` ou `dias_da_ciencia`. |
+| `esocial_ec141_jornada_dispensada` | RH | Lista (chave = tpJornada): códigos que dispensam o S-2206 da EC 141, se a jornada não passa do limite. |
+| `esocial_ec141_horas_dispensa_maximo` | RH | Horas semanais até as quais esses códigos dispensam o S-2206. |
+| `esocial_dscalt_texto_ec141` | RH | Texto sugerido para a descrição da alteração da EC 141. |
+| `irrf_aposentado_isencao_idade` | RH | Idade a partir da qual o aposentado e o pensionista têm parcela isenta a mais no imposto de renda (IN8). |
+| `irrf_aposentado_isencao_valor_mensal` | RH | Valor mensal dessa parcela isenta (IN8). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `clt_prazo_determinado_maximo_meses` | --- | inteiro | 24 | 28/02/1967 | 31/12/9999 | CLT, art. 445 (Decreto-lei 229/1967) | validado |
+| `clt_experiencia_maximo_dias` | --- | inteiro | 90 | 28/02/1967 | 31/12/9999 | CLT, art. 445, parágrafo único | validado |
+| `clt_prorrogacoes_maximo` | --- | inteiro | 1 | 01/05/1943 | 31/12/9999 | CLT, art. 451 | validado |
+| `clt_sucessao_contrato_meses` | --- | inteiro | 6 | 01/05/1943 | 31/12/9999 | CLT, art. 452 | validado |
+| `clt_aprendiz_prazo_maximo_meses` | --- | inteiro | 24 | 25/09/2008 | 31/12/9999 | CLT, art. 428, § 3º (Lei 11.788/2008) | validado |
+| `clt_aprendiz_idade_minima` | --- | inteiro | 14 | 23/09/2005 | 31/12/9999 | CLT, art. 428 (Lei 11.180/2005) | validado |
+| `clt_aprendiz_idade_maxima` | --- | inteiro | 24 | 23/09/2005 | 31/12/9999 | CLT, art. 428 e 433 (Lei 11.180/2005) | validado |
+| `clt_teletrabalho_retorno_dias` | --- | inteiro | 15 | 11/11/2017 | 31/12/9999 | CLT, art. 75-C, § 2º (Lei 13.467/2017) | validado |
+| `clt_gerente_acrescimo_minimo_percentual` | --- | decimal | 40 | 27/12/1994 | 31/12/9999 | CLT, art. 62, parágrafo único (Lei 8.966/1994) | validado |
+| `clt_transferencia_adicional_percentual` | --- | decimal | 25 | 17/04/1975 | 31/12/9999 | CLT, art. 469, § 3º (Lei 6.203/1975) | validado |
+| `clt_menor_noturno_inicio` | --- | texto | 22:00 | 01/05/1943 | 31/12/9999 | CLT, art. 404 | validado |
+| `clt_menor_noturno_fim` | --- | texto | 05:00 | 01/05/1943 | 31/12/9999 | CLT, art. 404 | validado |
+| `esocial_prazo_evento` | s2200_admissao.dias_antes | inteiro | 1 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2200 e S-2190, prazo de envio. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2200_temporario.dias_uteis_depois | inteiro | 5 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2200, prazo de envio. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2200_transferencia_ou_apos_s2190.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2200, prazo de envio. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2205.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2205. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2206.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2206; ou antes da folha do mês. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2206_prorrogacao.dias_uteis_depois | inteiro | 1 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2206, item 6.1: depois do fim do prazo original. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s1207.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-1207. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2400.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2400. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2405.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2405. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2410.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2410. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2416.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2416. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2418.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2418; ou antes do S-1207. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2420.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2420. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2420_obito.dias_da_ciencia | inteiro | 10 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2420, item 3.1. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_ec141_jornada_dispensada` | 2 | booleano | verdadeiro | 16/12/2026 | 31/12/9999 | Pergunta 5.9 do eSocial (25/11/2026) | validado |
+| `esocial_ec141_jornada_dispensada` | 7 | booleano | verdadeiro | 16/12/2026 | 31/12/9999 | Pergunta 5.9 do eSocial (25/11/2026) | validado |
+| `esocial_ec141_jornada_dispensada` | 9 | booleano | verdadeiro | 16/12/2026 | 31/12/9999 | Pergunta 5.9 do eSocial (25/11/2026) | validado |
+| `esocial_ec141_horas_dispensa_maximo` | --- | decimal | 42 | 16/12/2026 | 31/12/9999 | Pergunta 5.9 do eSocial (25/11/2026) | validado |
+| `esocial_dscalt_texto_ec141` | --- | texto | Emenda Constitucional 141/2026 | 16/12/2026 | 31/12/9999 | Pergunta 5.9 do eSocial: texto sugerido, de uso facultativo | validado |
+| `irrf_aposentado_isencao_idade` | --- | inteiro | 65 | 01/01/1989 | 31/12/9999 | Lei 7.713/1988, art. 6º, XV | validado |
+| `irrf_aposentado_isencao_valor_mensal` | --- | decimal | 1.903,98 | 01/04/2015 | 31/12/9999 | Lei 7.713/1988, art. 6º, XV, i (Lei 13.149/2015). A conferir se houve valor novo depois | provisorio |
+
+62.2. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Classe_Sistema.Dominio` | valores novos `tipo_beneficio_publico_esocial`, `motivo_cessacao_beneficio_esocial` e `dependente_instituidor_pensao_esocial` (carga no arquivo 11, seção 43.3) |
+| Seção 42.3, `esocial_regime_jornada_por_motivo` | o início de três motivos volta à data da lei; antes, a admissão anterior a 16/12/2026 ficava sem código |
+| Seção 42.3, `esocial_s2206_transicao_jornada_prazo` | a fonte e o alcance: vale para os contratos que já existiam |
+
+*Revisão 90 --- carga: 3 domínios novos em `Cad_Classe_Sistema` (95 valores), 18 valores novos em `parametro_vigente` e 33 linhas de `Cad_Parametro_Vigente`.*
+
+63\. Anexo --- Documento 339: parâmetros das licenças, do afastamento e do desligamento (revisão 91)
+
+Revisão 91 do dicionário (consolidação de «consolidar e proximo passo» de Alberto; documento 339; D-N918 a D-N920). **Nenhuma entidade nem campo novo neste arquivo.** As entidades, as regras e as cargas das Tabelas 18 e 19 estão no arquivo 11, anexo 44.
+
+63.1. Parâmetros novos (`parametro_vigente`, Carga91)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `licenca_maternidade_dias` | RH | Duração da licença-maternidade, em dias. |
+| `licenca_maternidade_ajuste_medico_dias` | RH | Dias que o atestado pode somar antes ou depois do parto, em cada ponta. |
+| `licenca_aborto_dias` | RH | Repouso no aborto não criminoso, em dias. |
+| `licenca_maternidade_zika_dias` | RH | Prorrogação da maternidade por deficiência permanente ligada ao vírus Zika. |
+| `licenca_paternidade_dias` | RH | Duração da licença-paternidade, em dias. |
+| `licenca_paternidade_deficiencia_divisor` | RH | A licença-paternidade cresce em 1 dividido por este número quando a criança tem deficiência. |
+| `licenca_paternidade_deficiencia_arredondamento` | RH | Como arredondar esse acréscimo: `para_cima`, `para_baixo` ou `mais_proximo` (C393). |
+| `licenca_paternidade_deficiencia_sobre_empresa_cidada` | RH | Se o acréscimo incide também sobre os dias da Empresa Cidadã (C393). |
+| `licenca_paternidade_aviso_dias` | RH | Antecedência do aviso do pai, em dias. |
+| `licenca_paternidade_estabilidade_meses` | RH | Meses de proteção depois do fim da licença-paternidade. |
+| `empresa_cidada_maternidade_dias` | RH | Prorrogação da maternidade na Empresa Cidadã. |
+| `empresa_cidada_paternidade_dias` | RH | Prorrogação da paternidade na Empresa Cidadã. |
+| `empresa_cidada_pedido_maternidade_meses` | RH | Prazo do pedido da mãe, em meses depois do parto (LP4). |
+| `empresa_cidada_pedido_paternidade_dias_uteis` | RH | Prazo do pedido do pai, em dias úteis depois do parto (LP4). |
+| `afastamento_dias_empresa` | RH | Dias de doença ou acidente pagos pela empresa antes do INSS (AF2). |
+| `afastamento_mesma_doenca_prazo_dias` | RH | Dias, contados do término do anterior, em que o afastamento pela mesma doença se soma (AF4). |
+| `estabilidade_acidentado_meses` | RH | Meses de estabilidade depois da alta do benefício por acidente do trabalho. |
+| `aviso_previo_dias_base` | RH | Dias de aviso prévio até 1 ano de serviço. |
+| `aviso_previo_dias_por_ano` | RH | Dias somados por ano de serviço. |
+| `aviso_previo_dias_maximo` | RH | Máximo de dias de aviso prévio. |
+
+Em `esocial_prazo_evento`, duas unidades novas na chave: `dia_do_afastamento` e `dias_corridos_antecipa`.
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `licenca_maternidade_dias` | --- | inteiro | 120 | 05/10/1988 | 31/12/9999 | CF, art. 7º, XVIII; CLT, art. 392 | validado |
+| `licenca_maternidade_ajuste_medico_dias` | --- | inteiro | 14 | 01/05/1943 | 31/12/9999 | CLT, art. 392, § 2º (duas semanas). O início é o da CLT; a redação atual é posterior | validado |
+| `licenca_aborto_dias` | --- | inteiro | 14 | 01/05/1943 | 31/12/9999 | CLT, art. 395 (duas semanas) | validado |
+| `licenca_maternidade_zika_dias` | --- | inteiro | 60 | 02/07/2025 | 31/12/9999 | Lei 15.156/2025; Tabela 18, código 43 | validado |
+| `licenca_paternidade_dias` | --- | inteiro | 5 | 05/10/1988 | 31/12/2026 | ADCT, art. 10, § 1º | validado |
+| `licenca_paternidade_dias` | --- | inteiro | 10 | 01/01/2027 | 31/12/2027 | Lei 15.371/2026, art. 11, I | validado |
+| `licenca_paternidade_dias` | --- | inteiro | 15 | 01/01/2028 | 31/12/2028 | Lei 15.371/2026, art. 11, II | validado |
+| `licenca_paternidade_dias` | --- | inteiro | 20 | 01/01/2029 | 31/12/9999 | Lei 15.371/2026, art. 11, III e §§ 1º e 2º: depende da meta fiscal; se não for cumprida, seguem os 15 dias | provisorio |
+| `licenca_paternidade_deficiencia_divisor` | --- | inteiro | 3 | 01/01/2027 | 31/12/9999 | Lei 15.371/2026, art. 12 | validado |
+| `licenca_paternidade_deficiencia_arredondamento` | --- | texto | para_cima | 01/01/2027 | 31/12/9999 | A lei não diz (C393) | provisorio |
+| `licenca_paternidade_deficiencia_sobre_empresa_cidada` | --- | booleano | falso | 01/01/2027 | 31/12/9999 | A lei não diz (C393) | provisorio |
+| `licenca_paternidade_aviso_dias` | --- | inteiro | 30 | 01/01/2027 | 31/12/9999 | Lei 15.371/2026, art. 3º | validado |
+| `licenca_paternidade_estabilidade_meses` | --- | inteiro | 1 | 01/01/2027 | 31/12/9999 | Lei 15.371/2026, art. 4º | validado |
+| `empresa_cidada_maternidade_dias` | --- | inteiro | 60 | 09/09/2008 | 31/12/9999 | Lei 11.770/2008, art. 1º, I. A produção de efeitos dependeu de regulamento posterior | validado |
+| `empresa_cidada_paternidade_dias` | --- | inteiro | 15 | 09/03/2016 | 31/12/9999 | Lei 11.770/2008, art. 1º, II (Lei 13.257/2016 e Lei 15.371/2026, art. 10) | validado |
+| `empresa_cidada_pedido_maternidade_meses` | --- | inteiro | 1 | 09/09/2008 | 31/12/9999 | Lei 11.770/2008, art. 1º, § 1º, I | validado |
+| `empresa_cidada_pedido_paternidade_dias_uteis` | --- | inteiro | 2 | 09/03/2016 | 31/12/9999 | Lei 11.770/2008, art. 1º, § 1º, II (Lei 13.257/2016) | validado |
+| `afastamento_dias_empresa` | --- | inteiro | 15 | 25/07/1991 | 31/12/9999 | Lei 8.213/1991, art. 60, § 3º; manual do eSocial, S-2230, item 3.1 | validado |
+| `afastamento_mesma_doenca_prazo_dias` | --- | inteiro | 60 | 26/10/2026 | 31/12/9999 | NT 07/2026 e manual do eSocial, S-2230, itens 4.2 e 5.2 | validado |
+| `estabilidade_acidentado_meses` | --- | inteiro | 12 | 25/07/1991 | 31/12/9999 | Lei 8.213/1991, art. 118 | validado |
+| `aviso_previo_dias_base` | --- | inteiro | 30 | 05/10/1988 | 31/12/9999 | CF, art. 7º, XXI; Lei 12.506/2011, art. 1º | validado |
+| `aviso_previo_dias_por_ano` | --- | inteiro | 3 | 13/10/2011 | 31/12/9999 | Lei 12.506/2011, art. 1º, parágrafo único. Início: data da publicação, de memória | provisorio |
+| `aviso_previo_dias_maximo` | --- | inteiro | 90 | 13/10/2011 | 31/12/9999 | Lei 12.506/2011, art. 1º, parágrafo único. Início: data da publicação, de memória | provisorio |
+| `esocial_prazo_evento` | s2230_acima_de_15_dias.dia_do_afastamento | inteiro | 16 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2230, prazo b; no acidente do trabalho até 15 dias, vale o dia 15 do mês seguinte. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2230_mesma_doenca_soma.dia_do_afastamento | inteiro | 16 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2230, prazo c: conta a soma dos períodos. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2230_mesma_doenca_apos_beneficio.dia_do_afastamento | inteiro | 1 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2230, prazo d. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2230_avulso_inativo.dia_do_afastamento | inteiro | 91 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2230, prazo e: a partir deste dia. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2230.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2230, prazos a, f e g. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2231.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2231. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2298.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2298. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2299.dias_corridos_antecipa | inteiro | 10 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2299: sem contar o dia do desligamento; em dia não útil, antecipa. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2299_obito.dias_da_ciencia | inteiro | 10 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2299, item 11.2. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2299_transferencia_ou_mudanca_cpf.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2299, prazo, exceção a. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2299_estatutario.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2299, prazo, exceção b. Início: a data do manual lido; o prazo é anterior | validado |
+
+*Revisão 91 --- carga: 20 valores novos em `parametro_vigente` e 34 linhas de `Cad_Parametro_Vigente`; no arquivo 11, a carga dos domínios `motivo_afastamento_esocial` e `motivo_desligamento_esocial` e 2 valores de `tipo_estabilidade_provisoria`.*
+
+64\. Anexo --- Documentos 340 e 342: parâmetros da folha e do consignado (revisão 92)
+
+Revisão 92 do dicionário (consolidação de «consolidar e proximo passo» de Alberto; documentos 340 e 342; D-N921 a D-N931). **Nenhuma entidade nem campo novo neste arquivo.** As entidades, as regras e as cargas estão no arquivo 11, anexos 45 e 46.
+
+64.1. Parâmetros novos (`parametro_vigente`, Carga92)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `consignado_margem_percentual` | RH | Limite da soma das parcelas do consignado sobre a remuneração disponível (CN3). |
+| `consignado_garantia_rescisao_percentual` | RH | Teto da garantia do consignado na rescisão (CN8). |
+| `consignado_consulta_dia_inicio` | RH | Primeiro dia em que o Portal Emprega Brasil mostra as parcelas do mês (CN1). |
+| `consignado_consulta_dia_fim` | RH | Último dia da consulta do mês (CN1). |
+| `consignado_averbacao_corte_dia` | RH | Contrato averbado até este dia entra na consulta do mês. |
+| `intermitente_convocacao_dias` | RH | Antecedência da convocação do intermitente, em dias corridos (IT1). |
+| `intermitente_resposta_dias_uteis` | RH | Prazo da resposta do intermitente, em dias úteis (IT1). |
+| `intermitente_multa_percentual` | RH | Multa de quem descumpre a convocação aceita (IT1). |
+| `folha_diferenca_esocial_tolerancia` | RH | Diferença de centavos por pessoa, contra o eSocial, que não abre pendência (FF14). |
+| `salario_familia_cota` | RH | Valor da cota do salário-família por filho. |
+| `salario_familia_limite` | RH | Remuneração até a qual há salário-família. |
+| `inss_individual_percentual` | RH | INSS descontado do contribuinte individual que presta serviço a empresa. |
+| `inss_patronal_percentual` | RH | INSS da empresa sobre a remuneração. |
+| `vale_transporte_percentual` | RH | Desconto máximo do vale-transporte sobre o salário. |
+| `fgts_percentual` | RH | Alíquota do FGTS; a chave é a categoria do eSocial. |
+
+Em `esocial_prazo_evento`, uma unidade nova na chave: `dia_dezembro_antecipa`.
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `consignado_margem_percentual` | --- | decimal | 35 | 20/03/2025 | 31/12/9999 | Portaria MTE 435/2025, compilada em 26/06/2026. Início: data da portaria; lida por ferramenta (C395) | provisorio |
+| `consignado_garantia_rescisao_percentual` | --- | decimal | 35 | 20/03/2025 | 31/12/9999 | Portaria MTE 435/2025, compilada em 26/06/2026. Início: data da portaria; a regra da garantia na rescisão é de 2026 | provisorio |
+| `consignado_consulta_dia_inicio` | --- | inteiro | 21 | 20/03/2025 | 31/12/9999 | Manual do Empregador do Crédito do Trabalhador, versão 2.1 | provisorio |
+| `consignado_consulta_dia_fim` | --- | inteiro | 25 | 20/03/2025 | 31/12/9999 | Manual do Empregador do Crédito do Trabalhador, versão 2.1 | provisorio |
+| `consignado_averbacao_corte_dia` | --- | inteiro | 20 | 20/03/2025 | 31/12/9999 | Manual do Empregador do Crédito do Trabalhador, versão 2.1 | provisorio |
+| `intermitente_convocacao_dias` | --- | inteiro | 3 | 11/11/2017 | 31/12/9999 | CLT, art. 452-A (Lei 13.467/2017), § 1º | validado |
+| `intermitente_resposta_dias_uteis` | --- | inteiro | 1 | 11/11/2017 | 31/12/9999 | CLT, art. 452-A (Lei 13.467/2017), § 2º | validado |
+| `intermitente_multa_percentual` | --- | decimal | 50 | 11/11/2017 | 31/12/9999 | CLT, art. 452-A (Lei 13.467/2017), § 4º | validado |
+| `folha_diferenca_esocial_tolerancia` | --- | decimal | 0,05 | 01/01/2026 | 31/12/9999 | Documento 342 (FF14): valor inicial meu | provisorio |
+| `salario_familia_cota` | --- | decimal | 67,54 | 01/01/2026 | 31/12/9999 | Portaria Interministerial MPS/MF 13/2026 | provisorio |
+| `salario_familia_limite` | --- | decimal | 1.980,38 | 01/01/2026 | 31/12/9999 | Portaria Interministerial MPS/MF 13/2026 | provisorio |
+| `inss_individual_percentual` | --- | decimal | 11 | 01/04/2003 | 31/12/9999 | Lei 10.666/2003, art. 4º. Início de memória | provisorio |
+| `inss_patronal_percentual` | --- | decimal | 20 | 25/07/1991 | 31/12/9999 | Lei 8.212/1991, art. 22, I e III. Início: data da lei | provisorio |
+| `vale_transporte_percentual` | --- | decimal | 6 | 17/12/1985 | 31/12/9999 | Lei 7.418/1985, art. 4º, parágrafo único. Início: data da lei, de memória | provisorio |
+| `fgts_percentual` | * | decimal | 8 | 14/05/1990 | 31/12/9999 | Lei 8.036/1990, art. 15; leiaute do S-5003 | validado |
+| `fgts_percentual` | 103 | decimal | 2 | 20/12/2000 | 31/12/9999 | Lei 8.036/1990, art. 15, § 7º (aprendiz); leiaute do S-5003. Início de memória | provisorio |
+| `esocial_prazo_evento` | s1200.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-1200. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s1202.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-1202. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s1200_13.dia_dezembro_antecipa | inteiro | 20 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-1200, folha anual do 13º. Início: a data do manual lido; o prazo é anterior | validado |
+
+*Revisão 92 --- carga: 15 valores novos em `parametro_vigente`, 19 linhas de `Cad_Parametro_Vigente` e 1 valor novo em `tipo_tabela_progressiva` (`irrf_plr`); no arquivo 11, o modelo de 110 verbas e as tabelas de 2026.*
+
+65\. Anexo --- Documentos 344 a 349: REIDI e parâmetros (revisão 93)
+
+Revisão 93 do dicionário (consolidação de «Q349-1 a 5 seguir com as recomendacoes e consolidar» de Alberto; documentos 344 a 349; D-N932 a D-N942). **Nenhuma entidade nova neste arquivo; 1 campo novo**, `Cad_Habilitacao_Regime_Especial.Texto_Nota_Fiscal_Locacao`.
+
+65.1. Regras do REIDI (documento 348)
+
+| **Nº** | **Regra** |
+|---|---|
+| **RD1** | A habilitação dura 5 anos, contados da habilitação do titular, sem acréscimo |
+| **RD2** | Suspende PIS e Cofins até 28/02/2027 (revisão 101; era 31/12/2026), e CBS e IBS de 01/03/2027 em diante |
+| **RD3** | Vale a data do **contrato ou do aditivo**, mesmo que a entrega venha depois |
+| **RD4** | A nota leva a frase do tipo de operação: bens, serviços ou locação |
+| **RD5** | O aviso dos 30 dias conta da conclusão real, e mostra a multa por mês de atraso |
+| **RD6** | A construtora co-habilitada segue o prazo do ato dela, sem passar do prazo do titular |
+| **RD7** | O REIDI é para obra nova. Item destinado a reforma ou manutenção gera **aviso**, sem barrar |
+| **RD8** | Quem incorpora uma empresa habilitada tem 30 dias para se habilitar. O ERP avisa |
+
+65.2. Parâmetros novos (`parametro_vigente`, Carga93)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `consignado_atraso_juros_dia_percentual` | RH | Juros por dia do repasse atrasado do consignado (CN10). |
+| `consignado_atraso_multa_percentual` | RH | Multa do repasse atrasado do consignado (CN10). |
+| `inss_futebol_retencao_percentual` | Fiscal | Retenção do INSS no patrocínio, na publicidade, na marca e na transmissão pagos a clube de futebol profissional (RT4). |
+| `reidi_prazo_anos` | Fiscal | Duração da habilitação ao REIDI (RD1). |
+| `reidi_cancelamento_dias` | Fiscal | Prazo para pedir o cancelamento depois da conclusão (RD5). |
+| `reidi_multa_mes` | Fiscal | Multa por mês de atraso no pedido de cancelamento (RD5). |
+| `dirbi_prazo_dia` | Fiscal | Dia do segundo mês seguinte em que vence a Dirbi (DB11). |
+| `dirbi_multa_percentual` | Fiscal | Multa por mês de atraso sobre a receita bruta; a chave é a faixa (DB10). |
+| `dirbi_multa_teto_percentual` | Fiscal | Teto da multa por atraso, sobre o benefício (DB10). |
+| `dirbi_multa_erro_percentual` | Fiscal | Multa sobre o valor omitido ou errado (DB10). |
+| `dirbi_multa_erro_minimo` | Fiscal | Valor mínimo da multa por erro (DB10). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `consignado_atraso_juros_dia_percentual` | --- | decimal | 0,033 | 20/03/2025 | 31/12/9999 | Manual do Empregador do Crédito do Trabalhador, versão 2.1, item 4.4.1.3. Início: data da portaria | provisorio |
+| `consignado_atraso_multa_percentual` | --- | decimal | 2 | 20/03/2025 | 31/12/9999 | Manual do Empregador do Crédito do Trabalhador, versão 2.1, item 4.4.1.3. Início: data da portaria | provisorio |
+| `inss_futebol_retencao_percentual` | --- | decimal | 5 | 25/07/1991 | 31/12/9999 | Lei 8.212/1991, art. 22, §§ 6º e 9º; Solução de Consulta Cosit 47/2024. Início: data da lei, de memória | provisorio |
+| `reidi_prazo_anos` | --- | inteiro | 5 | 15/12/2022 | 31/12/9999 | IN RFB 2.121/2022, art. 660. Início: data da instrução; o prazo é anterior | provisorio |
+| `reidi_cancelamento_dias` | --- | inteiro | 30 | 15/12/2022 | 31/12/9999 | IN RFB 2.121/2022, art. 657 | provisorio |
+| `reidi_multa_mes` | --- | decimal | 5.000,00 | 15/12/2022 | 31/12/9999 | IN RFB 2.121/2022, art. 657 | provisorio |
+| `dirbi_prazo_dia` | --- | inteiro | 20 | 17/06/2024 | 31/12/9999 | IN RFB 2.198/2024, art. 5º. Início: data da instrução | provisorio |
+| `dirbi_multa_percentual` | ate_1000000 | decimal | 0,5 | 17/06/2024 | 31/12/9999 | IN RFB 2.198/2024, art. 7º. Início: data da instrução | provisorio |
+| `dirbi_multa_percentual` | ate_10000000 | decimal | 1 | 17/06/2024 | 31/12/9999 | IN RFB 2.198/2024, art. 7º. Início: data da instrução | provisorio |
+| `dirbi_multa_percentual` | acima_10000000 | decimal | 1,5 | 17/06/2024 | 31/12/9999 | IN RFB 2.198/2024, art. 7º. Início: data da instrução | provisorio |
+| `dirbi_multa_teto_percentual` | --- | decimal | 30 | 17/06/2024 | 31/12/9999 | IN RFB 2.198/2024, art. 7º. Início: data da instrução | provisorio |
+| `dirbi_multa_erro_percentual` | --- | decimal | 3 | 17/06/2024 | 31/12/9999 | IN RFB 2.198/2024, art. 7º. Início: data da instrução | provisorio |
+| `dirbi_multa_erro_minimo` | --- | decimal | 500,00 | 17/06/2024 | 31/12/9999 | IN RFB 2.198/2024, art. 7º. Início: data da instrução | provisorio |
+| `esocial_prazo_evento` | s1210.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-1210. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s1299.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-1299. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s1299_13.dia_dezembro_antecipa | inteiro | 20 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-1299, folha anual do 13º. Início: a data do manual lido; o prazo é anterior | validado |
+
+*Revisão 93 --- carga: 11 valores novos em `parametro_vigente` e 16 linhas de `Cad_Parametro_Vigente`. As outras cargas estão no arquivo 10, anexos 68 e 69, e no arquivo 11, anexo 47.*
+
+66\. Anexo --- Documento 351: eventos e domínios da NF-e (revisão 94)
+
+Revisão 94 do dicionário (consolidação de «seguir as recomendacoes e consolidar» de Alberto; documento 351; D-N943 e D-N944). **Nenhuma entidade nem campo novo neste arquivo.** Entram 14 valores em `tipo_evento_dfe`, o 09 em `tipo_nota_debito` e o `fator_bem_usado_ibs` em `parametro_transicao`. Os tipos de nota de débito e de crédito ganham os nomes oficiais.
+
+Onde cada evento novo guarda os dados:
+
+| **Evento** | **Onde** |
+|---|---|
+| 211134 | `Mov_Dfe_Evento.Indicador_Aceite` |
+| 112160 | `Mov_Dfe_Evento_Item.Chave_Documento` |
+| 211122, 211154, 211158 e 211190 | `Valor_Credito_Ibs` e `Valor_Credito_Cbs` do item; no 211190, o motivo em `Codigo_Motivo` e `Justificativa` do evento |
+| 211114 e 211118 | `Valor_Credito_Presumido_Ibs` e `Valor_Credito_Presumido_Cbs` do item |
+| 211144 | `Valor_Ibs`, `Valor_Cbs`, `Quantidade_Item` e `ID_Unidade_Medida` do item |
+| 112124 e 211170 | `Mov_Dfe_Evento_Item_Tributo` (arquivo 10, anexo 70) |
+| 211180, 412150 e 412154 | só o arquivo do evento |
+
+67\. Anexo --- Documento 353: vencimento do IBS e da CBS (revisão 95)
+
+Revisão 95 do dicionário (consolidação de «seguir com as orientacoes consolidar e proximo passo» de Alberto; documento 353; D-N945 e D-N946). **Nenhuma entidade nova neste arquivo; 4 campos novos** em `Cad_Regra_Vencimento`: `Abrangencia_Feriado`, `Papel_Arranjo`, `Dia_Fato_Inicial` e `Dia_Fato_Final`.
+
+| **Aplica-se a** | **Prazo** | **Feriado** |
+|---|---|---|
+| IBS e CBS, regra geral | último dia útil do mês seguinte | da cidade da matriz |
+| Arranjo, instituidor, dias 1 a 10 | 1º dia útil após o dia 20 do mesmo mês | da cidade da matriz |
+| Arranjo, instituidor, dia 11 ao fim | 1º dia útil após o dia 20 do mês seguinte | da cidade da matriz |
+| Arranjo, emissor, dias 1 a 15 | 2º dia útil após o dia 20 do mesmo mês | da cidade da matriz |
+| Arranjo, emissor, dia 16 ao fim | 2º dia útil após o dia 20 do mês seguinte | da cidade da matriz |
+| Arranjo, credenciadora sem contrato direto, dias 1 a 15 | 3º dia útil após o dia 20 do mesmo mês | da cidade da matriz |
+| Arranjo, credenciadora sem contrato direto, dia 16 ao fim | 3º dia útil após o dia 20 do mês seguinte | da cidade da matriz |
+| Opção da cooperativa pelo regime específico | 1º de setembro a 30 de novembro do ano anterior | --- |
+
+A resposta do contador à C28 (só feriado nacional) continua valendo para os outros tributos e obrigações federais.
+
+68\. Anexo --- Documentos 355 e 356: domínios e parâmetros da segurança do trabalho (revisão 96)
+
+Revisão 96 do dicionário (consolidação de «consolidar e proximo passo» de Alberto; documentos 355 e 356; D-N947 a D-N952). **Nenhuma entidade nem campo novo neste arquivo.** As entidades e as regras estão no arquivo 11, anexos 48 e 49.
+
+68.1. Domínios novos de `Cad_Classe_Sistema` (Carga96, 1.954 códigos)
+
+| **Domínio** | **Origem** | **Códigos** |
+|---|---|---|
+| `parte_atingida_esocial` | Tabela 13 do eSocial | 45 |
+| `agente_causador_acidente_esocial` | Tabela 14 | 248 |
+| `situacao_geradora_acidente_esocial` | Tabela 15 | 60 |
+| `natureza_lesao_esocial` | Tabela 17 | 29 |
+| `agente_nocivo_esocial` | Tabela 24 | 92 |
+| `procedimento_diagnostico_esocial` | Tabela 27 | 1.450 |
+| `unidade_medida_agente_nocivo_esocial` | campo unMed do S-2240 | 30 |
+
+68.2. Parâmetros novos (`parametro_vigente`, Carga96)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `ruido_limite_insalubridade_db` | RH | Ruído, em dB na jornada de 8 horas, acima do qual a atividade é insalubre em grau médio, com ou sem protetor (IP18; decisão de Alberto, 28/12/2026). |
+| `sst_quem_envia` | RH | Quem envia S-2210, S-2220, S-2221 e S-2240: `erp` ou `clinica`. A empresa troca o valor dela. |
+| `estagio_prazo_maximo_meses` | RH | Duração máxima do estágio na mesma empresa; não vale para a pessoa com deficiência. |
+| `estagio_horas_maximo` | RH | Horas máximas do estágio. Chave: nível e unidade. |
+| `estagio_maximo_por_supervisor` | RH | Estagiários por supervisor. |
+| `estagio_relatorio_meses` | RH | De quantos em quantos meses se entrega o relatório. |
+| `estagio_recesso_dias` | RH | Recesso por ano de estágio, em dias. |
+| `estagio_quota_estabelecimento` | RH | Limite de estagiários. Chave: empregados do estabelecimento. Não vale para nível superior e médio profissional. |
+| `aso_periodico_meses` | RH | Intervalo do exame periódico (SG4). |
+| `aso_retorno_afastamento_dias` | RH | Dias de afastamento que pedem o exame de retorno. |
+| `aso_demissional_prazo_dias` | RH | Prazo do exame demissional, em dias depois da saída. |
+| `aso_demissional_dispensa_dias` | RH | Exame recente que dispensa o demissional. Chave: grau de risco. |
+| `toxicologico_periodico_meses` | RH | Intervalo do exame toxicológico do motorista. |
+| `toxicologico_aproveita_cnh_dias` | RH | Dias em que o exame da CNH ainda serve. |
+| `pgr_revisao_meses` | RH | Intervalo da revisão da avaliação de riscos (PR5). |
+| `pgr_guarda_anos` | RH | Guarda do histórico do inventário (PR8). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `ruido_limite_insalubridade_db` | --- | decimal | 85 | 06/07/1978 | 31/12/9999 | NR-15, anexo 1 (Portaria 3.214/1978) | validado |
+| `sst_quem_envia` | --- | texto | erp | 28/12/2026 | 31/12/9999 | Escolha da empresa (documento 355, seção 4) | validado |
+| `estagio_prazo_maximo_meses` | --- | inteiro | 24 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 11 | validado |
+| `estagio_horas_maximo` | geral.dia | inteiro | 6 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 10, II | validado |
+| `estagio_horas_maximo` | geral.semana | inteiro | 30 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 10, II | validado |
+| `estagio_horas_maximo` | educacao_especial_ou_fundamental_eja.dia | inteiro | 4 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 10, I | validado |
+| `estagio_horas_maximo` | educacao_especial_ou_fundamental_eja.semana | inteiro | 20 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 10, I | validado |
+| `estagio_maximo_por_supervisor` | --- | inteiro | 10 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 9º, III | validado |
+| `estagio_relatorio_meses` | --- | inteiro | 6 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 9º, VII | validado |
+| `estagio_recesso_dias` | --- | inteiro | 30 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 13 | validado |
+| `estagio_quota_estabelecimento` | 1_a_5 | inteiro | 1 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 17, I | validado |
+| `estagio_quota_estabelecimento` | 6_a_10 | inteiro | 2 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 17, II | validado |
+| `estagio_quota_estabelecimento` | 11_a_25 | inteiro | 5 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 17, III | validado |
+| `estagio_quota_estabelecimento` | acima_de_25.percentual | decimal | 20 | 26/09/2008 | 31/12/9999 | Lei 11.788/2008, art. 17, IV | validado |
+| `aso_periodico_meses` | com_risco | inteiro | 12 | 03/01/2022 | 31/12/9999 | NR-7, cópia de 2022: conferir o texto atual | provisorio |
+| `aso_periodico_meses` | sem_risco | inteiro | 24 | 03/01/2022 | 31/12/9999 | NR-7, cópia de 2022: conferir o texto atual | provisorio |
+| `aso_retorno_afastamento_dias` | --- | inteiro | 30 | 03/01/2022 | 31/12/9999 | NR-7, cópia de 2022: conferir o texto atual | provisorio |
+| `aso_demissional_prazo_dias` | --- | inteiro | 10 | 03/01/2022 | 31/12/9999 | NR-7, cópia de 2022: conferir o texto atual | provisorio |
+| `aso_demissional_dispensa_dias` | risco_1_e_2 | inteiro | 135 | 03/01/2022 | 31/12/9999 | NR-7, cópia de 2022: conferir o texto atual | provisorio |
+| `aso_demissional_dispensa_dias` | risco_3_e_4 | inteiro | 90 | 03/01/2022 | 31/12/9999 | NR-7, cópia de 2022: conferir o texto atual | provisorio |
+| `toxicologico_periodico_meses` | --- | inteiro | 30 | 01/08/2024 | 31/12/9999 | Portaria MTE 612/2024: conferir a data de início | provisorio |
+| `toxicologico_aproveita_cnh_dias` | --- | inteiro | 60 | 01/08/2024 | 31/12/9999 | Portaria MTE 612/2024: conferir a data de início | provisorio |
+| `pgr_revisao_meses` | geral | inteiro | 24 | 03/01/2022 | 31/12/9999 | NR-1, 1.5.4.4.6 | validado |
+| `pgr_revisao_meses` | com_certificacao | inteiro | 36 | 03/01/2022 | 31/12/9999 | NR-1, 1.5.4.4.6.1 | validado |
+| `pgr_guarda_anos` | --- | inteiro | 20 | 03/01/2022 | 31/12/9999 | NR-1, 1.5.7.3.3.1 | validado |
+| `esocial_prazo_evento` | s2300.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2300. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2306.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2306. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2399.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2399. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2399_diretor_com_fgts.dias_corridos_antecipa | inteiro | 10 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2399, categoria 721. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2210.dias_uteis_depois | inteiro | 1 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2210. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2210_obito.dias_uteis_depois | inteiro | 0 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2210: morte, de imediato. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2220.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2220: depois do ASO; no admissional, depois da admissão. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2221.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2221. Início: a data do manual lido; o prazo é anterior | validado |
+| `esocial_prazo_evento` | s2240.dia_mes_seguinte | inteiro | 15 | 02/12/2026 | 31/12/9999 | MOS S-1.3 (NO 13/2026), S-2240: depois da admissão ou da mudança. Início: a data do manual lido; o prazo é anterior | validado |
+
+69\. Anexo --- Documentos 358 a 361: setor público (revisão 97)
+
+Revisão 97 do dicionário (consolidação de «seguir com as recomendações, consolidar e proximo passo» de Alberto; documentos 358, 359, 360 e 361; D-N953 a D-N959). **Nenhuma entidade nem campo novo neste arquivo.** As entidades e as regras estão no arquivo 11, anexos 50 e 51, e no arquivo 22, módulo novo.
+
+69.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Plano_de_Contas.Finalidade` | valor novo `setor_publico` |
+| `Cad_Classe_Sistema.Dominio` | cinco domínios novos: `funcao_publica`, `subfuncao_publica`, `motivo_cessacao_comprev`, `exigencia_comprev` e `tipo_documento_comprev` (254 códigos na `Carga97`) |
+| `tipo_tabela_progressiva` | valores novos `contribuicao_rpps` e `acumulacao_beneficios` |
+
+69.2. Parâmetros novos (`parametro_vigente`, Carga97)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `siafic_fecha_mes_dia` | Contabilidade | Contabilidade pública: dia do mês seguinte em que o mês fecha e trava (GP19). |
+| `siafic_fecha_orcamento_dia_mes` | Contabilidade | Contabilidade pública: último dia, no ano seguinte, para os atos da gestão orçamentária e os restos a pagar. |
+| `siafic_ajustes_dia_mes` | Contabilidade | Contabilidade pública: último dia, no ano seguinte, para os demais ajustes. |
+| `siafic_transparencia_dias_uteis` | Contabilidade | Dias úteis até a despesa e a receita aparecerem no portal da transparência (GP22). |
+| `repasse_legislativo_dia` | Contabilidade | Dia limite do repasse mensal à câmara (GP24). |
+| `comprev_prazo_analise_dias` | RH | Comprev: dias para analisar o pedido, pelo ano em que ele ficou disponível (CV6). |
+| `comprev_prazo_exigencia_dias` | RH | Comprev: dias para atender a exigência (CV5). |
+| `comprev_prescricao_anos` | RH | Comprev: anos para pedir, contados do registro no Tribunal de Contas (CV4). |
+| `comprev_informe_cessacao_dias` | RH | Comprev: dias para informar o óbito sem devolver em dobro (CV11). |
+| `comprev_valor_minimo_acerto` | RH | Comprev: abaixo deste valor, o acerto do mês passa ao seguinte. |
+| `comprev_vencimento_dia_util` | RH | Comprev: dia útil do segundo mês seguinte em que o acerto vence (CV14). |
+| `comprev_parcelas_maximo` | RH | Comprev: máximo de parcelas do estoque. |
+| `irrf_acumulado_reducao` | RH | Se a redução da Lei 15.270/2025 se aplica ao imposto sobre valores de anos anteriores. **Entra sem valor:** a folha não fecha enquanto o contador não responder a C410 (SV17). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `siafic_fecha_mes_dia` | --- | inteiro | 25 | 01/01/2023 | 31/12/9999 | Decreto 10.540/2020, art. 6º. Obrigatório para Estados e municípios desde 2023 | validado |
+| `siafic_fecha_orcamento_dia_mes` | --- | texto | 30/01 | 01/01/2023 | 31/12/9999 | Decreto 10.540/2020, art. 6º. Obrigatório para Estados e municípios desde 2023 | validado |
+| `siafic_ajustes_dia_mes` | --- | texto | 30/03 | 18/08/2023 | 31/12/9999 | Decreto 10.540/2020, art. 6º. Obrigatório para Estados e municípios desde 2023 (Decreto 11.644/2023). Conferir a data de início | provisorio |
+| `siafic_transparencia_dias_uteis` | --- | inteiro | 1 | 01/01/2023 | 31/12/9999 | Decreto 10.540/2020, art. 2º, IX | validado |
+| `repasse_legislativo_dia` | --- | inteiro | 20 | 01/01/2001 | 31/12/9999 | CF, arts. 29-A, § 2º, II, e 168. Conferir a data de início | provisorio |
+| `comprev_prazo_analise_dias` | 2022 | inteiro | 1080 | 22/11/2024 | 31/12/9999 | Portaria MPS 3.717/2024. Início: a data da portaria | validado |
+| `comprev_prazo_analise_dias` | 2023 | inteiro | 540 | 22/11/2024 | 31/12/9999 | Portaria MPS 3.717/2024. Início: a data da portaria | validado |
+| `comprev_prazo_analise_dias` | 2024_a_2026 | inteiro | 360 | 22/11/2024 | 31/12/9999 | Portaria MPS 3.717/2024. Início: a data da portaria | validado |
+| `comprev_prazo_analise_dias` | 2027_em_diante | inteiro | 360 | 17/12/2026 | 31/12/9999 | Portaria MPS 1.745/2026, lida só em notícia | provisorio |
+| `comprev_prazo_exigencia_dias` | --- | inteiro | 60 | 27/05/2024 | 31/12/9999 | Portaria MPS 1.400/2024 | validado |
+| `comprev_prescricao_anos` | --- | inteiro | 5 | 20/12/2019 | 31/12/9999 | Decreto 10.188/2019, art. 12 | validado |
+| `comprev_informe_cessacao_dias` | --- | inteiro | 45 | 27/05/2024 | 31/12/9999 | Lei 9.796/1999, art. 7º; Portaria MPS 1.400/2024 | validado |
+| `comprev_valor_minimo_acerto` | --- | decimal | 10,00 | 27/05/2024 | 31/12/9999 | Portaria MPS 1.400/2024 | validado |
+| `comprev_vencimento_dia_util` | --- | inteiro | 5 | 27/05/2024 | 31/12/9999 | Portaria MPS 1.400/2024 | validado |
+| `comprev_parcelas_maximo` | --- | inteiro | 180 | 27/05/2024 | 31/12/9999 | Portaria MPS 1.400/2024 | validado |
+
+70\. Anexo --- Documento 363: prazos dos relatórios públicos (revisão 98)
+
+Revisão 98 do dicionário (consolidação de «consolidar e próximo passo» de Alberto; documento 363; D-N960 a D-N962). **Nenhuma entidade, campo nem domínio novo neste arquivo.** As entidades e as regras estão no arquivo 22, seção 11.
+
+70.1. Parâmetros novos (`parametro_vigente`, Carga98)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `publico_rreo_dias` | Contabilidade | Dias, depois do bimestre, para publicar o RREO. |
+| `publico_rgf_dias` | Contabilidade | Dias, depois do quadrimestre ou do semestre, para publicar o RGF. |
+| `publico_dca_dia_mes` | Contabilidade | Último dia, no ano seguinte, para as contas do ano (DCA). |
+| `publico_matriz_encerramento_dia_mes` | Contabilidade | Último dia, no ano seguinte, para a matriz de encerramento. |
+| `publico_populacao_opcao_semestral` | Contabilidade | População abaixo da qual o município pode publicar por semestre. |
+| `publico_limitacao_empenho_dias` | Contabilidade | Dias, depois do bimestre, para limitar o empenho. |
+| `publico_aviso_prazo_dias` | Contabilidade | Quantos dias antes do prazo o ERP avisa (GP43). O ente pode mudar. |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `publico_rreo_dias` | --- | inteiro | 30 | 05/05/2000 | 31/12/9999 | LRF (LC 101/2000), art. 52 | validado |
+| `publico_rgf_dias` | --- | inteiro | 30 | 05/05/2000 | 31/12/9999 | LRF (LC 101/2000), art. 55, § 2º, e 63 | validado |
+| `publico_dca_dia_mes` | --- | texto | 30/04 | 13/01/2021 | 31/12/9999 | LRF (LC 101/2000), art. 51, § 1º (LC 178/2021). Conferir a data de início | provisorio |
+| `publico_matriz_encerramento_dia_mes` | --- | texto | 31/03 | 01/01/2026 | 31/12/9999 | Regras Gerais da MSC de 2026. O texto oficial cita «dados de 2024»: conferir | provisorio |
+| `publico_populacao_opcao_semestral` | --- | inteiro | 50000 | 05/05/2000 | 31/12/9999 | LRF (LC 101/2000), art. 63 | validado |
+| `publico_limitacao_empenho_dias` | --- | inteiro | 30 | 05/05/2000 | 31/12/9999 | LRF (LC 101/2000), art. 9º | validado |
+| `publico_aviso_prazo_dias` | --- | texto | 15;5 | 28/12/2026 | 31/12/9999 | Escolha do ERP (documento 363) | validado |
+
+71\. Anexo --- Documento 365: parâmetros dos tributos do município (revisão 99)
+
+Revisão 99 do dicionário (consolidação de «seguir com as recomendacoes e consolidar e proximo» de Alberto; documento 365; D-N963 e D-N964). **Nenhuma entidade, campo nem domínio novo neste arquivo.** As entidades e as regras estão no arquivo 22, seção 12.
+
+71.1. Parâmetros novos (`parametro_vigente`, Carga99)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `tributo_multa_oficio_teto_percentual` | Contabilidade | Teto da multa por auto de infração, pela conduta (TM9). |
+| `tributo_multa_oficio_reducao_percentual` | Contabilidade | Desconto mínimo da multa de ofício. O município adapta a lei em até dois anos; vazio na lei local, o ERP mostra este. |
+| `tributo_defesa_dias_uteis` | Contabilidade | Dias úteis para impugnar ou recorrer. Pausa de 20/12 a 20/01. |
+| `divida_ativa_dias_uteis_inscricao` | Contabilidade | Dias úteis para mandar o crédito à dívida ativa, salvo lei local (TM13). |
+| `tributo_decadencia_anos` | Contabilidade | Anos para lançar. |
+| `tributo_prescricao_anos` | Contabilidade | Anos para cobrar, sem somar a pausa de 180 dias da Lei 6.830 (Q365-4). |
+| `execucao_fiscal_valor_minimo` | Contabilidade | Abaixo deste valor, o ERP não propõe a execução (TM18). |
+| `iss_transicao_percentual` | Contabilidade | Quanto da alíquota do ISS vale em cada ano (TM7). |
+| `tributo_teto_encargos` | Contabilidade | O índice que limita a soma de correção e juros do município (TM8). |
+| `prescricao_aviso_meses` | Contabilidade | Quantos meses antes o ERP avisa da prescrição (TM16). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `tributo_multa_oficio_teto_percentual` | comum | decimal | 75 | 04/09/2026 | 31/12/9999 | CTN, art. 113-A, § 1º, I (LC 236/2026) | validado |
+| `tributo_multa_oficio_teto_percentual` | fraude_sonegacao_conluio | decimal | 100 | 04/09/2026 | 31/12/9999 | CTN, art. 113-A, § 1º, II (LC 236/2026) | validado |
+| `tributo_multa_oficio_teto_percentual` | reincidencia | decimal | 150 | 04/09/2026 | 31/12/9999 | CTN, art. 113-A, § 1º, III (LC 236/2026) | validado |
+| `tributo_multa_oficio_reducao_percentual` | pagamento.prazo_defesa | decimal | 50 | 04/09/2026 | 31/12/9999 | CTN, art. 142, § 5º, I (LC 236/2026) | validado |
+| `tributo_multa_oficio_reducao_percentual` | parcelamento.prazo_defesa | decimal | 40 | 04/09/2026 | 31/12/9999 | CTN, art. 142, § 5º, II (LC 236/2026) | validado |
+| `tributo_multa_oficio_reducao_percentual` | pagamento.antes_inscricao | decimal | 30 | 04/09/2026 | 31/12/9999 | CTN, art. 142, § 5º, III (LC 236/2026) | validado |
+| `tributo_multa_oficio_reducao_percentual` | parcelamento.antes_inscricao | decimal | 20 | 04/09/2026 | 31/12/9999 | CTN, art. 142, § 5º, IV (LC 236/2026) | validado |
+| `tributo_defesa_dias_uteis` | impugnacao | inteiro | 20 | 04/09/2026 | 31/12/9999 | CTN, art. 208-D, I (LC 236/2026) | validado |
+| `tributo_defesa_dias_uteis` | recurso | inteiro | 20 | 04/09/2026 | 31/12/9999 | CTN, art. 208-D, II e III (LC 236/2026) | validado |
+| `tributo_defesa_dias_uteis` | embargos | inteiro | 5 | 04/09/2026 | 31/12/9999 | CTN, art. 208-D, IV (LC 236/2026) | validado |
+| `divida_ativa_dias_uteis_inscricao` | geral | inteiro | 90 | 04/09/2026 | 31/12/9999 | CTN, art. 201, § 3º (LC 236/2026) | validado |
+| `divida_ativa_dias_uteis_inscricao` | bom_historico | inteiro | 120 | 04/09/2026 | 31/12/9999 | CTN, art. 201, § 3º (LC 236/2026) | validado |
+| `divida_ativa_dias_uteis_inscricao` | mau_historico | inteiro | 60 | 04/09/2026 | 31/12/9999 | CTN, art. 201, § 3º (LC 236/2026) | validado |
+| `tributo_decadencia_anos` | --- | inteiro | 5 | 01/01/1967 | 31/12/9999 | CTN, art. 173 | validado |
+| `tributo_prescricao_anos` | --- | inteiro | 5 | 01/01/1967 | 31/12/9999 | CTN, art. 174 | validado |
+| `execucao_fiscal_valor_minimo` | --- | decimal | 10.000,00 | 22/02/2024 | 31/12/9999 | Resolução CNJ 547/2024, art. 1º, § 1º | validado |
+| `iss_transicao_percentual` | 2029 | decimal | 90 | 01/01/2029 | 31/12/2029 | ADCT, art. 128 (EC 132/2023) | validado |
+| `iss_transicao_percentual` | 2030 | decimal | 80 | 01/01/2030 | 31/12/2030 | ADCT, art. 128 (EC 132/2023) | validado |
+| `iss_transicao_percentual` | 2031 | decimal | 70 | 01/01/2031 | 31/12/2031 | ADCT, art. 128 (EC 132/2023) | validado |
+| `iss_transicao_percentual` | 2032 | decimal | 60 | 01/01/2032 | 31/12/2032 | ADCT, art. 128 (EC 132/2023) | validado |
+| `iss_transicao_percentual` | 2033_em_diante | decimal | 0 | 01/01/2033 | 31/12/9999 | EC 132/2023: fim do ISS | validado |
+| `tributo_teto_encargos` | --- | texto | selic | 25/02/2026 | 31/12/9999 | STF, Tema 1217, RE 1.346.152 | validado |
+| `prescricao_aviso_meses` | --- | texto | 12;6;3 | 28/12/2026 | 31/12/9999 | Escolha do ERP (documento 365) | validado |
+
+72\. Anexo --- Documento 367: parâmetros dos convênios, dos precatórios e da dívida pública (revisão 100)
+
+Revisão 100 do dicionário (consolidação de «consolidar e próximo passo» de Alberto; documento 367; D-N965 a D-N968). **Nenhuma entidade, campo nem domínio novo neste arquivo.** As entidades e as regras estão no arquivo 22, seção 13. Os prazos do adiantamento **não** estão aqui: são de cada cliente, em `Cad_Suprimento_Regra` (Q367-2).
+
+72.1. Parâmetros novos (`parametro_vigente`, Carga100)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `instrumento_repasse_prazo_dias` | Contabilidade | Prazos do convênio com a União, em dias (CD5). |
+| `instrumento_repasse_valor_minimo` | Contabilidade | Repasse mínimo da União para haver convênio. |
+| `instrumento_repasse_aviso_dias` | Contabilidade | Com quantos dias o ERP avisa. |
+| `emenda_especial_aviso_dias` | Contabilidade | Dias para avisar a câmara e os tribunais de contas (CD8). |
+| `emenda_especial_execucao_meses` | Contabilidade | Meses para gastar a emenda Pix, contados de 1º de janeiro do ano seguinte. |
+| `emenda_especial_relatorio_dia_mes` | Contabilidade | Dia e mês do relatório de gestão. |
+| `precatorio_corte_dia_mes` | Contabilidade | Apresentado até esse dia, entra no orçamento do ano seguinte (CD10). |
+| `precatorio_juros_ano_percentual` | Contabilidade | Juros simples, ao ano, somados ao IPCA (CD11). |
+| `precatorio_grande_percentual` | Contabilidade | Acima desse percentual do total, parcela em cinco anos. |
+| `requisicao_pequeno_valor_salarios_minimos` | Contabilidade | Limite quando não há lei local. |
+| `requisicao_pequeno_valor_prazo_meses` | Contabilidade | Meses para pagar, da entrega (CD15). |
+| `divida_publica_reconducao` | Contabilidade | Volta ao limite: quadrimestres e o corte do primeiro (CD22). |
+| `operacao_credito_dias_fim_mandato` | Contabilidade | Dias antes do fim do mandato em que não se contrata, em regra (CD20). |
+| `antecipacao_receita_dia_mes` | Contabilidade | Primeiro e último dia da antecipação de receita (CD21). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `instrumento_repasse_prazo_dias` | pedir_aditivo | inteiro | 60 | 16/05/2023 | 31/12/9999 | Decreto 11.531/2023, art. 15, § 1º | validado |
+| `instrumento_repasse_prazo_dias` | devolver_saldo | inteiro | 30 | 16/05/2023 | 31/12/9999 | Decreto 11.531/2023, art. 20, § 1º | validado |
+| `instrumento_repasse_prazo_dias` | prestar_contas | inteiro | 60 | 16/05/2023 | 31/12/9999 | Decreto 11.531/2023, art. 20, § 2º | validado |
+| `instrumento_repasse_prazo_dias` | sem_movimento | inteiro | 365 | 30/08/2023 | 31/12/9999 | Minuta oficial de convênio, que cita a Portaria Conjunta 33/2023, art. 68 | provisorio |
+| `instrumento_repasse_valor_minimo` | obra | decimal | 400.000,00 | 01/01/2024 | 31/12/9999 | Decreto 11.531/2023, art. 10, I | validado |
+| `instrumento_repasse_valor_minimo` | demais | decimal | 200.000,00 | 01/01/2024 | 31/12/9999 | Decreto 11.531/2023, art. 10, II | validado |
+| `instrumento_repasse_aviso_dias` | prazo | texto | 60;30;10 | 28/12/2026 | 31/12/9999 | Escolha do ERP (documento 367) | validado |
+| `instrumento_repasse_aviso_dias` | sem_movimento | texto | 180;300;350 | 28/12/2026 | 31/12/9999 | Escolha do ERP (documento 367) | validado |
+| `emenda_especial_aviso_dias` | --- | inteiro | 30 | 26/11/2024 | 31/12/9999 | LC 210/2024, art. 8º, parágrafo único | validado |
+| `emenda_especial_execucao_meses` | ate_2500000 | inteiro | 36 | 17/01/2024 | 31/12/9999 | IN TCU 93/2024, art. 4º (cartilha da CNM) | provisorio |
+| `emenda_especial_execucao_meses` | ate_5000000 | inteiro | 48 | 17/01/2024 | 31/12/9999 | IN TCU 93/2024, art. 4º (cartilha da CNM) | provisorio |
+| `emenda_especial_execucao_meses` | acima_5000000 | inteiro | 60 | 17/01/2024 | 31/12/9999 | IN TCU 93/2024, art. 4º (cartilha da CNM) | provisorio |
+| `emenda_especial_relatorio_dia_mes` | --- | texto | 30/06 | 17/01/2024 | 31/12/9999 | IN TCU 93/2024, art. 3º (apresentação do Transferegov) | provisorio |
+| `precatorio_corte_dia_mes` | --- | texto | 01/02 | 10/09/2025 | 31/12/9999 | Constituição, art. 100, § 5º (EC 136/2025) | validado |
+| `precatorio_juros_ano_percentual` | --- | decimal | 2 | 01/08/2025 | 31/12/9999 | ADCT, art. 97, § 16 (EC 136/2025) | validado |
+| `precatorio_grande_percentual` | --- | decimal | 15 | 16/12/2016 | 31/12/9999 | Constituição, art. 100, § 20 (EC 94/2016) | validado |
+| `requisicao_pequeno_valor_salarios_minimos` | municipio | inteiro | 30 | 13/06/2002 | 31/12/9999 | ADCT, art. 87, II | validado |
+| `requisicao_pequeno_valor_salarios_minimos` | estado | inteiro | 40 | 13/06/2002 | 31/12/9999 | ADCT, art. 87, I | validado |
+| `requisicao_pequeno_valor_prazo_meses` | --- | inteiro | 2 | 18/03/2016 | 31/12/9999 | Código de Processo Civil, art. 535, § 3º, II | validado |
+| `divida_publica_reconducao` | quadrimestres | inteiro | 3 | 05/05/2000 | 31/12/9999 | LRF, art. 31 | validado |
+| `divida_publica_reconducao` | percentual_primeiro | decimal | 25 | 05/05/2000 | 31/12/9999 | LRF, art. 31 | validado |
+| `operacao_credito_dias_fim_mandato` | --- | inteiro | 120 | 21/12/2001 | 31/12/9999 | Resolução do Senado 43/2001, art. 15 | validado |
+| `antecipacao_receita_dia_mes` | inicio | texto | 10/01 | 05/05/2000 | 31/12/9999 | LRF, art. 38, I | validado |
+| `antecipacao_receita_dia_mes` | fim | texto | 10/12 | 05/05/2000 | 31/12/9999 | LRF, art. 38, II | validado |
+
+73\. Anexo --- Documentos 369 e 370: parâmetros da virada e do Simples (revisão 101)
+
+Revisão 101 do dicionário (D-N969 a D-N974). **Nenhuma entidade nem domínio novo neste arquivo.** Um campo novo em `Cad_Conta_Contabil` e quatro valores no domínio `parametro_transicao`. As entidades e as regras estão no arquivo 10, seções 72 e 73.
+
+73.1. Parâmetros novos (`parametro_vigente`, Carga101)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `irrf_titulo_incentivado_percentual` | Tesouraria | Imposto na fonte da pessoa física em LCI, LCA, CRI, CRA e LIG, pela data de **emissão** do título (VM13). |
+| `simples_janela_opcao_aviso_dias` | Contabilidade | Com quantos dias o ERP avisa antes de o prazo abrir e fechar (SH2). |
+| `virada_segundo_inventario_data` | Contabilidade | Dia da segunda contagem de estoque, guardada até a Receita dizer qual vale (VM7). A primeira é a de 31/12/2026. |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `irrf_titulo_incentivado_percentual` | --- | decimal | 5 | 01/01/2027 | 31/12/9999 | Lei 15.588/2026 | provisorio |
+| `simples_janela_opcao_aviso_dias` | abertura | inteiro | 30 | 28/12/2026 | 31/12/9999 | Escolha do ERP (documento 370) | validado |
+| `simples_janela_opcao_aviso_dias` | fechamento | inteiro | 5 | 28/12/2026 | 31/12/9999 | Escolha do ERP (documento 370) | validado |
+| `virada_segundo_inventario_data` | --- | data | 28/02/2027 | 28/12/2026 | 31/12/9999 | Escolha do ERP (documento 369) | provisorio |
+
+74\. Anexo --- Documento 373: parâmetros da perda, do arrendamento e do imposto diferido (revisão 102)
+
+Revisão 102 do dicionário (D-N976 a D-N978). **Nenhuma entidade, campo nem domínio novo neste arquivo.** As entidades e as regras estão no arquivo 10, seção 74, e no arquivo 05, seção 21.
+
+74.1. Parâmetros novos (`parametro_vigente`, Carga102)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `perda_dedutivel_valor_limite` | Contabilidade | Limites da perda que o lucro real aceita, em reais por operação (PE4). |
+| `perda_dedutivel_atraso_meses` | Contabilidade | Atraso mínimo, em meses, para a perda ser aceita. |
+| `arrendamento_curto_prazo_meses` | Contabilidade | Prazo máximo do contrato que pode ficar fora do balanço. |
+| `diferido_estudo` | Contabilidade | Exigências do Banco Central para o ativo fiscal diferido (DI4). |
+| `licenca_marca_aviso_dias` | Vendas | Com quantos dias o ERP avisa o fim da licença ou do certificado (DC3). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `perda_dedutivel_valor_limite` | sem_garantia_menor | decimal | 15.000,00 | 08/10/2014 | 31/12/9999 | Lei 9.430/1996, art. 9º, § 7º, II, a | validado |
+| `perda_dedutivel_valor_limite` | sem_garantia_media | decimal | 100.000,00 | 08/10/2014 | 31/12/9999 | Lei 9.430/1996, art. 9º, § 7º, II, b | validado |
+| `perda_dedutivel_valor_limite` | com_garantia | decimal | 50.000,00 | 08/10/2014 | 31/12/9999 | Lei 9.430/1996, art. 9º, § 7º, III | validado |
+| `perda_dedutivel_atraso_meses` | sem_garantia_menor | inteiro | 6 | 08/10/2014 | 31/12/9999 | Lei 9.430/1996, art. 9º, § 7º, II, a | validado |
+| `perda_dedutivel_atraso_meses` | sem_garantia_media | inteiro | 12 | 08/10/2014 | 31/12/9999 | Lei 9.430/1996, art. 9º, § 7º, II, b | validado |
+| `perda_dedutivel_atraso_meses` | sem_garantia_maior | inteiro | 12 | 08/10/2014 | 31/12/9999 | Lei 9.430/1996, art. 9º, § 7º, II, c | validado |
+| `perda_dedutivel_atraso_meses` | com_garantia | inteiro | 24 | 08/10/2014 | 31/12/9999 | Lei 9.430/1996, art. 9º, § 7º, III | validado |
+| `arrendamento_curto_prazo_meses` | --- | inteiro | 12 | 01/01/2019 | 31/12/9999 | CPC 06 (R2), definição de arrendamento de curto prazo | provisorio |
+| `diferido_estudo` | horizonte_anos | inteiro | 10 | 01/01/2021 | 31/12/9999 | Resolução BCB 15/2020, art. 4º, I | provisorio |
+| `diferido_estudo` | anos_com_lucro | inteiro | 3 | 01/01/2021 | 31/12/9999 | Resolução BCB 15/2020, art. 4º, II | provisorio |
+| `diferido_estudo` | realizado_minimo_percentual | decimal | 50 | 01/01/2021 | 31/12/9999 | Resolução BCB 15/2020, art. 5º, II | provisorio |
+| `licenca_marca_aviso_dias` | --- | texto | 180;90;30 | 28/12/2026 | 31/12/9999 | Escolha do ERP (documento 373) | validado |
+
+75\. Anexo --- Documento 375: controle físico dos bens (revisão 103)
+
+75.1. Onde está, com quem está, inventário e baixa
+
+Cad_Ativo_Localizacao
+
+Onde os bens ficam: prédio, andar, sala. Serve à empresa e ao órgão público.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Localizacao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Nome** | *texto (150)* | --- |
+| **ID_Localizacao_Superior** | *referência (Cad_Ativo_Localizacao), opcional* | A sala aponta para o prédio. |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | --- |
+| **ID_Unidade_Gestora** | *referência (Cad_Unidade_Gestora), opcional* | Só no setor público. |
+| **Ativo** | *booleano* | --- |
+
+Mov_Ativo_Responsabilidade
+
+O termo de responsabilidade: quem guarda o bem, onde e desde quando (Lei 4.320, art. 94).
+
+*Vigência: não.*
+
+*Único: (ID_Ativo, Data_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Responsabilidade** | *identificador* | --- |
+| **ID_Ativo** | *referência (Cad_Ativo_Imobilizado)* | --- |
+| **ID_Localizacao** | *referência (Cad_Ativo_Localizacao)* | --- |
+| **ID_Participante_Responsavel** | *referência (Cad_Participante)* | Quem responde pelo bem. |
+| **Numero_Termo** | *código (30)* | --- |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data, opcional* | Vazia no termo em vigor. |
+| **Data_Assinatura** | *data, opcional* | Vazia: o ERP cobra a assinatura. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O termo assinado. |
+
+Mov_Ativo_Inventario
+
+Um inventário de bens.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ativo_Inventario** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Numero** | *código (30)* | --- |
+| **ID_Inventario_Obrigacao** | *referência (Cad_Inventario_Obrigacao), opcional* | A norma que pede. |
+| **Tipo** | *enumeração {anual, inicial, transferencia_responsabilidade, extincao, eventual, rotativo}* | Tipos da IN SEDAP 205/1988, item 8.1. |
+| **Data_Base** | *data* | A data a que o resultado se refere. |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data, opcional* | --- |
+| **ID_Localizacao** | *referência (Cad_Ativo_Localizacao), opcional* | Vazia: todos os locais. |
+| **Status** | *enumeração {aberto, em_apuracao, aprovado, cancelado}* | --- |
+| **ID_Documento_Designacao** | *referência (Cad_Documento), opcional* | O ato que nomeou a comissão. |
+| **ID_Documento_Relatorio** | *referência (Cad_Documento), opcional* | --- |
+| **ID_Participante_Aprovador** | *referência (Cad_Participante), opcional* | --- |
+| **Data_Aprovacao** | *data, opcional* | --- |
+
+Mov_Ativo_Inventario_Membro
+
+Quem faz o inventário.
+
+*Vigência: não.*
+
+*Único: (ID_Ativo_Inventario, ID_Participante).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Inventario_Membro** | *identificador* | --- |
+| **ID_Ativo_Inventario** | *referência (Mov_Ativo_Inventario)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **Papel** | *enumeração {presidente, membro, apoio}* | --- |
+
+Mov_Ativo_Inventario_Item
+
+O que se achou de cada bem.
+
+*Vigência: não.*
+
+*Único: (ID_Ativo_Inventario, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Inventario_Item** | *identificador* | --- |
+| **ID_Ativo_Inventario** | *referência (Mov_Ativo_Inventario)* | --- |
+| **Sequencia** | *número* | --- |
+| **ID_Ativo** | *referência (Cad_Ativo_Imobilizado), opcional* | Vazio: bem achado sem registro. |
+| **Plaqueta_Lida** | *código (30), opcional* | --- |
+| **Descricao_Encontrada** | *texto (300), opcional* | Obrigatória no bem sem registro. |
+| **Situacao** | *enumeração {encontrado, outro_local, nao_encontrado, sem_registro}* | --- |
+| **ID_Localizacao_Encontrada** | *referência (Cad_Ativo_Localizacao), opcional* | --- |
+| **Classificacao** | *enumeração {em_uso, ocioso, recuperavel, antieconomico, irrecuperavel}, opcional* | As cinco classes do Decreto 12.785/2025, art. 3º. |
+| **Data_Hora_Leitura** | *data/hora, opcional* | --- |
+| **ID_Participante_Leitura** | *referência (Cad_Participante), opcional* | --- |
+| **ID_Documento_Foto** | *referência (Cad_Documento), opcional* | --- |
+| **Providencia** | *texto (300), opcional* | --- |
+| **Data_Regularizacao** | *data, opcional* | Vazia: pendente. |
+
+Mov_Ativo_Baixa
+
+A saída do bem, inteira ou de uma parte dele.
+
+*Vigência: não.*
+
+*Único: (ID_Ativo, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ativo_Baixa** | *identificador* | --- |
+| **ID_Ativo** | *referência (Cad_Ativo_Imobilizado)* | --- |
+| **Sequencia** | *número* | --- |
+| **Data_Baixa** | *data* | --- |
+| **Motivo_Baixa** | *enumeração {leilao, venda, doacao, permuta, dacao, transferencia, cessao, extravio, furto_roubo, sinistro, inutilizacao, demolicao, substituicao_parte}* | --- |
+| **Percentual_Baixado** | *número* | 100 na baixa inteira. Na troca de uma parte, a fração que sai. |
+| **Valor_Contabil** | *número* | Custo menos depreciação e perda, na data. |
+| **Valor_Liquido_Recebido** | *número, opcional* | Já sem o custo da venda. |
+| **Valor_Resultado** | *número* | Recebido menos contábil. Negativo é perda. |
+| **ID_Participante_Destino** | *referência (Cad_Participante), opcional* | Quem ficou com o bem. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | Termo, laudo, boletim de ocorrência ou auto. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+75.2. Regras
+
+As regras dos bens (BP1 a BP12) estão no arquivo 22, seção 14.3, e as do inventário (IV1 a IV7), no arquivo 04, seção 21.1.
+
+75.3. Parâmetros novos (`parametro_vigente`, Carga103)
+
+| **Parâmetro** | **Dono** | **Descrição** |
+|---|---|---|
+| `mei_limite_receita_anual` | Fiscal | Receita do ano até a qual a pessoa pode ser MEI. |
+| `mei_limite_inicio_por_mes` | Fiscal | No ano de início, o limite por mês de atividade. |
+| `mei_excesso_retroativo_percentual` | Fiscal | Excesso acima do qual o MEI sai desde janeiro do próprio ano. Até ele, sai em janeiro seguinte. |
+| `capital_exterior_limite_usd` | Contabilidade | Valor no exterior a partir do qual a empresa declara ao Banco Central. |
+| `inventario_aviso_dias` | Estoque | Com quantos dias o ERP avisa cada inventário (IV1). |
+
+| **Parâmetro** | **Chave** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|---|
+| `mei_limite_receita_anual` | --- | decimal | 81.000,00 | 01/01/2018 | 31/12/2026 | LC 123/2006, art. 18-A, § 1º (LC 188/2021) | provisorio |
+| `mei_limite_receita_anual` | --- | decimal | 110.000,00 | 01/01/2027 | 31/12/2027 | LC 238/2026, art. 2º; depende do orçamento (art. 3º) | provisorio |
+| `mei_limite_receita_anual` | --- | decimal | 140.000,00 | 01/01/2028 | 31/12/9999 | LC 238/2026, art. 1º; depende do orçamento (art. 3º) | provisorio |
+| `mei_limite_inicio_por_mes` | --- | decimal | 6.750,00 | 01/01/2018 | 31/12/2026 | LC 123/2006, art. 18-A, § 2º | provisorio |
+| `mei_limite_inicio_por_mes` | --- | decimal | 9.166,67 | 01/01/2027 | 31/12/2027 | LC 238/2026, art. 2º, parágrafo único | provisorio |
+| `mei_limite_inicio_por_mes` | --- | decimal | 11.666,67 | 01/01/2028 | 31/12/9999 | LC 238/2026, art. 1º | provisorio |
+| `mei_excesso_retroativo_percentual` | --- | decimal | 20 | 01/01/2018 | 31/12/9999 | LC 123/2006, art. 18-A, § 7º, III | validado |
+| `capital_exterior_limite_usd` | anual | decimal | 1.000.000,00 | 31/12/2022 | 31/12/9999 | Resolução BCB 279/2022, art. 10 | provisorio |
+| `capital_exterior_limite_usd` | trimestral | decimal | 100.000.000,00 | 31/12/2022 | 31/12/9999 | Resolução BCB 279/2022, art. 11 | provisorio |
+| `inventario_aviso_dias` | --- | texto | 60;30;5 | 29/12/2026 | 31/12/9999 | Escolha do ERP (documento 375) | validado |
+
+**Salário mínimo de 2027** (`Cad_Rh_Salario_Minimo`, Carga103): 1.743,00 desde 01/01/2027 (Decreto 13.219/2026). A hora é 8,30 e passa a 8,72 em 16/12/2027.
+
+76\. Anexo --- Documento 378: parâmetros do ponto de abastecimento, dos juros e do Mover (revisão 104)
+
+`agente_cadeia_combustiveis` ganha o valor `ponto_abastecimento`. O domínio `perfil_destinatario_st` é novo.
+
+| **Parâmetro** (`parametro_vigente`, Carga104) | **Dono** | **Descrição** |
+|---|---|---|
+| `anp_ponto_abastecimento_litros` | Fiscal | Soma dos tanques próprios a partir da qual a filial precisa de autorização da ANP. |
+| `pis_cofins_cumulativo_juros_cliente` | Fiscal | Os juros de cliente em atraso entram na base do PIS e da Cofins no regime cumulativo. |
+| `mover_aviso_dias` | Fiscal | Com quantos dias o ERP avisa os prazos do Mover (MV5). |
+
+| **Parâmetro** | **Tipo** | **Valor** | **Início** | **Fim** | **Fonte da norma** | **Situação** |
+|---|---|---|---|---|---|---|
+| `anp_ponto_abastecimento_litros` | decimal | 15.000 | 10/04/2024 | 31/12/9999 | Resolução ANP 939/2023, art. 3º, § 1º | provisorio |
+| `pis_cofins_cumulativo_juros_cliente` | booleano | verdadeiro | 01/01/2015 | 31/12/9999 | Solução de Consulta Cosit 134/2018; Decreto-Lei 1.598/1977, art. 12 | provisorio |
+| `mover_aviso_dias` | texto | 30;10;3 | 29/12/2026 | 31/12/9999 | Escolha do ERP (documento 378) | provisorio |
+
+As datas de início dos dois primeiros são leitura minha: a entrada em vigor da Resolução ANP 950/2023, da mesma data, e a da Lei 12.973/2014.
+
+77\. Anexo --- Documento 380: exportação e subvenção dos combustíveis (revisão 105)
+
+1 campo novo em `Cad_Combustivel_Regime` e a carga dos programas acertada. Pasta `carga_contador_380` do pacote. Tudo **provisório**.
+
+`Cad_Imposto_Exportacao_Aliquota` (6 linhas no lugar das 2 da revisão 31):
+
+| **Produto** | **Alíquota** | **Início** | **Fim** | **Ato** |
+|---|---|---|---|---|
+| Petróleo (2709) | 12% | 12/03/2026 | 09/07/2026 | MP 1.340/2026, art. 10 |
+| Petróleo (2709) | 12% | 10/07/2026 | 07/09/2026 | Resolução Gecex 938/2026 |
+| Petróleo (2709) | 12% | 08/09/2026 | 06/11/2026 | Resolução Gecex 957/2026 |
+| Petróleo (2709) | 12% | 07/11/2026 | 31/12/2026 | Resolução Gecex 977/2026 |
+| Petróleo (2709) | 12% | 01/01/2027 | 01/03/2027 | Resolução Gecex 1.012/2026 (60 dias, conta minha) |
+| Diesel rodoviário (2710.19.21) | 50% | 12/03/2026 | 09/07/2026 | MP 1.340/2026, art. 12. **Acabou** |
+
+**Fim das medidas provisórias**, pelos atos do Congresso:
+
+| **Medida provisória** | **Acabou em** | **Ato declaratório** | **Efeito na carga** |
+|---|---|---|---|
+| 1.340 | 09/07/2026 | 62/2026 | Programa, valor e período IX terminam nesse dia. Os períodos X a XX saem |
+| 1.349 | 04/08/2026 | 77/2026 | Nada muda: as linhas já terminavam antes |
+| 1.358 | 09/09/2026 | 93/2026 | O programa e os 5 tributos equivalentes terminam nesse dia |
+| 1.363 | 26/09/2026 | 98/2026 | Programa, valor e período VIII terminam nesse dia. Os períodos IX a XIV saem |
+
+**MP 1.391**, diesel, R$ 2,12 por litro (`Cad_Combustivel_Programa_Valor`, 3 linhas novas):
+
+| **Portaria MF** | **Início** | **Fim** |
+|---|---|---|
+| 3.181/2026 | 27/10/2026 | 26/11/2026 |
+| 3.522/2026 | 27/11/2026 | 26/12/2026 |
+| 3.832/2026 | 27/12/2026 | 25/01/2027 |
+
+As portarias foram lidas em notícia, e as datas de fim são conta minha, menos a de 26/11. A imprensa cita outra ajuda, de R$ 1,40 por litro para o importador, em outubro e novembro. Não achei o ato, e ela não entra.
+
+`Cad_Combustivel_Regime`: `Fossil_Comparado_Tipo` = gasolina_a no EAC, gasolina_c no EHC e diesel_a no B100.
+
+78\. Anexo --- Documento 382: datas dos documentos fiscais (revisão 106)
+
+`Cad_Regra_Vencimento` ganha 2 campos e `Mov_Serie_Cotacao_Valor`, 2. O domínio `parametro_transicao` ganha 15 valores.
+
+| **Parâmetro** (`Cad_Calendario_Transicao`, Carga106) | **Data** | **O que começa** |
+|---|---|---|
+| `inicio_dfe_geral` | 03/08/2026 | NF-e, NFC-e, CT-e, CT-e OS, MDF-e, GTV-e, NF3e, DC-e, pedágio e BP-e comum |
+| `inicio_nfse_iss_e_nfcom` | 01/10/2026 | NFS-e dos serviços com ISS, em geral, NFCom, DIR e as tabelas da DeRE |
+| `inicio_nfe_nao_contribuinte_icms` | 01/12/2026 | NF-e de quem não é contribuinte do ICMS |
+| `inicio_dere_mensal` | 15/12/2026 | Balancete e fechamento |
+| `inicio_dere_transacional` | 01/01/2027 | Operações, uma a uma |
+| `inicio_dere_deducoes` | 15/02/2027 | Deduções |
+| `inicio_nfgas_nfag_duimp` | 01/01/2027 | Gás, água e importação |
+| `inicio_nfe_combustivel` | 01/01/2027 | NF-e do combustível de tributação única |
+| `inicio_nfse_demais_servicos` | 01/01/2027 | Serviços fora da lista do ISS |
+| `inicio_nfse_aluguel_condominio_imaterial` | 01/03/2027 | Aluguel, condomínio e bens imateriais |
+| `inicio_nfse_plataforma_software_transporte` | 01/03/2027 | Plataformas; itens 1.03, 1.05, 1.09 e 16.01 da lista do ISS |
+| `inicio_bpe_aereo_metropolitano` | 01/03/2027 | Passagem aérea e transporte semiurbano e metropolitano |
+| `inicio_nfeabi` | 01/03/2027 | Venda de imóvel |
+| `inicio_dfe_simples` | 01/03/2027 | Simples que não optou pelo regime regular |
+| `fim_dispensa_cnpj_pessoa_fisica` | 31/12/2028 | Último dia da dispensa (AC27) |
+
+Fonte: Atos Conjuntos 4, 6, 7, 8 e 27 de 2026. Vale a data da operação, e não a da emissão. Tudo **provisório**.
+
+79\. Anexo --- Documento 384: natureza do ativo e unidades produzidas (revisão 107)
+
+O imobilizado, o intangível, o direito mineral e o bem da concessão ficam no **mesmo cadastro**, `Cad_Ativo_Imobilizado`, com `Natureza_Ativo`. As regras são as VL1 a VL30 (arquivo 10, anexo 78).
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `modulo_fiscal_opcional` | `desmobilizacao`, `hedge`, `intangivel`, `concessao`, `mina`, `juros_obra` (nenhum ligado por padrão) |
+| `tipo_conta` | `Intangível` |
+| `parametro_vigente` | `cfem_aliquota` (decimal; a Chave é a substância), `cfem_pagamento_meses` e `cfem_dief_dia` (inteiros) |
+
+`Mov_Lote_Lancamento.Origem_Tipo` ganha nove valores. Dois corrigem uma falha: o arrendamento e o imposto diferido (revisões 101 e 102) geravam lançamento sem rótulo de origem.
+
+80\. Anexo --- Documento 386: plano regulatório e campos da ferrovia (revisão 108)
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `modulo_fiscal_opcional` | `pos_emprego`, `pagamento_em_acoes`, `segmentos`, `partes_relacionadas`, `lucro_por_acao`, `antt_ferrovia` (nenhum ligado por padrão) |
+| `parametro_vigente` | `segmento_minimo_percentual`, `segmento_soma_minima_percentual`, `cvm_parte_relacionada_valor`, `cvm_parte_relacionada_percentual_ativo`, `previdencia_privada_limite_percentual`, `antt_prazo_trimestral_dias`, `antt_prazo_anual` |
+
+`Cad_Plano_de_Contas.Finalidade` ganha `regulatorio`. O centro de custo da ferrovia ganha `Centro_Custo_Antt`, e a exceção de depreciação por bem ganha o ato da ANTT. As regras são as ET1 a ET31 (arquivo 10, anexo 79).
+
+81\. Anexo --- Documento 390: parâmetros do setor público (revisão 109)
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `parametro_vigente` | `cessao_credito_previdencia_minimo_percentual`, `cessao_credito_dias_fim_mandato`, `deposito_lc151_fundo_minimo_percentual`, `deposito_recomposicao_horas`, `consorcio_prestacao_dias`, `consorcio_orcamento_dias` |
+
+As regras são as CG1 a CG27 (arquivo 22, seções 15.4 e 15.5).
+
+82\. Anexo --- Documento 393: construção e incorporação (revisão 110)
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `modulo_fiscal_opcional` | `obra_orcamento`, `venda_imovel`, `receita_obra`, `afetacao_prestacao`, `sero`, `obra_assistencia`. Nenhum ligado por padrão |
+| `parametro_vigente` | `distrato_pena_maxima_percentual`, `distrato_fruicao_mensal_percentual`, `distrato_devolucao_dias`, `distrato_revenda_dias`, `distrato_lote_parcelas`, `distrato_lote_carencia_dias`, `distrato_lote_carencia_meses`, `venda_arrependimento_dias`, `obra_atraso_tolerancia_dias`, `obra_atraso_multa_mensal_percentual`, `quadro_resumo_saneamento_dias`, `termo_quitacao_dias`, `termo_quitacao_multa_mensal_percentual`, `sero_mao_obra_servico_percentual` |
+
+Os números das regras OB19 a OB28 e OB41 são lidos desses parâmetros, pela data do contrato. As regras são as OB1 a OB51 (arquivo 23, seção 6).
+
+83\. Anexo --- Documentos 395 e 396: licitações, contratos públicos e tribunais de contas (revisão 111)
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `modulo_fiscal_opcional` | `licitacao`, `venda_governo`, `tribunal_contas`. Nenhum ligado por padrão |
+| `modalidade_contratacao_pncp`, `modo_disputa_pncp`, `criterio_julgamento_pncp`, `instrumento_convocatorio_pncp`, `amparo_legal_pncp`, `tipo_contrato_pncp`, `tipo_documento_pncp`, `categoria_processo_pncp` | **Oito domínios novos**, com os códigos do PNCP: 303 linhas de carga |
+| `parametro_vigente` | `ata_adesao_percentual`, `contrato_publico_aditivo_percentual`, `contrato_publico_garantia_percentual`, `contrato_publico_multa_percentual`, `contrato_publico_prazo_maximo_meses`, `convenio_simplificado_valor`, `licitacao_aviso_dispensa_dias_uteis`, `licitacao_cadastro_punidos_dias_uteis`, `licitacao_compra_verbal_valor`, `licitacao_cota_pequena_empresa_percentual`, `licitacao_defesa_dias_uteis`, `licitacao_divulgacao_contrato_dias_uteis`, `licitacao_empate_pequena_empresa_percentual`, `licitacao_exclusivo_pequena_empresa_valor`, `licitacao_exequibilidade_percentual`, `licitacao_garantia_proposta_percentual`, `licitacao_grande_vulto_valor`, `licitacao_habilitacao_dispensada_valor`, `licitacao_impugnacao_dias_uteis`, `licitacao_intencao_registro_dias_uteis`, `licitacao_limite_dispensa_valor`, `licitacao_melhor_tecnica_valor`, `licitacao_prazo_edital_dias_uteis`, `licitacao_recurso_dias_uteis`, `licitacao_regularizacao_pequena_empresa_dias_uteis`, `unidade_fiscal_estado` |
+
+As regras são as LI1 a LI106 (arquivo 22, seção 16) e as LV1 a LV12 (arquivo 05, seção 22). Os valores da Lei 14.133 mudam todo 1º de janeiro: sem o valor do ano, o ERP avisa (LI7).
+
+84\. Anexo --- Documento 398: login e segurança de acesso (revisão 112)
+
+Cada cliente tem o seu banco e o seu endereço. O usuário é do cliente, e não da Mlegate. As tabelas servem ao ASP.NET Core Identity com armazenamento próprio (documento 398, seção 6).
+
+84.1. Política
+
+Cad_Acesso_Politica
+
+As exigências de acesso de cada público. Tudo é escolha do cliente, com um padrão.
+
+*Vigência: sim.*
+
+*Único: (Publico, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acesso_Politica** | *identificador* | --- |
+| **Publico** | *enumeração {interno, administrador, portal_cliente, portal_colaborador, suporte_fornecedor, sistema}* | --- |
+| **Aceita_Senha** | *booleano* | --- |
+| **Aceita_Passkey** | *booleano* | --- |
+| **Aceita_Login_Unico** | *booleano* | --- |
+| **Aceita_Certificado_Digital** | *booleano* | e-CPF. Serve ao órgão público (Decreto 10.540/2020, art. 11, § 3º). |
+| **Exige_Segundo_Fator** | *enumeração {sempre, aparelho_novo, por_perfil, nao}* | por_perfil: só nos perfis com `Exige_Segundo_Fator`. |
+| **Tamanho_Minimo_Senha** | *inteiro* | 15 quando a senha está sozinha. |
+| **Tamanho_Minimo_Com_Fator** | *inteiro* | 8 quando há segundo fator. |
+| **Dias_Troca_Senha** | *inteiro, opcional* | Vazio: não expira (SA4). |
+| **Tentativas_Para_Bloquear** | *inteiro* | Seguidas. |
+| **Minutos_Bloqueio** | *inteiro* | --- |
+| **Tentativas_Para_Desativar** | *inteiro* | No total, sem entrar nenhuma vez. A senha deixa de valer (SA6). |
+| **Horas_Sessao_Maxima** | *inteiro* | --- |
+| **Minutos_Inatividade** | *inteiro* | --- |
+| **Sessoes_Simultaneas** | *inteiro, opcional* | Revisão 112 (documento 400): quantas entradas ao mesmo tempo. Passou, a mais antiga cai. Vazio: sem limite. |
+| **Dias_Aparelho_Confiavel** | *inteiro, opcional* | Em aparelho_novo: por quantos dias não pede o segundo fator de novo. |
+| **Dias_Sem_Uso_Suspende** | *inteiro, opcional* | --- |
+| **Dias_Guarda_Registro** | *inteiro* | Sessões e tentativas. Mínimo de seis meses quando o ERP está na internet (SA15). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Acesso_Restricao
+
+De onde e em que horário se pode entrar. Nasce vazia: sem linha, não há restrição.
+
+*Vigência: sim.*
+
+*Único: (Alvo_Tipo, ID_Perfil, ID_Usuario, Dia_Semana, Hora_Inicio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acesso_Restricao** | *identificador* | --- |
+| **Alvo_Tipo** | *enumeração {todos, perfil, usuario}* | --- |
+| **ID_Perfil** | *referência (Cad_Perfil), opcional* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario), opcional* | --- |
+| **Dia_Semana** | *enumeração {todos, segunda, terca, quarta, quinta, sexta, sabado, domingo}* | --- |
+| **Hora_Inicio** | *hora* | --- |
+| **Hora_Fim** | *hora* | --- |
+| **Faixa_Rede** | *texto (60), opcional* | Endereços aceitos. |
+| **Efeito** | *enumeração {avisa, impede}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Segregacao_Funcao
+
+Os pares de ações que a mesma pessoa não pode ter.
+
+*Vigência: sim.*
+
+*Único: (Modulo_A, Acao_A, Modulo_B, Acao_B, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Segregacao_Funcao** | *identificador* | --- |
+| **Modulo_A** | *texto (60)* | Mesmo valor de `Cad_Permissao.Modulo`. |
+| **Acao_A** | *código (40)* | --- |
+| **Modulo_B** | *texto (60)* | --- |
+| **Acao_B** | *código (40)* | --- |
+| **Efeito** | *enumeração {avisa, impede}* | --- |
+| **Motivo** | *texto (500)* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+84.2. A pessoa e os fatores dela
+
+Cad_Usuario_Senha
+
+A senha, embaralhada. Quem só usa passkey ou login único não tem linha aqui.
+
+*Vigência: não.*
+
+*Único: (ID_Usuario).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Usuario_Senha** | *identificador* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **Senha_Embaralhada** | *texto (500)* | O resultado do embaralhador do ASP.NET Core, que já traz o formato e o tempero. Nunca a senha. |
+| **Data_Definicao** | *data/hora* | --- |
+| **Troca_Obrigatoria** | *booleano* | No primeiro acesso, ou depois de um vazamento. |
+| **Motivo_Troca** | *enumeração {primeiro_acesso, vazamento, pedido_do_administrador, prazo_da_politica}, opcional* | --- |
+| **Tentativas_Seguidas** | *inteiro* | Volta a zero quando entra. |
+| **Tentativas_Desde_Ultimo_Acesso** | *inteiro* | Conta para desativar. Só volta a zero quando a pessoa entra, e não quando o bloqueio acaba. |
+| **Bloqueada_Ate** | *data/hora, opcional* | --- |
+| **Situacao** | *enumeração {ativa, desativada}* | desativada: só volta com a recuperação. |
+
+Cad_Usuario_Fator
+
+Cada passkey, aplicativo de código ou certificado da pessoa.
+
+*Vigência: não.*
+
+*Único: (ID_Usuario, Tipo, Nome, Data_Cadastro).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Usuario_Fator** | *identificador* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **Tipo** | *enumeração {passkey, aplicativo_codigo, certificado_digital}* | SMS e e-mail não entram como segundo fator (SA3). |
+| **Nome** | *texto (100)* | O apelido que a pessoa dá: «celular», «notebook do escritório». |
+| **Segredo_Cifrado** | *texto (500), opcional* | Só no aplicativo de código. Cifrado. |
+| **Versao_Chave_Dados** | *código (20), opcional* | A versão da chave que cifrou. |
+| **Ultimo_Passo_Usado** | *inteiro, opcional* | Só no aplicativo de código: o mesmo código não vale duas vezes. |
+| **Impressao_Certificado** | *código (64), opcional* | Só no certificado: a impressão digital dele. |
+| **Data_Cadastro** | *data/hora* | --- |
+| **Data_Ultimo_Uso** | *data/hora, opcional* | --- |
+| **Situacao** | *enumeração {pendente, ativo, removido}* | pendente: até a primeira confirmação. |
+
+Cad_Usuario_Fator_Passkey
+
+Os dados técnicos da passkey, como o ASP.NET Core 10 pede.
+
+*Vigência: não.*
+
+*Único: (ID_Usuario_Fator); (Impressao_Credencial).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fator_Passkey** | *identificador* | --- |
+| **ID_Usuario_Fator** | *referência (Cad_Usuario_Fator)* | --- |
+| **Impressao_Credencial** | *código (64)* | O resumo do identificador, para procurar. O identificador inteiro não cabe num índice. |
+| **Identificador_Credencial** | *texto longo* | CredentialId. |
+| **Chave_Publica** | *texto longo* | PublicKey. |
+| **Dominio** | *texto (253)* | O endereço em que foi criada. Só vale nele e nos endereços abaixo dele (SA11). |
+| **Contador_Assinatura** | *número (10,0)* | SignCount. Vai até 4.294.967.295, e por isso não é inteiro. |
+| **Meios** | *texto (100), opcional* | Transports. |
+| **Pessoa_Verificada** | *booleano* | IsUserVerified: digital, rosto ou PIN. |
+| **Pode_Ter_Copia** | *booleano* | IsBackupEligible. |
+| **Tem_Copia** | *booleano* | IsBackedUp. |
+| **Modelo_Aparelho** | *código (36), opcional* | O modelo do aparelho. Sai de `Prova_Origem`; o ASP.NET Core 10.0 não o entrega separado. |
+| **Prova_Origem** | *texto longo* | AttestationObject. |
+| **Dados_Navegador** | *texto longo* | ClientDataJson. |
+
+Cad_Usuario_Codigo_Recuperacao
+
+Os códigos que a pessoa guarda para o dia em que perder o celular. Cada um vale uma vez.
+
+*Vigência: não.*
+
+*Único: (ID_Usuario, Codigo_Embaralhado).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Codigo_Recuperacao** | *identificador* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **Codigo_Embaralhado** | *código (100)* | --- |
+| **Data_Criacao** | *data/hora* | --- |
+| **Data_Uso** | *data/hora, opcional* | --- |
+
+84.3. Login único e acesso de sistemas
+
+Cad_Provedor_Identidade
+
+O serviço de login da empresa do cliente, quando ela quer usar o dela.
+
+*Vigência: sim.*
+
+*Único: (Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Provedor_Identidade** | *identificador* | --- |
+| **Codigo** | *código (40)* | --- |
+| **Nome** | *texto (100)* | O que aparece no botão. |
+| **Protocolo** | *enumeração {openid_connect, saml}* | --- |
+| **Tipo_Provedor** | *enumeração {microsoft, google, gov_br, outro}* | gov_br: só para órgão público (SA12). |
+| **Endereco_Emissor** | *texto (500)* | --- |
+| **Id_Cliente** | *texto (200)* | --- |
+| **ID_Segredo_Cliente** | *referência (Cad_Cofre_Segredo), opcional* | --- |
+| **Dominios_Email** | *texto (500), opcional* | Só entra e-mail destes domínios. |
+| **Cria_Usuario_Automatico** | *booleano* | Falso: a pessoa precisa ter sido cadastrada antes. |
+| **ID_Perfil_Inicial** | *referência (Cad_Perfil), opcional* | Só quando cria sozinho. |
+| **Aceita_Segundo_Fator_Do_Provedor** | *booleano* | Verdadeiro: o ERP confia no segundo fator que o provedor informou. |
+| **Obrigatorio** | *booleano* | Verdadeiro: a senha do ERP não entra para este público, salvo a conta de emergência (SA13). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Usuario_Login_Unico
+
+A ligação entre a pessoa e a conta dela no provedor.
+
+*Vigência: não.*
+
+*Único: (ID_Provedor_Identidade, Identificador_Externo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Usuario_Login_Unico** | *identificador* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **ID_Provedor_Identidade** | *referência (Cad_Provedor_Identidade)* | --- |
+| **Identificador_Externo** | *texto (200)* | O número que o provedor dá, e não o e-mail, que pode mudar de dono. |
+| **Data_Ligacao** | *data/hora* | --- |
+
+Cad_Usuario_Chave_Api
+
+A chave com que outro sistema entra no ERP. Mostrada uma vez, na criação.
+
+*Vigência: não.*
+
+*Único: (Prefixo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Usuario_Chave_Api** | *identificador* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | O agente `integracao_externa`, e nunca uma pessoa. |
+| **Prefixo** | *código (20)* | O começo da chave, para reconhecer. |
+| **Chave_Embaralhada** | *código (100)* | --- |
+| **Descricao** | *texto (200)* | --- |
+| **Faixa_Rede** | *texto (200), opcional* | --- |
+| **Data_Criacao** | *data/hora* | --- |
+| **Data_Validade** | *data* | Obrigatória. O ERP avisa 30 dias antes. |
+| **Data_Ultimo_Uso** | *data/hora, opcional* | --- |
+| **Situacao** | *enumeração {ativa, revogada}* | --- |
+
+84.4. O que acontece no dia a dia
+
+Mov_Acesso_Pedido
+
+Convite, troca de senha e confirmação de e-mail: o endereço que vai na mensagem.
+
+*Vigência: não.*
+
+*Único: (Codigo_Embaralhado).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acesso_Pedido** | *identificador* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **Tipo** | *enumeração {convite, troca_senha, confirmacao_email, recuperacao_fator}* | --- |
+| **Codigo_Embaralhado** | *código (100)* | --- |
+| **Data_Hora_Pedido** | *data/hora* | --- |
+| **Data_Hora_Validade** | *data/hora* | Até 24 horas, por e-mail. |
+| **ID_Usuario_Pediu** | *referência (Cad_Usuario), opcional* | Quem pediu, quando não foi a própria pessoa. |
+| **Data_Hora_Uso** | *data/hora, opcional* | --- |
+| **Situacao** | *enumeração {aberto, usado, vencido, cancelado}* | --- |
+
+Mov_Acesso_Sessao
+
+Cada vez que alguém entrou, e como saiu.
+
+*Vigência: não.*
+
+*Único: (Identificador_Sessao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acesso_Sessao** | *identificador* | --- |
+| **Identificador_Sessao** | *código (64)* | O resumo do código da sessão. É o mesmo valor que vai para `Mov_Auditoria_Evento`. |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **Data_Hora_Inicio** | *data/hora* | --- |
+| **Data_Hora_Ultimo_Uso** | *data/hora* | --- |
+| **Data_Hora_Limite** | *data/hora* | --- |
+| **Data_Hora_Fim** | *data/hora, opcional* | --- |
+| **Motivo_Fim** | *enumeração {saiu, inatividade, tempo_maximo, encerrada_por_outro, senha_trocada, usuario_inativado, fim_do_suporte}, opcional* | --- |
+| **Forma_Entrada** | *enumeração {senha, senha_e_fator, passkey, login_unico, certificado_digital, chave_api, conta_emergencia}* | --- |
+| **ID_Usuario_Fator** | *referência (Cad_Usuario_Fator), opcional* | --- |
+| **ID_Provedor_Identidade** | *referência (Cad_Provedor_Identidade), opcional* | --- |
+| **Origem_Rede** | *texto (45)* | O endereço IP. Dado pessoal. |
+| **Aparelho** | *texto (300), opcional* | --- |
+| **Aparelho_Confiavel_Ate** | *data/hora, opcional* | --- |
+
+Mov_Acesso_Tentativa
+
+Cada tentativa que não deu certo.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acesso_Tentativa** | *identificador* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario), opcional* | Vazio quando o login não existe. |
+| **Data_Hora** | *data/hora* | --- |
+| **Resultado** | *enumeração {senha_errada, usuario_inexistente, bloqueado, fator_errado, inativo, fora_do_horario, fora_da_rede, chave_vencida, recusado_pelo_provedor}* | O motivo fica aqui. A tela diz só «usuário ou senha inválidos». |
+| **Origem_Rede** | *texto (45)* | --- |
+| **Aparelho** | *texto (300), opcional* | O ERP não guarda o login digitado que não existe: há quem digite a senha nesse campo. |
+
+Mov_Acesso_Suporte
+
+A entrada do suporte da Mlegate no banco do cliente: quem pediu, por quê e até quando.
+
+*Vigência: não.*
+
+*Único: (Numero_Pedido).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acesso_Suporte** | *identificador* | --- |
+| **Numero_Pedido** | *inteiro* | --- |
+| **ID_Usuario_Suporte** | *referência (Cad_Usuario)* | --- |
+| **Motivo** | *texto (1000)* | --- |
+| **Ve_Dado_Sensivel** | *booleano* | Falso no começo. |
+| **So_Leitura** | *booleano* | Verdadeiro no começo. |
+| **ID_Usuario_Autorizou** | *referência (Cad_Usuario), opcional* | Alguém do cliente, com `autorizar_suporte`. |
+| **Data_Hora_Autorizacao** | *data/hora, opcional* | --- |
+| **Data_Hora_Fim_Previsto** | *data/hora, opcional* | --- |
+| **Data_Hora_Encerramento** | *data/hora, opcional* | --- |
+| **Situacao** | *enumeração {pedido, autorizado, recusado, encerrado, vencido}* | --- |
+
+Mov_Usuario_Termo
+
+O termo que a pessoa aceitou, e quem autorizou o acesso dela.
+
+*Vigência: não.*
+
+*Único: (ID_Usuario, Tipo, Versao_Termo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Usuario_Termo** | *identificador* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **Tipo** | *enumeração {responsabilidade, uso_do_portal, privacidade}* | responsabilidade: obrigatório no órgão público (Decreto 10.540/2020, art. 11, § 2º). |
+| **Versao_Termo** | *código (20)* | --- |
+| **ID_Usuario_Autorizou** | *referência (Cad_Usuario), opcional* | A chefia. |
+| **Data_Hora_Aceite** | *data/hora, opcional* | --- |
+| **Origem_Rede** | *texto (45), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+84.5. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **SA1** | A pessoa entra por passkey, por senha com aplicativo de código, ou pelo login único da empresa. A política do público dela diz o que é aceito |
+| **SA2** | Senha: 15 letras quando está sozinha, 8 quando há segundo fator. Aceita até 128, com espaço e acento. **Não** exige maiúscula, número nem símbolo. Pode colar. O ERP recusa senha comum, vazada, ou com o nome da empresa ou o login (NIST SP 800-63B-4, seção 3.1.1) |
+| **SA3** | Segundo fator: passkey, aplicativo de código ou certificado digital. E-mail **não** vale como segundo fator, e SMS é restrito (NIST, 3.1.3). Por isso nenhum dos dois entra |
+| **SA4** | A senha **não vence por prazo**. Troca-se quando há sinal de vazamento (NIST, 3.1.1.2). O cliente que quiser prazo preenche `Dias_Troca_Senha` |
+| **SA5** | Não há pergunta secreta nem dica de senha |
+| **SA6** | Cinco erros seguidos bloqueiam por cinco minutos. Cem erros sem nenhum acesso no meio desativam a senha, e a pessoa recupera por outro caminho. Quem entra por passkey, ou de um aparelho confiável, **não** é barrado pelos erros dos outros: ninguém trava a conta de um colega de propósito (OWASP ASVS 5.0, item 6.1.1) |
+| **SA7** | A tela nunca diz se o login existe. Vale para a entrada e para «esqueci a senha» |
+| **SA8** | Sessão: some por inatividade e por tempo máximo. Trocar a senha, tirar um fator ou inativar a pessoa encerra **todas** as sessões dela na hora |
+| **SA9** | Perdeu o celular: usa um código de recuperação, de 24 letras. Sem ele, dois passos: o administrador confirma quem é a pessoa, e o ERP manda um pedido por e-mail, que vale 24 horas |
+| **SA10** | Entrou de aparelho novo, trocou a senha ou mexeu num fator: a pessoa recebe aviso por e-mail |
+| **SA11** | Cada cliente tem o seu endereço, e a passkey vale só nele. O ERP nunca registra passkey no endereço comum da Mlegate, porque ela valeria para todos os clientes. Mudar o endereço do cliente apaga as passkeys |
+| **SA12** | Login único: Microsoft, Google ou outro que fale OpenID Connect ou SAML. O **gov.br** só atende órgão público, em endereço oficial de governo. Cliente privado não pode usar |
+| **SA13** | Todo cliente tem uma **conta de emergência**, com senha guardada fora do ERP, para o dia em que o login único cair. Cada uso avisa todos os administradores |
+| **SA14** | Desligado na folha perde o acesso **na data e hora do desligamento**, sem depender de alguém lembrar. As aprovações pendentes dele aparecem para o administrador passar a outra pessoa |
+| **SA15** | Sessões e tentativas ficam guardadas por **seis meses**, no mínimo, quando o ERP ou o portal está na internet (Lei 12.965/2014, art. 15). Depois são apagadas. O que a pessoa **fez** segue na trilha de auditoria, que não se apaga |
+| **SA16** | Uma pessoa, um usuário. Conta compartilhada não existe. Um usuário não guarda a senha de outro |
+| **SA17** | Quem dá a permissão não a dá a si mesmo. O ERP avisa quando os perfis de uma pessoa somam um par de `Cad_Segregacao_Funcao` |
+| **SA18** | O suporte da Mlegate só entra com autorização de alguém do cliente, com prazo, só para ler, e sem ver dado sensível. Tudo aparece na trilha com o nome de quem entrou |
+| **SA19** | Outro sistema entra com chave própria, com prazo, ligada a um agente e nunca a uma pessoa |
+| **SA20** | Fora do horário: o ERP avisa ou impede, conforme `Cad_Acesso_Restricao`. Nasce sem restrição |
+| **SA21** | Órgão público: a pessoa se identifica por CPF e senha, ou por certificado digital, com termo assinado e autorização da chefia (Decreto 10.540/2020, art. 11). Usuário genérico é proibido |
+| **SA22** | Ninguém escreve criptografia própria. Senha, código e passkey usam o que vem no ASP.NET Core. O segredo do aplicativo de código é cifrado com a chave do cofre |
+
+84.6. Domínios e carga
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `tipo_notificacao_sistema` | `acesso_convite`, `acesso_troca_senha`, `acesso_aparelho_novo`, `acesso_fator_alterado`, `acesso_conta_emergencia`, `acesso_suporte_pedido`, `acesso_chave_vencendo` |
+
+84.7. Criptografia, banco de dados e rotinas (documento 399)
+
+Cad_Rotina_Seguranca
+
+O que se confere de tempos em tempos, e que norma pede.
+
+*Vigência: sim.*
+
+*Único: (Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Rotina_Seguranca** | *identificador* | --- |
+| **Codigo** | *código (40)* | --- |
+| **Nome** | *texto (150)* | --- |
+| **Periodicidade_Meses** | *inteiro* | --- |
+| **Responsavel** | *enumeração {cliente, mlegate, terceiro_independente}* | --- |
+| **Exigida_Para** | *enumeração {todos, dado_na_internet, instituicao_bacen, orgao_publico}* | --- |
+| **Norma** | *texto (300)* | --- |
+| **Anos_Guarda_Prova** | *inteiro* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rotina_Seguranca
+
+Cada vez que a rotina foi feita, com a prova. É o que se mostra ao auditor.
+
+*Vigência: não.*
+
+*Único: (ID_Rotina_Seguranca, Data_Prevista).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Rotina_Execucao** | *identificador* | --- |
+| **ID_Rotina_Seguranca** | *referência (Cad_Rotina_Seguranca)* | --- |
+| **Data_Prevista** | *data* | --- |
+| **Data_Execucao** | *data, opcional* | --- |
+| **Executor** | *texto (200), opcional* | --- |
+| **Resultado** | *enumeração {conforme, com_falhas}, opcional* | --- |
+| **Falhas** | *texto, opcional* | --- |
+| **Data_Prazo_Correcao** | *data, opcional* | --- |
+| **Data_Correcao** | *data, opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+| **Nº** | **Regra** |
+|---|---|
+| **SA23** | Senha embaralhada com PBKDF2, SHA-512 e **220.000 voltas** ou mais (OWASP). O padrão da Microsoft, 100.000, é baixo. Senha antiga é refeita quando a pessoa entra |
+| **SA24** | O que é secreto fica cifrado com AES de 256 bits em modo GCM, e a chave mestra fica **fora do banco** (seção 44). O serviço de chaves precisa ter certificado **FIPS 140-3**: o 140-2 foi para a lista histórica em 21/09/2026 |
+| **SA25** | Toda conexão usa TLS 1.2 ou 1.3, **inclusive do ERP com o banco**. Cifra antiga ou SHA-1 só no canal do governo que ainda exige, e em nenhum outro lugar |
+| **SA26** | Todo segredo guarda o algoritmo e a versão da chave. Trocar de algoritmo é carga e rotina, e não programa novo. Vale para a troca dos certificados por algoritmos que resistam ao computador quântico, já aceitos na ICP-Brasil desde 03/02/2026 |
+| **SA27** | A chave de dados de cada empresa troca uma vez por ano, e na hora se houver incidente |
+| **SA28** | Banco: o ERP **não** entra como dono. São quatro acessos: `erp_dono` cria tabela e só o instalador usa; `erp_aplicacao` lê e grava; `erp_leitura` serve ao BI; `erp_guarda` apaga registro vencido |
+| **SA29** | O ERP só **acrescenta** nas tabelas de registro (auditoria, acesso, transmissão, assinatura). Alterar ou apagar é recusado pelo próprio banco, mesmo que o programa tenha defeito ou seja invadido |
+| **SA30** | `erp_leitura` não enxerga senha, segredo, chave nem dado sensível |
+| **SA31** | Cada cliente: um banco, um login de banco e uma chave de dados. Login de um cliente não conecta no banco de outro |
+| **SA32** | Disco e cópias cifrados. No SQL Server, a edição do ERP é a **Standard** (Q399-1), que tem TDE e cópia cifrada. Express e Web não têm, e o instalador recusa. PostgreSQL: cifra no disco do servidor. Oracle: só no Enterprise, com licença extra. A chave da cópia fica guardada em outro lugar: sem ela, a cópia não volta |
+| **SA33** | Cópia todo dia, com uma fora do servidor que ninguém do servidor consiga apagar. A cópia só conta depois de **restaurada** num teste |
+| **SA34** | Ninguém entra no banco de produção com conta genérica. Entrou, fica registrado (SA18) |
+| **SA35** | Incidente com dado pessoal: ANPD e pessoas atingidas em **três dias úteis** da ciência; complemento em vinte; registro guardado por cinco anos. A Mlegate, como operadora, avisa o cliente em até **24 horas** (prazo meu, para o contrato: a lei não fixa) |
+| **SA36** | As rotinas têm data e prova em `Mov_Rotina_Seguranca`. Rotina vencida avisa o responsável |
+| **SA37** | Número de cartão, validade e código de segurança **nunca** entram no ERP (PL1) |
+| **SA38** | Servidor principal no Brasil. O de fora segue as regras HO1 a HO9, e aparece em `Cad_Lgpd_Tratamento.Transferencia_Internacional` |
+| **SA39** | Cliente autorizado pelo Banco Central: teste de invasão por ano, feito por gente independente, com prova guardada por cinco anos; segundo fator para administrador; ninguém de fora tem a chave que assina mensagem do Pix (Resoluções BCB 538 e CMN 5.274, de 2025) |
+| **SA40** | O ERP usa só o que a edição Standard tem. Nada de recurso exclusivo da Enterprise. O índice se reconstrói com a tabela parada: fica para a madrugada. A agenda das rotinas é do ERP, e não do SQL Server Agent, para servir aos três bancos |
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `parametro_vigente` | `senha_voltas_minimas` (inteiro), `chave_dados_troca_meses` (inteiro), `tls_versao_minima` (texto), `incidente_aviso_ao_cliente_horas` (inteiro) |
+
+84.8. Onde o ERP fica: dois servidores (documento 400)
+
+Cad_Pais_Hospedagem
+
+Os países onde o ERP pode ficar. País que não está aqui é recusado.
+
+*Vigência: sim.*
+
+*Único: (ID_Pais, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pais_Hospedagem** | *identificador* | --- |
+| **ID_Pais** | *referência (Cad_Pais)* | --- |
+| **Situacao_Anpd** | *enumeração {nacional, reconhecido, exige_clausulas}* | exige_clausulas: só com as cláusulas-padrão da ANPD assinadas (HO4). |
+| **Convenio_Banco_Central** | *enumeração {nao_se_aplica, sim, nao, a_confirmar}* | acordo de troca de informações com a autoridade do país (Resolução BCB 85/2021, art. 16). |
+| **Data_Reavaliacao** | *data, opcional* | quando a ANPD reavalia o reconhecimento. |
+| **Norma** | *texto (300)* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Local_Hospedagem
+
+Um lugar onde o ERP ou uma cópia dele pode ficar.
+
+*Vigência: sim.*
+
+*Único: (Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Local_Hospedagem** | *identificador* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Nome** | *texto (150)* | --- |
+| **ID_Pais** | *referência (Cad_Pais)* | só país de `Cad_Pais_Hospedagem`. |
+| **Regiao** | *texto (100)* | a cidade ou a região do provedor. |
+| **Plataforma** | *enumeração {servidor_fisico, azure, aws, google_cloud, outra_nuvem, servidor_do_cliente}* | --- |
+| **Forma_Banco** | *enumeração {instalado_pela_mlegate, gerenciado_pelo_provedor}* | gerenciado: não serve ao secundário fora do Brasil, porque o provedor fica com a chave (HO10). |
+| **Licenca_Banco** | *enumeração {sem_licenca, por_hora_do_provedor, alugada_do_provedor, propria_com_garantia, do_cliente}* | sem_licenca: PostgreSQL. propria_com_garantia: com Software Assurance (HO12). |
+| **ID_Participante_Provedor** | *referência (Cad_Participante), opcional* | --- |
+| **ID_Documento_Contrato** | *referência (Cad_Documento), opcional* | --- |
+| **ID_Documento_Clausulas** | *referência (Cad_Documento), opcional* | obrigatório quando o país exige cláusulas. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Hospedagem
+
+Que papel cada lugar tem para este cliente. Um principal, sempre; secundário e cópia, quantos houver.
+
+*Vigência: sim.*
+
+*Único: (Papel, ID_Local_Hospedagem, Vigencia_Inicio); (Papel, Vigencia_Inicio) quando Papel igual a principal.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Hospedagem** | *identificador* | --- |
+| **Papel** | *enumeração {principal, secundario, copia_seguranca}* | secundario: assume quando o principal cai. copia_seguranca: só guarda o arquivo cifrado. |
+| **ID_Local_Hospedagem** | *referência (Cad_Local_Hospedagem)* | --- |
+| **Guarda_Chave** | *enumeração {sempre, so_na_queda, nunca}* | se a chave que abre o banco fica lá. Fora do Brasil, `so_na_queda` (HO3). |
+| **Perda_Maxima_Minutos** | *inteiro* | quanto se aceita perder numa queda. |
+| **Volta_Maxima_Minutos** | *inteiro* | em quanto tempo o serviço volta. |
+| **ID_Documento_Autorizacao** | *referência (Cad_Documento), opcional* | a autorização do cliente para guardar dado fora do Brasil (HO2). |
+| **Data_Aviso_Banco_Central** | *data, opcional* | cliente regulado: quando ele avisou (HO7). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Hospedagem_Troca
+
+Cada vez que o serviço passou de um lugar para outro, de verdade ou em ensaio.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Hospedagem_Troca** | *identificador* | --- |
+| **ID_Hospedagem_Origem** | *referência (Cad_Hospedagem)* | --- |
+| **ID_Hospedagem_Destino** | *referência (Cad_Hospedagem)* | --- |
+| **Motivo** | *enumeração {queda, ensaio, manutencao, volta_ao_principal}* | --- |
+| **Data_Hora_Inicio** | *data/hora* | --- |
+| **Data_Hora_Fim** | *data/hora, opcional* | --- |
+| **Data_Hora_Chave_Liberada** | *data/hora, opcional* | quando a chave saiu do Brasil para abrir o secundário. |
+| **ID_Usuario_Liberou_Chave** | *referência (Cad_Usuario), opcional* | pessoa diferente de quem decidiu a troca. |
+| **Data_Hora_Chave_Retirada** | *data/hora, opcional* | quando a chave foi trocada, depois da volta. |
+| **Perda_Minutos** | *inteiro, opcional* | quanto se perdeu, medido. |
+| **ID_Usuario_Decidiu** | *referência (Cad_Usuario)* | a troca é decidida por gente, e não automática (HO5). |
+| **Observacao** | *texto, opcional* | --- |
+
+| **Nº** | **Regra** |
+|---|---|
+| **HO1** | Cada cliente tem **um** servidor principal, no Brasil, e um **secundário**, que assume na queda. Os dois gravando ao mesmo tempo não existe: a edição Standard não faz, e a numeração das notas repetiria |
+| **HO2** | Nada do cliente vai para fora sem a autorização dele, em documento. Quem decide a transferência é o cliente, que é o controlador (Resolução CD/ANPD 19/2024, art. 4º). A Mlegate informa país, provedor e proteção |
+| **HO3** | O secundário fora do Brasil recebe o banco **já cifrado**, de quinze em quinze minutos, e **não tem a chave**. Na queda, uma segunda pessoa libera a chave, e o secundário abre. Na volta, a chave é trocada. Assim o provedor de fora não lê nada em dia normal, nem por ordem de autoridade |
+| **HO4** | Países registrados: **Brasil, Estados Unidos, Canadá e União Europeia** (com Islândia, Liechtenstein e Noruega). A União Europeia é reconhecida pela ANPD. Estados Unidos e Canadá, não: só com as cláusulas-padrão assinadas, sem mudar uma palavra (Resolução CD/ANPD 19/2024, art. 16). A Mlegate assina como quem envia, o provedor como quem recebe, e o cliente entra como terceiro controlador (Anexo II, cláusula 4, opção B; leitura minha). Sem o documento, o ERP não deixa ligar |
+| **HO5** | Trocar de servidor é decisão de uma pessoa, e fica registrada. Antes de o secundário gravar, o principal é desligado. A numeração das notas e os lotes enviados são conferidos com o fisco antes de emitir outra |
+| **HO6** | Órgão público: principal, secundário e cópias **no Brasil**. É o padrão para todos. No federal, a Instrução Normativa GSI/PR 5/2021, art. 18, manda ter cópia no Brasil e proíbe levar para fora o documento com restrição de acesso. Para Estado e Município é prudência minha |
+| **HO7** | Cliente autorizado pelo Banco Central: o contrato diz os países, o cliente avisa o Banco Central em **dez dias**, e, sem convênio com o país, pede autorização **sessenta dias antes** (Resolução BCB 85/2021, arts. 15 a 17). O ERP lembra as datas |
+| **HO8** | O secundário é ensaiado a cada seis meses. Secundário nunca testado não conta |
+| **HO9** | O site do cliente informa, em português simples: finalidade, forma e duração, país, contato, responsabilidades, proteção e direitos (art. 17, § 2º). O ERP monta o texto com o que está cadastrado |
+| **HO10** | O ERP roda igual em servidor físico, Azure, AWS e Google Cloud: sempre o banco **instalado pela Mlegate** numa máquina. O banco pronto do provedor (RDS, Cloud SQL) não dá o acesso de administrador nem deixa a chave conosco. Nenhuma função do ERP depende de serviço que só exista num provedor |
+| **HO11** | A chave fica num serviço de chaves no Brasil, de empresa **diferente** da que hospeda o secundário, e fora do servidor principal. Vale também para o servidor físico |
+| **HO12** | Licença: a comum, comprada sem Software Assurance, não permite oferecer o ERP como serviço a clientes. Ou se aluga a do provedor, ou se usa a própria com Software Assurance, e aí o cliente **não acessa o banco direto**: BI de cliente lê pela API ou por arquivo. PostgreSQL não tem essa licença |
+| **HO13** | Servidor físico contratado: disco cifrado, console com segundo fator, fonte e disco em dobro, e destruição do disco com prova na devolução, no contrato. Atualização, cópia e barreira de rede são da Mlegate |
+
+84.9. O que faltava para as normas em parte (documento 400)
+
+Cad_Nivel_Protecao
+
+Os níveis de proteção do dado e o que cada nível exige.
+
+*Vigência: sim.*
+
+*Único: (Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nivel_Protecao** | *identificador* | --- |
+| **Codigo** | *enumeração {publico, interno, pessoal, sensivel, segredo}* | --- |
+| **Cifra_No_Campo** | *booleano* | além da cifra do disco. |
+| **Registra_Leitura** | *booleano* | --- |
+| **Aparece_No_Bi** | *booleano* | --- |
+| **Pode_Exportar** | *booleano* | --- |
+| **Forma_Na_Trilha** | *enumeração {valor, cifrado, so_que_mudou}* | como a auditoria guarda. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Campo_Protecao
+
+O nível de cada campo. Campo sem linha é interno. O dado sensível do art. 11 da LGPD continua em `Cad_Dado_Sensivel`.
+
+*Vigência: sim.*
+
+*Único: (Entidade, Campo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Campo_Protecao** | *identificador* | --- |
+| **Entidade** | *texto (200)* | --- |
+| **Campo** | *texto (200)* | `*`: a entidade inteira. |
+| **ID_Nivel_Protecao** | *referência (Cad_Nivel_Protecao)* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Perfil_Campo
+
+Campo que o perfil não vê ou não muda. Serve a preço de custo, margem, salário, limite de crédito.
+
+*Vigência: sim.*
+
+*Único: (ID_Perfil, Entidade, Campo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Perfil_Campo** | *identificador* | --- |
+| **ID_Perfil** | *referência (Cad_Perfil)* | --- |
+| **Entidade** | *texto (200)* | --- |
+| **Campo** | *texto (200)* | --- |
+| **Pode_Ver** | *booleano* | --- |
+| **Pode_Alterar** | *booleano* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Conexao_Rede
+
+Toda conexão que o ERP faz ou recebe. O que não está aqui é barrado.
+
+*Vigência: sim.*
+
+*Único: (Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Conexao_Rede** | *identificador* | --- |
+| **Codigo** | *código (40)* | --- |
+| **Nome** | *texto (150)* | --- |
+| **Sentido** | *enumeração {sai, entra}* | --- |
+| **Destino** | *texto (254)* | o endereço, ou o parâmetro que o guarda. |
+| **Porta** | *inteiro, opcional* | --- |
+| **Tls_Minimo** | *enumeração {tls_1_0, tls_1_1, tls_1_2, tls_1_3}* | abaixo de 1.2 só no canal do governo que ainda exige (SA25). |
+| **Autenticacao** | *enumeração {certificado, chave, usuario, nenhuma}* | --- |
+| **Motivo_Excecao** | *texto (300), opcional* | obrigatório abaixo de 1.2. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Uso_Criptografia
+
+Que algoritmo o ERP usa, para quê, e até quando vale.
+
+*Vigência: sim.*
+
+*Único: (Finalidade, Algoritmo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Uso_Criptografia** | *identificador* | --- |
+| **Finalidade** | *código (40)* | --- |
+| **Algoritmo** | *texto (60)* | --- |
+| **Tamanho_Chave_Bits** | *inteiro, opcional* | --- |
+| **Onde_Fica_Chave** | *texto (150), opcional* | --- |
+| **Situacao** | *enumeração {em_uso, so_onde_o_governo_exige, aceito_ainda_nao_usado, proibido}* | --- |
+| **Norma** | *texto (300)* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Falha_Sistema
+
+Erro inesperado e tentativa recusada. A pessoa vê só o número; o detalhe fica aqui.
+
+*Vigência: não.*
+
+*Único: (Numero_Protocolo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Falha_Sistema** | *identificador* | --- |
+| **Numero_Protocolo** | *código (40)* | é o que aparece na tela. |
+| **Data_Hora** | *data/hora* | --- |
+| **Tipo** | *enumeração {erro_inesperado, sem_permissao, regra_burlada, excesso_de_chamadas, falha_externa, arquivo_recusado}* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario), opcional* | --- |
+| **Identificador_Sessao** | *código (64), opcional* | --- |
+| **Origem_Rede** | *texto (45), opcional* | --- |
+| **Modulo** | *texto (100), opcional* | --- |
+| **Acao** | *texto (200), opcional* | --- |
+| **Detalhe** | *texto, opcional* | sem senha, chave nem dado sensível. |
+| **Versao_Programa** | *código (30)* | --- |
+
+| **Nº** | **Regra** |
+|---|---|
+| **SA41** | Todo campo tem um nível de proteção. O nível decide cifra, registro de leitura, BI, exportação e trilha (OWASP ASVS 5.0, 14.1.1 e 14.1.2) |
+| **SA42** | Perfil pode ter campo que não vê ou não muda, e não só tela. O servidor confere, e não a tela (ASVS, 8.2.3 e 15.3.3) |
+| **SA43** | Arquivo que vem de fora: extensão e tamanho conforme a classe, nome trocado pelo ERP, resumo calculado e antivírus antes de abrir (ASVS, capítulo 5) |
+| **SA44** | O servidor do ERP só fala com quem está em `Cad_Conexao_Rede` (ASVS, 12.3.1 e 13.2.4) |
+| **SA45** | Há limite de chamadas por minuto, por pessoa e por chave, e de relatório pesado ao mesmo tempo (ASVS, 2.4.1 e 15.2.2) |
+| **SA46** | Tentativa sem permissão, regra burlada e erro inesperado viram linha em `Mov_Falha_Sistema`. A tela mostra só o protocolo (ASVS, 16.3 e 16.5) |
+| **SA47** | Cada versão do ERP sai com a lista das bibliotecas usadas. Falha crítica numa delas é corrigida em 7 dias, e as outras em 30 (ASVS, 15.1.1 e 15.1.2; os prazos são escolha minha) |
+| **SA48** | A troca de algoritmo começa por `Cad_Uso_Criptografia`. A ICP-Brasil já aceita certificado ML-DSA, resistente ao computador quântico (DOC-ICP-01.01, versão 6.0). O ERP lê o algoritmo do certificado, e não supõe RSA |
+| **SA49** | O registro de tratamento diz quando a empresa age por conta de outra. É o caso da Mlegate com os clientes (LGPD, art. 37; regulamento europeu, art. 30) |
+| **SA50** | Ter servidor na Europa, só por isso, **não** põe a Mlegate sob o regulamento europeu: ele olha o estabelecimento e as pessoas atendidas lá (art. 3º; leitura minha, o jurídico confirma). O provedor europeu segue a lei dele |
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `parametro_vigente` | `chamadas_minuto_usuario` (inteiro), `chamadas_minuto_chave_api` (inteiro), `relatorios_pesados_simultaneos` (inteiro), `correcao_critica_dias` (inteiro), `correcao_comum_dias` (inteiro) |
+
+84.10. Gestão da segurança: preparo para a ISO/IEC 27001 (documento 401)
+
+Serve à Mlegate, no seu próprio banco, e ao cliente que também quiser se certificar.
+
+Cad_Controle_Seguranca
+
+A declaração de aplicabilidade: cada controle da norma, se vale, por quê e onde está atendido.
+
+*Vigência: sim.*
+
+*Único: (Norma, Numero, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Controle_Seguranca** | *identificador* | --- |
+| **Norma** | *código (40)* | ex.: iso_27001_2022. |
+| **Numero** | *código (10)* | --- |
+| **Titulo** | *texto (200)* | título resumido, com palavras próprias: o texto da norma é protegido. |
+| **Aplicavel** | *booleano* | --- |
+| **Justificativa** | *texto (1000), opcional* | por que vale ou não vale. Obrigatória quando não vale. |
+| **Responsavel** | *enumeração {programa, mlegate, provedor, cliente}* | --- |
+| **Situacao** | *enumeração {falta_fazer, desenhado, em_operacao, vem_do_contrato, nao_se_aplica}* | em_operacao só com prova guardada (GI2). |
+| **Onde_Esta** | *texto (500), opcional* | --- |
+| **ID_Documento_Prova** | *referência (Cad_Documento), opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Risco_Seguranca
+
+Os riscos, com dono, nota e tratamento.
+
+*Vigência: sim.*
+
+*Único: (Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Risco_Seguranca** | *identificador* | --- |
+| **Codigo** | *código (20)* | --- |
+| **Descricao** | *texto (1000)* | --- |
+| **Afeta_Sigilo** | *booleano* | --- |
+| **Afeta_Integridade** | *booleano* | --- |
+| **Afeta_Disponibilidade** | *booleano* | --- |
+| **ID_Usuario_Dono** | *referência (Cad_Usuario)* | quem responde pelo risco. |
+| **Probabilidade** | *inteiro* | de 1 a 5. |
+| **Impacto** | *inteiro* | de 1 a 5. |
+| **Tratamento** | *enumeração {reduzir, aceitar, transferir, evitar}* | --- |
+| **Plano** | *texto (1000), opcional* | obrigatório para reduzir. |
+| **Data_Prazo** | *data, opcional* | --- |
+| **Probabilidade_Restante** | *inteiro, opcional* | depois do tratamento. |
+| **Impacto_Restante** | *inteiro, opcional* | --- |
+| **ID_Usuario_Aceitou** | *referência (Cad_Usuario), opcional* | quem aceitou o que restou. |
+| **Data_Aceite** | *data, opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Risco_Controle
+
+Que controles tratam cada risco.
+
+*Vigência: não.*
+
+*Único: (ID_Risco_Seguranca, ID_Controle_Seguranca).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Risco_Controle** | *identificador* | --- |
+| **ID_Risco_Seguranca** | *referência (Cad_Risco_Seguranca)* | --- |
+| **ID_Controle_Seguranca** | *referência (Cad_Controle_Seguranca)* | --- |
+
+Mov_Sgsi_Registro
+
+O que prova que a gestão funciona: auditoria interna, análise da direção, falha achada, correção, treinamento.
+
+*Vigência: não.*
+
+*Único: (Tipo, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Sgsi_Registro** | *identificador* | --- |
+| **Tipo** | *enumeração {auditoria_interna, analise_direcao, nao_conformidade, melhoria, treinamento, medicao}* | --- |
+| **Numero** | *inteiro* | --- |
+| **Data** | *data* | --- |
+| **Descricao** | *texto* | --- |
+| **ID_Controle_Seguranca** | *referência (Cad_Controle_Seguranca), opcional* | --- |
+| **ID_Risco_Seguranca** | *referência (Cad_Risco_Seguranca), opcional* | --- |
+| **Causa** | *texto, opcional* | obrigatória na nao_conformidade. |
+| **Acao** | *texto, opcional* | --- |
+| **ID_Usuario_Responsavel** | *referência (Cad_Usuario)* | --- |
+| **Data_Prazo** | *data, opcional* | --- |
+| **Data_Conclusao** | *data, opcional* | --- |
+| **Funcionou** | *booleano, opcional* | a conferência de que a correção resolveu. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+| **Nº** | **Regra** |
+|---|---|
+| **GI1** | Os 93 controles nascem carregados. O que não vale tem justificativa escrita |
+| **GI2** | Controle só passa a **em operação** com prova guardada. Desenho não é prova |
+| **GI3** | A nota do risco é probabilidade vezes impacto, de 1 a 25. De 15 para cima, não se aceita sem tratar; de 8 a 14, trata-se com prazo; abaixo de 8, pode-se aceitar. Os cortes são escolha minha, e a direção aprova |
+| **GI4** | Quem aceita o risco que restou é o dono dele, com nome e data |
+| **GI5** | Falha achada pede causa, correção, prazo e conferência depois. Não se fecha sem conferir |
+| **GI6** | Quem audita não audita o próprio trabalho. Com dois programadores, a auditoria interna é de gente de fora ou de outra área |
+| **GI7** | As rotinas de `Cad_Rotina_Seguranca` e as suas provas alimentam a auditoria. O auditor entra só para ler |
+
+84.11. Cópia de segurança (documento 403)
+
+Cad_Copia_Politica
+
+O que se copia, de quanto em quanto tempo, para onde, e por quanto tempo fica.
+
+*Vigência: sim.*
+
+*Único: (Perfil, Conteudo, Destino, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Copia_Politica** | *identificador* | --- |
+| **Perfil** | *enumeração {padrao, orgao_publico, regulado_bacen}* | --- |
+| **Conteudo** | *enumeração {banco_completo, banco_transacoes, documentos, chaves, configuracao, codigo_fonte}* | documentos: os arquivos do GED, que ficam fora do banco. |
+| **Destino** | *enumeração {mesmo_servidor, segundo_local_brasil, servidor_secundario, cofre_de_chaves}* | --- |
+| **Intervalo_Minutos** | *inteiro* | 1440 é um dia. |
+| **Dias_Guarda** | *inteiro* | --- |
+| **Guarda_Mensal_Meses** | *inteiro* | quantas cópias de fim de mês ficam. |
+| **Nao_Se_Apaga** | *booleano* | verdadeiro: nem o administrador apaga antes do prazo. |
+| **Cifrada** | *booleano* | sempre verdadeiro fora do servidor. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Copia_Execucao
+
+Cada cópia feita.
+
+*Vigência: não.*
+
+*Único: (Identificador).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Copia_Execucao** | *identificador* | --- |
+| **ID_Copia_Politica** | *referência (Cad_Copia_Politica)* | --- |
+| **Identificador** | *código (100)* | o nome do arquivo. |
+| **Banco_Dados** | *enumeração {sqlserver, postgresql, oracle, nao_se_aplica}* | --- |
+| **Data_Hora_Inicio** | *data/hora* | --- |
+| **Data_Hora_Fim** | *data/hora, opcional* | --- |
+| **Tamanho_Bytes** | *número (18,0), opcional* | --- |
+| **Hash_Arquivo** | *código (64), opcional* | --- |
+| **Versao_Chave** | *código (20), opcional* | com que chave foi cifrada. |
+| **Situacao** | *enumeração {em_andamento, feita, conferida, falhou, apagada_no_prazo}* | só conferida vale (CS4). |
+| **Mensagem_Erro** | *texto (1000), opcional* | --- |
+| **Data_Fim_Guarda** | *data* | --- |
+
+Mov_Copia_Restauracao
+
+Cada restauração, de teste ou de verdade.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Copia_Restauracao** | *identificador* | --- |
+| **ID_Copia_Execucao** | *referência (Mov_Copia_Execucao)* | a cópia completa de que se partiu. |
+| **Motivo** | *enumeração {teste, queda, pedido_do_cliente, erro_de_operacao, ataque}* | --- |
+| **Ponto_No_Tempo** | *data/hora, opcional* | até que instante se voltou. |
+| **ID_Usuario_Pediu** | *referência (Cad_Usuario)* | --- |
+| **ID_Usuario_Autorizou** | *referência (Cad_Usuario), opcional* | outra pessoa. No banco do cliente, alguém do cliente. |
+| **Data_Hora_Inicio** | *data/hora* | --- |
+| **Data_Hora_Fim** | *data/hora, opcional* | --- |
+| **Resultado** | *enumeração {conforme, com_falhas}, opcional* | --- |
+| **Minutos_Gastos** | *inteiro, opcional* | --- |
+| **Minutos_Perdidos** | *inteiro, opcional* | --- |
+| **Eliminacoes_Reaplicadas** | *booleano* | verdadeiro depois de apagar de novo o que já tinha sido eliminado (CS9). |
+| **Conferencia** | *texto, opcional* | o que se conferiu: contagem, saldo contábil, última nota. |
+| **ID_Documento_Prova** | *referência (Cad_Documento), opcional* | --- |
+
+| **Nº** | **Regra** |
+|---|---|
+| **CS1** | **Três cópias:** uma no servidor, uma em segundo local no Brasil, e uma no secundário. Órgão público: as três no Brasil |
+| **CS2** | Cópia completa do banco todo dia, e das transações a cada **15 minutos**. Os documentos do GED vão junto, porque ficam fora do banco |
+| **CS3** | A cópia do segundo local **não se apaga** antes do prazo, nem pelo administrador. A conta que a guarda é outra, com segundo fator, e o servidor principal não tem a senha dela |
+| **CS4** | Toda cópia é conferida logo depois de feita. Cópia não conferida não conta |
+| **CS5** | Toda cópia sai do servidor cifrada. A chave é copiada à parte, e **nunca** junto. Sem a chave, a cópia não volta |
+| **CS6** | Falhou uma, avisa. Duas seguidas, ou passou uma hora sem cópia das transações: é incidente, e alguém assume |
+| **CS7** | Restauração de teste a cada **três meses**, em servidor separado, com o tempo medido. A cada mês, uma cópia sorteada é aberta |
+| **CS8** | Restaura-se sempre **ao lado**, e nunca por cima do banco em uso. Conferiu, troca |
+| **CS9** | Dado que o titular mandou apagar some da cópia pelo prazo de guarda. Se uma cópia antiga for restaurada antes, o ERP apaga de novo, por `Mov_Lgpd_Eliminacao`, antes de abrir o banco |
+| **CS10** | Restaurar banco de cliente pede ordem escrita dele. Quem pede não é quem autoriza |
+| **CS11** | **Cópia não é arquivo.** O que a lei manda guardar por anos fica no banco e no GED, com o prazo de cada classe, e não numa cópia velha |
+| **CS12** | Os três bancos seguem a mesma política. Muda a ferramenta. Onde o banco não cifra a cópia (PostgreSQL e Oracle Standard), o arquivo é cifrado antes de sair |
+| **CS13** | Cada cliente num banco separado que se restaura sozinho. No PostgreSQL, a volta a um instante traz o servidor inteiro: por isso, um servidor de banco por cliente, ou restauração ao lado |
+| **CS14** | O registro da cópia também fica fora do banco copiado: se o banco cair, é preciso saber qual cópia usar |
+
+Substitui a parte de cópia da SA33. O ensaio do secundário (HO8) vale como restauração de teste.
+
+85\. Anexo --- Avisos do Motor e a carga do rastreio (documento 405)
+
+85.1. O catálogo dos avisos
+
+
+Cad_Aviso_Motor
+
+O que o Motor confere sozinho e avisa. Avisar não é impedir: o arquivo sai do mesmo jeito.
+
+*Vigência: não.*
+
+*Único: (Codigo_Aviso, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Aviso_Motor** | *identificador* | --- |
+| **Codigo_Aviso** | *código (20)* | Ex.: `BK03`. |
+| **Obrigacao** | *código (40)* | A família da obrigação, como em `Cad_Transmissao_Familia.Nome`. Ex.: `efd_icms_ipi`. |
+| **Grupo** | *código (20)* | O bloco ou registro. Ex.: `bloco_k`. |
+| **Titulo** | *texto (150)* | --- |
+| **Mensagem** | *texto (500)* | O que o usuário lê, com o que fazer. |
+| **Condicao** | *texto (1000)* | Quando dispara, em português. O programa segue esta frase. |
+| **Entidade_Registro** | *texto (200)* | A entidade do registro para onde o aviso leva. |
+| **Momento** | *enumeração {ao_gravar, antes_de_gerar}* | `ao_gravar`: na tela, na hora. `antes_de_gerar`: na conferência do mês. |
+| **Escopo** | *enumeração {competencia, arquivo_em_preparo, em_aberto}* | Revisão 114 (documento 407): o que a consulta olha. `competencia`: um mês. `arquivo_em_preparo`: o livro ainda não transmitido. `em_aberto`: a data de hoje. |
+| **Efeito** | *enumeração {avisa, exige_justificativa}* | `exige_justificativa`: a pessoa escreve por que mantém. A empresa pode endurecer; nunca impede. |
+| **Ativo** | *booleano* | Desligar também fica na trilha. |
+| **Fonte** | *texto (255)* | A resposta do FAQ, do Guia ou a decisão. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+| **Nº** | **Regra** |
+|---|---|
+| **AV1** | O Motor roda os avisos em dois momentos: ao gravar o registro e na conferência antes de gerar o arquivo. Os dois usam a mesma consulta |
+| **AV2** | Cada aviso achado vira uma linha em `Mov_Processo_Inconsistencia`, do tipo `aviso`, ligada ao registro. Enquanto está aberta, não se repete |
+| **AV3** | A cada conferência o Motor confere de novo. Se a condição sumiu, ele fecha como `deixou_de_existir` |
+| **AV4** | **Aviso não impede o arquivo.** Com `exige_justificativa`, a pessoa escreve por que mantém, e o texto fica na trilha |
+| **AV5** | Antes de gerar, a tela mostra quantos avisos estão abertos no mês, por grupo |
+| **AV6** | Aviso novo é linha no catálogo mais a consulta no programa. Linha sem consulta é erro de instalação, e a conferência do pacote acusa |
+| **AV7** | Aviso de escopo `arquivo_em_preparo` grava como competência o último mês do livro. O de escopo `em_aberto` deixa a competência vazia |
+
+85.2. A carga do rastreio
+
+| **Nº** | **Regra** |
+|---|---|
+| **GR1** | O catálogo `Cad_Rastreio_Relacao` sai do dicionário por programa, e é refeito a cada revisão. Campo de referência novo entre registros de negócio entra sozinho |
+| **GR2** | É nó o movimento e o cadastro que nasce de um fato (bem do ativo, contrato, obra, ata, derivativo). **Não é nó** o cadastro de apoio (produto, cliente, conta, município), nem a tabela técnica |
+| **GR3** | O item de um documento só ganha a ligação `compoe` com o cabeçalho quando o item participa de outra relação. Sem isso, a nota não chegaria ao estoque, que se liga pelo item |
+| **GR4** | A mesma ligação pode vir por dois campos (o título aponta a guia, e a guia aponta o título). O motor grava **uma** aresta: mesma origem, mesmo destino e mesma natureza não se repetem |
+| **GR5** | Dois campos contrários entre as mesmas entidades não são erro: o título recebido gera o repasse, e o repasse gera outro título |
+| **GR6** | Referência genérica cujo valor não tem registro (`avulso`, `manual`, `outro`) não gera aresta |
+| **GR7** | Conta que soma muitos registros (apuração, fechamento de estoque, saldo contábil) é `informada_pelo_modulo`: só ele sabe quanto cada um contribuiu |
+| **GR8** | Teste de cada versão: toda linha do catálogo tem de apontar entidade e campo que existem, e a consulta de cada uma tem de rodar no banco |
+
+85.3. Parâmetros da revisão 114 (documento 407)
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `parametro_vigente` | `grande_porte_ativo_total` (decimal), `grande_porte_receita_bruta` (decimal) |
+
+86\. Anexo --- Documento 410: agenda da produção (revisão 115)
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `agenda_dias_congelados` | inteiro | 2 | Fase confirmada que começa em até tantos dias não sai do lugar (AG8) |
+| `agenda_dias_antes_material` | inteiro | 1 | Quantos dias antes da fase o material precisa estar na mão (AG7) |
+| `expedicao_dias_separacao` | inteiro | 1 | Dias úteis entre o fim da produção e a saída (AG6) |
+| `manutencao_dias_media_uso` | inteiro | 90 | Quantos dias de leitura entram na média de uso da máquina (AG9) |
+
+Domínio `parametro_vigente`. Os quatro valores são provisórios: são meus, e cada empresa muda.
+
+87\. Anexo --- Documento 412: código do produto em cada parceiro (revisão 115)
+
+
+Cad_Produto_Codigo_Parceiro
+
+Como cada cliente e cada fornecedor chama o nosso produto. O programa de entregas da montadora só traz o código dela.
+
+*Vigência: sim.*
+
+*Único: (ID_Participante, Codigo_Parceiro, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Produto_Codigo_Parceiro** | *identificador* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Codigo_Parceiro** | *código (60)* | Na NF-e do fornecedor é o cProd. |
+| **Descricao_Parceiro** | *texto (150), opcional* | --- |
+| **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida), opcional* | A unidade que ele usa. |
+| **Fator_Conversao** | *número, opcional* | Quantas unidades nossas cabem em uma dele. Vazio vale 1. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+88\. Anexo --- Documento 413: modelo, cor, tamanho e etiqueta (revisão 115)
+
+
+Cad_Grade_Tamanho
+
+A lista de tamanhos: P a GG, 36 a 48, 33 a 44.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Grade_Tamanho** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (100)* | --- |
+| **Ativo** | *booleano* | --- |
+
+Cad_Grade_Tamanho_Item
+
+Cada tamanho da lista, na ordem.
+
+*Vigência: não.*
+
+*Único: (ID_Grade_Tamanho, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Grade_Tamanho_Item** | *identificador* | --- |
+| **ID_Grade_Tamanho** | *referência (Cad_Grade_Tamanho)* | --- |
+| **Codigo** | *código (10)* | P, M, G, 38. |
+| **Sequencia** | *número* | A ordem na tela e na etiqueta. |
+
+Cad_Cor
+
+As cores e estampas.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Cor** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (100)* | --- |
+| **Codigo_Padrao** | *código (30), opcional* | A referência de uma cartela de cores. |
+| **Ativo** | *booleano* | --- |
+
+Cad_Produto_Modelo
+
+A referência: a peça antes de escolher cor e tamanho. Uma camisa em 5 cores e 6 tamanhos é um modelo e 30 produtos.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Produto_Modelo** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (150)* | --- |
+| **ID_Temporada** | *referência (Cad_Temporada), opcional* | A coleção. |
+| **ID_Grade_Tamanho** | *referência (Cad_Grade_Tamanho)* | --- |
+| **ID_Classificacao_NCM** | *referência (Cad_Classificacao_Mercadoria), opcional* | Copiada para cada produto. |
+| **ID_Pais_Origem** | *referência (Cad_Pais), opcional* | Vai na etiqueta. |
+| **Cuidado_Lavagem** | *código (20), opcional* | Os cinco cuidados da etiqueta, pela norma NM ISO 3758. |
+| **Cuidado_Alvejamento** | *código (20), opcional* | --- |
+| **Cuidado_Secagem** | *código (20), opcional* | --- |
+| **Cuidado_Passadoria** | *código (20), opcional* | --- |
+| **Cuidado_Limpeza_Profissional** | *código (20), opcional* | --- |
+| **Exige_Etiqueta_Textil** | *booleano* | Verdadeiro quando 80% ou mais da massa é fibra têxtil (Portaria Inmetro 118/2021). |
+| **Status** | *enumeração {em_criacao, aprovado, encerrado}* | Só o aprovado gera ordem. |
+
+Cad_Produto_Variante
+
+Liga cada produto do estoque ao modelo, à cor e ao tamanho. O produto continua com o próprio código, GTIN, saldo e imposto.
+
+*Vigência: não.*
+
+*Único: (ID_Produto_Modelo, ID_Cor, ID_Grade_Tamanho_Item, Qualidade).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), chave primária compartilhada* | --- |
+| **ID_Produto_Modelo** | *referência (Cad_Produto_Modelo)* | --- |
+| **ID_Cor** | *referência (Cad_Cor)* | --- |
+| **ID_Grade_Tamanho_Item** | *referência (Cad_Grade_Tamanho_Item)* | --- |
+| **Qualidade** | *enumeração {primeira, segunda}* | A peça com defeito leve é outro produto, com outro preço. |
+
+Cad_Produto_Modelo_Fibra
+
+A composição que vai na etiqueta. Cada parte soma 100.
+
+*Vigência: não.*
+
+*Único: (ID_Produto_Modelo, Parte, Fibra).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Modelo_Fibra** | *identificador* | --- |
+| **ID_Produto_Modelo** | *referência (Cad_Produto_Modelo)* | --- |
+| **Parte** | *código (30)* | corpo, forro, detalhe. |
+| **Fibra** | *texto (60)* | O nome em português: algodão, poliéster. |
+| **Percentual** | *número* | Em massa. |
+
+Cad_Produto_Modelo_Pacote
+
+A grade fechada: a caixa que o lojista compra com tamanhos já combinados.
+
+*Vigência: não.*
+
+*Único: (ID_Produto_Modelo, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Modelo_Pacote** | *identificador* | --- |
+| **ID_Produto_Modelo** | *referência (Cad_Produto_Modelo)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (100)* | --- |
+| **Ativo** | *booleano* | --- |
+
+Cad_Produto_Modelo_Pacote_Item
+
+Quantas peças de cada tamanho. Sem cor, vale para a cor que o cliente escolher.
+
+*Vigência: não.*
+
+*Único: (ID_Modelo_Pacote, ID_Cor, ID_Grade_Tamanho_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Modelo_Pacote_Item** | *identificador* | --- |
+| **ID_Modelo_Pacote** | *referência (Cad_Produto_Modelo_Pacote)* | --- |
+| **ID_Cor** | *referência (Cad_Cor), opcional* | --- |
+| **ID_Grade_Tamanho_Item** | *referência (Cad_Grade_Tamanho_Item)* | --- |
+| **Quantidade** | *número* | --- |
+
+89\. Anexo --- Documento 416: parâmetros do produto vencido e da consignação (revisão 115)
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `vencido_exige_aprovacao` | booleano | verdadeiro | A decisão sobre o lote vencido espera a aprovação de outra pessoa (VC10) |
+| `consignacao_dias_aviso` | inteiro | 30 | Quantos dias antes do prazo da consignação o ERP avisa (CG17) |
+
+Domínio `parametro_vigente`. Cada empresa muda.
+
+90\. Anexo --- Documento 415: localização e parâmetros da rota (revisão 115)
+
+
+Cad_Cep_Localizacao
+
+O ponto de cada CEP no mapa. Serve para o endereço que ainda não tem ponto próprio. É a média dos endereços daquele CEP no cadastro do IBGE.
+
+*Vigência: sim.*
+
+*Único: (Cep, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Cep_Localizacao** | *identificador* | --- |
+| **Cep** | *código (8)* | --- |
+| **Latitude** | *número* | --- |
+| **Longitude** | *número* | --- |
+| **ID_Municipio** | *referência (Cad_Municipio), opcional* | --- |
+| **Quantidade_Enderecos** | *número, opcional* | Quantos endereços entraram na média. |
+| **Raio_Km** | *número, opcional* | A distância do ponto ao endereço mais longe daquele CEP. CEP único de cidade pequena tem raio grande, e a rota avisa. |
+| **Fonte** | *texto (120)* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `rota_raio_juntar_km` | inteiro | 15 | Até quantos km um endereço é vizinho do outro (PE7) |
+| `rota_economia_minima_percentual` | inteiro | 50 | Fora do raio, só junta quando poupa ao menos esta parte da viagem separada (PE12) |
+| `rota_fator_distancia_percentual` | inteiro | 130 | A rua é mais longa que a linha reta. 130 quer dizer 30% a mais |
+| `rota_velocidade_cidade_kmh` | inteiro | 25 | Os primeiros 20 km de cada trecho |
+| `rota_velocidade_estrada_kmh` | inteiro | 60 | O que passa de 20 km em cada trecho |
+| `rota_minutos_parada` | inteiro | 20 | Quanto demora cada parada |
+| `rota_maximo_minutos` | inteiro | 480 | Tamanho da viagem |
+| `rota_maximo_paradas` | inteiro | 20 | Quantas paradas cabem na viagem |
+| `rota_volta_filial` | booleano | verdadeiro | O caminhão volta para a filial |
+
+Domínio `parametro_vigente`. Os valores são iniciais. Cada empresa ou filial põe o seu, com a sua data de início, sem programador. Na tela da rota, a pessoa pode ainda mudar os valores só para aquela sugestão.
+
+91\. Anexo --- Documento 418: horário de recebimento e acesso ao endereço (revisão 116)
+
+
+Cad_Participante_Endereco_Recebimento
+
+Em que dias e horas o endereço recebe ou entrega mercadoria. Quem fecha para o almoço tem duas linhas no dia. Endereço sem nenhuma linha recebe a qualquer hora, e a rota mostra que ninguém cadastrou.
+
+*Vigência: sim.*
+
+*Único: (ID_Endereco, Dia_Semana, Hora_Inicio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Recebimento** | *identificador* | --- |
+| **ID_Endereco** | *referência (Cad_Participante_Endereco)* | --- |
+| **Dia_Semana** | *enumeração {segunda, terca, quarta, quinta, sexta, sabado, domingo, feriado}* | `feriado`: só para quem recebe em feriado. Sem ela, o feriado do município, do Estado ou do país é dia sem recebimento (HR2). |
+| **Hora_Inicio** | *código (5)* | No formato `HH:MM`. |
+| **Hora_Fim** | *código (5)* | No formato `HH:MM`. A descarga inteira tem de caber antes dela (HR3). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Participante_Endereco_Acesso
+
+O que o caminhão encontra ao chegar: se precisa agendar, quanto demora e que tamanho entra.
+
+*Vigência: sim.*
+
+*Único: (ID_Endereco, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acesso** | *identificador* | --- |
+| **ID_Endereco** | *referência (Cad_Participante_Endereco)* | --- |
+| **Exige_Agendamento** | *booleano* | Verdadeiro: sem hora marcada, a entrega não entra na rota (HR4). |
+| **Dias_Antecedencia_Agendamento** | *número, opcional* | Com quantos dias tem de ser marcado. |
+| **Minutos_Parada** | *número, opcional* | Quanto demora aqui. Vazio: vale o parâmetro `rota_minutos_parada`. |
+| **Comprimento_Maximo_M** | *número, opcional* | O maior caminhão que manobra ou encosta. Vazio: sem limite. |
+| **Largura_Maxima_M** | *número, opcional* | --- |
+| **Altura_Maxima_M** | *número, opcional* | --- |
+| **Peso_Bruto_Maximo_Kg** | *número, opcional* | Peso do veículo mais a carga que ele pode levar. |
+| **Observacao** | *texto (300), opcional* | Doca, portaria, documento que pedem na entrada. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `rota_minuto_saida` | inteiro | 420 | A hora mais cedo em que o caminhão sai, em minutos desde a meia-noite. 420 são 7 horas |
+| `rota_minutos_recarga` | inteiro | 30 | Entre uma viagem e outra do mesmo caminhão |
+| `rota_tolerancia_agendamento_minutos` | inteiro | 30 | Quanto antes ou depois da hora marcada o cliente ainda recebe |
+| `agendamento_dias_aviso` | inteiro | 2 | Quantos dias antes do prazo do cliente o ERP cobra o agendamento |
+| `veiculo_dias_aviso_autorizacao` | inteiro | 30 | Quantos dias antes de vencer o ERP avisa da autorização do veículo |
+
+Domínio `parametro_vigente`. Valor geral, por empresa ou por filial.
+
+92\. Anexo --- Documento 420: garantia do produto (revisão 117)
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `garantia_dias_conserto` | inteiro | 30 | Prazo para consertar (Código de Defesa do Consumidor, art. 18, § 1º). A política do produto pode ter outro (GA5) |
+| `garantia_dias_aviso_conserto` | inteiro | 7 | Quantos dias antes de vencer o prazo o ERP avisa |
+| `garantia_dias_aviso_remessa` | inteiro | 10 | Quantos dias antes de acabar a isenção da peça com defeito o ERP avisa |
+| `garantia_peca_percentual` | decimal | 10 | Valor da peça com defeito na nota de entrada, sobre o preço da peça nova (Convênio ICMS 27/07) |
+| `garantia_dias_remessa_isenta` | inteiro | 30 | Dias, depois do fim da garantia, em que a peça volta ao fabricante sem ICMS (Convênio ICMS 27/07) |
+| `garantia_conta_resultado` | texto | despesa_venda | `despesa_venda` ou `custo_venda`: onde a provisão aparece na DRE |
+| `garantia_taxa_mensal` | decimal | 0 | Juro do valor presente. Zero: não desconta (GA10) |
+
+Domínio `parametro_vigente`. Valor geral, por empresa ou por filial. Os dois do convênio aceitam o Estado na `Chave`.
+
+93\. Anexo --- Documento 421: numeração e parâmetros (revisão 117)
+
+
+Cad_Numerador
+
+O próximo número de cada tipo de documento interno.
+
+*Vigência: não.*
+
+*Único: (Tipo_Documento, ID_Empresa, ID_Filial, Ano).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Numerador** | *identificador* | --- |
+| **Tipo_Documento** | *enumeração {pedido_compra, cotacao_compra, cotacao_venda, pedido_venda, ordem_producao, ordem_servico, embarque, inventario, contrato, chamado, transferencia, reembolso_garantia, remessa}* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | Vazia: a empresa inteira usa a mesma sequência. |
+| **Ano** | *número, opcional* | Preenchido quando a sequência recomeça todo ano. |
+| **Prefixo** | *código (10), opcional* | --- |
+| **Digitos** | *número* | Zeros à esquerda. |
+| **Proximo_Numero** | *número* | --- |
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `parcela_faturamento_parcial` | texto | proporcional | `proporcional` ou `em_ordem`: como a parcela do pedido se divide entre as notas (PN2) |
+| `parcela_valor_alem_pedido` | texto | primeira | `primeira` ou `todas`: onde entra o IPI, o ICMS-ST e o frete que o pedido não tinha (PN3) |
+| `parcela_vencida_na_emissao` | texto | data_emissao | `data_emissao` ou `mesmo_prazo`: quando a nota sai depois do vencimento da parcela (PN4) |
+| `receita_momento` | texto | entrega | `embarque` ou `entrega`: quando a venda vira receita na contabilidade (EN4) |
+| `entrega_dias_sem_retorno` | inteiro | 3 | Dias depois da chegada prevista em que o ERP cobra a confirmação |
+| `remessa_dias_aviso` | inteiro | 15 | Dias antes do prazo de volta em que o ERP avisa |
+| `transferencia_dias_transito` | inteiro | 15 | Dias em trânsito até o ERP cobrar a chegada |
+| `inventario_por_lote` | booleano | verdadeiro | Conta produto com lote, lote por lote |
+
+Domínio `parametro_vigente`. Valor geral, por empresa ou por filial.
+
+94\. Anexo --- Documento 423: conteúdo de importação (revisão 118)
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `fci_quantidade` | texto | consumo_real | `consumo_real` ou `receita`: de onde sai a quantidade de cada insumo (FI4) |
+| `fci_periodos_atras` | inteiro | 2 | O penúltimo período de apuração (FI3) |
+| `fci_pontos_aviso` | decimal | 2 | A quantos pontos de 40% e de 70% o ERP avisa (FI9) |
+| `fci_reaproveita` | booleano | verdadeiro | A ficha antiga volta a valer quando a faixa volta (FI8) |
+| `fci_dias_retorno` | inteiro | 1 | Dias até cobrar a resposta do arquivo enviado. A Fazenda leva de 1 a 2 horas |
+
+Domínio `parametro_vigente`. Valor geral, por empresa ou por filial. O módulo é `conteudo_importacao`, em `modulo_fiscal_opcional`, e nasce **desligado**. A família de transmissão é `fci`. O domínio `unidade_fci` traz as 67 abreviaturas do manual.
+
+95\. Anexo --- Documento 425: qualidade (revisão 119)
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `qualidade_dias_sem_decisao` | inteiro | 5 | Dias com a mercadoria separada e sem destino até o ERP avisar (QL6) |
+| `qualidade_dias_inspecao` | inteiro | 2 | Dias com a inspeção sem resultado até o ERP avisar (QL2) |
+| `qualidade_reincidencia_vezes` | inteiro | 3 | Quantas vezes o mesmo defeito, no mesmo produto, pedem ação corretiva (QL9) |
+| `qualidade_reincidencia_dias` | inteiro | 180 | Em quantos dias (QL9) |
+| `qualidade_nota_meses` | inteiro | 12 | Quantos meses entram na nota do fornecedor (QL15) |
+| `qualidade_sem_homologacao` | texto | avisa | `nada`, `avisa` ou `justifica`: comprar de fornecedor não homologado (QL17) |
+| `qualidade_instrumento_vencido` | texto | justifica | `avisa`, `justifica` ou `impede`: medir com instrumento sem calibração válida (QL13) |
+| `qualidade_dias_aviso_calibracao` | inteiro | 30 | Quantos dias antes de vencer o ERP avisa (QL13) |
+
+Domínio `parametro_vigente`. Valor geral, por empresa ou por filial. O módulo é `qualidade` e nasce **desligado**. A não conformidade não depende dele (QL1). O domínio `defeito_qualidade` é aberto: cada empresa cadastra os seus.
+
+96\. Anexo --- Documento 427: requisição de compra (revisão 120)
+
+| **Parâmetro** | **Tipo** | **Valor** | **Para quê** |
+|---|---|---|---|
+| `requisicao_dias_soma_alcada` | inteiro | 30 | Pedidos parecidos dos últimos dias somam para escolher quem aprova (RQ6) |
+| `requisicao_dias_validade_preco` | inteiro | 180 | Até quando a última compra serve de estimativa (RQ4) |
+| `requisicao_dias_validade` | inteiro | 90 | Aprovada e não comprada depois disso: a pessoa confirma de novo (RQ11) |
+| `requisicao_dias_juntar` | inteiro | 7 | Necessidades do mesmo produto nesses dias entram na mesma cotação (RQ9) |
+| `requisicao_dias_aprovar` | inteiro | 2 | Dias parada na aprovação até o ERP avisar |
+| `requisicao_dias_comprar` | inteiro | 5 | Dias aprovada e sem comprador trabalhando até o ERP avisar |
+| `requisicao_nivel_familia` | texto | Família | O nome do agrupamento que conta como «mesma família» (RQ6) |
+| `requisicao_regularizacoes_mes` | inteiro | 3 | Quantas regularizações de um centro de custo, em 30 dias, geram aviso (RQ14) |
+| `requisicao_sugestao` | texto | pedido | `pedido` ou `requisicao`: o que nasce da sugestão de compra aceita (RQ13) |
+| `requisicao_busca_outras_filiais` | booleano | verdadeiro | Antes de comprar, o ERP oferece o que sobra nas outras filiais (RQ3) |
+
+Domínio `parametro_vigente`. Valor geral, por empresa ou por filial. O módulo é `requisicao_compra` e nasce **desligado**.

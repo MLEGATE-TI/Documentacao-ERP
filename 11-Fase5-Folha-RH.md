@@ -9,6 +9,32 @@ risco e segurança do trabalho, compliance eSocial (envio de eventos e
 caixa de mensagens), transparência salarial (Lei 14.611/2023), categoria
 sindical e benefícios, portal do colaborador e tabela salarial*
 
+*Revisão 54 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): sem entidade nova. Únicos declarados onde faltavam.*
+
+*Revisão 53 --- consolidação da revisão 115 do dicionário (documentos 410 a 416; D-N1035 a D-N1051): **1 entidade nova**, `Cad_Temporario_Tomado`: o temporário na empresa que contrata (anexo, seção 52).*
+
+*Revisão 52 --- consolidação da revisão 97 do dicionário (documentos 358, 359 e 361; D-N953 a D-N959): **19 entidades novas**: regime próprio, teto remuneratório, repasse, certidão de tempo e compensação previdenciária (Comprev). **7 campos novos** em quatro entidades que já existiam. Regras **SV1 a SV19, IN9 a IN17, PV10 a PV14 e CV1 a CV16**. O modelo passa a **201 verbas**, 88 delas do setor público. A lista está nos anexos, seções 50 e 51.*
+
+*Revisão 51 --- consolidação da revisão 96 do dicionário (documentos 355 e 356; D-N947 a D-N952): **34 entidades novas** e **370 campos novos**: trabalhador sem vínculo e estágio, acidente (CAT), exame ocupacional e toxicológico, riscos (S-2240), EPI, inventário de riscos do PGR, avisos com confirmação, insalubridade e periculosidade. Regras **SG1 a SG12, PR1 a PR14 e IP1 a IP18**. As verbas do modelo passam a 113. A lista está nos anexos, seções 48 e 49.*
+
+*Revisão 50 --- consolidação da revisão 93 do dicionário (documentos 344, 345 e 346; D-N932 a D-N942): **15 entidades novas**: o pagamento do mês (S-1210), o fechamento do mês (S-1299 e S-1298), o reembolso médico, a residência fiscal no exterior, a isenção por moléstia grave e as escolhas do contador. O consignado ganha a reserva no adiantamento, os encargos do atraso e o diretor com FGTS. O desconto simplificado passa a valer no 13º. Regras **PG1 a PG14**, **FM1 a FM4**, **CT1 a CT4** e **CN10 a CN12**. As listas estão no anexo, seção 47.*
+
+*Revisão 49 --- consolidação da revisão 92 do dicionário (documentos 340 e 342; D-N921 a D-N931): **16 entidades novas**: a folha por trabalhador e por data de pagamento, as diferenças de meses anteriores, o outro emprego, a convocação do intermitente, o empréstimo consignado, os lançamentos da folha e os casos de teste. A `Formula` da verba passa a ter linguagem própria; entra a carga inicial de **110 verbas**, com férias, 13º, rescisão, provisão e custo da empresa. Regras **VF1 a VF9**, **CN1 a CN9**, **IT1**, **FF1 a FF19**, **FP1 a FP8** e **PV1 a PV9**. As listas estão nos anexos, seções 45 e 46.*
+
+*Revisão 48 --- consolidação da revisão 91 do dicionário (documento 339; D-N918 a D-N920): **10 entidades novas**: afastamento, licenças maternidade e paternidade, cessão, desligamento, recebedores no óbito e reintegração. O vínculo e a ficha perdem 12 campos para elas; os 60 dias da mesma doença contam do **término** do afastamento anterior; entram as cargas das **Tabelas 18 e 19** do eSocial. Regras **AF1 a AF10**, **LP1 a LP5**, **CE1**, **CE2**, **DE1 a DE4**, **RE1** e **RE2**. A lista está no anexo, seção 44.*
+
+*Revisão 47 --- consolidação da revisão 90 do dicionário (documentos 336 e 337; D-N912 a D-N917): **10 entidades novas**: o contrato com vigência, a alteração a informar ao eSocial, o temporário do serviço público e o benefício do aposentado e do pensionista. O vínculo perde 15 campos para `Cad_Vinculo_Contrato`; a folha se separa em **ativos e inativos**; a regra da **EC 141** é corrigida. Regras **AT1 a AT16** e **IN1 a IN8**. A lista está nos anexos, seções 42 e 43.*
+
+*Revisão 46 --- consolidação da revisão 89 do dicionário (documento 334; D-N909 a D-N911): **19 entidades com vigência ganham chave e trava de período; campos novos: `Cad_Rh_Plano_Acao_Equidade.Numero_Meta`, `Cad_Rh_Beneficio_Valor.Idade_Inicial`, `Cad_Rh_Beneficio_Valor.Idade_Final`, `Cad_Rh_Pensao_Alimenticia.ID_Participante_Recebedor`**. A lista está no anexo, seção 41.*
+
+*Revisão 45 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Campo novo: `Mov_Esocial_Evento.ID_Empresa`. A lista completa está no anexo, seção 40.*
+
+*Revisão 44 --- consolidação da revisão 83 do dicionário (documento 322; D-N885 a D-N887): **nenhuma entidade nem campo novo**. Entra a **regra FO2** (anexo, seção 39): o evento do eSocial só vai ao envio depois das regras «só vale se» e quando o tipo de evento da ficha manda; a retificação e a exclusão são decididas pelo RH, que passa o motivo ao motor.*
+
+*Revisão 43 --- consolidação da revisão 82 do dicionário (documento 320; D-N882 e D-N883): **nenhuma entidade nem campo novo**. Entra a **regra BE7** (anexo, seção 38): o RH processa e aprova a folha, o **Financeiro transmite** ao banco e é o único que vê conta e canal; o arquivo de pagamento ao banco **não é canal de comunicação**, e a FE1 **não o alcança** (Q320-5).*
+
+*Revisão 42 --- consolidação da revisão 81 do dicionário (documentos 317 e 318; D-N878 a D-N880): **nenhuma entidade nem campo novo**. Entra a **regra FE1** (anexo, seção 37): a folha **não pede** envio de holerite nem de dado sensível por **canal nenhum** (e-mail ou WhatsApp); a regra que estava no motor de WhatsApp (MS4) é **da folha**, porque a regra fica no emissor e nunca no mensageiro.*
+
 *Revisão 41 --- consolidação da revisão 72 do dicionário (documentos 270, 274 e 265 e D-N777: Q270-8, Q270-9, Q270-10 e Q274-1): **2 entidades novas** (anexo, seção 36: as Tabelas 12 e 22 do eSocial, com vigência) e as regras de importação RM3, RM10, RM11 e RL7 aplicadas (sem campo novo).*
 
 *Revisão 40 --- consolidação da revisão 68 do dicionário (documentos 275, 276 e 277 (D-N752 a D-N761): tudo que tem validade vira parâmetro com vigência; EC 141/2026 e NT 07/2026; perda do DSR decidida pelo RH; cota de abono; histórico e ambiente de envio do eSocial): 3 entidades novas (anexo, seção 35: `Cad_Rh_Parametro_Abono`, `Mov_Esocial_Historico_Pedido` e `Mov_Esocial_Historico_Evento`); 7 entidades existentes alteradas (`Cad_Vinculo_Emprego` com `Novo_Cpf` e `Cpf_Desvinculado` e o valor `ec141_art8` em `Motivo_Exclusao_Jornada`; `Cad_Vinculo_Horario_Contratual` com `ID_Tipo_Jornada` e `ID_Tempo_Parcial` no lugar das enumerações; `Cad_Rh_Parametro_Dsr` com os critérios de atraso, a tolerância, o máximo de DSR perdidos e o regime; `Cad_Rh_Parametro_Jornada` com `ID_Cargo` e `Horas_Semanais_Padrao`; `Mov_Rh_Ponto_Abono` com `ID_Ficha_Evento`; `Mov_Rh_Dsr_Perda_Confirmacao` com os atrasos, a quantidade e a justificativa; `Mov_Esocial_Evento` com `ID_Ambiente_Envio`; as datas e listas escritas em regra passam a citar parâmetro de `Cad_Parametro_Vigente`, documento 01, seção 42); 9 domínios novos de `Cad_Classe_Sistema` (anexo, seção 35.4). A regra permanente: a validade se compara com a data de referência do fato (admissão, alteração, competência), nunca com a de hoje; sem parâmetro vigente a validação falha com ocorrência, nunca com padrão escondido.*
@@ -471,6 +497,8 @@ liderança de um cargo podem ser revisados, nova versão nunca
 sobrescreve, preservando o histórico de quem foi classificado sob qual
 versão.*
 
+*Único: (ID_Empresa, Nome) quando versão vigente.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Cargo** | *identificador* | --- |
@@ -479,6 +507,9 @@ versão.*
 | **Nome** | *texto* | Nome do cargo na empresa --- ex.: \"Analista Fiscal Pleno\". |
 | **ID_Cbo** | *referência (Cad_Classe_Sistema, domínio = cbo, opcional)* | Migrado de Cad_Participante_Historico_Cargo (Fase 0, revisão 31) --- o código da Classificação Brasileira de Ocupações correspondente, exigido pelo evento de admissão do eSocial (S-2200). Revisão 13 (documento 75): obrigatório quando o cargo vai no S-2200 (exceto cargo em comissão por nomeação). |
 | **Nivel_Lideranca** | *booleano* | Migrado de Cad_Participante_Historico_Cargo (Fase 0, revisão 31) --- verdadeiro quando este cargo, nesta janela de vigência, é de liderança/gerência/chefia, usado pelo relatório de transparência salarial da Lei 14.611/2023 (seção 15). |
+| **Descricao_Atividades** | *texto (999), opcional* | Revisão 96 (documento 355): dscAtivDes do S-2240: o que a pessoa faz, com verbos no infinitivo. Vazio: o ERP avisa antes de abrir a exposição. |
+| **Exige_Toxicologico** | *booleano* | Revisão 96 (documento 355): motorista profissional de carga ou de passageiros (CLT, art. 168, §§ 6º e 7º). Padrão falso. |
+| **Uso_Motocicleta** | *enumeração {nao_usa, via_publica, so_interno_ou_eventual}* | Revisão 96 (documento 356): via_publica gera periculosidade (CLT, art. 193, § 4º; NR-16, anexo V). so_interno_ou_eventual pede o laudo que afasta. Padrão nao_usa. |
 | **ID_Categoria_Sindical** | *referência (Cad_Rh_Categoria_Sindical, seção 16, opcional)* | Adicionado nesta revisão (9), pedido pela especificação de dissídio coletivo (seção 16, abaixo): preenchido só quando ESTE cargo tem enquadramento sindical diferente do padrão da filial --- Alberto: \"pode ter um grupo de colaboradores, pela função pode ter um outro sindicato, não é comum mas pode acontecer\". Vazio na grande maioria dos cargos, que seguem o padrão da filial (Cad_Filial.ID_Categoria_Sindical_Padrao, Fase 0); quando preenchido, prevalece sobre o padrão da filial --- mesmo princípio \"mais específico vence o mais genérico\" já usado no Motor de Regras (Fase 0, seção 8). Revisão 15 (D-N233): a função também pode ter enquadramento próprio (Cad_Rh_Funcao.ID_Categoria_Sindical) e, quando tem, prevalece sobre o do cargo. |
 | **ID_Grupo_Tabela_Salarial** | *referência (Cad_Rh_Tabela_Salarial_Grupo, seção 19, opcional)* | Adicionado nesta revisão (10), pedido por Alberto (\"podemos ter uma tabela salario, que tem os cargos, e steps salariais\"): classifica este cargo dentro de um grupo ocupacional da tabela salarial da empresa (ex.: executivos/diretoria, administrativo, universitários, operacional) --- vazio quando a empresa não usa tabela salarial, ou quando este cargo específico fica fora dela. A classificação em grupo é só organizacional: os steps e seus valores (Cad_Rh_Tabela_Salarial_Step, seção 19) são definidos por CARGO, não por grupo --- Alberto foi explícito: \"um cargo pode ter 7 steps e outro só 2\". |
 | **Fundamento_Legal** | *texto, opcional* | Adicionado nesta revisão (12), da pesquisa sobre servidor estatutário (seção 20): a lei que criou o cargo --- relevante para plano de cargos e carreira de servidor estatutário (ex.: \"Lei Municipal nº X/ano\"), mas campo genérico, não exclusivo do regime estatutário --- qualquer cargo CLT pode preenchê-lo se a Mlegate quiser rastrear a origem legal. |
@@ -523,9 +554,14 @@ cobrindo o ciclo de vida; mesmo critério já usado em Cad_Obra (Fase 0).*
                                                                                si, que pode ser reaproveitado por várias vagas com
                                                                                nomes de anúncio diferentes.
 
-  **Tipo_Vinculo_Previsto**                *enumeração (mesmo domínio de       O tipo de vínculo previsto para esta vaga, inclusive
-                                           Cad_Vinculo_Emprego.Tipo_Vinculo,   pro_labore --- informativo; o Tipo_Vinculo definitivo
-                                           seção 3)*                           só se fixa na admissão (Cad_Vinculo_Emprego).
+  **Tipo_Vinculo_Previsto**                *enumeração {clt, estagio,          O tipo de vínculo previsto para esta vaga, inclusive
+                                           terceirizado, autonomo,             pro_labore --- informativo; o Tipo_Vinculo definitivo
+                                           intermitente, safrista, cooperado,  só se fixa na admissão (Cad_Vinculo_Emprego). Revisão
+                                           outro, pro_labore,                  117: os valores aceitos passam a ser escritos.
+                                           estatutario_efetivo,
+                                           cargo_comissionado,
+                                           temporario_administrativo,
+                                           inativo_estatutario}*
 
   **Quantidade_Posicoes**                  *número*                            Quantas posições esta vaga cobre --- mesmo raciocínio
                                                                                já citado no Documento Analítico e em
@@ -805,11 +841,14 @@ checklist já aplicado a uma contratação em andamento.*
                                                                           carteira de trabalho, diploma, exame
                                                                           admissional, antecedentes.
 
-  **Tipo_Vinculo_Aplicavel**          *enumeração (mesmo domínio de       Vazio = aplicável a qualquer tipo de
-                                      Cad_Vinculo_Emprego.Tipo_Vinculo,   vínculo; preenchido = documento
-                                      opcional)*                          específico daquele tipo (ex.: um
-                                                                          documento societário só faz sentido para
-                                                                          pro_labore).
+  **Tipo_Vinculo_Aplicavel**          *enumeração {clt, estagio,          Vazio = aplicável a qualquer tipo de
+                                      terceirizado, autonomo,             vínculo; preenchido = documento
+                                      intermitente, safrista, cooperado,  específico daquele tipo (ex.: um
+                                      outro, pro_labore,                  documento societário só faz sentido para
+                                      estatutario_efetivo,                pro_labore). Revisão 117: os valores
+                                      cargo_comissionado,                 aceitos passam a ser escritos.
+                                      temporario_administrativo,
+                                      inativo_estatutario}, opcional*
 
   **Obrigatorio**                     *booleano*                          Confirmado por Alberto: existem
                                                                           documentos obrigatórios e opcionais
@@ -887,6 +926,8 @@ Cad_Pre_Cadastro.Data_Descarte_Previsto (Fase 0, revisão 31).
 pode ser revisada ao longo do tempo, preservando qual versão vigia
 quando cada consentimento foi calculado.*
 
+*Único: (ID_Empresa, Vigencia_Inicio).*
+
   --------------------- ----------------- ------------------------------------------------------------
   **Campo**             **Tipo lógico**   **Descrição / regra**
 
@@ -957,52 +998,31 @@ de processo, não travada estruturalmente.
 NOVO Cad_Vinculo_Emprego, nunca como reabertura do anterior, preservando
 a data de admissão e de desligamento originais.*
 
+*Único: (ID_Empresa, Matricula); (ID_Empresa, Matricula_Esocial) quando Matricula_Esocial preenchido.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Vinculo** | *identificador* | --- |
 | **ID_Participante** | *referência (Cad_Participante, classe funcionário)* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | Revisão 90 (documento 336; Q336-9): o empregador (CNPJ raiz ou CPF). Não muda durante o vínculo; a passagem para outra empresa do grupo é vínculo novo. O banco recusa a mesma Matricula, e a mesma Matricula_Esocial, no mesmo empregador. |
 | **ID_Filial** | *referência (Cad_Filial)* | A filial empregadora --- cada filial carrega seu próprio CNPJ (Fase 0), e é o CNPJ que o eSocial trata como empregador (o evento de tabela de estabelecimentos, S-1005, é por CNPJ). Redefinido nesta revisão (9): passa a representar só a filial de ADMISSÃO deste vínculo (fixa, alimenta o evento S-2200) --- a filial ATUAL de um vínculo ativo é sempre DERIVADA da linha mais recente de Cad_Participante_Historico_Filial (Fase 0, nova nesta revisão), cobrindo a transferência intra-empresa entre filiais sem reescrever este campo nem gerar novo vínculo. |
 | **Matricula** | *código (até 30)* | Identificador do vínculo perante a folha --- único por empregador (todas as filiais do mesmo CNPJ raiz), como o eSocial exige (REGRA_VALIDA_MATRICULA; revisão 13, D-N216; antes dizia "único por filial", Q75-1), reiniciado ou não conforme a política da empresa; uma recontratação normalmente ganha matrícula nova, nunca reabre a antiga. Alberto, 19/10/2026: a matrícula vale por período de contratação; a pessoa demitida e recontratada depois tem uma matrícula no primeiro vínculo e outra no segundo (confirma a regra acima; Q75-1). |
 | **Matricula_Esocial** | *código (até 30), opcional* | Adicionado por comentário de Alberto: \"normalmente o mesmo número de matrícula do sistema é a mesma do e-social, porém prevendo que podemos ter migração de outro sistema e receber dados diferente precisaria ter a matrícula do e-social.\" Vazio quando Matricula e a matrícula perante o eSocial coincidem (caso normal); preenchido só quando divergem --- tipicamente um vínculo migrado de outro sistema, cuja numeração já foi comunicada ao eSocial antes da virada e não pode mudar. Revisão 13 (documento 75, D-N216): obrigatória na importação de vínculos, mesmo quando igual à Matricula, para os eventos seguintes apontarem para o vínculo certo; no cadastro do ERP continua opcional. Única por empregador (todas as filiais do mesmo CNPJ raiz), não por filial; não pode começar por "eSocial", e vínculo reconhecido por S-2500 ou S-8200 recebe matrícula nova (MOS, itens 28 e 29). |
-| **Tipo_Vinculo** | *enumeração {clt, estagio, terceirizado, autonomo, intermitente, safrista, cooperado, outro, pro_labore, estatutario_efetivo, cargo_comissionado, temporario_administrativo, inativo_estatutario}* | Estrutura fixa do próprio mecanismo --- decide, por exemplo, se férias/13º (seções 3 e 6) se aplicam. Ganhou três valores nesta revisão (4), pedidos pela verificação de legislação trabalhista: intermitente (art. 452-A CLT --- convocação esporádica, sem jornada contínua); safrista (contrato de safra, Lei 5.889/1973 --- trabalhador rural por prazo ligado ao ciclo agrícola, regime distinto de intermitente apesar de ambos não terem jornada contínua regular, por isso valores separados); cooperado (TSVE --- trabalhador sem vínculo, cooperativa contratada por prazo determinado, cobrindo o caso concreto de Alberto). Os três, junto de estagio quando aplicável, tipicamente vêm acompanhados de Tipo_Contrato_Prazo=determinado, abaixo. Ganhou também pro_labore nesta revisão (6), pedido pela especificação do processo de Recrutamento e Seleção (seção 3): sócio-administrador/diretor não empregado --- sem FGTS, sem férias/13º por obrigação CLT (a empresa pode pagar por política própria), INSS como contribuinte individual, evento eSocial S-2300 (TSVE) em vez de S-2200; processo seletivo por trás de um vínculo pro_labore é opcional, como para qualquer outro Tipo_Vinculo --- não há amarração estrutural entre tipo de vínculo e obrigatoriedade de vaga. Ganhou quatro valores nesta revisão (12), pedidos por Alberto para o regime de servidor estatutário/RJU (seção 20): estatutario_efetivo, cargo_comissionado, temporario_administrativo e inativo_estatutario --- espelham os códigos 301/302/306 (categoria de trabalhador --- agente público) da tabela do eSocial, distinguindo o servidor de carreira do ocupante só de cargo em comissão, do contratado temporário (arts. 37, IX CF) e do inativo mantido pela própria folha (ver Natureza_Inativo, abaixo). Distinto de empresa pública/sociedade de economia mista, que já é clt comum (ver Cad_Rh_Motivo_Desligamento.Exige_Motivacao_Formal, abaixo). |
 | **Data_Admissao** | *data* | Quando ID_Vinculo_Origem_Transferencia (abaixo) está preenchido, recebe a data de admissão ORIGINAL do vínculo encerrado na empresa de origem, não a data do evento de transferência --- comportamento de aplicação que preserva automaticamente a contagem de tempo de serviço/período aquisitivo de férias/13º, já que todo esse cálculo deriva sempre desta data. Para Tipo_Vinculo=estatutario_efetivo/cargo_comissionado/temporario_administrativo (revisão 12), recebe a data de EXERCÍCIO (Data_Exercicio, abaixo) --- a etapa em que o servidor de fato assume a função ---, não a de nomeação nem a de posse, preservando por igual toda a contagem de tempo de serviço já derivada deste campo no resto do dicionário. Revisão 13 (documento 75): na transferência (tipos 2 a 7 de ID_Tipo_Admissao) ou na mudança de CPF, recebe a data inicial do vínculo no primeiro empregador, como já valia para ID_Vinculo_Origem_Transferencia. |
 | **Data_Nomeacao** | *data, opcional* | Adicionado nesta revisão (12), pedido por Alberto para o regime estatutário (seção 20): preenchido só para estatutario_efetivo/cargo_comissionado/temporario_administrativo --- a primeira das três etapas da admissão do servidor público (nomeação → posse → exercício), distinta da admissão CLT em etapa única. |
 | **Data_Posse** | *data, opcional* | Adicionado nesta revisão (12): a segunda etapa --- o ato formal de investidura no cargo, com prazo legal de referência de até 30 dias corridos da nomeação (Lei 8.112/90 art. 13 §1º, como referência federal --- cada ente tem estatuto próprio, mas com estrutura geral similar, ver seção 20). Comportamento de aplicação: quando este campo não é preenchido dentro do prazo contado de Data_Nomeacao, a aplicação sinaliza um ALERTA à RH --- nunca um bloqueio estrutural, mesmo princípio \"sugere, nunca aplica automaticamente\" já usado em todo o dicionário. |
 | **Data_Exercicio** | *data, opcional* | Adicionado nesta revisão (12): a terceira e última etapa --- o início efetivo do exercício das atribuições do cargo, com prazo legal de referência de até 15 dias corridos da posse (Lei 8.112/90 art. 15 §1º). É esta data que Data_Admissao (acima) recebe para vínculos estatutários. Mesmo comportamento de alerta (não bloqueio) de Data_Posse, acima, contado a partir de Data_Posse. |
-| **Data_Desligamento** | *data, opcional* | Vazia enquanto o vínculo está ativo --- mesmo princípio de nunca guardar um Status separado quando a data já resolve a pergunta, já usado em Cad_Conta_Bancaria.Data_Encerramento (Tesouraria) e Cad_Ativo_Imobilizado.Data_Baixa (Fase 0). |
+| **Data_Desligamento** | *data, opcional --- calculado e armazenado* | Vazia enquanto o vínculo está ativo --- mesmo princípio de nunca guardar um Status separado quando a data já resolve a pergunta, já usado em Cad_Conta_Bancaria.Data_Encerramento (Tesouraria) e Cad_Ativo_Imobilizado.Data_Baixa (Fase 0). Revisão 91 (documento 339): vem do desligamento efetivado que está valendo (Mov_Rh_Desligamento); a reintegração a esvazia. |
 | **ID_Vinculo_Origem_Transferencia** | *referência (Cad_Vinculo_Emprego, autorreferência, opcional)* | Adicionado nesta revisão (9), pedido por Alberto (transferência de colaborador para outra empresa do mesmo grupo econômico --- CNPJ raiz diferente): liga este novo vínculo (na empresa destino) ao vínculo encerrado na empresa de origem. Vazio para admissão normal ou recontratação comum --- nesses casos NÃO há continuidade, tempo de serviço reinicia do zero, mesmo comportamento já descrito para recontratação. Preenchido, ativa a continuidade: tempo de serviço, período aquisitivo de férias, 13º e aviso-prévio contam sem interrupção (Data_Admissao, acima, herda a data original); o FGTS não é sacado, é só transferido entre contas vinculadas (PTC --- Pedido de Transferência de Contas), fora do escopo estrutural deste dicionário. Distingue estruturalmente da transferência intra-empresa entre filiais (Cad_Participante_Historico_Filial, Fase 0), que nunca gera vínculo novo. Pesquisa eSocial: a transferência intra-empresa é tratada como alteração contratual simples (S-2206); a transferência inter-empresa do grupo gera o par desligamento (S-2299, motivo \"transferência\")+admissão (S-2200, tipo \"transferência entre empresas do grupo\") com os atributos de continuidade acima. |
 | **ID_Tipo_Admissao** | *referência (Cad_Classe_Sistema, domínio = tipo_admissao_esocial, opcional)* | Revisão 13 (D-N219): tpAdmissao do S-2200: admissão ou o tipo de transferência (sete valores, domínio tipo_admissao_esocial). Obrigatório no celetista. |
 | **Origem_Admissao** | *enumeração {normal, acao_fiscal, decisao_judicial}, opcional* | Revisão 13 (D-N219): indAdmissao do S-2200. Obrigatório no celetista. |
 | **Numero_Processo_Admissao_Judicial** | *código (20), opcional* | Revisão 13 (D-N219): nrProcTrab: número do processo judicial (20 algarismos). Obrigatório e exclusivo quando a origem é decisão judicial. |
-| **Tipo_Contrato_Prazo** | *enumeração {determinado, indeterminado, determinado_por_fato}* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista: cobre contrato de experiência (art. 445, parágrafo único, CLT --- até 90 dias, uma única prorrogação dentro do limite), contrato de safra e qualquer outro vínculo por prazo determinado. Uma prorrogação (ex.: experiência) atualiza Data_Fim_Prevista_Contrato, abaixo, sem criar novo Cad_Vinculo_Emprego; uma efetivação zera Data_Fim_Prevista_Contrato e muda este campo para indeterminado --- em nenhum dos dois casos nasce vínculo novo, é a mesma matrícula continuando, diferente do padrão de recontratação (que sempre gera vínculo novo). Revisão 13 (documento 75, D-N219): determinado_por_fato, para tpContr = 3 do S-2200 (contrato por prazo determinado vinculado à ocorrência de um fato, informado em Objeto_Contrato_Determinado). O valor determinado passa a significar prazo determinado em dias (tpContr = 2). |
-| **Data_Fim_Prevista_Contrato** | *data, opcional* | Preenchida só quando Tipo_Contrato_Prazo=determinado --- a data-fim prevista do contrato (experiência, safra, TSVE cooperado), atualizada em cada prorrogação dentro do limite legal do tipo de contrato. |
-| **Clausula_Assecuratoria** | *booleano, opcional* | Revisão 13 (D-N219): clauAssec: o contrato por prazo determinado tem cláusula assecuratória do direito recíproco de rescisão antecipada. Obrigatório quando o contrato é determinado (em dias ou por fato). |
-| **Objeto_Contrato_Determinado** | *texto (255), opcional* | Revisão 13 (D-N219): objDet: o fato que determina o fim do contrato. Obrigatório e exclusivo quando o contrato é por fato (determinado_por_fato). |
-| **Local_Regime_Trabalho** | *enumeração {presencial, teletrabalho, hibrido, externo}* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista (arts. 75-A a 75-E e 62, I, CLT): descreve ONDE o trabalho acontece --- deliberadamente um campo separado de Sujeito_Controle_Jornada/Motivo_Exclusao_Jornada, abaixo, porque teletrabalho não exclui automaticamente o vínculo do controle de jornada (só teletrabalho POR TAREFA exclui, ver abaixo). |
-| **ID_Estabelecimento_Esocial_Trabalho** | *referência (Cad_Rh_Estabelecimento_Esocial, opcional)* | Revisão 13 (D-N219): localTrabGeral do S-2200: estabelecimento (CNPJ, CAEPF ou CNO) onde o trabalhador atua. Vazio: o estabelecimento da filial do vínculo. |
-| **Descricao_Complemento_Local_Trabalho** | *texto (80), opcional* | Revisão 13 (D-N219): descComp do S-2200: descrição complementar do local de trabalho. |
-| **ID_Endereco_Trabalho** | *referência (Cad_Participante_Endereco, opcional)* | Revisão 13 (D-N219): localTempDom do S-2200: endereço de trabalho do doméstico e do temporário. Obrigatório nas categorias 104 e 106 (mesmo padrão do processo trabalhista). |
-| **Numero_Processo_Alvara_Judicial** | *código (20), opcional* | Revisão 13 (D-N219): alvaraJudicial/nrProcJud do S-2200: alvará para menor de 14 anos em qualquer categoria, e de 14 a 16 anos em categoria diferente de aprendiz. |
-| **Sujeito_Controle_Jornada** | *booleano* | Adicionado nesta revisão (4): falso quando este vínculo está fora do capítulo de duração do trabalho da CLT --- sem ponto obrigatório, sem hora extra, sem banco de horas (seção 7). Quando falso, Motivo_Exclusao_Jornada, abaixo, é preenchido. |
-| **Motivo_Exclusao_Jornada** | *enumeração {cargo_confianca, atividade_externa, teletrabalho_tarefa, ec141_art8}, opcional* | Preenchido só quando Sujeito_Controle_Jornada=falso: ec141_art8 (revisão 68, documento 277, seção 3.2; art. 8º da EC 141/2026 --- empregado com diploma de nível superior e remuneração mensal igual ou superior ao múltiplo do teto do RGPS do parâmetro `ec141_art8_multiplo_teto_rgps`, salvo liberalidade do empregador ou norma coletiva; não vale para empregado público; no eSocial vira `tpRegJor` 3 pelo parâmetro `esocial_regime_jornada_por_motivo`; **o ERP só avisa, não bloqueia, quando o cadastro não mostra o grau de instrução superior ou a remuneração; quem decide é o RH**); cargo_confianca (art. 62, II --- gestão, gratificação ≥40% do salário do cargo efetivo); atividade_externa (art. 62, I --- incompatibilidade ontológica de fixar horário, ex. vendedor externo); teletrabalho_tarefa (art. 62, III, Lei 14.442/2022 --- só teletrabalho POR PRODUÇÃO OU TAREFA exclui; teletrabalho por jornada, com controle remoto de horário, continua sujeito a ponto/hora extra normalmente, por isso este campo é independente de Local_Regime_Trabalho=teletrabalho). |
 | **ID_Agente_Integracao** | *referência (Cad_Participante, opcional)* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista: a instituição intermediária (ex.: CIEE) prevista pela Lei do Estágio (11.788/2008) e pela legislação de aprendizagem --- preenchido só quando Tipo_Categoria_Esocial/contexto indica estágio ou aprendiz. |
-| **ID_Categoria_Esocial** | *referência (Cad_Classe_Sistema, domínio = categoria_trabalhador_esocial)* | A categoria do trabalhador exigida pelo evento de admissão do eSocial (S-2200) --- ex.: empregado CLT geral, aprendiz, doméstico, dirigente sindical, entre as demais categorias da tabela oficial. Domínio aberto, mesmo padrão já usado para os demais cadastros oficiais externos deste dicionário. |
-| **ID_Regime_Previdenciario** | *referência (Cad_Classe_Sistema, domínio = regime_previdenciario), opcional* | Revisão 13 (D-N219): tpRegPrev do S-2200: rgps (1), rpps (2: RPPS, parlamentares e proteção social dos militares dos Estados e do DF), exterior (3: previdência no exterior) e spsmfa (4: sistema de proteção social dos militares das Forças Armadas). Obrigatório. O regime trabalhista (tpRegTrab) sai da categoria e do tipo de vínculo, sem campo próprio. Revisão 17 (D-N305): vira domínio de Cad_Classe_Sistema (regime_previdenciario: rgps 1, rpps 2, exterior 3, spsmfa 4, cada valor com o código do eSocial), para o eSocial poder ampliar a lista por nota técnica sem mudar o dicionário. |
-| **Natureza_Atividade** | *enumeração {urbano, rural}, opcional* | Revisão 13 (D-N219): natAtividade do S-2200. Obrigatório no celetista; a categoria 104 exige urbano e a 102 exige rural. |
 | **Data_Opcao_Fgts** | *data, opcional* | Revisão 13 (D-N219): dtOpcFGTS do S-2200. Obrigatória quando o grupo do FGTS é informado. |
-| **ID_Motivo_Desligamento** | *referência (Cad_Rh_Motivo_Desligamento, opcional)* | Preenchido só quando Data_Desligamento é preenchida. Passou a referenciar um cadastro próprio nesta revisão (4), em vez do domínio genérico Cad_Classe_Sistema diretamente --- ver Cad_Rh_Motivo_Desligamento, logo abaixo, pedido pela verificação de legislação trabalhista: o motivo passou a carregar, ele mesmo, os fatores que decidem o cálculo da rescisão. |
-| **Tipo_Aviso_Previo** | *enumeração {trabalhado, indenizado, descontado, dispensado_cumprimento}, opcional* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista (Lei 12.506/2011): preenchido só quando Data_Desligamento é preenchida. trabalhado/indenizado/dispensado_cumprimento no desligamento por iniciativa da empresa; descontado quando o colaborador pede demissão sem cumprir o aviso --- descontado dele, não pago pela empresa. |
-| **Dias_Aviso_Previo** | *número, opcional* | Proporcional ao tempo de serviço (30 dias + 3 por ano completo, até 90), conforme a Lei 12.506/2011 --- preenchido junto de Tipo_Aviso_Previo. |
-| **Data_Projecao_Termino** | *data, opcional* | A data de projeção do término do aviso prévio, para fins de contagem de estabilidade/prazo --- preenchida junto de Tipo_Aviso_Previo. |
-| **Novo_Cpf** | *CPF, opcional* | Revisão 68 (documento 277, lacuna L2): novoCPF do S-2299. Preenchido só quando o motivo de desligamento é o 36 da Tabela 19 do eSocial (mudança de CPF do trabalhador). O S-2200 seguinte, no dia seguinte ao S-2299, leva `tpAdmissao` 6 e o grupo `mudancaCPF` (CPF e matrícula anteriores e data, já em `Cad_Vinculo_Transferencia`); matrícula nova obrigatória, categoria, regime e data de admissão iguais ao contrato anterior. |
-| **Cpf_Desvinculado** | *booleano, opcional* | Revisão 68 (documento 277, lacuna L2): indCPFDesvinc do S-2299. Verdadeiro quando o CPF novo e o antigo **não estão vinculados na Receita**: nesse caso não há efeito automático no CNIS e na CTPS Digital. Só com `Novo_Cpf` preenchido. |
 | **ID_Gestor** | *referência (Cad_Vinculo_Emprego, autorreferência, opcional)* | O vínculo do gestor direto deste colaborador --- vazio quando não há gestor formal mapeado (ex.: o próprio topo da hierarquia). Adicionado para viabilizar a visão de banco de horas do gestor sobre sua equipe (seção 7), mas serve de base para qualquer necessidade futura de hierarquia organizacional, sem entidade própria de organograma nesta revisão. |
-| **ID_Evento_Ficha_Origem_Obito** | *referência (Mov_Rh_Ficha_Evento, opcional)* | Adicionado nesta revisão (5), pedido por Alberto: preenchido só quando ID_Motivo_Desligamento aponta para um motivo de óbito --- aponta para o evento de acidente de trabalho (Mov_Rh_Ficha_Evento com Tipo_Cat preenchido, seção 12) que originou a morte, quando aplicável. Vazio para óbito de causa não relacionada ao trabalho; também vazio para qualquer desligamento que não seja por óbito. |
-| **ID_Participante_Beneficiario_Obito** | *referência (Cad_Participante, opcional)* | Adicionado nesta revisão (5), pedido por Alberto para modelar o recebedor das verbas rescisórias em caso de óbito do colaborador --- cadastro único, reaproveitando Cad_Participante em vez de uma tabela própria de beneficiário, mesmo princípio \"cadastro único, papéis por contexto\" já usado no resto do dicionário. Preenchido só quando ID_Motivo_Desligamento aponta para um motivo de óbito; é este participante, não o colaborador falecido, que vira o ID_Participante do Mov_Titulo gerado pela rescisão (Contas a Pagar/Receber, seção 18) e do item de remessa bancária correspondente (Tesouraria). |
-| **Qualificacao_Recebedor** | *enumeração {dependente_habilitado_inss, herdeiro_por_alvara, inventariante}, opcional* | Adicionado nesta revisão (5), pedido por Alberto (\"a tesouraria tem que confirmar quem foi o fiel depositário deste dinheiro, pois depois a empresa pode ser notificada judicialmente para identificar quem foi que recolheu o dinheiro, que deveria ser o inventariante\"): a que título ID_Participante_Beneficiario_Obito está recebendo --- dependente habilitado perante o INSS (Lei 8.213/91 art. 16, pagamento direto, sem inventário), herdeiro por alvará judicial (small estate, sem inventário formal) ou inventariante (quando há inventário aberto). É esta qualificação, junto do comprovante correspondente (GED, seção 13 da Fase 0), que documenta o fiel depositário do pagamento para uma eventual notificação judicial futura à empresa. |
 | **Data_Estabilidade** | *data, opcional* | Adicionado nesta revisão (12), pedido por Alberto para o regime estatutário (seção 20): a data em que este vínculo adquiriu a estabilidade do art. 41 da CF --- preenchida AUTOMATICAMENTE quando Cad_Rh_Estagio_Probatorio.Status (seção 20) do vínculo passa a homologado, mesmo princípio \"calculado mas armazenado\" já usado no dicionário (ex.: Data_Fim_Prevista/vigências). Vazia para qualquer vínculo sem estágio probatório homologado, inclusive CLT. |
 | **Modelo_Remuneracao** | *enumeração {verbas_multiplas, subsidio}* | Adicionado nesta revisão (12), pedido por Alberto para o regime estatutário (seção 20): verbas_multiplas é o padrão já usado por todo o resto do dicionário --- várias Cad_Rh_Verba compondo o líquido (seção 5). subsidio é a remuneração por parcela única, vedada por lei a soma de outras verbas (art. 39 §4º CF), salvo as exceções legais expressas (ex.: verbas indenizatórias, quando cabíveis) --- informativo para a camada de aplicação restringir quais verbas adicionais podem coexistir com o subsídio; a validação da exceção em si fica em Cad_Rh_Verba_Tipo_Vinculo (seção 5), sem estrutura nova. |
-| **Natureza_Inativo** | *enumeração {aposentadoria, pensao_por_morte}, opcional* | Adicionado nesta revisão (12), pedido por Alberto para cobrir o caso de entes que pagam proventos de inativos diretamente pela folha, sem RPPS próprio instituído (seção 20): preenchido só quando Tipo_Vinculo=inativo_estatutario, distinguindo o próprio servidor aposentado do pensionista por morte. |
+| **Natureza_Inativo** | *enumeração {aposentadoria, pensao_por_morte, complementacao_rgps, outro_beneficio}, opcional* | Adicionado nesta revisão (12), pedido por Alberto para cobrir o caso de entes que pagam proventos de inativos diretamente pela folha, com ou sem regime próprio (seção 20): preenchido só no vínculo de inativo, distinguindo o próprio servidor aposentado do pensionista por morte. Revisão 90 (documento 337; Q337-6): complementacao_rgps, a complementação paga por empresa pública; outro_beneficio, os demais da Tabela 25. Preenchido, o vínculo é de inativo e tem os dados em Cad_Vinculo_Beneficio_Publico. Vale também para o ente que tem regime próprio. |
 | **ID_Vinculo_Origem_Aposentadoria** | *referência (Cad_Vinculo_Emprego, autorreferência, opcional)* | Adicionado nesta revisão (12), mesmo padrão de ID_Vinculo_Origem_Transferencia (acima): liga o vínculo de inativo (Tipo_Vinculo=inativo_estatutario) ao vínculo de trabalho original do servidor, preenchido só quando Natureza_Inativo está preenchido. |
 
 *Revisão 13 --- campos novos: ID_Tipo_Admissao, Origem_Admissao, Numero_Processo_Admissao_Judicial, Clausula_Assecuratoria, Objeto_Contrato_Determinado, Conta_Cota_Pcd, Regime_Previdenciario, Natureza_Atividade, Data_Opcao_Fgts, ID_Estabelecimento_Esocial_Trabalho, Descricao_Complemento_Local_Trabalho, ID_Endereco_Trabalho, Numero_Processo_Alvara_Judicial; campos alterados: Matricula, Matricula_Esocial, Data_Admissao; valores de enumeração novos: Tipo_Contrato_Prazo (+determinado_por_fato).*
@@ -1012,6 +1032,8 @@ a data de admissão e de desligamento originais.*
 *Revisão 17 --- campos que saem: Conta_Cota_Pcd; campos renomeados: Regime_Previdenciario para ID_Regime_Previdenciario.*
 
 *Revisão 68 --- campos novos: Novo_Cpf, Cpf_Desvinculado; campos alterados: Motivo_Exclusao_Jornada (valor ec141_art8).*
+
+*Revisão 90 (documento 336; Q336-1): a categoria, o regime previdenciário, a natureza da atividade, o prazo, o local e o regime de jornada do contrato passam para **Cad_Vinculo_Contrato** (anexo, seção 42), com vigência. No vínculo fica o que não muda.*
 
 Regra do leiaute de importação de vínculos (revisão 13, documento 75, D-N215 a D-N224). Obrigatório na importação é o que o S-2200 exige para a categoria do trabalhador, com a mesma condição. A unidade de pagamento e a matrícula do eSocial são obrigatórias, e o indicador de admissão já enviada ao eSocial também (o recibo do S-2200 original é opcional). Condições principais, aplicadas na importação e no cadastro:
 
@@ -1044,141 +1066,26 @@ CLT) e, desde a revisão 5, óbito.
 lei; nova versão nunca sobrescrita, preservando o cálculo de rescisões
 já apuradas.*
 
-  -------------------------------------- ------------------------------- ------------------------------------------------------
-  **Campo**                              **Tipo lógico**                 **Descrição / regra**
-
-  **ID_Motivo**                          *identificador*                 ---
-
-  **ID_Motivo_Versao**                   *identificador da versão*       Chave primária da versão (tabela física
-                                                                         Cad_Rh_Motivo_Desligamento_Versao). ID_Motivo é a
-                                                                         identidade, única e referenciada pelas outras tabelas;
-                                                                         cada versão guarda a sua janela de vigência --- Fase
-                                                                         0, seção 2.
-
-  **Nome**                               *texto*                         Ex.: \"Sem Justa Causa\", \"Justa Causa\", \"Pedido de
-                                                                         Demissão\", \"Rescisão Indireta\", \"Acordo Mútuo
-                                                                         (art. 484-A)\", \"Óbito\" (adicionado na revisão 5,
-                                                                         pedido por Alberto: \"lembrando que o desligamento
-                                                                         pode ser por algo natural como morte\"),
-                                                                         \"Transferência para Empresa do Grupo Econômico\"
-                                                                         (adicionado na revisão 9 --- ver
-                                                                         Cad_Vinculo_Emprego.ID_Vinculo_Origem_Transferencia,
-                                                                         acima). Cadastro aberto: nesta revisão (12), da
-                                                                         pesquisa sobre servidor estatutário/RJU (seção 20), a
-                                                                         Mlegate pode cadastrar exemplos próprios do regime
-                                                                         estatutário, sem mudança de estrutura --- ex.:
-                                                                         \"Exoneração a Pedido\", \"Exoneração de Cargo em
-                                                                         Comissão\", \"Demissão (PAD)\" (liga-se ao
-                                                                         Mov_Rh_Processo_Disciplinar correspondente, seção 20,
-                                                                         quando Penalidade_Aplicada=demissao),
-                                                                         \"Aposentadoria\", \"Posse em Cargo Inacumulável\"
-                                                                         (art. 37, XVI/XVII CF), \"Readaptação\".
-
-  **ID_Motivo_Esocial**                  *referência                     O código de motivo de desligamento exigido pelo evento
-                                         (Cad_Classe_Sistema, domínio =  S-2299 --- domínio aberto, mesmo padrão já usado para
-                                         motivo_desligamento_esocial)*   os demais cadastros oficiais externos deste
-                                                                         dicionário. Óbito corresponde a código próprio da
-                                                                         Tabela 19 do eSocial (motivo de desligamento por
-                                                                         falecimento), distinto de sem-justa-causa.
-                                                                         Transferência para empresa do grupo corresponde ao
-                                                                         código específico de \"transferência\" da mesma tabela
-                                                                         (motivo 11).
-
-  **Gera_Verbas_Rescisorias**            *booleano*                      Adicionado nesta revisão (9): falso para óbito (o
-                                                                         pagamento vai ao beneficiário/espólio, não é rescisão
-                                                                         comum) e para transferência para empresa do grupo
-                                                                         econômico (não há rescisão de fato --- o vínculo de
-                                                                         origem se encerra só formalmente, com continuidade
-                                                                         total preservada no vínculo destino); verdadeiro para
-                                                                         os demais motivos. Quando falso, a
-                                                                         Mov_Rh_Folha_Apuracao (Tipo_Folha=rescisao)
-                                                                         correspondente não gera as verbas normais de rescisão
-                                                                         (aviso prévio, saldo de salário, férias proporcionais
-                                                                         indenizadas, multa FGTS) --- o FGTS de uma
-                                                                         transferência de grupo, por exemplo, é só transferido
-                                                                         (PTC), nunca sacado, fora do escopo estrutural deste
-                                                                         dicionário.
-
-  **Percentual_Multa_Fgts**              *número*                        Ex.: 40% (sem justa causa/rescisão indireta), 20%
-                                                                         (acordo mútuo), 0% (justa causa, pedido de demissão).
-                                                                         Óbito: 0% de multa, mas 100% de saque liberado ao
-                                                                         beneficiário (Lei 8.036/90 art. 20, IV) --- ver
-                                                                         Percentual_Saque_Fgts.
-
-  **Percentual_Saque_Fgts**              *número*                        Ex.: 100% (sem justa causa/rescisão indireta), 80%
-                                                                         (acordo mútuo), 0% (justa causa, pedido de demissão),
-                                                                         100% (óbito, Lei 8.036/90 art. 20, IV --- saldo de
-                                                                         FGTS liberado integralmente ao(s)
-                                                                         dependente(s)/sucessor(es)).
-
-  **Aviso_Previo_Aplicavel**             *enumeração {integral,          Acordo mútuo (art. 484-A) reduz o aviso prévio pela
-                                         pela_metade, nao_aplicavel}*    metade; os demais motivos aplicam integral ou não
-                                                                         aplicável, conforme o caso. Óbito: nao_aplicavel --- o
-                                                                         vínculo se extingue no fato, sem aviso prévio a
-                                                                         cumprir ou indenizar.
-
-  **Multa_Atraso_Pagamento_Aplicavel**   *booleano*                      Adicionado nesta revisão (5), pedido por Alberto (\"a
-                                                                         rescisão tem todas as informações necessárias?\",
-                                                                         confirmando os quatro pontos levantados): verdadeiro
-                                                                         para a generalidade dos motivos --- dispara a multa do
-                                                                         art. 477 §6º CLT (um salário do colaborador) quando o
-                                                                         pagamento das verbas rescisórias passa do prazo de até
-                                                                         10 dias corridos do término do contrato. Falso para
-                                                                         óbito: a jurisprudência não aplica a multa de atraso a
-                                                                         este motivo (a mora, quando houver, é tratada como
-                                                                         inadimplemento comum, não como a penalidade específica
-                                                                         do art. 477), e o prazo de pagamento em si segue
-                                                                         contado a partir da comprovação/habilitação do
-                                                                         beneficiário, não da data do óbito.
-
-  **Exige_Motivacao_Formal**             *booleano*                      Adicionado nesta revisão (10), da pesquisa sobre
-                                                                         empresa pública/sociedade de economia mista (Alberto:
-                                                                         \"nossa folha atenderia empresa publicas, que os
-                                                                         colaboradores são concursados?\", confirmando \"os
-                                                                         dois casos\"): verdadeiro para motivos de desligamento
-                                                                         por iniciativa da empresa (sem justa causa, com justa
-                                                                         causa) quando o vínculo pertence a uma empresa pública
-                                                                         ou sociedade de economia mista --- a Súmula 390 do TST
-                                                                         nega a estes empregados a estabilidade do art. 41 da
-                                                                         CF (não são servidores estatutários), mas o RE 688.267
-                                                                         STF (caso Correios/regime de repercussão geral) exige
-                                                                         motivação formal do ato de dispensa, ainda que não
-                                                                         haja processo administrativo disciplinar completo.
-                                                                         Falso para os demais casos (empresa privada comum,
-                                                                         onde a dispensa imotivada permanece livre) e para os
-                                                                         motivos que não são iniciativa da empresa (pedido de
-                                                                         demissão, óbito, acordo mútuo). Quando verdadeiro, a
-                                                                         aplicação exige o preenchimento de um registro de
-                                                                         motivação (reaproveitando o GED já usado no resto
-                                                                         deste módulo, Cad_Documento_Vinculo, Fase 0 seção 13)
-                                                                         antes de permitir o fechamento da
-                                                                         Mov_Rh_Folha_Apuracao de rescisão correspondente ---
-                                                                         sem entidade nova, mesmo mecanismo já usado para
-                                                                         TRCT/homologação, acima. Não cobre o regime de
-                                                                         servidor estatutário (administração direta/autarquias,
-                                                                         Regime Jurídico Único) --- RESOLVIDO na revisão 12,
-                                                                         ver Aplicavel_Regime, abaixo, e seção 20.
-
-  **Aplicavel_Regime**                   *enumeração {clt, estatutario,  Adicionado nesta revisão (12), pedido por Alberto para
-                                         ambos}*                         o regime estatutário (seção 20): a que regime este
-                                                                         motivo se aplica --- impede um motivo incompatível de
-                                                                         ser usado no vínculo errado. Ex.: \"Demissão (PAD)\"
-                                                                         só cabe em estatutario (liga-se a um
-                                                                         Mov_Rh_Processo_Disciplinar, seção 20); \"Pedido de
-                                                                         Demissão\" cabe em ambos; \"Justa Causa\" tipicamente
-                                                                         só em clt, já que o desligamento por infração do
-                                                                         servidor estatutário segue rito de PAD próprio.
-                                                                         Validação de aplicação, não constraint de banco, mesmo
-                                                                         critério condicional já usado em todo o dicionário.
-
-  **Vigencia_Inicio**                    *data*                          Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**                       *data*                          Último dia em que esta versão vale (inclusive). Sempre
-                                                                         preenchida: 31/12/9999 quando o fim é indefinido
-                                                                         (versão vigente) --- convenção da Fase 0, seção 2.
-
-  **Motivo_Vigencia**                    *texto, opcional*               Por que esta versão foi criada.
-  -------------------------------------- ------------------------------- ------------------------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Motivo** | *identificador* | --- |
+| **ID_Motivo_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Rh_Motivo_Desligamento_Versao). ID_Motivo é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **Nome** | *texto* | Ex.: \"Sem Justa Causa\", \"Justa Causa\", \"Pedido de Demissão\", \"Rescisão Indireta\", \"Acordo Mútuo (art. 484-A)\", \"Óbito\" (adicionado na revisão 5, pedido por Alberto: \"lembrando que o desligamento pode ser por algo natural como morte\"), \"Transferência para Empresa do Grupo Econômico\" (adicionado na revisão 9 --- ver Cad_Vinculo_Emprego.ID_Vinculo_Origem_Transferencia, acima). Cadastro aberto: nesta revisão (12), da pesquisa sobre servidor estatutário/RJU (seção 20), a Mlegate pode cadastrar exemplos próprios do regime estatutário, sem mudança de estrutura --- ex.: \"Exoneração a Pedido\", \"Exoneração de Cargo em Comissão\", \"Demissão (PAD)\" (liga-se ao Mov_Rh_Processo_Disciplinar correspondente, seção 20, quando Penalidade_Aplicada=demissao), \"Aposentadoria\", \"Posse em Cargo Inacumulável\" (art. 37, XVI/XVII CF), \"Readaptação\". |
+| **Codigo_Termino_Tsve** | *código (2), opcional* | Revisão 96 (documento 355): mtvDesligTSV do S-2399: só no diretor com FGTS (categoria 721) e na mudança de CPF. |
+| **ID_Motivo_Esocial** | *referência (Cad_Classe_Sistema, domínio = motivo_desligamento_esocial)* | O código de motivo de desligamento exigido pelo evento S-2299 --- domínio aberto, mesmo padrão já usado para os demais cadastros oficiais externos deste dicionário. Óbito corresponde a código próprio da Tabela 19 do eSocial (motivo de desligamento por falecimento), distinto de sem-justa-causa. Transferência para empresa do grupo corresponde ao código específico de \"transferência\" da mesma tabela (motivo 11). |
+| **Gera_Verbas_Rescisorias** | *booleano* | Adicionado nesta revisão (9): falso para óbito (o pagamento vai ao beneficiário/espólio, não é rescisão comum) e para transferência para empresa do grupo econômico (não há rescisão de fato --- o vínculo de origem se encerra só formalmente, com continuidade total preservada no vínculo destino); verdadeiro para os demais motivos. Quando falso, a Mov_Rh_Folha_Apuracao (Tipo_Folha=rescisao) correspondente não gera as verbas normais de rescisão (aviso prévio, saldo de salário, férias proporcionais indenizadas, multa FGTS) --- o FGTS de uma transferência de grupo, por exemplo, é só transferido (PTC), nunca sacado, fora do escopo estrutural deste dicionário. |
+| **Percentual_Multa_Fgts** | *número* | Ex.: 40% (sem justa causa/rescisão indireta), 20% (acordo mútuo), 0% (justa causa, pedido de demissão). Óbito: 0% de multa, mas 100% de saque liberado ao beneficiário (Lei 8.036/90 art. 20, IV) --- ver Percentual_Saque_Fgts. |
+| **Percentual_Saque_Fgts** | *número* | Ex.: 100% (sem justa causa/rescisão indireta), 80% (acordo mútuo), 0% (justa causa, pedido de demissão), 100% (óbito, Lei 8.036/90 art. 20, IV --- saldo de FGTS liberado integralmente ao(s) dependente(s)/sucessor(es)). |
+| **Aviso_Previo_Aplicavel** | *enumeração {integral, pela_metade, nao_aplicavel}* | Acordo mútuo (art. 484-A) reduz o aviso prévio pela metade; os demais motivos aplicam integral ou não aplicável, conforme o caso. Óbito: nao_aplicavel --- o vínculo se extingue no fato, sem aviso prévio a cumprir ou indenizar. |
+| **Multa_Atraso_Pagamento_Aplicavel** | *booleano* | Adicionado nesta revisão (5), pedido por Alberto (\"a rescisão tem todas as informações necessárias?\", confirmando os quatro pontos levantados): verdadeiro para a generalidade dos motivos --- dispara a multa do art. 477 §6º CLT (um salário do colaborador) quando o pagamento das verbas rescisórias passa do prazo de até 10 dias corridos do término do contrato. Falso para óbito: a jurisprudência não aplica a multa de atraso a este motivo (a mora, quando houver, é tratada como inadimplemento comum, não como a penalidade específica do art. 477), e o prazo de pagamento em si segue contado a partir da comprovação/habilitação do beneficiário, não da data do óbito. |
+| **Exige_Motivacao_Formal** | *booleano* | Adicionado nesta revisão (10), da pesquisa sobre empresa pública/sociedade de economia mista (Alberto: \"nossa folha atenderia empresa publicas, que os colaboradores são concursados?\", confirmando \"os dois casos\"): verdadeiro para motivos de desligamento por iniciativa da empresa (sem justa causa, com justa causa) quando o vínculo pertence a uma empresa pública ou sociedade de economia mista --- a Súmula 390 do TST nega a estes empregados a estabilidade do art. 41 da CF (não são servidores estatutários), mas o RE 688.267 STF (caso Correios/regime de repercussão geral) exige motivação formal do ato de dispensa, ainda que não haja processo administrativo disciplinar completo. Falso para os demais casos (empresa privada comum, onde a dispensa imotivada permanece livre) e para os motivos que não são iniciativa da empresa (pedido de demissão, óbito, acordo mútuo). Quando verdadeiro, a aplicação exige o preenchimento de um registro de motivação (reaproveitando o GED já usado no resto deste módulo, Cad_Documento_Vinculo, Fase 0 seção 13) antes de permitir o fechamento da Mov_Rh_Folha_Apuracao de rescisão correspondente --- sem entidade nova, mesmo mecanismo já usado para TRCT/homologação, acima. Não cobre o regime de servidor estatutário (administração direta/autarquias, Regime Jurídico Único) --- RESOLVIDO na revisão 12, ver Aplicavel_Regime, abaixo, e seção 20. |
+| **Aplicavel_Regime** | *enumeração {clt, estatutario, ambos}* | Adicionado nesta revisão (12), pedido por Alberto para o regime estatutário (seção 20): a que regime este motivo se aplica --- impede um motivo incompatível de ser usado no vínculo errado. Ex.: \"Demissão (PAD)\" só cabe em estatutario (liga-se a um Mov_Rh_Processo_Disciplinar, seção 20); \"Pedido de Demissão\" cabe em ambos; \"Justa Causa\" tipicamente só em clt, já que o desligamento por infração do servidor estatutário segue rito de PAD próprio. Validação de aplicação, não constraint de banco, mesmo critério condicional já usado em todo o dicionário. |
+| **Permite_Reintegracao** | *booleano* | Revisão 91 (documento 339): O eSocial aceita reintegrar quem saiu por este motivo; é também a lista dos que aceitam PDV. |
+| **Exige_Sucessor** | *booleano* | Revisão 91 (documento 339): O eSocial exige a empresa sucessora. |
+| **Aceita_Afastado** | *booleano* | Revisão 91 (documento 339): O eSocial aceita o desligamento de quem está afastado ou cedido. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 *Prazo legal de pagamento da rescisão (art. 477 §6º CLT): adicionado
 nesta revisão (5), em resposta à pergunta de Alberto sobre se a rescisão
@@ -1246,16 +1153,24 @@ Mov_Rh_Cargo_Condicao_Risco (seção 13).*
   **ID_Tipo_Estabilidade**   *referência (Cad_Classe_Sistema, Domínio aberto --- valores iniciais:
                              domínio =                        gestante, cipa_titular, cipa_suplente,
                              tipo_estabilidade_provisoria)*   acidentado, pre_aposentadoria, outro.
+                                                              Revisão 91 (documento 339): valores
+                                                              novos paternidade e dirigente_sindical.
+
+  **ID_Afastamento**         *referência (Mov_Rh_Afastamento, Revisão 91 (documento 339): o
+                             opcional)*                       afastamento que gerou a estabilidade.
+
+  **ID_Licenca_Parental**    *referência                      Revisão 91 (documento 339): a licença
+                             (Mov_Rh_Licenca_Parental,        que gerou a estabilidade.
+                             opcional)*
 
   **Vigencia_Inicio**        *data*                           --- Renomeado na revisão 14 (antes
                                                               Data_Inicio).
 
-  **Vigencia_Fim**           *data*                           Vazia enquanto a estabilidade está
-                                                              vigente. Renomeado na revisão 14 (antes
-                                                              Data_Fim). Sempre preenchida: 31/12/9999
-                                                              quando o fim é indefinido (versão
-                                                              vigente) --- convenção da Fase 0, seção
-                                                              2.
+  **Vigencia_Fim**           *data*                           Fim da estabilidade. Renomeado na
+                                                              revisão 14 (antes Data_Fim). Sempre
+                                                              preenchida: 31/12/9999 quando o fim é
+                                                              indefinido (versão vigente) ---
+                                                              convenção da Fase 0, seção 2.
 
   **Motivo_Vigencia**        *texto, opcional*                Por que esta versão foi criada.
   -------------------------- -------------------------------- ----------------------------------------
@@ -1328,6 +1243,8 @@ travada na estrutura.
 *Vigência: não --- cada período é um registro próprio; um novo ciclo é
 um novo Cad_Rh_Ciclo_Avaliacao_Desempenho, nunca a edição de um já
 encerrado.*
+
+*Único: (ID_Empresa, Nome).*
 
   ----------------- ----------------- ----------------------------------------
   **Campo**         **Tipo lógico**   **Descrição / regra**
@@ -1603,7 +1520,7 @@ Cad_Rh_Verba
 Uma rubrica de folha --- provento (soma ao líquido) ou desconto
 (subtrai) --- tipificada e configurável por empresa, nunca hardcoded
 neste dicionário: alíquotas e faixas de INSS/IRRF, por exemplo, mudam
-por lei, e ficam dentro de Formula, não como estrutura fixa. Revisão 16
+por lei, com vigência em tabela e parâmetro. Revisão 16
 (Bloco 3): as tabelas progressivas do INSS e do IRRF saem de Formula e
 viram Cad_Rh_Tabela_Progressiva (mais adiante nesta seção); a verba
 passa a declarar o código da rubrica do eSocial e os códigos de
@@ -1614,36 +1531,49 @@ dicionário: uma mudança de Formula ou de alíquota legal nasce como nova
 versão, nunca sobrescrita, preservando o cálculo de folhas já fechadas
 em períodos anteriores.*
 
+*Único: (ID_Empresa, Identificador_Tabela_Rubrica, Codigo_Rubrica, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Verba** | *identificador* | --- |
 | **ID_Verba_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Rh_Verba_Versao). ID_Verba é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
-| **ID_Empresa** | *referência (Cad_Empresa)* | Verbas são configuráveis por empresa, conforme o Documento Analítico --- a mesma rubrica \"Salário Base\" pode ter fórmula/incidência diferente entre empresas do mesmo grupo, se necessário. |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Verbas são configuráveis por empresa, conforme o Documento Analítico --- a mesma rubrica \"Salário Base\" pode ter fórmula/incidência diferente entre empresas do mesmo grupo, se necessário. Revisão 92 (documento 342): vazio: é verba do modelo do ERP, que nunca entra em folha; serve para criar as verbas de cada empresa (FF7). |
 | **Nome** | *texto* | Ex.: \"Salário Base\", \"Hora Extra 50%\", \"Vale Transporte\", \"INSS\", \"IRRF\", \"Previdência Complementar\". |
-| **Tipo** | *enumeração {provento, desconto, informativa, informativa_dedutora}* | Estrutural --- decide o sinal do valor apurado (Mov_Rh_Folha_Item.Valor, abaixo), mesmo padrão \"um único motor, direção diferente\" já usado em Mov_Titulo.Tipo, Mov_Extrato_Bancario.Tipo, entre outros. informativo, adicionado na revisão 9 (na revisão 16 passa a informativa, no feminino, e ganha informativa_dedutora), pedido por Alberto para o caso de taxa/desconto global cobrado por uma operadora de benefício (seção 17, abaixo --- \"não entra nem como desconto nem como provento, entra como verba de informação\... para contabilizar\"): não soma nem desconta do líquido do colaborador --- fica de fora da soma que Mov_Rh_Folha_Item compõe para o líquido ---, mas gera lançamento contábil normalmente através do mesmo Motor de Regras descrito abaixo, cada verba informativa com sua própria regra (débito/crédito) conforme representa um custo a mais (taxa) ou a menos (desconto). Alterado na revisão 16 (Bloco 3). Antes: provento, desconto, informativo. Mapeia para tpRubr 1 a 4. A informativa dedutora entra em Formula como redutora de base (ex.: dedução de pensão na base do IRRF). |
+| **Tipo** | *enumeração {provento, desconto, informativa, informativa_dedutora, custo_empresa}* | Estrutural --- decide o sinal do valor apurado (Mov_Rh_Folha_Item.Valor, abaixo), mesmo padrão \"um único motor, direção diferente\" já usado em Mov_Titulo.Tipo, Mov_Extrato_Bancario.Tipo, entre outros. informativo, adicionado na revisão 9 (na revisão 16 passa a informativa, no feminino, e ganha informativa_dedutora), pedido por Alberto para o caso de taxa/desconto global cobrado por uma operadora de benefício (seção 17, abaixo --- \"não entra nem como desconto nem como provento, entra como verba de informação\... para contabilizar\"): não soma nem desconta do líquido do colaborador --- fica de fora da soma que Mov_Rh_Folha_Item compõe para o líquido ---, mas gera lançamento contábil normalmente através do mesmo Motor de Regras descrito abaixo, cada verba informativa com sua própria regra (débito/crédito) conforme representa um custo a mais (taxa) ou a menos (desconto). Alterado na revisão 16 (Bloco 3). Antes: provento, desconto, informativo. Mapeia para tpRubr 1 a 4. A informativa dedutora entra em Formula como redutora de base (ex.: dedução de pensão na base do IRRF). Revisão 92 (documento 342): custo_empresa: encargo ou provisão da empresa apurado por colaborador. Não entra no líquido, no holerite nem no S-1010. |
 | **Origem** | *enumeração {legal, interna}* | Legal: base fixada por lei (ex.: FGTS sobre remuneração bruta, INSS pela tabela oficial) --- muda quando a legislação muda, sempre por VIGÊNCIA desta mesma entidade, nunca por sobrescrita direta. Interna: regra livre da empresa (ex.: previdência complementar sobre salário líquido). Também governa nível de acesso: um usuário pode ter permissão para alterar só verbas legais, só internas, ou ambas (Cad_Permissao, Fase 0) --- mesmo critério já confirmado no Documento Analítico. Revisão 64 (documento 263; Q263-3 b, D-N723): a verba criada pelo **S-1010** ou pela **pendência de classificação** (documento 259, R17) nasce `interna`. |
-| **Formula** | *texto* | Expressão de cálculo, podendo referenciar outras Cad_Rh_Verba pelo próprio ID/Nome (ex.: \"IRRF\" referenciando o resultado de \"Base_Irrf\", que por sua vez desconta \"INSS\" e a dedução de dependentes elegíveis) --- texto livre nesta revisão, sem uma linguagem de fórmula estruturada; a camada de aplicação avalia a expressão e precisa detectar dependência circular ANTES de calcular, exatamente como o Documento Analítico já exigia --- comportamento de aplicação, não validação estrutural deste dicionário. A mesma rotina de análise de dependências resolve Ordem_Calculo, abaixo. Revisão 64 (documento 263; Q263-3 b, D-N723): a verba criada pelo **S-1010** ou pela **pendência de classificação** (documento 259, R17) recebe «folha externa»; **não calcula** na folha do ERP até o RH completá-la. Mesmo valor fixo, escrito na regra, para os dois caminhos (`Compoe_Media_Ferias`, `Compoe_Media_Decimo_Terceiro` e `Reflete_Dsr` nascem falsos). |
+| **Formula** | *texto* | Expressão de cálculo, podendo referenciar outras Cad_Rh_Verba pelo próprio ID/Nome (ex.: \"IRRF\" referenciando o resultado de \"Base_Irrf\", que por sua vez desconta \"INSS\" e a dedução de dependentes elegíveis) --- texto livre até a revisão 91; desde a revisão 92 segue a linguagem do anexo 46; a camada de aplicação avalia a expressão e precisa detectar dependência circular ANTES de calcular, exatamente como o Documento Analítico já exigia --- comportamento de aplicação, não validação estrutural deste dicionário. A mesma rotina de análise de dependências resolve Ordem_Calculo, abaixo. Revisão 64 (documento 263; Q263-3 b, D-N723): a verba criada pelo **S-1010** ou pela **pendência de classificação** (documento 259, R17) recebe «folha externa»; **não calcula** na folha do ERP até o RH completá-la. Mesmo valor fixo, escrito na regra, para os dois caminhos (`Compoe_Media_Ferias`, `Compoe_Media_Decimo_Terceiro` e `Reflete_Dsr` nascem falsos). Revisão 92 (documento 342): deixa de ser texto livre: segue a linguagem do anexo 46 (FF1 a FF6). Fórmula com erro, com nome desconhecido ou que dependa dela mesma não é gravada. |
+| **Arredondamento** | *enumeração {para_cima, para_baixo, mais_proximo}* | Revisão 92 (documento 342): como o resultado vai para duas casas, uma vez só, no fim da conta (FF12). Inicial: para_cima. |
+| **Formula_Quantidade** | *texto, opcional* | Revisão 92 (documento 342): a conta da quantidade (dias, horas, avos). Vai para Quantidade do item e para o qtdRubr. |
+| **Formula_Base** | *texto, opcional* | Revisão 92 (documento 342): a conta da base. Vai para Base_Calculo do item. |
+| **Formula_Fator** | *texto, opcional* | Revisão 92 (documento 342): a conta do percentual. Vai para Fator_Rubrica do item e para o fatorRubr. Em Formula, os três resultados se chamam QTD, BASE e FATOR. |
 | **Ordem_Calculo** | *número, opcional* | Adicionado nesta revisão (7), pedido por Alberto: \"o sistema tem que ser inteligente o suficiente para determinar esta sequencia de calculo, e para não ficar lento teria que armazenar esta sequencia\". Calculada e ARMAZENADA pela aplicação, nunca preenchida manualmente --- ao analisar as referências a outras verbas dentro de Formula (acima), a aplicação monta o grafo de dependências entre as verbas da empresa e resolve a ordem topológica de execução, definindo a SEQUÊNCIA em que o motor avalia cada verba dentro de uma apuração (ex.: Base_Irrf antes de Irrf). Recalculada pela aplicação só quando alguma Formula da empresa muda (nova vigência de qualquer verba dela), nunca durante a apuração de folha em si (Mov_Rh_Folha_Apuracao, abaixo) --- que só LÊ esta ordem já pronta, evitando reprocessar o grafo a cada execução de folha; mesmo princípio \"calculado mas armazenado\" já usado no dicionário (Mov_Rh_Banco_Horas_Movimento.Data_Limite_Compensacao, seção 7). A detecção de dependência circular (Formula, acima) é pré-condição da mesma rotina: sem ordem topológica válida, não há Ordem_Calculo a armazenar. |
 | **Incide_Inss** | *booleano --- calculado e armazenado* | Alterados. Passam a ser calculados a partir do código de incidência e armazenados; o usuário não edita. O motor de cálculo continua lendo os booleanos, o que evita mexer nas fórmulas. |
 | **Incide_Fgts** | *booleano --- calculado e armazenado* | Alterados. Passam a ser calculados a partir do código de incidência e armazenados; o usuário não edita. O motor de cálculo continua lendo os booleanos, o que evita mexer nas fórmulas. |
 | **Incide_Irrf** | *booleano --- calculado e armazenado* | Alterados. Passam a ser calculados a partir do código de incidência e armazenados; o usuário não edita. O motor de cálculo continua lendo os booleanos, o que evita mexer nas fórmulas. |
 | **Codigo_Rubrica** | *código (30)* | Adicionado na revisão 16 (Bloco 3). Código da rubrica no eSocial (codRubr), escolhido pela empresa. Identidade dentro da empresa e da tabela de rubricas. |
 | **Identificador_Tabela_Rubrica** | *código (8)* | Adicionado na revisão 16 (Bloco 3). ideTabRubr: identifica qual tabela de rubricas do empregador a rubrica integra. Padrão único por empresa. |
-| **ID_Natureza_Rubrica** | *referência (Cad_Classe_Sistema, domínio = natureza_rubrica_esocial)* | Adicionado na revisão 16 (Bloco 3). Tabela 03 do eSocial (natRubr, 4 dígitos). Domínio, porque é só código e descrição. |
-| **ID_Incidencia_Previdenciaria** | *referência (Cad_Rh_Codigo_Incidencia, tributo = contribuicao_previdenciaria)* | Adicionado na revisão 16 (Bloco 3). codIncCP. |
-| **ID_Incidencia_Irrf** | *referência (Cad_Rh_Codigo_Incidencia, tributo = irrf)* | Adicionado na revisão 16 (Bloco 3). codIncIRRF. |
+| **ID_Natureza_Rubrica** | *referência (Cad_Classe_Sistema, domínio = natureza_rubrica_esocial, opcional)* | Adicionado na revisão 16 (Bloco 3). Tabela 03 do eSocial (natRubr, 4 dígitos). Domínio, porque é só código e descrição. Revisão 92 (documento 342): vazio só quando Tipo é custo_empresa. |
+| **ID_Incidencia_Previdenciaria** | *referência (Cad_Rh_Codigo_Incidencia, tributo = contribuicao_previdenciaria, opcional)* | Adicionado na revisão 16 (Bloco 3). codIncCP. Revisão 92 (documento 342): vazio só quando Tipo é custo_empresa. |
+| **ID_Incidencia_Irrf** | *referência (Cad_Rh_Codigo_Incidencia, tributo = irrf, opcional)* | Adicionado na revisão 16 (Bloco 3). codIncIRRF. Revisão 92 (documento 342): vazio só quando Tipo é custo_empresa. |
 | **ID_Incidencia_Fgts** | *referência (Cad_Rh_Codigo_Incidencia, tributo = fgts, opcional)* | Adicionado na revisão 16 (Bloco 3). codIncFGTS. Vazio quando a rubrica é de vínculo sem FGTS. |
 | **ID_Incidencia_Rpps** | *referência (Cad_Rh_Codigo_Incidencia, tributo = contribuicao_rpps, opcional)* | Adicionado na revisão 16 (Bloco 3). codIncCPRP. Só para vínculo estatutário. |
 | **ID_Incidencia_Pis_Pasep** | *referência (Cad_Rh_Codigo_Incidencia, tributo = pis_pasep, opcional)* | Adicionado na revisão 19 (NT 07/2026). codIncPisPasep do S-1010. Obrigatório, de forma explícita, quando o empregador vigente tem Tributa_Folha_Pis_Pasep verdadeiro (Cad_Rh_Empregador_Esocial), para a rubrica nunca assumir 00 por omissão (o leiaute presume 00 quando o campo não é informado, e a rubrica esquecida entraria com base zero, sem aviso). Vazio nos demais casos. |
 | **Sujeita_Teto_Remuneratorio** | *booleano* | Adicionado na revisão 16 (Bloco 3). tetoRemun: a rubrica entra no cálculo do teto constitucional do setor público. |
+| **Vai_Para_Provento** | *enumeração {nao, sim, conforme_ato}* | Revisão 90 (documento 337; Q337-3): se a verba do ativo passa para o provento do aposentado. sim: o ERP copia (vencimento, adicional por tempo de serviço). nao: não passa (hora extra, férias, condição de trabalho). conforme_ato: o RH confirma pelo ato ou pela lei. Fora do setor público: nao. |
+| **Compoe_Remuneracao_Disponivel** | *enumeração {nao, soma, subtrai}* | Revisão 92 (documento 340): como a verba entra na base da margem do consignado. O ERP sugere pela natureza e pela incidência; o RH confirma. Revisão 93 (documento 346): o pró-labore também soma, para o diretor com FGTS; os descontos do aviso não cumprido e do art. 480 subtraem; a indenização do art. 479 fica fora. |
 | **Observacao_Esocial** | *texto, opcional* | Adicionado na revisão 16 (Bloco 3). Obrigatório para a rubrica informativa dedutora a partir da data do parâmetro `esocial_rubrica_dedutora_obs_inicio` (NT 07/2026; revisão 68, D-N752). |
 | **Compoe_Media_Ferias** | *booleano* | Verdadeiro quando esta verba é variável e deve entrar na média usada para calcular férias (ex.: hora extra, comissão); falso para verbas fixas. Desmembrado nesta revisão (4) do antigo campo único Compoe_Media_Ferias_13 --- Alberto observou que pode existir verba que compõe a base de um dos dois cálculos (férias OU 13º) sem compor o outro, caso raro mas não descartado. A média em si nunca é armazenada --- é sempre uma consulta sobre Mov_Rh_Folha_Item de competências anteriores, filtrando pelas verbas com este campo verdadeiro (seção 9, migração). |
 | **Compoe_Media_Decimo_Terceiro** | *booleano* | Mesma lógica de Compoe_Media_Ferias, acima, agora para a base de 13º salário --- independente: uma verba pode ter um dos dois verdadeiro e o outro falso. |
 | **Reflete_Dsr** | *booleano* | Adicionado na revisão 21 (P-42). Verdadeiro quando o total desta verba no mês gera DSR (horas extras habituais, comissão, adicional noturno --- art. 7º da Lei 605, com a Lei 7.415/1985 e a Súmula 172 do TST). Falso nas verbas de salário fixo do mensalista (que já inclui o repouso) e nas verbas de DSR, para não calcular DSR sobre DSR. |
+| **Compoe_Remuneracao_Fixa** | *booleano* | Revisão 92 (documento 342): a verba entra, pelo valor do mês cheio, na remuneração fixa: base do valor-hora, das faltas, das férias, do 13º e do aviso-prévio. |
+| **Consome_Provisao** | *enumeração {nao, ferias, terco_ferias, decimo_terceiro}* | Revisão 92 (documento 342): verba paga que consome a provisão: o contador lança o débito na conta de provisão, no lugar da despesa (PV4). |
 | **ID_Verba_Dsr_Reflexo** | *referência (Cad_Rh_Verba, opcional)* | Adicionado na revisão 21. A verba que recebe o DSR calculado sobre esta (ex.: "DSR sobre Hora Extra"). Obrigatória quando Reflete_Dsr é verdadeiro; a verba apontada tem Reflete_Dsr falso. Se ela deve compor a média de férias e de 13º é decidido pelos próprios Compoe_Media_Ferias e Compoe_Media_Decimo_Terceiro dela (Tema 9 do TST: a partir de 20/03/2023 o DSR sobre horas extras habituais repercute nessas parcelas). |
 | **ID_Categoria_Remuneratoria** | *referência (Cad_Classe_Sistema, domínio = categoria_remuneratoria_verba, opcional)* | Adicionado nesta revisão (4), pedido pela verificação de compliance com a Lei 14.611/2023 (Lei de Igualdade Salarial): classifica a verba numa taxonomia padronizada (ex.: salário_base, gratificacao, comissao, beneficio, hora_extra, adicional, outro), usada para agregar o relatório semestral de transparência salarial por categoria de parcela remuneratória --- domínio aberto, mesmo padrão já usado para os demais domínios deste dicionário. |
 | **Contabilizavel** | *booleano, opcional* | Adicionado por comentário de Alberto: a primeira decisão do fluxo contábil de uma verba nova --- o contador classifica se ela gera lançamento (verdadeiro) ou não (falso, ex.: verbas puramente informativas). Só quando verdadeiro fazem sentido as regras contábeis descritas no parágrafo abaixo. Revisão 63 (documento 259; Q259-16 g, D-N718): passa a ser **opcional**. **Vazio = verba ainda não parametrizada** (verba nova que o arquivo trouxe e o contador ainda não classificou: abre a pendência de classificação, R17 do documento 259). **Verdadeiro** exige **ao menos um lançamento completo** (débito e crédito) na regra do Motor de Regras; **falso** não lança nada. Na folha do ERP, verba com o campo vazio não entra na apuração até o contador classificá-la. Revisão 64 (documento 263; D-N723): a verba criada pelo **S-1010** nasce com `Contabilizavel` **vazio**: o contador classifica (C376); quando uma folha externa usa a verba, a pendência de classificação abre **já com os campos do eSocial preenchidos**. |
 | **Fundamento_Legal** | *texto, opcional* | Adicionado nesta revisão (12), da pesquisa sobre servidor estatutário (seção 20): a lei/artigo que criou esta verba (ex.: uma vantagem específica do plano de carreira de um ente estatutário) --- campo GENÉRICO, não exclusivo de verba estatutária, serve para qualquer verba (inclusive CLT) rastrear seu fundamento legal para fins de auditoria. |
+| **ID_Verba_Modelo** | *referência (Cad_Rh_Verba, autorreferência), opcional* | Revisão 92 (documento 342): a verba do modelo de que esta nasceu. Vazio: criada pela empresa ou importada. |
+| **Segue_Modelo** | *booleano* | Revisão 92 (documento 342): verdadeiro: quando o modelo ganha versão nova, por mudança de lei, esta verba também ganha, com a mesma data de início; a anterior termina na véspera e a empresa é avisada. Passa a falso quando a empresa muda a fórmula ou a incidência: aí o ERP só avisa. |
+| **Modelo_Conferido_Ate** | *data, opcional* | Revisão 92 (documento 342): início da última versão do modelo que alguém conferiu nesta verba. Se o modelo tem versão mais nova já valendo e a verba não segue o modelo, a folha não fecha até a conferência (FF18). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. Revisão 64 (documento 263; D-N723): a versão criada pela importação do **S-1010** traz «Importação do S-1010, lote *n*, evento *Id*». |
@@ -1676,7 +1606,7 @@ apurações futuras.*
                      chave primária (composta)*         
 
   **Tipo_Vinculo**   *mesma enumeração de               ---
-                     Cad_Vinculo_Emprego.Tipo_Vinculo   
+                     Cad_Vinculo_Contrato.Tipo_Vinculo  
                      (seção 3) --- chave primária       
                      (composta)*                        
   ------------------ ---------------------------------- ----------------------------------------
@@ -1766,13 +1696,12 @@ o cadastro vigente quando cada apuração já fechada
   **Vigencia_Inicio**               *data*                 --- Renomeado na revisão 14 (antes
                                                            Data_Vigencia_Inicio).
 
-  **Vigencia_Fim**                  *data*                 Vazia enquanto este salário adicional
-                                                           está vigente --- mesmo padrão de
-                                                           vigência já usado em Cad_Rh_Beneficio
-                                                           (seção 17). Renomeado na revisão 14
-                                                           (antes Data_Vigencia_Fim). Sempre
-                                                           preenchida: 31/12/9999 quando o fim é
-                                                           indefinido (versão vigente) ---
+  **Vigencia_Fim**                  *data*                 Fim do salário adicional --- mesmo
+                                                           padrão de vigência já usado em
+                                                           Cad_Rh_Beneficio (seção 17). Renomeado
+                                                           na revisão 14 (antes Data_Vigencia_Fim).
+                                                           Sempre preenchida: 31/12/9999 quando o
+                                                           fim é indefinido (versão vigente) ---
                                                            convenção da Fase 0, seção 2.
 
   **Motivo_Vigencia**               *texto, opcional*      Por que esta versão foi criada.
@@ -1787,6 +1716,8 @@ fixas: aqui a empresa cadastra quantas parcelas quiser.
 *Vigência: não --- detalhe do cadastro acima, mesma vida útil; um
 reparcelamento é correção das linhas existentes, não histórico
 versionado.*
+
+*Único: (ID_Salario_Adicional, Numero_Parcela).*
 
   ---------------------------------- ----------------------------- ----------------------------------------
   **Campo**                          **Tipo lógico**               **Descrição / regra**
@@ -1929,9 +1860,9 @@ ser contabilizados no mesmo período.*
                              decimo_terceiro_segunda_parcela,    de Cad_Rh_Verba/Mov_Rh_Folha_Item, cálculo e regra de
                              ferias, rescisao, plr,              elegibilidade específicos ficam de fora deste dicionário
                              pagamento_autonomo,                 (fórmula de PLR é decisão de negócio da empresa, não
-                             salario_adicional, inativos}*       estrutura fixa). pagamento_autonomo: adicionado por
-                                                                 comentário de Alberto --- pagamento a um vínculo
-                                                                 Tipo_Vinculo=autonomo (RPA), tipicamente por serviço
+                             adiantamento_salarial,              estrutura fixa). pagamento_autonomo: adicionado por
+                             custo_empresa, salario_adicional,   comentário de Alberto --- pagamento a um vínculo
+                             rendimento_acumulado}*              Tipo_Vinculo=autonomo (RPA), tipicamente por serviço
                                                                  prestado, não por um lote mensal de muitos
                                                                  colaboradores; cada RPA nasce como sua própria
                                                                  Mov_Rh_Folha_Apuracao, fora do calendário de fechamento
@@ -1945,16 +1876,23 @@ ser contabilizados no mesmo período.*
                                                                  (todos os colaboradores, ou só uma
                                                                  categoria/cargo/filial) já resolvida pelos mecanismos
                                                                  existentes de Cad_Rh_Verba_Tipo_Vinculo e
-                                                                 Cad_Rh_Verba_Filial, sem campo extra aqui. inativos,
-                                                                 adicionado nesta revisão (12), pedido por Alberto para o
-                                                                 regime estatutário (seção 20): a apuração de proventos
-                                                                 de aposentadoria/pensão
-                                                                 (Cad_Vinculo_Emprego.Tipo_Vinculo=inativo_estatutario)
-                                                                 para entes que pagam essas verbas diretamente pela
-                                                                 folha, sem RPPS próprio instituído --- mesmo mecanismo
-                                                                 que já separa pagamento_autonomo do resto, já que cada
-                                                                 apuração é sempre de um único Tipo_Folha: inativos nunca
-                                                                 se mistura com a folha mensal dos servidores ativos.
+                                                                 Cad_Rh_Verba_Filial, sem campo extra aqui. Revisão 90
+                                                                 (documento 337; Q337-1): o valor inativos saiu; quem
+                                                                 separa as duas folhas é Grupo_Folha. Revisão 92
+                                                                 (documento 342): adiantamento_salarial: o vale, pago
+                                                                 antes do fechamento do mês. Revisão 92 (documento 342):
+                                                                 custo_empresa: o INSS da empresa, o RAT e os terceiros
+                                                                 do mês e a provisão mensal de férias e 13º, com encargos
+                                                                 (PV1 a PV9). Não gera holerite, pagamento nem evento do
+                                                                 eSocial. Revisão 97 (documento 358):
+                                                                 rendimento_acumulado: valores de anos anteriores, com o
+                                                                 imposto em separado (SV14 a SV17).
+
+  **Grupo_Folha**            *enumeração {ativos, inativos}*     Revisão 90 (documento 337; Q337-1, IN1): de quem é a
+                                                                 folha: quem está em função ou os aposentados e
+                                                                 pensionistas. Substitui o valor `inativos` de
+                                                                 Tipo_Folha, que sai: cada grupo tem a sua folha mensal,
+                                                                 o seu 13º e o seu fechamento.
 
   **Status**                 *enumeração {aberta, calculada,     ---
                              fechada, paga}*                     
@@ -2015,6 +1953,8 @@ linha de fato da folha.
 uma correção depois de a apuração fechar é um novo Mov_Rh_Folha_Item
 numa apuração de ajuste, nunca a edição do valor original.*
 
+*Único: (ID_Apuracao, ID_Vinculo, ID_Verba, ID_Origem_Ocorrencia, ID_Demonstrativo, Competencia_Referencia, ID_Estabelecimento_Esocial, ID_Lotacao).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Item** | *identificador* | --- |
@@ -2024,8 +1964,14 @@ numa apuração de ajuste, nunca a edição do valor original.*
 | **Quantidade** | *número, opcional* | Preenchido quando a verba é medida em quantidade/horas/dias (ex.: horas extras) --- para hora extra, a quantidade normalmente vem cruzando Mov_Rh_Ponto com Cad_Rh_Escala (seção 6). |
 | **Fator_Rubrica** | *número, opcional* | Adicionado na revisão 19 (NT 07/2026). fatorRubr do S-1200: o fator ou percentual da rubrica, quando necessário (por exemplo, 50 para o adicional de 50% de hora extra). Maior que zero quando informado. A Quantidade, que já existe, é o qtdRubr (horas, dias ou outra referência), também maior que zero quando informada. Horista (Unidade_Pagamento = hora, Fase 0): o salário-base é Valor_Salario vezes as horas pagas, que vêm na Quantidade (de Mov_Rh_Ponto e do banco de horas). Dia, semana e quinzena seguem o mesmo princípio. O divisor do valor-hora do mensalista (hora extra, desconto por falta em horas, a partir de Cad_Vinculo_Horario_Contratual. Horas_Semanais) e a origem das horas pagas do horista têm desenho desde a revisão 10 (documento 69, D-N179 a D-N183): o divisor é Cad_Vinculo_Horario_Contratual.Horas_Semanais vezes Cad_Rh_Parametro_Jornada.Multiplicador_Semanas_Valor_Hora (valor inicial 5, decisão de Alberto de 19/10/2026, Q69-1; revisão 12, D-N208); as horas pagas do horista vêm do ponto; o excesso do limite semanal tem a decisão registrada em Mov_Rh_Hora_Excedente_Decisao; e o percentual da hora extra vem de Cad_Rh_Regra_Hora_Extra. O cálculo da folha considera horistas; a alimentação inicial dos dados de horista não é agora (D-N179). O DSR do horista e o reflexo sobre variáveis têm desenho próprio desde a revisão 21 (Cad_Rh_Parametro_Dsr, Cad_Rh_Verba.Reflete_Dsr, seção 6). |
 | **Base_Calculo** | *número, opcional* | A base sobre a qual Valor foi calculado, quando a verba é percentual (ex.: base de INSS) --- fidelidade ao cálculo feito, nunca recalculada depois. |
-| **Valor** | *número* | O valor final da verba nesta apuração, para este colaborador --- sempre positivo, o sinal/efeito vem de Cad_Rh_Verba.Tipo. Quando Tipo=informativo (adicionado nesta revisão 9), este item fica de fora da soma que compõe o líquido do colaborador --- existe só para gerar lançamento contábil (ex.: a fração individual de uma taxa/desconto global de benefício, seção 17) ---, mesmo comportamento de aplicação em toda a apuração, sem campo de exclusão à parte. |
+| **Valor** | *número* | O valor final da verba nesta apuração, para este colaborador --- sempre positivo, o sinal/efeito vem de Cad_Rh_Verba.Tipo. Quando Tipo=informativa (adicionado nesta revisão 9), este item fica de fora da soma que compõe o líquido do colaborador --- existe só para gerar lançamento contábil (ex.: a fração individual de uma taxa/desconto global de benefício, seção 17) ---, mesmo comportamento de aplicação em toda a apuração, sem campo de exclusão à parte. |
 | **ID_Origem_Ocorrencia** | *identificador, opcional* | Adicionado nesta revisão (10), pedido pela modelagem de pensão alimentícia (seção 18 --- Alberto: \"o mesmo contribuinte tenho 2 ou mais pessoas para receberem o pagamento\"): generaliza este item para suportar MAIS DE UMA ocorrência da mesma Cad_Rh_Verba para o mesmo vínculo dentro da mesma apuração --- caso da verba de desconto de pensão alimentícia, lançada uma vez por Cad_Rh_Pensao_Alimenticia vigente (seção 18), não uma vez por verba. Vazio no caso comum (uma verba, um item, por vínculo/apuração); preenchido com o ID da linha de origem (ex.: Cad_Rh_Pensao_Alimenticia.ID_Pensao) quando a mesma verba pode se repetir --- a combinação ID_Apuracao+ID_Vinculo+ID_Verba deixa de ser única sozinha, passa a ser única junto de ID_Origem_Ocorrencia. Mesmo princípio genérico já usado para diferenciar ocorrências de um mesmo tipo dentro de uma coleção, sem duplicar a estrutura da verba em si. |
+| **ID_Demonstrativo** | *referência (Mov_Rh_Demonstrativo), opcional* | Revisão 92 (documento 340): em que demonstrativo a verba vai. Vazio até a montagem do evento. |
+| **Competencia_Referencia** | *competência, opcional* | Revisão 92 (documento 340): perRef: o mês a que a verba pertence, quando é de mês anterior. Vazio: a própria competência. |
+| **ID_Diferenca_Anterior** | *referência (Mov_Rh_Diferenca_Anterior), opcional* | Revisão 92 (documento 340): o que causou a diferença. Obrigatório com o mês de referência, salvo no S-1202. |
+| **ID_Estabelecimento_Esocial** | *referência (Cad_Rh_Estabelecimento_Esocial), opcional* | Revisão 92 (documento 340): quando a pessoa trabalhou no mês em outro estabelecimento ou obra. Vazio: o do vínculo. |
+| **ID_Lotacao** | *referência (Cad_Rh_Lotacao_Tributaria), opcional* | Revisão 92 (documento 340): quando a lotação da verba não é a do vínculo. |
+| **Irrf_Pela_Reinf** | *booleano* | Revisão 92 (documento 340): indApurIR: verdadeiro quando o imposto desta verba vai pela EFD-Reinf (falecido). |
 
 *Revisão 10 --- campos alterados: Fator_Rubrica.*
 
@@ -2068,26 +2014,15 @@ cálculo. Não tem vigência própria: quem muda com o tempo são as faixas.
 *Vigência: não --- o que muda é a faixa
 (Cad_Rh_Tabela_Progressiva_Faixa).*
 
-  --------------------------- ---------------------------- ----------------------------------------
-  **Campo**                   **Tipo lógico**              **Descrição / regra**
+*Único: (Nome).*
 
-  **ID_Tabela_Progressiva**   *identificador*              ---
-
-  **ID_Tipo_Tabela**          *referência                  Valores iniciais: inss_empregado,
-                              (Cad_Classe_Sistema, domínio irrf_mensal. Outros tributos
-                              = tipo_tabela_progressiva)*  progressivos entram como novo valor do
-                                                           domínio.
-
-  **Metodo_Calculo**          *enumeração {faixa_marginal, faixa_marginal: cada faixa é aplicada só
-                              aliquota_parcela_deduzir}*   sobre a parte do valor que cai nela
-                                                           (INSS do empregado).
-                                                           aliquota_parcela_deduzir: acha-se a
-                                                           faixa do valor total, aplica-se a
-                                                           alíquota e subtrai-se a parcela (IRRF
-                                                           mensal).
-
-  **Nome**                    *texto*                      ---
-  --------------------------- ---------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Tabela_Progressiva** | *identificador* | --- |
+| **ID_Tipo_Tabela** | *referência (Cad_Classe_Sistema, domínio = tipo_tabela_progressiva)* | Valores iniciais: inss_empregado, irrf_mensal. Outros tributos progressivos entram como novo valor do domínio. |
+| **Metodo_Calculo** | *enumeração {faixa_marginal, aliquota_parcela_deduzir, aliquota_unica_da_faixa}* | faixa_marginal: cada faixa é aplicada só sobre a parte do valor que cai nela (INSS do empregado). aliquota_parcela_deduzir: acha-se a faixa do valor total, aplica-se a alíquota e subtrai-se a parcela (IRRF mensal). Revisão 97 (documento 358): a contribuição escalonada: acha-se a faixa do valor total e a alíquota dela vale para tudo. A alíquota linear é uma tabela de uma faixa só. |
+| **ID_Regime_Proprio** | *referência (Cad_Rh_Regime_Proprio), opcional* | Revisão 97 (documento 358): preenchido quando a tabela é da lei de um ente. Vazio: tabela nacional, ou a da União. |
+| **Nome** | *texto* | --- |
 
 Cad_Rh_Tabela_Progressiva_Faixa
 
@@ -2097,6 +2032,8 @@ com o ato legal que a instituiu.
 *Vigência: sim --- o INSS muda a cada janeiro; o IRRF muda por ato.
 Regra de integridade: as faixas de uma tabela, na mesma data, não têm
 buracos nem sobreposição.*
+
+*Único: (ID_Tabela_Progressiva, Ordem, Vigencia_Inicio).*
 
   ---------------------------- ------------------------------ ----------------------------------------
   **Campo**                    **Tipo lógico**                **Descrição / regra**
@@ -2157,6 +2094,8 @@ até um limite e reduz gradualmente a partir dele até outro limite.
 de 2026) e sai marcada como provisória; o contador confere os valores
 antes da folha real.*
 
+*Único: (Vigencia_Inicio).*
+
   ---------------------------- --------------------------- ----------------------------------------
   **Campo**                    **Tipo lógico**             **Descrição / regra**
 
@@ -2180,6 +2119,21 @@ antes da folha real.*
 
   **Redutor_Coeficiente**      *número, opcional*          Coeficiente multiplicado pela renda na
                                                            fórmula do redutor.
+
+  **Reducao_Decimo**           *booleano*                  Revisão 92 (documento 342): a redução
+                                                           vale no 13º.
+
+  **Reducao_Ferias**           *booleano*                  Revisão 92 (documento 342): a redução da
+                                                           Lei 15.270/2025 vale nas férias.
+
+  **Simplificado_Decimo**      *booleano*                  Revisão 92 (documento 342): o desconto
+                                                           simplificado vale no cálculo do 13º.
+                                                           Revisão 93 (documento 345): nasce
+                                                           **verdadeiro** (IN RFB 1.500/2014, art.
+                                                           13, § 8º).
+
+  **Simplificado_Ferias**      *booleano*                  Revisão 92 (documento 342): o desconto
+                                                           simplificado vale no cálculo das férias.
 
   **Ato_Legal**                *texto*                     ---
 
@@ -2265,13 +2219,17 @@ natureza_rubrica_esocial (Fase 0).*
                                                                     tabelas; cada versão guarda a sua janela
                                                                     de vigência --- Fase 0, seção 2.
 
-  **Tributo**                       *enumeração                     Identidade, junto com Codigo.
-                                    {contribuicao_previdenciaria,   
-                                    irrf, fgts, contribuicao_rpps,  
-                                    pis_pasep}*                     
+  **Tributo**                       *enumeração                     Identidade, junto com Codigo. Revisão 92
+                                    {contribuicao_previdenciaria,   (documento 342): é parte da identidade;
+                                    irrf, fgts, contribuicao_rpps,  o mesmo código existe em mais de um
+                                    pis_pasep} --- identidade*      tributo.
 
-  **Codigo**                        *código (2) --- identidade*     Como no leiaute: 00, 11, 12, 13...
-                                                                    conforme o tributo.
+  **Codigo**                        *código (4) --- identidade*     Como no leiaute: 00, 11, 12, 13...
+                                                                    conforme o tributo. Revisão 92
+                                                                    (documento 342): passa de 2 para 4
+                                                                    posições: a Tabela 21 do IRRF tem
+                                                                    códigos de 3 e 4 (700 a 704, 9011 a
+                                                                    9834).
 
   **Descricao**                     *texto*                         ---
 
@@ -2317,6 +2275,8 @@ a mesma jornada.
 longo do tempo (ex.: mudança de jornada da empresa); a versão vigente na
 data da marcação é sempre a usada para apurar falta/atraso/hora extra
 daquele dia.*
+
+*Único: (Nome) quando versão vigente.*
 
   ------------------------------- ----------------- ----------------------------------------
   **Campo**                       **Tipo lógico**   **Descrição / regra**
@@ -2366,6 +2326,8 @@ turno vale para qual colaborador, e a partir de quando.
 *Vigência: sim --- a escala de um colaborador muda ao longo do tempo
 (mudança de turno, revezamento); a versão vigente na data da marcação é
 a usada para apurar o esperado daquele dia.*
+
+*Único: (ID_Vinculo, Dia_Semana, Natureza_Periodo, Vigencia_Inicio).*
 
   ---------------------- ------------------------ ----------------------------------------
   **Campo**              **Tipo lógico**          **Descrição / regra**
@@ -2613,6 +2575,10 @@ Nova na revisão 21 (P-42, descanso semanal remunerado). O catálogo dos tipos d
                                        opcional)*                         classifica os dias que cobre, sem digitar duas vezes
                                                                           em Mov_Rh_Ausencia.
 
+  **ID_Motivo_Afastamento**            *referência                        Revisão 91 (documento 339): o motivo que equivale a
+                                       (Cad_Rh_Motivo_Afastamento,        este tipo: os dias do afastamento se classificam
+                                       opcional)*                         sozinhos.
+
   **Vigencia_Inicio**                  *data*                             Primeiro dia em que esta versão vale.
 
   **Vigencia_Fim**                     *data*                             Último dia em que esta versão vale (inclusive).
@@ -2673,13 +2639,13 @@ Nova na revisão 21 (P-42). Os parâmetros do descanso semanal remunerado por em
 | **ID_Verba_Dsr_Horista** | *referência (Cad_Rh_Verba, opcional)* | A verba que recebe o DSR do horista. Obrigatória quando Dsr_Incorporado_Hora é falso. |
 | **ID_Tipo_Ausencia_Padrao** | *referência (Cad_Rh_Tipo_Ausencia)* | O tipo aplicado a uma falta sugerida pela apuração de ponto que ninguém classificou. Normalmente "Falta injustificada". |
 | **Minimo_Faltas_Semana_Perde_Dsr** | *inteiro* | Quantas faltas da semana, com tipo Perde_Dsr e sem abono, fazem perder o DSR. Perde-se um DSR por semana, nunca um por falta. Decisão de Alberto (05/10/2026): 2 ou mais faltas na semana anterior. O valor 1 reproduz o art. 6º da Lei 605 (a lei não devolve a remuneração a quem não trabalhou "durante toda a semana anterior", ou seja, uma só falta injustificada já basta). Valor inicial 2, reafirmado por Alberto em 19/10/2026 (revisão 12, D-N208), alterável por empresa e por versão nova com vigência. A fonte do limite de 2 ("regra da Receita") não foi localizada; o 1 continua descrito como leitura do art. 6º da Lei 605. Revisão 15 (D-N234, Q74-6): texto de confirmação que o operador vê antes de descontar o DSR: "Nesta semana o colaborador tem {n} faltas sem abono do tipo perde DSR. Pela regra da empresa (mínimo de {limite} na semana), o descanso remunerado de {data} será descontado: {valor}. Confirmar o desconto?", com as opções confirmar o desconto e abonar as faltas. O texto não cita artigo de lei, porque a fonte do limite de 2 não foi localizada. |
-| **Falta_Faz_Perder_Feriado_Da_Semana** | ** | Decisão de Alberto: parâmetro por empresa. Verdadeiro quando a semana com perda de DSR perde também os feriados que caem nela. |
+| **Falta_Faz_Perder_Feriado_Da_Semana** | *booleano* | Decisão de Alberto: parâmetro por empresa. Verdadeiro quando a semana com perda de DSR perde também os feriados que caem nela. |
 | **Feriado_Trabalhado_Forma** | *enumeração {pagamento_em_dobro, folga_em_outro_dia}* | Forma padrão de compensar o feriado trabalhado (art. 9º da Lei 605: remuneração em dobro, salvo se o empregador determinar outro dia de folga). |
 | **Minimo_Atrasos_Semana_Perde_Dsr** | *inteiro, opcional* | Revisão 68 (documento 277, seção 3.5; D-N758): quantos atrasos na semana (acima da tolerância) contam como motivo para perder o DSR. **Vazio: o atraso nunca faz perder o DSR** (valor inicial, sem padrão escondido). Se este e `Minutos_Atraso_Semana_Perde_Dsr` estão preenchidos, qualquer um dispara. |
 | **Minutos_Atraso_Semana_Perde_Dsr** | *inteiro, opcional* | Revisão 68: total de minutos de atraso na semana que faz perder o DSR. Vazio: não conta por minutos. |
 | **Tolerancia_Atraso_Minutos** | *inteiro, opcional* | Revisão 68: atraso até este limite não conta como atraso. Vazio: sem tolerância. Os limites legais (CLT art. 58, § 1º) ficam nos parâmetros `clt_tolerancia_atraso_minutos` e `clt_tolerancia_atraso_maxima_dia_minutos`; este campo só pode **ampliar** a tolerância por norma coletiva, nunca ficar abaixo do que a lei desconsidera. |
 | **Maximo_Dsr_Perdidos_Semana** | *inteiro* | Revisão 68 (D-N760): quantos DSR a empresa pode perder por semana. **Valor inicial 1** (a regra de hoje, “nunca mais de um por semana”); com 2 repousos semanais a partir da EC 141/2026, quem muda é o RH, por linha nova com vigência. O ERP não deixa confirmar mais DSR do que o máximo vigente em Mov_Rh_Dsr_Perda_Confirmacao. |
-| **Regime_Trabalhista** | *enumeração {clt, estatutario, servidor_nulo}, opcional* | Revisão 68 (D-N758): nível opcional do parâmetro pelo regime do vínculo (Cad_Vinculo_Emprego.Regime_Trabalhista), porque no órgão público o estatutário segue o estatuto do ente e o celetista a CLT e a norma coletiva. Precedência: a linha mais específica vence (regime com categoria sindical, categoria, regime, empresa). |
+| **Regime_Trabalhista** | *enumeração {clt, estatutario, servidor_nulo}, opcional* | Revisão 68 (D-N758): nível opcional do parâmetro pelo regime do vínculo (derivado de Cad_Vinculo_Contrato.Tipo_Vinculo e da categoria; não há campo próprio), porque no órgão público o estatutário segue o estatuto do ente e o celetista a CLT e a norma coletiva. Precedência: a linha mais específica vence (regime com categoria sindical, categoria, regime, empresa). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -2878,6 +2844,15 @@ colaborador solicita de novo, gerando um Mov_Rh_Ferias_Gozo próprio.*
                                                                 pagamento em vez de descanso --- já cobre o
                                                                 comentário de Alberto sobre venda de férias.
 
+  **ID_Apuracao_Ferias**             *referência                Revisão 92 (documento 342): a folha de férias que
+                                     (Mov_Rh_Folha_Apuracao),   pagou este gozo: liga o descanso ao recibo.
+                                     opcional*
+
+  **Data_Pedido_Abono**              *data, opcional*           Revisão 92 (documento 342): quando o colaborador
+                                                                pediu para vender os dias. Até 15 dias antes do fim
+                                                                do período aquisitivo é direito dele; depois, a
+                                                                empresa decide (FP3).
+
   **Adiantar_13_Salario**            *booleano, opcional*       Adicionado por comentário de Alberto: verdadeiro
                                                                 quando o colaborador solicitou receber a 1ª parcela
                                                                 do 13º salário junto com este gozo de férias, em vez
@@ -2927,6 +2902,8 @@ colaborador solicita de novo, gerando um Mov_Rh_Ferias_Gozo próprio.*
                                                                 do RH (sem passar por solicitado) é o caso de férias
                                                                 coletivas ou migração --- ver Origem_Tipo, acima ---
                                                                 nesse caso Status nasce diretamente confirmado_rh.
+                                                                Revisão 91 (documento 339): confirmado_rh abre o
+                                                                afastamento de férias (AF10).
 
   **ID_Gestor_Aprovacao**            *referência                Adicionado nesta revisão (10): o gestor que decidiu
                                      (Cad_Vinculo_Emprego,      a etapa 1 --- normalmente
@@ -2960,15 +2937,17 @@ colaborador solicita de novo, gerando um Mov_Rh_Ferias_Gozo próprio.*
                                                                 mesmo princípio \"sugere, nunca aplica
                                                                 automaticamente\" já usado em todo o dicionário.
 
-  **Justificativa_Urgencia**         *texto*                    Obrigatório quando Urgente=verdadeiro --- instrução
+  **Justificativa_Urgencia**         *texto, opcional*          Obrigatório quando Urgente=verdadeiro --- instrução
                                                                 explícita de Alberto (\"lembre que na urgencia tem
                                                                 que ter uma justificativa\"): validação de
                                                                 aplicação, não uma restrição estrutural do campo,
                                                                 mesmo padrão condicional já usado para
-                                                                Cad_Vinculo_Emprego.Data_Fim_Prevista_Contrato
+                                                                Cad_Vinculo_Contrato.Data_Fim_Prevista_Contrato
                                                                 (obrigatório só quando
                                                                 Tipo_Contrato_Prazo=determinado, seção 3). Vazio
-                                                                quando Urgente=falso.
+                                                                quando Urgente=falso. Revisão 88 (documento 332;
+                                                                D-N907; F3): passa a **opcional**: vazio quando não
+                                                                há urgência.
   ---------------------------------- -------------------------- ----------------------------------------------------
 
 Cad_Rh_Politica_Ferias
@@ -2981,6 +2960,8 @@ empresa.
 *Vigência: sim --- mesmo padrão de qualquer parâmetro deste dicionário:
 uma mudança de prazo mínimo nasce como nova versão, nunca sobrescrita,
 preservando o critério usado nas solicitações já decididas.*
+
+*Único: (ID_Empresa, Vigencia_Inicio).*
 
   ------------------------------- ----------------- ----------------------------------------
   **Campo**                       **Tipo lógico**   **Descrição / regra**
@@ -3139,15 +3120,21 @@ de fato transmitido.*
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Evento** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | Revisão 88 (documento 332; D-N907: Q332-6): o empregador declarante. Igual ao da origem, quando há origem; é por ele que o lote, o certificado e a procuração são escolhidos. |
 | **ID_Tipo_Evento** | *referência (Cad_Classe_Sistema, domínio = tipo_evento_esocial)* | O código/nome do evento (ex.: S-2200, S-1200, S-2299) --- domínio aberto: a Receita Federal publica um novo evento e a Mlegate só cadastra um novo valor aqui, nunca uma nova tabela. |
-| **Origem_Tipo** | *enumeração {cad_vinculo_emprego, mov_rh_folha_apuracao, mov_rh_ficha_evento, condicao_risco, mov_rh_processo_trabalhista, mov_rh_processo_trabalhista_apuracao, cad_rh_empregador_esocial, outro}* | Referência genérica de qual registro deste módulo originou o evento --- mesmo padrão Origem_Tipo/ID_Origem já usado em todo o dicionário (Mov_Aprovacao_Instancia, Mov_Lote_Lancamento, Mov_Estoque_Condicao, entre outros). condicao_risco: adicionado para o evento S-2240 (condições ambientais do trabalho), originado da combinação de condições de cargo/área vigentes para o vínculo (seção 13), não de um evento pontual como os demais. Revisão 16: mov_rh_processo_trabalhista (S-2500) e mov_rh_processo_trabalhista_apuracao (S-2501) acrescentados, para que o envio dos eventos do processo trabalhista fique rastreado como os demais. cad_rh_empregador_esocial: adicionado na revisão 17 (Bloco 4) para o evento S-1000. |
+| **Origem_Tipo** | *enumeração {cad_vinculo_emprego, mov_rh_folha_apuracao, mov_rh_ficha_evento, condicao_risco, mov_rh_processo_trabalhista, mov_rh_processo_trabalhista_apuracao, cad_rh_empregador_esocial, mov_rh_alteracao_trabalhador, cad_rh_beneficiario_publico, cad_vinculo_beneficio_publico, mov_rh_beneficio_publico_reativacao, mov_rh_afastamento, mov_rh_cessao, mov_rh_desligamento, mov_rh_reintegracao, mov_rh_folha_trabalhador, mov_rh_pagamento_mes, mov_esocial_fechamento, outro, mov_rh_cat, mov_rh_exame_ocupacional, mov_rh_exame_toxicologico, mov_rh_exposicao}* | Referência genérica de qual registro deste módulo originou o evento --- mesmo padrão Origem_Tipo/ID_Origem já usado em todo o dicionário (Mov_Aprovacao_Instancia, Mov_Lote_Lancamento, Mov_Estoque_Condicao, entre outros). condicao_risco: adicionado para o evento S-2240 (condições ambientais do trabalho), originado da combinação de condições de cargo/área vigentes para o vínculo (seção 13), não de um evento pontual como os demais. Revisão 16: mov_rh_processo_trabalhista (S-2500) e mov_rh_processo_trabalhista_apuracao (S-2501) acrescentados, para que o envio dos eventos do processo trabalhista fique rastreado como os demais. cad_rh_empregador_esocial: adicionado na revisão 17 (Bloco 4) para o evento S-1000. Revisão 91 (documento 339): mov_rh_afastamento (S-2230), mov_rh_cessao (S-2231), mov_rh_desligamento (S-2299) e mov_rh_reintegracao (S-2298). O desligamento deixa de usar cad_vinculo_emprego. Revisão 96 (documento 355): S-2210, S-2220, S-2221 e S-2240. O S-2240 deixa de sair de condicao_risco. |
 | **ID_Origem** | *identificador do registro de origem, opcional* | Conforme Origem_Tipo: ID_Vinculo (admissão/desligamento/alteração contratual), ID_Apuracao (remuneração/pagamentos, inclusive pagamento_autonomo), ID_Evento_Ficha (afastamento/exame/acidente --- seção 12) ou ID_Vinculo também para condicao_risco (a combinação de condições vigentes é resolvida por consulta a partir do vínculo, seção 13, não por um único registro de origem); vazio para um evento sem origem estruturada neste módulo (Origem_Tipo=outro). |
-| **Xml_Evento** | *texto, opcional* | O XML efetivamente montado para envio, quando já gerado --- guardado como registro do que foi de fato transmitido, fidelidade ao valor real, mesmo critério já usado em Mov_Remessa_Bancaria_Item (Tesouraria). Revisão 67 (documento 270; Q270-5, D-N743): o **S-1000 importado também guarda o XML**, como veio no arquivo (diferente do S-2200 importado, D-N218, que não guarda). |
-| **Status** | *enumeração {pendente, enviado, processando, aceito, rejeitado, retificado}* | --- |
-| **Evento_Importado** | *booleano* | Revisão 13 (D-N219): Verdadeiro quando o evento foi enviado ao eSocial antes do ERP e entrou por importação: sem XML e sem data de envio do ERP (D-N218). Revisão 15 (D-N234, Q75-4 e Q75-5): divergência entre a unidade de pagamento ou as horas importadas e o eSocial gera aviso ao RH, e o S-2206 só sai com a confirmação dele; o vínculo importado que nunca foi enviado vai por envio direto, sem a confirmação do lote pelo RH (Revisão 19, D-N301): o retorno do eSocial é tratado pelo catálogo Cad_Esocial_Ocorrencia (ocorrência "já existe": o evento passa a aceito como importado e o RH é avisado; os demais erros são corrigidos e reenviados). Antes do primeiro S-2200 de vínculo importado, o ERP consulta o eSocial pelo trabalhador, se o serviço de consulta permitir; achando vínculo com outra matrícula, não envia e manda o caso ao RH com as duas matrículas (D-N303). A conferir no manual do eSocial: o código de "registro já existe", a existência do serviço de consulta e o caminho de correção da matrícula. Revisão 67 (documento 270; Q270-5, D-N743 e D-N745): **cada evento `evtInfoEmpregador` lido na importação do S-1000** (inclusão, alteração e exclusão; a exclusão não é aplicada, mas foi transmitida) gera um evento com `Origem_Tipo` = `cad_rh_empregador_esocial`, `ID_Origem` = a versão do empregador criada (a exclusão aponta para a versão que alvejou), `Status` = `aceito`, `Evento_Importado` verdadeiro, **`Xml_Evento` = o XML do evento**, sem `Numero_Recibo` e sem `Data_Hora_Envio`. Cada transmissão é um evento, e a última versão enviada é a da versão com o evento aceito mais recente; o ERP não gera S-1000 para versão que veio do eSocial. |
+| **Parte_Informada** | *enumeração {inicio, termino, inicio_e_termino}, opcional* | Revisão 91 (documento 339): no S-2230 e no S-2231, o que o evento informou. A retificação tem de repetir a mesma parte. |
+| **Xml_Evento** | *texto, opcional* | O XML efetivamente montado para envio, quando já gerado --- guardado como registro do que foi de fato transmitido, fidelidade ao valor real, mesmo critério já usado em Mov_Remessa_Bancaria_Item (Tesouraria). Revisão 67 (documento 270; Q270-5, D-N743): o **S-1000 importado também guarda o XML**, como veio no arquivo (o S-2200 importado não guardava, D-N218, até a revisão 90). Revisão 90 (documento 336; Q336-7): o S-2200, o S-2205 e o S-2206 importados em XML **também guardam o XML**; só fica sem ele o vínculo que veio de planilha ou layout. |
+| **Status** | *enumeração {pendente, enviado, processando, aceito, rejeitado, retificado, excluido}* | **Revisão 83 (documento 322; D-N886: Q322-2):** o evento só passa a `enviado` depois das regras «só vale se» do Motor de Regras e quando o tipo de evento da ficha manda; a retificação e a exclusão são **decididas pelo RH, com o motivo** (FO2, seção 39); o motor só guarda a tentativa, o recibo e o retorno. Revisão 90 (documento 336; Q336-4): excluido quando o S-3000 é aceito; vale para o evento e para todas as retificações dele (AT8). |
+| **Evento_Importado** | *booleano* | Revisão 13 (D-N219): Verdadeiro quando o evento foi enviado ao eSocial antes do ERP e entrou por importação: sem XML e sem data de envio do ERP (D-N218). Revisão 15 (D-N234, Q75-4 e Q75-5): divergência entre a unidade de pagamento ou as horas importadas e o eSocial gera aviso ao RH, e o S-2206 só sai com a confirmação dele; o vínculo importado que nunca foi enviado vai por envio direto, sem a confirmação do lote pelo RH (Revisão 19, D-N301): o retorno do eSocial é tratado pelo catálogo Cad_Esocial_Ocorrencia (ocorrência "já existe": o evento passa a aceito como importado e o RH é avisado; os demais erros são corrigidos e reenviados). Antes do primeiro S-2200 de vínculo importado, o ERP consulta o eSocial pelo trabalhador, se o serviço de consulta permitir; achando vínculo com outra matrícula, não envia e manda o caso ao RH com as duas matrículas (D-N303). A conferir no manual do eSocial: o código de "registro já existe", a existência do serviço de consulta e o caminho de correção da matrícula. Revisão 67 (documento 270; Q270-5, D-N743 e D-N745): **cada evento `evtInfoEmpregador` lido na importação do S-1000** (inclusão, alteração e exclusão; a exclusão não é aplicada, mas foi transmitida) gera um evento com `Origem_Tipo` = `cad_rh_empregador_esocial`, `ID_Origem` = a versão do empregador criada (a exclusão aponta para a versão que alvejou), `Status` = `aceito`, `Evento_Importado` verdadeiro, **`Xml_Evento` = o XML do evento**, sem `Numero_Recibo` e sem `Data_Hora_Envio`. Cada transmissão é um evento, e a última versão enviada é a da versão com o evento aceito mais recente; o ERP não gera S-1000 para versão que veio do eSocial. Revisão 90 (documento 336; Q336-7): o evento importado do XML oficial traz o XML, o recibo e a data. |
 | **Numero_Recibo** | *código (até 40), opcional* | Preenchido quando Status=aceito --- o protocolo devolvido pelo eSocial. Revisão 13 (D-N218): fica vazio quando o evento é importado sem recibo (o recibo do S-2200 original é opcional na importação; sem ele o ERP não retifica o original, mas o S-2206 e os eventos periódicos funcionam, porque se identificam por CPF e matrícula). |
 | **Data_Hora_Envio** | *data/hora, opcional* | --- |
 | **ID_Evento_Retificado** | *referência (Mov_Esocial_Evento, opcional)* | Autorreferência: preenchida quando este evento é uma RETIFICAÇÃO de um evento anterior --- aponta para o evento original, nunca o sobrescrevendo. |
+| **ID_Evento_Excluido** | *referência (Mov_Esocial_Evento, opcional)* | Revisão 90 (documento 336; Q336-4): preenchido no S-3000, com o evento que ele exclui, sempre a última retificação aceita (AT8). |
+| **Motivo_Correcao** | *texto (255), opcional* | Revisão 90 (documento 336; Q336-4): por que o evento foi retificado ou excluído. Obrigatório nos dois casos. |
+| **ID_Usuario_Liberacao** | *referência (Cad_Usuario), opcional* | Revisão 90 (documento 336; Q336-4): quem liberou a retificação ou a exclusão. |
+| **Data_Hora_Liberacao** | *data/hora, opcional* | Revisão 90 (documento 336; Q336-4): quando. |
 | **Versao_Leiaute** | *código (10)* | Versão do leiaute do eSocial usada para montar o evento (ex.: S-1.3). |
 | **Resultado_Validacao_Esquema** | *enumeração {nao_validado, valido, invalido}* | Evento inválido não passa para o status enviado. |
 | **Mensagem_Validacao_Esquema** | *texto, opcional* | Erros do esquema, campo a campo, para o usuário corrigir. |
@@ -3165,7 +3152,7 @@ de fato transmitido.*
 
 *Revisão 68 --- campos novos: ID_Ambiente_Envio.*
 
-Envio único do S-2200 (revisão 13, documento 75, D-N217 e D-N218). A matrícula é a chave do contrato e o eSocial recusa o evento se já existir, para o mesmo empregador, trabalhador com a mesma matrícula. O ERP aplica a mesma regra: para cada empregador e matrícula, no máximo um S-2200 original (sem ID_Evento_Retificado) com status pendente, enviado, em processamento ou aceito; o ERP rejeita a geração de um segundo, sem esperar o eSocial recusar. O rejeitado não conta como enviado: fica no histórico e pode ser corrigido e reenviado como novo S-2200 original. Depois do aceite, a mudança do contrato vai por S-2206, e a correção do próprio S-2200 por retificação ou, no caso da categoria errada, por exclusão e novo envio; nunca por novo S-2200 com a mesma matrícula. Vínculo importado já admitido no eSocial: o importador grava uma linha de tipo S-2200, status aceito e Evento_Importado verdadeiro, sem XML e sem data de envio do ERP; o indicador de admissão já enviada é obrigatório e o recibo é opcional. Vínculo importado que nunca foi enviado: o evento fica pendente e o ERP gera o S-2200 uma única vez, com o cadIni pela data de início do empregador. Se a unidade de pagamento ou as horas importadas divergirem do que o eSocial já tem, o ERP avisa o RH, e o S-2206 só sai com a confirmação dele (Q75-4 e Q75-5).
+Envio único do S-2200 (revisão 13, documento 75, D-N217 e D-N218). A matrícula é a chave do contrato e o eSocial recusa o evento se já existir, para o mesmo empregador, trabalhador com a mesma matrícula. O ERP aplica a mesma regra: para cada empregador e matrícula, no máximo um S-2200 original (sem ID_Evento_Retificado) com status pendente, enviado, em processamento ou aceito; o ERP rejeita a geração de um segundo, sem esperar o eSocial recusar. O rejeitado não conta como enviado: fica no histórico e pode ser corrigido e reenviado como novo S-2200 original. Depois do aceite, a mudança do contrato vai por S-2206, e a correção do próprio S-2200 por retificação ou, no caso da categoria errada, por exclusão e novo envio; nunca por novo S-2200 com a mesma matrícula. Vínculo importado já admitido no eSocial: o importador grava uma linha de tipo S-2200, status aceito e Evento_Importado verdadeiro, sem data de envio do ERP e sem XML, salvo quando a importação é do próprio XML do eSocial, que fica guardado (revisão 90, Q336-7); o indicador de admissão já enviada é obrigatório e o recibo é opcional. Vínculo importado que nunca foi enviado: o evento fica pendente e o ERP gera o S-2200 uma única vez, com o cadIni pela data de início do empregador. Se a unidade de pagamento ou as horas importadas divergirem do que o eSocial já tem, o ERP avisa o RH, e o S-2206 só sai com a confirmação dele (Q75-4 e Q75-5).
 
 *Atributo de envio imediato x aguarda fechamento da folha, já previsto
 no Documento Analítico: não vive em Mov_Esocial_Evento (que é só o envio
@@ -3203,7 +3190,7 @@ Nova na revisão 17 (Bloco 4). O S-1000: dados do empregador no eSocial, um por 
 vigência. A inscrição enviada vem do participante da matriz e tem 8
 posições (raiz do CNPJ), ou 14 para a administração direta federal
 (as naturezas da lista do parâmetro `s1000_natureza_inscricao_completa`).
- Revisão 67 (documento 270; D-N741 a D-N745): **o S-1000 importado cadastra este empregador** (lote `xml_s1000`, `Mov_Rh_Folha_Externa_Lote`), **sem criar empresa nem filial**. **Os dados do bloco vêm do participante da matriz da empresa** (`Cad_Filial.ID_Participante` da filial com `Indicador_Matriz`): a inscrição, a natureza jurídica (`Cad_Participante.ID_Natureza_Juridica`, versão vigente no `iniValid`; `Cad_Empresa.ID_Natureza_Juridica` como segunda fonte) e o ente federativo responsável; **esta entidade guarda só as escolhas do empregador** que o participante não tem. **A importação confere o evento com o participante** (raiz do CNPJ, ente federativo, natureza) e **nunca grava no participante nem em `Cad_Empresa`**. **A alteração cria nova vigência**: a versão anterior encerra no dia anterior e **nada é sobrescrito**. O evento **não traz** a data de início dos eventos não periódicos nem a forma de envio do órgão público: a inclusão os deixa vazios e **avisa o RH**, e a alteração **copia** o valor da versão anterior; todos os outros campos são **substituídos** pelo que o evento traz (**ausente = falso ou vazio**). Só **pessoa jurídica**: CPF e as classificações 21 e 22 são barrados. **O S-1000 transmitido é guardado**: cada evento lido vira um `Mov_Esocial_Evento` aceito e importado com o XML (ver `Mov_Esocial_Evento`), e a última versão enviada é a da versão com o evento aceito mais recente.
+ Revisão 67 (documento 270; D-N741 a D-N745): **o S-1000 importado cadastra este empregador** (lote `xml_s1000`, `Mov_Rh_Folha_Externa_Lote`), **sem criar empresa nem filial**. **Os dados do bloco vêm do participante da matriz da empresa** (`Cad_Filial.ID_Participante` da filial com `Indicador_Matriz`): a inscrição, a natureza jurídica (`Cad_Participante_Situacao_Cnpj.ID_Natureza_Juridica`, versão vigente no `iniValid`; `Cad_Empresa.ID_Natureza_Juridica` como segunda fonte) e o ente federativo responsável; **esta entidade guarda só as escolhas do empregador** que o participante não tem. **A importação confere o evento com o participante** (raiz do CNPJ, ente federativo, natureza) e **nunca grava no participante nem em `Cad_Empresa`**. **A alteração cria nova vigência**: a versão anterior encerra no dia anterior e **nada é sobrescrito**. O evento **não traz** a data de início dos eventos não periódicos nem a forma de envio do órgão público: a inclusão os deixa vazios e **avisa o RH**, e a alteração **copia** o valor da versão anterior; todos os outros campos são **substituídos** pelo que o evento traz (**ausente = falso ou vazio**). Só **pessoa jurídica**: CPF e as classificações 21 e 22 são barrados. **O S-1000 transmitido é guardado**: cada evento lido vira um `Mov_Esocial_Evento` aceito e importado com o XML (ver `Mov_Esocial_Evento`), e a última versão enviada é a da versão com o evento aceito mais recente.
 
 *Vigência: sim --- a classificação tributária, as opções e o EFR mudam
 por decisão da empresa ou da lei; o histórico serve à retificação de
@@ -3221,10 +3208,13 @@ períodos passados.*
 | **Opcao_Contribuicao_Produtor_Rural** | *enumeração {comercializacao, folha}, opcional* | indOpcCP, só para classTrib 07 ou 21. Vazio significa comercialização. |
 | **Micro_Pequena_Empresa** | *booleano* | indPorte. Não vale para classTrib 21 e 22. Revisão 67 (documento 270; D-N742): **não deriva** de `Cad_Participante.Regime_Tributario` (ME e EPP são porte, não regime); vem do evento, ausente = falso. |
 | **Opcao_Registro_Eletronico** | *booleano, opcional* | indOptRegEletron. Não é mais enviado a partir da data do parâmetro `esocial_campo_proibido_desde` (chave `S-1000.indOptRegEletron`); guardado só para o histórico. Revisão 67 (documento 270): o S-1000 importado só o traz se `iniValid` for anterior à data desse parâmetro; ausente = vazio. |
-| **ID_Ente_Federativo_Responsavel** | *referência (Cad_Ente_Federativo_Responsavel, opcional)* | cnpjEFR. Obrigatório e exclusivo quando a natureza jurídica é do grupo 1 (administração pública) da tabela CONCLA (campo Grupo de Cad_Natureza_Juridica). Revisão 67 (documento 270; Q270-7, D-N742): **a fonte é o participante da matriz** (`Cad_Participante.ID_Ente_Federativo`, versão vigente no `iniValid`) e **este campo guarda o valor que foi enviado** (como o R-1000 guarda a sua cópia). Na importação, `cnpjEFR` que o cadastro de entes não tem = `ente_desconhecido`; **diferente do ente do participante** = `participante_divergente` (barra o lote); participante sem ente = aviso. |
+| **ID_Ente_Federativo_Responsavel** | *referência (Cad_Ente_Federativo_Responsavel, opcional)* | cnpjEFR. Obrigatório e exclusivo quando a natureza jurídica é do grupo 1 (administração pública) da tabela CONCLA (campo Grupo de Cad_Natureza_Juridica). Revisão 67 (documento 270; Q270-7, D-N742): **a fonte é o participante da matriz** (`Cad_Participante_Situacao_Cnpj.ID_Ente_Federativo`, versão vigente no `iniValid`) e **este campo guarda o valor que foi enviado** (como o R-1000 guarda a sua cópia). Na importação, `cnpjEFR` que o cadastro de entes não tem = `ente_desconhecido`; **diferente do ente do participante** = `participante_divergente` (barra o lote); participante sem ente = aviso. |
+| **ID_Teto_Remuneratorio** | *referência (Cad_Rh_Teto_Remuneratorio), opcional* | Revisão 97 (documento 358): o teto de quem trabalha no órgão. Também na empresa pública que recebe dinheiro do ente para pagar pessoal (CF, art. 37, § 9º). Vazio: sem teto. |
 | **Forma_Envio_Orgao_Publico** | *enumeração {unificada, nao_unificada}, opcional* | Vem do MOS, item 7.3, e não existe no XSD. Na unificada, o S-1000 de um órgão traz outros CNPJs no S-1005; na não unificada, cada raiz envia o seu S-1000 e o seu fechamento. Revisão 67 (documento 270; Q270-3): o S-1000 importado **não traz** este dado; a inclusão o deixa vazio e a alteração **copia** o da versão anterior. |
 | **Data_Transformacao_Lei_11096** | *data, opcional* | dtTrans11096. Tem de ser posterior a 21/11/2005 e não pode ser futura; não vale para classTrib 21 e 22. |
 | **Tributa_Folha_Pis_Pasep** | *booleano* | indTribFolhaPisPasep. |
+| **Empresa_Cidada** | *booleano* | Revisão 91 (documento 339): a empresa aderiu ao Programa Empresa Cidadã (Lei 11.770/2008): abre a prorrogação das licenças maternidade e paternidade. |
+| **Envia_Afastamento_Facultativo** | *booleano* | Revisão 91 (documento 339): se a empresa quer enviar também os afastamentos em que o S-2230 é facultativo (AF3). Leitura minha: falso é o padrão. |
 | **Pertence_Irrf** | *booleano, opcional* | indPertIRRF. Só para as naturezas da lista do parâmetro `s1000_natureza_indpertirrf` (revisão 68). |
 | **Usa_Siafi** | *booleano, opcional* | indSiafi. Só para órgãos federais com as naturezas da lista do parâmetro `s1000_natureza_indsiafi` (revisão 68, D-N752: a lista deixou de ficar no texto). Revisão 67 (documento 270): `indSiafi` só existe no esquema a partir da data do parâmetro `esocial_campo_disponivel_desde` (chave `S-1000.indSiafi`); arquivo anterior com ele dá `xml_fora_do_esquema`; ausente = vazio. |
 | **Acordo_Isencao_Multa** | *booleano, opcional* | infoOrgInternacional/indAcordoIsenMulta, só para organismos internacionais. |
@@ -3304,6 +3294,8 @@ modelada, porque Cad_Empresa é pessoa jurídica.
 *Vigência: sim --- RAT, FAP e CNAE mudam por ano ou por decisão; o
 histórico serve à DCTFWeb de períodos passados.*
 
+*Único: (ID_Filial, Tipo_Inscricao_Esocial, ID_Cno_Obra, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Estabelecimento_Esocial** | *identificador* | --- |
@@ -3352,6 +3344,7 @@ uma obra.
 | **Tipo_Inscricao_Lotacao** | *enumeração {cnpj, cpf, caepf, cno}, opcional* | Quando a lotação tem inscrição diferente do estabelecimento (obra, tomador). |
 | **Numero_Inscricao_Lotacao** | *código (14), opcional* | CNPJ alfanumérico quando for CNPJ. |
 | **ID_Fpas** | *referência (Cad_Classe_Sistema, domínio = fpas_esocial)* | Código do FPAS (3 dígitos). |
+| **Percentual_Terceiros** | *número, opcional* | Revisão 92 (documento 342): a soma das alíquotas das outras entidades (terceiros) desta lotação, em percentual, como 5,8. Serve à provisão e à conferência. Vazio: o ERP avisa e não provisiona essa parte. |
 | **Tipo_Inscricao_Contratante** | *enumeração {cnpj, cpf}, opcional* | infoEmprParcial: empresa contratante quando a lotação é de empreitada parcial. |
 | **Numero_Inscricao_Contratante** | *código (14), opcional* | --- |
 | **ID_Processo_Suspensao** | *referência (Mov_Processo_Suspensao, opcional)* | infoProcJud: decisão que altera a alíquota de terceiros ou de contribuição. Revisão 65 (documento 265; Q265-3, D-N729): o S-1020 **não cria** processo nem suspensão (o processo, `infoProcJudTerceiros`, fica no XML guardado no lote, com aviso); quem cadastra a suspensão e o processo é o usuário. |
@@ -3367,6 +3360,8 @@ Nova na revisão 16 (Bloco 3 da validação geral). Os códigos de terceiros
 (Sistema S, salário-educação, INCRA) de cada lotação.
 
 *Vigência: sim.*
+
+*Único: (ID_Lotacao, ID_Codigo_Terceiros, Suspenso, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -3389,6 +3384,8 @@ por alteração contratual (S-2206). Substitui a ausência de lotação em
 Cad_Vinculo_Emprego.
 
 *Vigência: sim --- janela sem sobreposição por vínculo.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
 
   ------------------------ ------------------------------ ----------------------------------------
   **Campo**                **Tipo lógico**                **Descrição / regra**
@@ -3414,6 +3411,18 @@ Cad_Vinculo_Emprego.
                                                           seguem o município em que o vínculo está
                                                           registrado na empresa.
 
+  **Indicador_Simples**    *enumeração {integral,         Revisão 92 (documento 340): indSimples:
+                           nao_substituida,               só na empresa do Simples com atividade
+                           concomitante}, opcional*       substituída e não substituída.
+
+  **Grau_Exposicao**       *enumeração {nao_enseja,       Revisão 92 (documento 340): grauExp:
+                           fae_15_anos_12,                exposição que dá aposentadoria especial.
+                           fae_20_anos_09,                Obrigatório para empregado, avulso e
+                           fae_25_anos_06}, opcional*     agente público no regime geral. Revisão
+                                                          96 (documento 356): é daqui que sai o
+                                                          acréscimo de 12, 9 ou 6 pontos do RAT
+                                                          (verba `R014`).
+
   **Vigencia_Inicio**      *data*                         Primeiro dia em que esta versão vale.
 
   **Vigencia_Fim**         *data*                         Último dia em que esta versão vale
@@ -3434,6 +3443,8 @@ jornada. O S-2200 abre a primeira linha e cada S-2206 abre uma nova, pelo
 mesmo padrão de Cad_Vinculo_Lotacao.
 
 *Vigência: sim --- janela sem sobreposição por vínculo.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -3480,6 +3491,8 @@ contra o XSD oficial do leiaute S-1.3.00 (evtProcTrab e evtContProc).
 *Vigência: sim --- o processo tem retificação de sentença e novo acordo;
 o S-2500 é enviado de novo (retificação). Uma retificação que atinja
 competência já informada em S-2501 exige excluir esse S-2501 antes.*
+
+*Único: (ID_Processo, ID_Participante_Trabalhador, Sequencial_Trabalhador, Vigencia_Inicio).*
 
   ------------------------------------------- ---------------------- ----------------------------------------
   **Campo**                                   **Tipo lógico**        **Descrição / regra**
@@ -4549,7 +4562,10 @@ registrados no passado foram tratados.*
                                opcional)*             evento da ficha que não tem
                                                       correspondente estruturado no eSocial
                                                       (ex.: viagem a trabalho, mantida só para
-                                                      controle interno).
+                                                      controle interno). Revisão 91 (documento
+                                                      339): o S-2230 passa a sair de
+                                                      Mov_Rh_Afastamento; a ficha guarda o
+                                                      atestado.
 
   **Envio_Imediato**           *booleano*             O atributo citado no Documento
                                                       Analítico: verdadeiro quando este tipo
@@ -4587,13 +4603,10 @@ afastamento emendada) é um novo registro, nunca a edição do original.*
 | **Data_Fim** | *data, opcional* | Preenchido para eventos com duração (ex.: afastamento, viagem) --- vazio para um evento pontual (ex.: exame, vacina). |
 | **Detalhe** | *texto, opcional* | Texto livre nesta revisão para o detalhamento específico de cada tipo (ex.: CID do afastamento, agente causador do acidente, lote da vacina) --- sem campos estruturados dedicados por tipo, ver Notas. |
 | **ID_Evento_Esocial** | *referência (Mov_Esocial_Evento, opcional)* | Preenchido quando este evento da ficha gerou um envio ao eSocial (seção 10) --- vazio para um tipo sem correspondente estruturado (ex.: viagem a trabalho). |
-| **Data_Inicio_Responsabilidade_Inss** | *data, opcional* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista: para afastamento longo (licença médica) ou acidente de trabalho, marca a partir de quando a responsabilidade deixa de ser da empresa (folha normal, tipicamente os primeiros 15 dias) e passa a ser do INSS (auxílio-doença, art. 60 §3º Lei 8.213/91) --- vazio para afastamento curto ou quando não aplicável. Conecta-se à estabilidade provisória pós-acidente (Mov_Rh_Estabilidade_Provisoria, seção 3, tipo acidentado, 12 meses após a alta, art. 118 Lei 8.213/91). |
 | **Houve_Obito** | *booleano* | Adicionado nesta revisão (5), pedido por Alberto (\"verifique no caso de acidente de trabalho que gerou a morte e consequentemente levou ao desligamento\"): preenchido só para eventos de acidente de trabalho (ID_Tipo_Evento correspondente a Acidente de Trabalho/CAT) --- verdadeiro quando o acidente resultou em óbito do colaborador. Falso/vazio para os demais eventos da ficha. |
 | **Data_Obito** | *data, opcional* | Preenchida só quando Houve_Obito=verdadeiro --- o campo indCatObito/dtObito da estrutura de CAT do eSocial (S-2210): a data do óbito, que pode ser diferente da data do acidente quando a morte não é imediata. |
-| **Tipo_Cat** | *enumeração {original, reabertura, comunicacao_obito}, opcional* | Adicionado nesta revisão (5), pesquisado a pedido de Alberto (\"pode verificar se tem algo diferente no eSocial e na legislação\"): preenchido só para eventos de acidente de trabalho --- reproduz o tipo de CAT da estrutura do eSocial (S-2210). original: a primeira comunicação do acidente. reabertura: agravamento ou reinício de tratamento de um acidente já comunicado. comunicacao_obito: comunicação específica de óbito decorrente de um acidente já comunicado anteriormente --- o eSocial exige que este tipo referencie o evento de CAT original (ID_Evento_Ficha_Origem, abaixo), regra de validação equivalente à REGRA_EVENTO_POSTERIOR_CAT_OBITO do Manual de Orientação do eSocial, que impede comunicar óbito sem uma CAT original ou reabertura prévia. |
+| **Tipo_Cat** | *enumeração {original, reabertura, comunicacao_obito}, opcional* | Adicionado nesta revisão (5), pesquisado a pedido de Alberto (\"pode verificar se tem algo diferente no eSocial e na legislação\"): preenchido só para eventos de acidente de trabalho --- reproduz o tipo de CAT da estrutura do eSocial (S-2210). original: a primeira comunicação do acidente. reabertura: agravamento ou reinício de tratamento de um acidente já comunicado. comunicacao_obito: comunicação específica de óbito decorrente de um acidente já comunicado anteriormente --- o eSocial exige que este tipo referencie o evento de CAT original (ID_Evento_Ficha_Origem, abaixo), regra de validação equivalente à REGRA_EVENTO_POSTERIOR_CAT_OBITO do Manual de Orientação do eSocial, que impede comunicar óbito sem uma CAT original ou reabertura prévia. Revisão 96 (documento 355): os demais dados da comunicação estão em Mov_Rh_Cat. |
 | **ID_Evento_Ficha_Origem** | *referência (Mov_Rh_Ficha_Evento, autorreferência, opcional)* | Preenchido só quando Tipo_Cat=reabertura ou comunicacao_obito --- aponta para a CAT original (Tipo_Cat=original) da mesma cadeia de acidente, mesmo princípio de autorreferência já usado em Mov_Esocial_Evento.ID_Evento_Retificado (seção 10) e em Cad_Vinculo_Emprego.ID_Gestor (seção 3). |
-| **ID_Motivo_Afastamento_Esocial** | *referência (Cad_Classe_Sistema, domínio = motivo_afastamento_esocial, opcional)* | Adicionado na revisão 19 (NT 07/2026). codMotAfast, Tabela 18 do eSocial. Obrigatório quando o tipo do evento aponta para o S-2230. A ficha continua aceitando eventos sem motivo para os tipos que não vão ao eSocial. |
-| **Mesma_Doenca_Afastamento_Anterior** | *booleano, opcional* | Adicionado na revisão 19 (NT 07/2026). infoMesmoMtv do S-2230: o afastamento decorre da mesma doença que gerou o afastamento anterior. Se Data_Evento é igual ou posterior à data do parâmetro `esocial_infomesmomtv_inicio`, o campo é obrigatório e exclusivo quando o motivo é 01 ou 03 e existe, no mesmo vínculo, outro afastamento anterior com o mesmo motivo dentro de 60 dias; em qualquer outro caso, não é informado. A busca é feita na própria ficha: mesmo vínculo, mesmo motivo e Data_Evento do anterior até 60 dias antes do Data_Evento do novo, ou seja, os 60 dias contam do início do afastamento anterior ao início do novo (leitura B). O leiaute não diz de onde os 60 dias são contados; respostas de Alberto: em 14/10/2026 o início do afastamento é sempre obrigatório e vem do RH, e em 19/10/2026 os 60 dias contam "da data do início do afastamento que o RH deve incluir na base de dados" (revisão 12, D-N207, que encerra a P-38c). Vale para eventos da data desse parâmetro em diante. É declaração do RH: o sistema só cobra o preenchimento e acusa o excesso. |
 
 *Revisão 10 --- campos alterados: Mesma_Doenca_Afastamento_Anterior.*
 
@@ -4602,7 +4615,7 @@ afastamento emendada) é um novo registro, nunca a edição do original.*
 *Nexo óbito por acidente de trabalho --- desligamento: quando o motivo
 de desligamento do colaborador é óbito (Cad_Rh_Motivo_Desligamento,
 seção 3) e a causa foi um acidente de trabalho,
-Cad_Vinculo_Emprego.ID_Evento_Ficha_Origem_Obito (seção 3) aponta para o
+Mov_Rh_Desligamento.ID_Evento_Ficha_Origem_Obito (anexo 44) aponta para o
 Mov_Rh_Ficha_Evento com Houve_Obito=verdadeiro correspondente --- o
 mesmo evento que, via Tipo_Cat=comunicacao_obito/ID_Evento_Ficha_Origem
 acima, já está ligado à CAT original perante o eSocial. Dois tratamentos
@@ -4678,33 +4691,18 @@ condição só ao cargo/área.
 do tempo; a versão vigente na data do fato gerador é a usada para os
 eventos do eSocial.*
 
-  ------------------------ ----------------- ----------------------------------------
-  **Campo**                **Tipo lógico**   **Descrição / regra**
-
-  **ID_Ambiente**          *identificador*   ---
-
-  **ID_Ambiente_Versao**   *identificador da Chave primária da versão (tabela física
-                           versão*           Cad_Rh_Ambiente_Trabalho_Versao).
-                                             ID_Ambiente é a identidade, única e
-                                             referenciada pelas outras tabelas; cada
-                                             versão guarda a sua janela de vigência
-                                             --- Fase 0, seção 2.
-
-  **Codigo**               *código (até 30)* ---
-
-  **Descricao**            *texto*           Ex.: \"Linha de Produção --- Setor A\",
-                                             \"Laboratório\", \"Canteiro de Obra\".
-
-  **Vigencia_Inicio**      *data*            Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**         *data*            Último dia em que esta versão vale
-                                             (inclusive). Sempre preenchida:
-                                             31/12/9999 quando o fim é indefinido
-                                             (versão vigente) --- convenção da Fase
-                                             0, seção 2.
-
-  **Motivo_Vigencia**      *texto, opcional* Por que esta versão foi criada.
-  ------------------------ ----------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ambiente** | *identificador* | --- |
+| **ID_Ambiente_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Rh_Ambiente_Trabalho_Versao). ID_Ambiente é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **Codigo** | *código (até 30)* | --- |
+| **Descricao** | *texto* | Ex.: \"Linha de Produção --- Setor A\", \"Laboratório\", \"Canteiro de Obra\". Revisão 96 (documento 355): dscSetor do S-2240, até 100 posições. |
+| **Local_Ambiente** | *enumeração {proprio, terceiro}* | Revisão 96 (documento 355): localAmb. terceiro só na cessão de mão de obra ou de trabalhador. Padrão proprio. |
+| **ID_Estabelecimento_Esocial** | *referência (Cad_Rh_Estabelecimento_Esocial), opcional* | Revisão 96 (documento 355): o estabelecimento da empresa. Obrigatório quando proprio. |
+| **ID_Participante_Terceiro** | *referência (Cad_Participante), opcional* | Revisão 96 (documento 355): o dono do local. Obrigatório quando terceiro. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 Cad_Rh_Condicao_Risco
 
@@ -4717,69 +4715,26 @@ vínculo.
 mudar por lei, nova versão nunca sobrescrita, preservando o cálculo de
 folhas já fechadas.*
 
-  ------------------------ ---------------------------- ----------------------------------------
-  **Campo**                **Tipo lógico**              **Descrição / regra**
-
-  **ID_Condicao**          *identificador*              ---
-
-  **ID_Condicao_Versao**   *identificador da versão*    Chave primária da versão (tabela física
-                                                        Cad_Rh_Condicao_Risco_Versao).
-                                                        ID_Condicao é a identidade, única e
-                                                        referenciada pelas outras tabelas; cada
-                                                        versão guarda a sua janela de vigência
-                                                        --- Fase 0, seção 2.
-
-  **Nome**                 *texto*                      Ex.: \"Insalubridade Grau Médio\",
-                                                        \"Periculosidade\", \"Agente Nocivo ---
-                                                        Ruído\".
-
-  **Tipo**                 *enumeração {insalubridade,  ---
-                           periculosidade,              
-                           agente_ambiental}*           
-
-  **Percentual**           *número, opcional*           O percentual do adicional, quando
-                                                        aplicável (ex.: 20% para insalubridade
-                                                        grau médio, 30% para periculosidade) ---
-                                                        parametrizável, não hardcoded, porque a
-                                                        base de cálculo e os percentuais mudam
-                                                        por lei/norma regulamentadora, não por
-                                                        decisão da Mlegate.
-
-  **ID_Codigo_Esocial**    *referência                  O código de agente nocivo/risco da
-                           (Cad_Classe_Sistema, domínio tabela oficial do eSocial correspondente
-                           = tipo_evento_esocial,       a esta condição, quando existir ---
-                           opcional)*                   domínio aberto, mesmo padrão já usado
-                                                        para os demais códigos oficiais deste
-                                                        módulo.
-
-  **ID_Verba**             *referência (Cad_Rh_Verba,   A verba que paga o adicional
-                           opcional)*                   correspondente a esta condição ---
-                                                        quando preenchida, a condição vigente
-                                                        para um vínculo (por cargo ou área)
-                                                        dispara automaticamente o
-                                                        Mov_Rh_Folha_Item dessa verba na
-                                                        apuração de folha (seção 5), sem
-                                                        lançamento manual.
-
-  **ID_Ambiente**          *referência                  Adicionado nesta revisão (4): quando
-                           (Cad_Rh_Ambiente_Trabalho,   preenchida, esta condição está
-                           opcional)*                   catalogada especificamente para um
-                                                        ambiente de trabalho --- reproduzindo a
-                                                        hierarquia ambiente→fator de risco que o
-                                                        eSocial (S-2240/S-2241) exige,
-                                                        complementar (não substituta) ao vínculo
-                                                        por cargo/área abaixo.
-
-  **Vigencia_Inicio**      *data*                       Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**         *data*                       Último dia em que esta versão vale
-                                                        (inclusive). Sempre preenchida:
-                                                        31/12/9999 quando o fim é indefinido
-                                                        (versão vigente) --- convenção da Fase
-                                                        0, seção 2.
-
-  **Motivo_Vigencia**      *texto, opcional*            Por que esta versão foi criada.
-  ------------------------ ---------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Condicao** | *identificador* | --- |
+| **ID_Condicao_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Rh_Condicao_Risco_Versao). ID_Condicao é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Revisão 96 (documento 356): vazia: modelo. O grau, a base e a verba podem mudar por norma coletiva ou pela lei do ente público, e por isso são da empresa. |
+| **Nome** | *texto* | Ex.: \"Insalubridade Grau Médio\", \"Periculosidade\", \"Agente Nocivo --- Ruído\". |
+| **Tipo** | *enumeração {insalubridade, periculosidade, agente_ambiental}* | --- |
+| **Grau_Insalubridade** | *enumeração {minimo, medio, maximo}, opcional* | Revisão 96 (documento 356): obrigatório na insalubridade: 10%, 20% e 40% (CLT, art. 192). Com mais de um agente vale só o maior grau (NR-15, 15.3). |
+| **Norma_Anexo** | *texto (60), opcional* | Revisão 96 (documento 356): o anexo da NR-15 ou da NR-16 em que a atividade se enquadra. Sem enquadramento não há adicional, mesmo com laudo (Súmula 448 do TST). |
+| **Percentual** | *número, opcional* | O percentual do adicional, quando aplicável (ex.: 20% para insalubridade grau médio, 30% para periculosidade) --- parametrizável, não hardcoded, porque a base de cálculo e os percentuais mudam por lei/norma regulamentadora, não por decisão da Mlegate. |
+| **Base_Adicional** | *enumeração {salario_minimo_nacional, salario_base, valor_informado}, opcional* | Revisão 96 (documento 356): salario_minimo_nacional: a insalubridade na CLT, nunca o piso do Estado. salario_base: a periculosidade, o agente de saúde e de endemias (Lei 11.350/2006, art. 9º-A, § 3º) e a norma coletiva ou interna que assim fixar. valor_informado: outra base da norma coletiva. |
+| **Valor_Base_Informado** | *número, opcional* | Revisão 96 (documento 356): só com Base_Adicional = valor_informado. |
+| **Origem_Regra** | *enumeração {lei, norma_coletiva, norma_interna, lei_do_ente}, opcional* | Revisão 96 (documento 356): de onde vêm o percentual e a base. Norma coletiva não pode ficar abaixo da lei (CLT, art. 611-B, XVIII; Súmula 364, II). |
+| **Fundamento_Legal** | *texto (255), opcional* | Revisão 96 (documento 356): a lei, a cláusula ou a norma. |
+| **ID_Codigo_Esocial** | *referência (Cad_Classe_Sistema, domínio = agente_nocivo_esocial, opcional)* | O código de agente nocivo/risco da tabela oficial do eSocial correspondente a esta condição, quando existir --- domínio aberto, mesmo padrão já usado para os demais códigos oficiais deste módulo. Revisão 96 (documento 355): o domínio estava errado: apontava os eventos, e não os agentes nocivos da Tabela 24. |
+| **ID_Verba** | *referência (Cad_Rh_Verba, opcional)* | A verba que paga o adicional correspondente a esta condição --- quando preenchida, a condição vigente para um vínculo (por cargo ou área) dispara automaticamente o Mov_Rh_Folha_Item dessa verba na apuração de folha (seção 5), sem lançamento manual. |
+| **ID_Ambiente** | *referência (Cad_Rh_Ambiente_Trabalho, opcional)* | Adicionado nesta revisão (4): quando preenchida, esta condição está catalogada especificamente para um ambiente de trabalho --- reproduzindo a hierarquia ambiente→fator de risco que o eSocial (S-2240/S-2241) exige, complementar (não substituta) ao vínculo por cargo/área abaixo. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 Mov_Rh_Vinculo_Ambiente
 
@@ -4822,23 +4777,19 @@ a ponte entre o cargo interno e o CBO passa a ser Cad_Rh_Cargo.ID_Cbo
 fecha este registro (Data_Fim) e abre um novo, nunca editando o período
 já vigorado.*
 
-  ----------------- -------------------------- ----------------------------------------
-  **Campo**         **Tipo lógico**            **Descrição / regra**
-
-  **ID_Registro**   *identificador*            ---
-
-  **ID_Cbo**        *referência                ---
-                    (Cad_Classe_Sistema,       
-                    domínio = cbo)*            
-
-  **ID_Condicao**   *referência                ---
-                    (Cad_Rh_Condicao_Risco)*   
-
-  **Data_Inicio**   *data*                     ---
-
-  **Data_Fim**      *data, opcional*           Vazia enquanto a condição está vigente
-                                               para este cargo.
-  ----------------- -------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Registro** | *identificador* | --- |
+| **ID_Cbo** | *referência (Cad_Classe_Sistema, domínio = cbo)* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | Revisão 96 (documento 356): antes, a condição valia para o CBO em todas as empresas do ERP. |
+| **ID_Estabelecimento_Esocial** | *referência (Cad_Rh_Estabelecimento_Esocial), opcional* | Revisão 96 (documento 356): vazio: todos. O laudo é do local (CLT, art. 195). |
+| **ID_Cargo** | *referência (Cad_Rh_Cargo), opcional* | Revisão 96 (documento 356): preenchido: só este cargo interno, e não o CBO inteiro. |
+| **ID_Departamento** | *referência (Cad_Dimensao_Contabil_Valor, dimensão = Departamento), opcional* | Revisão 96 (documento 356): preenchido: só quem tem o cargo **e** está na área. |
+| **ID_Condicao** | *referência (Cad_Rh_Condicao_Risco)* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst), opcional* | Revisão 96 (documento 356): o laudo que caracterizou. Vazio: o ERP avisa que se paga sem laudo. |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data, opcional* | Vazia enquanto a condição está vigente para este cargo. |
+| **Motivo_Fim** | *enumeração {risco_eliminado, neutralizado, reclassificado, fora_do_anexo, erro_cadastro}, opcional* | Revisão 96 (documento 356): obrigatório quando se preenche Data_Fim. neutralizado e risco_eliminado pedem laudo. |
 
 Mov_Rh_Area_Condicao_Risco
 
@@ -4849,23 +4800,16 @@ Cad_Participante_Historico_Departamento (Fase 0).
 *Vigência: não --- mesmo princípio de Mov_Rh_Cargo_Condicao_Risco acima,
 agora por área.*
 
-  --------------------- ------------------------------- ----------------------------------------
-  **Campo**             **Tipo lógico**                 **Descrição / regra**
-
-  **ID_Registro**       *identificador*                 ---
-
-  **ID_Departamento**   *referência                     ---
-                        (Cad_Dimensao_Contabil_Valor,   
-                        dimensão = Departamento)*       
-
-  **ID_Condicao**       *referência                     ---
-                        (Cad_Rh_Condicao_Risco)*        
-
-  **Data_Inicio**       *data*                          ---
-
-  **Data_Fim**          *data, opcional*                Vazia enquanto a condição está vigente
-                                                        para esta área.
-  --------------------- ------------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Registro** | *identificador* | --- |
+| **ID_Departamento** | *referência (Cad_Dimensao_Contabil_Valor, dimensão = Departamento)* | --- |
+| **ID_Estabelecimento_Esocial** | *referência (Cad_Rh_Estabelecimento_Esocial), opcional* | Revisão 96 (documento 356): vazio: todos. |
+| **ID_Condicao** | *referência (Cad_Rh_Condicao_Risco)* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst), opcional* | Revisão 96 (documento 356): o laudo que caracterizou. Vazio: o ERP avisa que se paga sem laudo. |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data, opcional* | Vazia enquanto a condição está vigente para esta área. |
+| **Motivo_Fim** | *enumeração {risco_eliminado, neutralizado, reclassificado, fora_do_anexo, erro_cadastro}, opcional* | Revisão 96 (documento 356): como em Mov_Rh_Cargo_Condicao_Risco. |
 
 *Comportamento de aplicação --- exposição combinada: a exposição real de
 um vínculo a condições de risco, numa data de referência, NUNCA é
@@ -4886,7 +4830,11 @@ eSocial S-2240 (Mov_Esocial_Evento, Origem_Tipo=condicao_risco, seção
 10) e, quando cada Cad_Rh_Condicao_Risco tem uma ID_Verba associada, o
 disparo automático das verbas de insalubridade/periculosidade na
 apuração de folha (seção 5) --- sem lançamento manual e sem recadastrar
-a condição a cada colaborador do mesmo cargo ou área.*
+a condição a cada colaborador do mesmo cargo ou área. Revisão 96
+(documento 356): a soma vale para o S-2240; na folha paga-se um adicional
+só, e a condição do cargo vale por empresa, estabelecimento, cargo e área
+(regras IP1, IP2 e IP5, seção 49.2). O S-2240 passa a sair de
+Mov_Rh_Exposicao.*
 
 14\. Acesso e Restrição por Usuário
 
@@ -5018,6 +4966,8 @@ relatório aponta disparidade --- metas e prazos declarados pela empresa.
 versão nunca sobrescrita, preservando o histórico do que foi declarado a
 cada ciclo.*
 
+*Único: (ID_Declaracao, Numero_Meta, Vigencia_Inicio).*
+
   --------------------- -------------------------------------------- ----------------------------------------
   **Campo**             **Tipo lógico**                              **Descrição / regra**
 
@@ -5025,6 +4975,11 @@ cada ciclo.*
 
   **ID_Declaracao**     *referência                                  O ciclo semestral que originou a
                         (Cad_Rh_Declaracao_Transparencia_Salarial)*  necessidade do plano.
+
+  **Numero_Meta**       *inteiro*                                    Revisão 89 (documento 334; D-N911:
+                                                                     Q334-3): o número da meta dentro do
+                                                                     plano. É o que liga as versões da mesma
+                                                                     meta quando o prazo ou o status muda.
 
   **Descricao_Meta**    *texto*                                      ---
 
@@ -5090,9 +5045,13 @@ apontando para o sindicato da época.*
                                      opcional --- CNPJ 
                                      alfanumérico*     
 
-  **Data_Base**                      *data*            O mês/dia de data-base da categoria ---
+  **Data_Base**                      *data, opcional*  O mês/dia de data-base da categoria ---
                                                        quando o dissídio/convenção anual
-                                                       normalmente se renova.
+                                                       normalmente se renova. Revisão 90
+                                                       (documento 336; 4.5): opcional, porque a
+                                                       dtBase é opcional no S-2200 e a categoria
+                                                       sem sindicato representativo não tem
+                                                       data-base.
 
   **Vigencia_Inicio**                *data*            Primeiro dia em que esta versão vale.
 
@@ -5138,6 +5097,11 @@ aplicada.*
 
   **Data_Base**               *data*                         A data-base efetiva deste reajuste
                                                              específico.
+
+  **Data_Celebracao**         *data, opcional*               Revisão 90 (documento 336; AT6): quando
+                                                             o instrumento foi celebrado ou
+                                                             publicado; vira a data da alteração do
+                                                             S-2206.
 
   **Tipo_Instrumento**        *enumeração                    ---
                               {convencao_coletiva,           
@@ -5224,6 +5188,8 @@ tempo, nunca sobrescrito; o piso aplicável a um vínculo, numa data, é
 sempre o maior entre o nacional e o estadual da filial atual do vínculo
 vigentes naquela data.*
 
+*Único: (ID_Estado, Vigencia_Inicio).*
+
   ----------------------- ----------------- ----------------------------------------
   **Campo**               **Tipo lógico**   **Descrição / regra**
 
@@ -5257,11 +5223,11 @@ e gera um ajuste automático --- nova linha em
 Cad_Participante_Historico_Salario (Fase 0) com
 Origem_Alteracao=ajuste_salario_minimo, elevando o salário exatamente ao
 piso, independente de qualquer dissídio coletivo da empresa. Exceção:
-Cad_Vinculo_Emprego.Tipo_Vinculo=estagio fica de fora --- o estágio não
+Cad_Vinculo_Contrato.Tipo_Vinculo=estagio fica de fora --- o estágio não
 é vínculo empregatício (Lei 11.788/2008), a bolsa pode ser zero.
 Aprendiz permanece sujeito ao piso, mas de forma proporcional à jornada
 reduzida --- já coberto pela categoria do trabalhador eSocial
-(Cad_Vinculo_Emprego.ID_Categoria_Esocial) dentro de Tipo_Vinculo=clt,
+(Cad_Vinculo_Contrato.ID_Categoria_Esocial) dentro de Tipo_Vinculo=clt,
 sem campo novo aqui.*
 
 Cad_Rh_Limite_Renda_Dependente_Irrf
@@ -5279,6 +5245,8 @@ ano).
 nunca sobrescrito; o teto aplicável numa data é sempre o vigente naquela
 data, preservando o cálculo de elegibilidade já feito para
 anos-calendário anteriores.*
+
+*Único: (Vigencia_Inicio).*
 
   --------------------- ----------------- ----------------------------------------
   **Campo**             **Tipo lógico**   **Descrição / regra**
@@ -5416,6 +5384,12 @@ descontinuado sem apagar o histórico de adesões já feitas.*
                                                                                 contexto\" já usado em todo o dicionário, em vez de uma
                                                                                 tabela própria de operadora.
 
+  **Tipo_Previdencia**            *enumeração {privada, fapi,                   Revisão 93 (documento 344): só na previdência
+                                  servidor_publico}, opcional*                  complementar: tpPrev do S-1210.
+
+  **Registro_Ans**                *código (6), opcional*                        Revisão 93 (documento 344): só no plano de saúde: o
+                                                                                registro da operadora na ANS.
+
   **Ativo**                       *booleano*                                    ---
 
   **Aceita_Dependente**           *booleano*                                    Adicionado nesta revisão (10), da pesquisa sobre
@@ -5498,6 +5472,8 @@ operadora, ou uma mudança de percentual de participação, nasce como nova
 versão, preservando o valor vigente quando cada adesão/desconto já
 apurado foi calculado.*
 
+*Único: (ID_Beneficio, Tipo_Titularidade, Idade_Inicial, Vigencia_Inicio).*
+
   ----------------------------------------- --------------------- ---------------------------------------------------------------
   **Campo**                                 **Tipo lógico**       **Descrição / regra**
 
@@ -5510,9 +5486,14 @@ apurado foi calculado.*
                                             dependente}*          valores/percentuais PRÓPRIOS, não um único valor estendido
                                                                   igualmente.
 
-  **Faixa_Etaria**                          *texto, opcional*     Aplicável tipicamente a plano de saúde/odontológico, cujo custo
-                                                                  da operadora varia por idade --- vazio para benefícios sem essa
-                                                                  variação (ex.: vale-transporte).
+  **Idade_Inicial**                         *inteiro, opcional*   Revisão 89 (documento 334; D-N911: Q334-3): a idade em que a
+                                                                  faixa começa. Vazio nos benefícios sem variação por idade
+                                                                  (vale-transporte). Com Idade_Final, substitui Faixa_Etaria, que
+                                                                  era texto livre e não deixava o ERP achar a faixa pela idade.
+
+  **Idade_Final**                           *inteiro, opcional*   Revisão 89 (documento 334; D-N911: Q334-3): a última idade da
+                                                                  faixa. Vazio na última faixa. As faixas do mesmo benefício não
+                                                                  se cruzam nem deixam buraco (regra do ERP).
 
   **Valor_Cobrado_Operadora**               *número*              O valor que a operadora cobra da empresa por esta
                                                                   titularidade/faixa.
@@ -5576,6 +5557,8 @@ Cad_Rh_Beneficio_Valor.Percentual_Match_Empresa vigente), mesmo
 princípio \"nunca armazenar o que pode ser derivado\" já usado em todo o
 dicionário.*
 
+*Único: (ID_Adesao, Vigencia_Inicio).*
+
   ------------------------------------ ---------------------------- ----------------------------------------
   **Campo**                            **Tipo lógico**              **Descrição / regra**
 
@@ -5620,6 +5603,12 @@ exigir manter o registro histórico, decisão de aplicação).*
                       (Cad_Participante_Dependente,   
                       Fase 0) --- chave primária      
                       (composta)*                     
+
+  **Data_Fim**        *data, opcional*                Revisão 93 (documento 344): quando o
+                                                      dependente saiu do plano.
+
+  **Data_Inicio**     *data, opcional*                Revisão 93 (documento 344): quando
+                                                      entrou. Vazia: junto com o titular.
   ------------------- ------------------------------- ----------------------------------------
 
 *Desconto/custo do colaborador na folha: reaproveita o motor de
@@ -5687,7 +5676,7 @@ datado; uma correção nasce como nova linha, nunca a edição da anterior.*
                                                  Valor_Cobrado_Operadora vigente do
                                                  titular + o de cada dependente coberto
                                                  (Cad_Rh_Beneficio_Valor, por
-                                                 Tipo_Titularidade/Faixa_Etaria) --- \"o
+                                                 Tipo_Titularidade e faixa de idade) --- \"o
                                                  valor dele mais os dos dependentes\". Em
                                                  ambos os critérios, a contagem/soma de
                                                  dependentes só se aplica quando eles de
@@ -5705,7 +5694,7 @@ datado; uma correção nasce como nova linha, nunca a edição da anterior.*
 da competência, o sistema soma as frações de vidas ou de valor (conforme
 Criterio_Rateio) de todos os aderentes ATIVOS daquele benefício, calcula
 a fração de cada um (vidas ou valor do colaborador ÷ total), e gera um
-Mov_Rh_Folha_Item por titular aderente (Tipo=informativo, verba própria
+Mov_Rh_Folha_Item por titular aderente (Tipo=informativa, verba própria
 do benefício, seção 5) com o valor de sua fração --- a soma dos itens
 gerados bate com Valor_Total. Dependentes nunca recebem item próprio
 (não têm vínculo/folha próprios) --- sua fração é sempre absorvida no
@@ -5826,6 +5815,8 @@ simultâneos para o mesmo colaborador.
 de vigência, nunca sobrescrita, preservando o histórico de descontos já
 feitos mesmo quando o pensionista muda.*
 
+*Único: (ID_Vinculo, ID_Participante_Pensionista, ID_Processo_Judicial, ID_Pensao_Origem, Vigencia_Inicio).*
+
   --------------------------------- ----------------------------- ------------------------------------------------------
   **Campo**                         **Tipo lógico**               **Descrição / regra**
 
@@ -5834,10 +5825,17 @@ feitos mesmo quando o pensionista muda.*
   **ID_Vinculo**                    *referência                   O colaborador que paga a pensão.
                                     (Cad_Vinculo_Emprego)*        
 
-  **ID_Participante_Pensionista**   *referência                   Reaproveita o cadastro único --- cobre tanto o
-                                    (Cad_Participante)*           pensionista quanto um representante legal, mesmo
-                                                                  princípio \"cadastro único, papéis por contexto\" já
-                                                                  usado em todo o dicionário.
+  **ID_Participante_Pensionista**   *referência                   **Quem tem direito à pensão**, sempre (o filho, por
+                                    (Cad_Participante)*           exemplo). Revisão 89 (documento 334; D-N911: Q334-4):
+                                                                  deixa de valer também para o representante legal, que
+                                                                  passa a ID_Participante_Recebedor.
+
+  **ID_Participante_Recebedor**     *referência                   Revisão 89 (documento 334; D-N911: Q334-4): quem
+                                    (Cad_Participante, opcional)* recebe o dinheiro, quando não é o próprio pensionista
+                                                                  (a mãe, o tutor ou outro representante legal).
+                                                                  ID_Participante_Pensionista passa a ser sempre quem
+                                                                  tem direito à pensão, que é o CPF que o eSocial pede.
+                                                                  Vazio: recebe o próprio pensionista.
 
   **ID_Processo_Judicial**          *referência (Cad_Processo,    A decisão judicial de origem, quando aplicável.
                                     Fase 8 --- Jurídico,          Revisão 16: passa a apontar para Cad_Processo (área
@@ -5853,10 +5851,19 @@ feitos mesmo quando o pensionista muda.*
 
   **Base_Calculo_Tipo**             *enumeração                   A prática judicial varia (algumas decisões incidem
                                     {remuneracao_total,           sobre a remuneração total, outras só sobre o salário
-                                    salario_base, outro}*         base) --- sem travar um único critério. Renomeado na
-                                                                  revisão 14 (antes Base_Calculo): o mesmo nome era
+                                    remuneracao_liquida,          base) --- sem travar um único critério. Renomeado na
+                                    salario_base, outro}*         revisão 14 (antes Base_Calculo): o mesmo nome era
                                                                   usado para o valor numérico da base em
-                                                                  Mov_Rh_Folha_Item.
+                                                                  Mov_Rh_Folha_Item. Revisão 92 (documento 342):
+                                                                  remuneracao_liquida: depois do INSS e do imposto
+                                                                  (FF9).
+
+  **Valor_Fgts**                    *número, opcional*            Revisão 91 (documento 339): vrAlim: valor a reter do
+                                                                  FGTS na saída.
+
+  **Percentual_Fgts**               *número, opcional*            Revisão 91 (documento 339): percAliment: parte do
+                                                                  saldo do FGTS que a decisão reserva à pensão. O S-2299
+                                                                  leva a soma.
 
   **Data_Fim_Prevista**             *data, opcional*              Adicionado por Alberto (\"Tem pensionistas que são
                                                                   filhos, que tem data de saída, com isto o RH tem que
@@ -5869,13 +5876,14 @@ feitos mesmo quando o pensionista muda.*
                                                                   pensionista filho/menor, quando a decisão judicial já
                                                                   estabelece um termo.
 
-  **Vigencia_Fim**                  *data*                        O fim de vigência REAL desta linha --- vazia enquanto
-                                                                  a pensão está ativa. Preenchida pelo RH ao decidir
-                                                                  encerrar (data de saída vencida sem prorrogação, ou
-                                                                  falecimento do pensionista sem redirecionamento).
-                                                                  Renomeado na revisão 14 (antes Data_Fim). Sempre
-                                                                  preenchida: 31/12/9999 quando o fim é indefinido
-                                                                  (versão vigente) --- convenção da Fase 0, seção 2.
+  **Vigencia_Fim**                  *data*                        O fim de vigência REAL desta linha --- 31/12/9999
+                                                                  enquanto a pensão está ativa. Preenchida pelo RH ao
+                                                                  decidir encerrar (data de saída vencida sem
+                                                                  prorrogação, ou falecimento do pensionista sem
+                                                                  redirecionamento). Renomeado na revisão 14 (antes
+                                                                  Data_Fim). Sempre preenchida: 31/12/9999 quando o fim
+                                                                  é indefinido (versão vigente) --- convenção da Fase 0,
+                                                                  seção 2.
 
   **ID_Pensao_Origem**              *referência                   Adicionado por Alberto (\"no caso de falecimento do
                                     (Cad_Rh_Pensao_Alimenticia,   pensionista, o RH tera que verificar se esta parte da
@@ -5911,8 +5919,7 @@ a verba para de ser gerada nas apurações seguintes) ou PRORROGAR (nova
 linha de vigência com Data_Fim_Prevista atualizada, mesmo mecanismo
 append-only de histórico já usado em todo o dicionário). Falecimento do
 PENSIONISTA (diferente do falecimento do colaborador que paga, já
-coberto por Cad_Vinculo_Emprego.ID_Participante_Beneficiario_Obito,
-seção 3) não tem alerta automático --- chega à RH por via externa (ex.
+coberto por Mov_Rh_Desligamento_Recebedor, anexo 44) não tem alerta automático --- chega à RH por via externa (ex.
 certidão de óbito) --- e a mesma decisão se aplica: ENCERRAR ou
 REDIRECIONAR (ver ID_Pensao_Origem, acima).*
 
@@ -5933,6 +5940,11 @@ genérico para qualquer Cad_Participante, sem mudança). Sem alteração
 estrutural no documento de Contas a Pagar/Receber --- o mecanismo de
 Natureza_Titulo_Folha já previa múltiplas naturezas por apuração desde a
 revisão anterior.*
+
+*Revisão 89 (documento 334; D-N911: Q334-4): o título e a remessa da
+pensão saem para Cad_Rh_Pensao_Alimenticia.ID_Participante_Recebedor,
+quando preenchido, e para ID_Participante_Pensionista, quando vazio. O
+CPF informado ao eSocial é sempre o do pensionista.*
 
 19\. Tabela Salarial
 
@@ -5957,6 +5969,8 @@ O catálogo de uma tabela salarial, por empresa.
 sobrescrita, mesmo princípio já usado em
 Cad_Rh_Salario_Minimo/Cad_Rh_Beneficio_Valor.*
 
+*Único: (ID_Empresa, Nome) quando versão vigente.*
+
   ---------------------- ----------------- ----------------------------------------
   **Campo**              **Tipo lógico**   **Descrição / regra**
 
@@ -5977,17 +5991,17 @@ Cad_Rh_Salario_Minimo/Cad_Rh_Beneficio_Valor.*
   **Vigencia_Inicio**    *data*            --- Renomeado na revisão 14 (antes
                                            Data_Vigencia_Inicio).
 
-  **Vigencia_Fim**       *data*            Adicionado nesta revisão (11): vazia
-                                           enquanto esta é a versão vigente da
-                                           tabela. Comportamento de aplicação ---
-                                           ao nascer uma nova vigência (revisão
-                                           periódica da tabela), a aplicação
-                                           preenche automaticamente este campo, na
-                                           linha anterior, com o dia anterior ao
-                                           novo Data_Vigencia_Inicio, evitando uma
-                                           subconsulta/window function para achar
-                                           \"a próxima linha\" a cada busca. Só
-                                           nesta entidade ---
+  **Vigencia_Fim**       *data*            Adicionado nesta revisão (11):
+                                           31/12/9999 enquanto esta é a versão
+                                           vigente da tabela. Comportamento de
+                                           aplicação --- ao nascer uma nova
+                                           vigência (revisão periódica da tabela),
+                                           a aplicação preenche automaticamente
+                                           este campo, na linha anterior, com o dia
+                                           anterior ao novo Data_Vigencia_Inicio,
+                                           evitando uma subconsulta/window function
+                                           para achar \"a próxima linha\" a cada
+                                           busca. Só nesta entidade ---
                                            Cad_Rh_Tabela_Salarial_Grupo e
                                            Cad_Rh_Tabela_Salarial_Step (abaixo) não
                                            ganharam o campo equivalente nesta
@@ -6010,6 +6024,8 @@ abaixo).
 
 *Vigência: não --- classificação de referência; uma reorganização de
 grupos é correção de cadastro, não histórico versionado.*
+
+*Único: (ID_Tabela, Nome).*
 
   ----------------- --------------------------- ----------------------------------------
   **Campo**         **Tipo lógico**             **Descrição / regra**
@@ -6129,7 +6145,7 @@ inativos.
 
 Categoria do vínculo e admissão em três etapas
 
-Cad_Vinculo_Emprego.Tipo_Vinculo (seção 3) ganhou estatutario_efetivo,
+Cad_Vinculo_Contrato.Tipo_Vinculo (seção 3) ganhou estatutario_efetivo,
 cargo_comissionado, temporario_administrativo e inativo_estatutario ---
 espelhando os códigos 301/302/306 (categoria de trabalhador --- agente
 público) da tabela do eSocial. A admissão do servidor
@@ -6160,7 +6176,7 @@ CF (3 anos, na referência federal).
 *Vigência: não --- um estágio probatório por vínculo; uma prorrogação
 atualiza Data_Fim_Previsto e o Status deste mesmo registro, não gera
 linha nova, mesmo critério já usado para prorrogação de contrato de
-experiência (Cad_Vinculo_Emprego.Tipo_Contrato_Prazo, seção 3).*
+experiência (Cad_Vinculo_Contrato.Tipo_Contrato_Prazo, seção 3).*
 
   ----------------------- ----------------------- ----------------------------------------
   **Campo**               **Tipo lógico**         **Descrição / regra**
@@ -6258,12 +6274,10 @@ isento --- a verba de FGTS já pode excluir
 estatutario_efetivo/cargo_comissionado/temporario_administrativo via
 Cad_Rh_Verba_Tipo_Vinculo (seção 5), mesmo mecanismo de amarração por
 tipo de vínculo já construído na revisão 8. (2) Previdência RPPS --- a
-contribuição ao Regime Próprio de Previdência Social é só mais uma
-Cad_Rh_Verba restrita por Cad_Rh_Verba_Tipo_Vinculo (seção 5) aos tipos
-de vínculo estatutário; o evento eSocial S-1202 (Remuneração de servidor
-vinculado a RPPS, distinto do S-1200 do regime geral) já cabe dentro do
-domínio aberto de Mov_Esocial_Evento.ID_Tipo_Evento (seção 10), sem novo
-valor estrutural. (3) Férias/13º --- a parametrização já livre de
+contribuição do servidor é uma verba, e o S-1202 já tem origem. **Revisão
+97 (documento 358): isso não bastava.** A alíquota, a parte do ente, o
+repasse, o teto e o abono de permanência são da lei de cada ente e
+ganharam tabelas próprias, no anexo 50. (3) Férias/13º --- a parametrização já livre de
 Cad_Rh_Verba (seção 5) e a estrutura de período aquisitivo/gozo já
 existente (Mov_Rh_Ferias_Periodo/Mov_Rh_Ferias_Gozo, seção 8) são
 reaproveitadas sem mudança, cobrindo as regras específicas de férias/13º
@@ -6345,18 +6359,15 @@ campo de critério.
 
 Folha de inativos
 
-Usa Tipo_Vinculo=inativo_estatutario (acima). Cad_Vinculo_Emprego ganhou
-Natureza_Inativo, enumeração opcional {aposentadoria, pensao_por_morte}
-(seção 3), e ID_Vinculo_Origem_Aposentadoria, autorreferência a
-Cad_Vinculo_Emprego opcional (seção 3, mesmo padrão de
-ID_Vinculo_Origem_Transferencia já existente) --- liga o vínculo de
-inativo ao vínculo de trabalho original do servidor.
-Mov_Rh_Folha_Apuracao.Tipo_Folha (seção 5) ganhou o valor inativos ---
-separação automática de ativos e inativos na folha, já que cada apuração
-é sempre de um único Tipo_Folha, mesmo mecanismo que já separa
-pagamento_autonomo do resto. Contexto de origem: cobre também o caso de
-entes que pagam proventos de aposentadoria/pensão diretamente pela
-folha, sem RPPS próprio instituído, mantendo-os separados dos ativos.
+**Reescrita na revisão 90 (documento 337).** O aposentado e o pensionista
+continuam sendo um vínculo, ligado ao vínculo de origem por
+ID_Vinculo_Origem_Aposentadoria e marcado por Natureza_Inativo. Os dados
+do benefício ficam em Cad_Vinculo_Beneficio_Publico e nas entidades do
+anexo 43. Mov_Rh_Folha_Apuracao.Grupo_Folha separa as duas folhas (ativos
+e inativos), e cada uma tem o seu 13º e o seu fechamento. A folha dos
+inativos vale para o ente com ou sem regime próprio, e para a
+complementação de aposentadoria paga por empresa pública. Vai ao eSocial
+pelo S-1207, depois do S-2400 e do S-2410. Regras IN1 a IN8 no anexo 43.
 
 21\. Como este módulo se conecta com a Fase 0 e outros módulos
 
@@ -6488,9 +6499,9 @@ folha, sem RPPS próprio instituído, mantendo-os separados dos ativos.
                                                     FGTS, IRRF retido, pensão alimentícia, consignado, entre liquidação deixa de
                                                     outros), todos com ID_Origem apontando para este         gerar título de INSS
                                                     Mov_Rh_Folha_Apuracao/Mov_Rh_Folha_Item. Em caso de      e de IRRF retido e
-                                                    óbito, ID_Participante do título resolve para            lança só a provisão
-                                                    Cad_Vinculo_Emprego.ID_Participante_Beneficiario_Obito   contábil; o título
-                                                    (seção 3) em vez do colaborador falecido.                nasce na chegada do
+                                                    óbito, há um título para cada recebedor de              lança só a provisão
+                                                    Mov_Rh_Desligamento_Recebedor (anexo 44), com a          contábil; o título
+                                                    sua cota, em vez do colaborador falecido.                nasce na chegada do
                                                                                                              S-5011 e do S-5012,
                                                                                                              com a reversão da
                                                                                                              provisão
@@ -6618,14 +6629,9 @@ está travada.
     (campos específicos por Cad_Rh_Tipo_Evento_Ficha), sem mudar o
     princípio genérico da entidade.
 
--   Cad_Rh_Verba.Formula (seção 5) ficou como texto livre, sem uma
-    linguagem de expressão estruturada nem parser definido neste
-    dicionário --- mesmo critério já usado alhures para regra livre não
-    estruturada (ex.: Mov_Ordem_Producao_Stakeholder.Papel, Produção). A
-    detecção de dependência circular entre verbas, que o Documento
-    Analítico já exigia, é responsabilidade da camada de aplicação ao
-    avaliar a Formula, não uma validação que a estrutura de dados
-    garanta sozinha.
+-   Cad_Rh_Verba.Formula (seção 5) era texto livre. Desde a revisão 92
+    (documento 342) segue uma linguagem própria, com nomes, funções e
+    regras no anexo 46.
 
 -   PLR (Tipo_Folha=plr, Mov_Rh_Folha_Apuracao, seção 5) reaproveita o
     mesmo motor de Cad_Rh_Verba/Mov_Rh_Folha_Item das demais folhas ---
@@ -6675,7 +6681,7 @@ está travada.
     (Cad_Vinculo_Emprego, seção 3) ainda não foi formalizado; fica como
     ponto de atenção para uma próxima rodada.
 
--   RESOLVIDO na revisão 4: Cad_Vinculo_Emprego.Tipo_Vinculo (seção 3)
+-   RESOLVIDO na revisão 4: Cad_Vinculo_Contrato.Tipo_Vinculo (seção 3)
     ganhou intermitente, safrista e cooperado como valores próprios,
     substituindo a nota anterior que os deixava implícitos dentro de
     \"clt\".
@@ -6720,7 +6726,7 @@ está travada.
     tributos fora da folha, vale reavaliar se deveria migrar para Fase
     0/Contabilidade & Fiscal.
 
--   Cad_Vinculo_Emprego.Motivo_Exclusao_Jornada (seção 3) é uma
+-   Cad_Vinculo_Contrato.Motivo_Exclusao_Jornada (seção 3) é uma
     enumeração fechada {cargo_confianca, atividade_externa,
     teletrabalho_tarefa} --- cobre os três casos do art. 62 CLT
     identificados na pesquisa; um enquadramento futuro não previsto
@@ -7438,6 +7444,8 @@ Parâmetros da jornada por empresa, com refinamento opcional por categoria sindi
 | **Duracao_Hora_Noturna_Minutos** | *número, opcional* | Revisão 17 (D-N298): duração, em minutos, da hora noturna computada (padrão 52,5, isto é, 52 min 30 s): cada hora real no período noturno vale 60 / 52,5 = 1,142857 hora computada, e o ponto majora as horas pelo fator. Vazio: sem redução. Não se aplica quando ID_Tipo_Jornada é doze_por_trinta_e_seis (fonte secundária, art. 59-A, parágrafo único). |
 | **Minutos_Hora_Aula** | *número, opcional* | Revisão 17 (D-N298): duração, em minutos, da hora-aula do professor (45, 40 ou outra), para converter o tempo de aula em horas-aula. Fica numa linha por filial (D-N299), porque a filial tem a UF, e por categoria sindical quando preciso; sem padrão por UF. Quem tem várias filiais no mesmo estado usa a ação de copiar a linha entre filiais. |
 | **Aplica_Hora_Noturna_Na_Prorrogacao** | *booleano* | Revisão 19 (D-N339): verdadeiro quando a jornada noturna que passa do fim do período noturno (depois das 5h, por exemplo) continua sendo computada como noturna nas horas prorrogadas: adicional noturno e hora reduzida valem também nessas horas (Súmula 60, II, do TST). Alberto confirmou em 21/10/2026 que há cliente com jornada noturna prorrogada depois das 5h (Q87-13). Padrão falso, por linha do parâmetro (empresa, filial ou categoria sindical, com vigência). Não se aplica quando ID_Tipo_Jornada é doze_por_trinta_e_seis (fonte secundária, art. 59-A, parágrafo único). |
+| **Prorrogacao_Insalubre** | *enumeração {nao_autorizada, licenca_previa, norma_coletiva}* | Revisão 96 (documento 356): hora extra e banco de horas em atividade insalubre (CLT, art. 60). norma_coletiva continua com aviso: o TST tem afastado o art. 611-A, XIII. A escala 12x36 não precisa de licença. Padrão nao_autorizada. |
+| **ID_Documento_Prorrogacao** | *referência (Cad_Documento), opcional* | Revisão 96 (documento 356): a licença ou a norma coletiva. |
 | **ID_Cargo** | *referência (Cad_Rh_Cargo, opcional)* | Revisão 68 (documento 277, seção 3.4; D-N757): vazio: a linha vale sem distinguir cargo; preenchido: só para o cargo. **O cargo é o nível mais específico** (cargo, categoria sindical, filial, empresa; a linha mais específica vence). Serve para o cargo que fica com 44 horas enquanto os outros passam a 42 ou 40. |
 | **Horas_Semanais_Padrao** | *número, opcional* | Revisão 68: a jornada semanal que a empresa adota para o nível da linha, por vigência. Serve para sugerir as horas do contrato novo, listar os contratos a ajustar quando uma linha nova começa e conferir o contrato contra o parâmetro; **o divisor do valor-hora continua saindo das horas do contrato** (Horas_Semanais x Multiplicador). O limite legal é outro parâmetro (`jornada_semanal_maxima_horas`): cargo acima do limite gera **aviso**, nunca bloqueio, salvo as exceções que o ERP já distingue (art. 8º, 12x36, intermitente, tempo parcial, regime compensatório por convenção). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -7555,6 +7563,8 @@ Função do colaborador, cadastrada por empresa, independente do cargo (Alberto,
 
 *Vigência: sim.*
 
+*Único: (ID_Empresa, Nome) quando versão vigente.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Funcao** | *identificador* | --- |
@@ -7577,6 +7587,8 @@ Qual função o vínculo teve em cada período: tabela de janelas de vigência, 
 
 *Vigência: sim.*
 
+*Único: (ID_Vinculo, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Historico_Funcao** | *identificador* | --- |
@@ -7596,21 +7608,30 @@ Revisão 13 do dicionário: este anexo reúne 7 entidades novas do documento 75 
 
 Cad_Vinculo_Estatutario
 
-O grupo infoEstatutario do S-2200 e os campos do servidor, só para vínculo estatutário (1:1 com o vínculo). Sem vigência: a alteração vai pelo S-2206 e fica no evento (Q75-7). Documento 75, D-N220.
+O grupo infoEstatutario do S-2200 e os campos do servidor, só para vínculo estatutário. **Com vigência desde a revisão 90** (documento 336; Q336-2): cada alteração abre uma versão, e o S-2206 sai da versão vigente na data dela. Antes ficava só no evento (Q75-7). Documento 75, D-N220.
 
-*Vigência: não.*
+*Vigência: sim (desde a revisão 90).*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
-| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego), chave primária compartilhada* | Extensão 1:1. |
+| **ID_Vinculo_Estatutario** | *identificador* | Chave primária própria. |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | O vínculo. |
 | **ID_Tipo_Provimento** | *referência (Cad_Classe_Sistema, domínio = tipo_provimento_esocial)* | tpProv, onze valores (domínio tipo_provimento_esocial). A data de exercício já é Cad_Vinculo_Emprego.Data_Exercicio. |
 | **ID_Tipo_Plano_Rpps** | *referência (Cad_Classe_Sistema, domínio = plano_rpps), opcional* | tpPlanRP, valores 0 a 3. Obrigatório e exclusivo quando o regime previdenciário é RPPS. Revisão 17 (D-N305): vira domínio de Cad_Classe_Sistema (plano_rpps: sem_segregacao 0, fundo_capitalizacao 1, fundo_reparticao 2, mantido_tesouro 3, com o código tpPlanRP do eSocial). |
+| **ID_Regime_Proprio** | *referência (Cad_Rh_Regime_Proprio), opcional* | Revisão 97 (documento 358): para qual regime a pessoa contribui. Obrigatório e exclusivo quando o regime previdenciário é o próprio. O cedido continua no regime de origem. |
 | **Indicador_Teto_Rgps** | *booleano, opcional* | indTetoRGPS. Obrigatório e exclusivo quando RPPS. |
 | **Indicador_Abono_Permanencia** | *booleano, opcional* | indAbonoPerm. Obrigatório e exclusivo quando RPPS. |
 | **Data_Inicio_Abono** | *data, opcional* | dtIniAbono. Obrigatória quando há abono e a admissão não é cadastramento inicial; só para provimento 5, 8 ou 10. |
+| **Contribui_Sobre_Comissao** | *booleano* | Revisão 97 (documento 358): a pessoa pediu para contribuir também sobre a função ou o cargo em comissão (Portaria MTP 1.467/2022, art. 12, § 1º). Só quando a regra do regime permite. Padrão falso. |
+| **ID_Documento_Opcao** | *referência (Cad_Documento), opcional* | Revisão 97 (documento 358): o pedido assinado. Obrigatório com a opção. |
+| **ID_Teto_Remuneratorio** | *referência (Cad_Rh_Teto_Remuneratorio), opcional* | Revisão 97 (documento 358): vazio: o teto do órgão (Cad_Rh_Empregador_Esocial). |
 | **Data_Ingresso_Cargo** | *data, opcional* | dtIngrCargo. Só para estatutário com cargo e CBO, e provimento 5, 8 ou 10. |
 | **Cargo_Acumulavel** | *booleano, opcional* | acumCargo. Obrigatório quando não é cadastramento inicial e o declarante é ente público. |
-| **Data_Inicio_Cessao** | *data, opcional* | cessao/dtIniCessao: início da cessão ou do exercício em outro órgão, para quem continua cedido na data de início dos eventos ou da transferência. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 *Revisão 17 --- campos renomeados: Tipo_Plano_Rpps para ID_Tipo_Plano_Rpps.*
 
@@ -7643,17 +7664,23 @@ Até nove trabalhadores substituídos por vínculo temporário (cpfTrabSubst). D
 
 Cad_Vinculo_Aprendiz
 
-O grupo aprend do S-2200, só para a categoria 103 (1:1 com o vínculo). Documento 75, D-N220.
+O grupo aprend do S-2200, só para a categoria 103. **Com vigência desde a revisão 90** (documento 336; Q336-2): cada alteração abre uma versão. Documento 75, D-N220.
 
-*Vigência: não.*
+*Vigência: sim (desde a revisão 90).*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
-| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego), chave primária compartilhada* | Extensão 1:1. |
+| **ID_Vinculo_Aprendiz** | *identificador* | Chave primária própria. |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | O vínculo. |
 | **Tipo_Contratacao** | *enumeração {direta, indireta}* | indAprend: direta, pelo estabelecimento que cumpre a cota; indireta, por entidade sem fins lucrativos ou desportiva a serviço do estabelecimento. |
 | **ID_Participante_Entidade_Qualificadora** | *referência (Cad_Participante, opcional)* | cnpjEntQual. Obrigatória e exclusiva na contratação direta. |
 | **ID_Participante_Contratante_Indireto** | *referência (Cad_Participante, opcional)* | Estabelecimento para o qual a contratação foi feita (tpInsc e nrInsc). Obrigatório e exclusivo na indireta. |
 | **ID_Participante_Pratica** | *referência (Cad_Participante, opcional)* | cnpjPrat: onde as atividades práticas são feitas, nos casos de cota alternativa, serviço terceirizado ou prática centralizada em outro estabelecimento. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 Cad_Vinculo_Transferencia
 
@@ -7682,6 +7709,7 @@ As observações do contrato do S-2200 (até 99). Documento 75, D-N220.
 | **ID_Observacao** | *identificador* | --- |
 | **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | O vínculo. |
 | **Texto** | *texto (255)* | observacoes/observacao. |
+| **ID_Alteracao** | *referência (Mov_Rh_Alteracao_Trabalhador), opcional* | Revisão 90 (documento 336; AT5): a alteração que informou esta observação ao eSocial. Vazio: foi na admissão. O evento leva só as observações novas. |
 
 Cad_Vinculo_Treinamento_Capacitacao
 
@@ -7694,6 +7722,8 @@ Treinamentos, capacitações e exercícios simulados que a Norma Regulamentadora
 | **ID_Vinculo_Treinamento** | *identificador* | --- |
 | **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | O vínculo. |
 | **ID_Treinamento** | *referência (Cad_Classe_Sistema, domínio = treinamento_capacitacao_esocial)* | codTreiCap, Tabela 28 do eSocial. |
+| **Data_Conclusao** | *data, opcional* | Revisão 90 (documento 336; AT10): a data do certificado, que é a data da alteração do S-2206 que o informa. |
+| **ID_Alteracao** | *referência (Mov_Rh_Alteracao_Trabalhador), opcional* | Revisão 90 (documento 336; AT5): a alteração que informou este treinamento. Vazio: foi na admissão. |
 
 
 
@@ -7929,6 +7959,8 @@ Revisão 60 (documento 252; Q250-46, Q252-2 e Q252-7; D-N692, D-N696 e D-N697; R
 
 *Vigência: não.*
 
+*Único: (ID_Empresa, Numero_Guia).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Fgts_Guia** | *identificador* | --- |
@@ -8041,7 +8073,7 @@ Revisão 60 (documento 252; Q252-2, Q252-8 e Q252-10; D-N696, D-N704 e D-N705; R
 | **Competencia** | *competência, opcional* | A competência escolhida na importação; o arquivo tem de bater com ela (R20). Revisão 61 (documento 259): passa a opcional, porque o lote do 13º anual traz o ano (`Ano_Referencia`) e não a competência; exatamente um dos dois é preenchido. Revisão 64 (documento 263; D-N723): **vazia também** no lote de cadastro do S-1010 (`Indicador_Apuracao` = `sem_apuracao`). |
 | **Indicador_Apuracao** | *enumeração {mensal, anual_13o, sem_apuracao}* | Revisão 61 (documento 259; D-N710): Igual ao `Mov_Esocial_Retorno`: `mensal` (competência AAAA-MM) ou `anual_13o` (ano AAAA, apuração anual do 13º). Nos lotes de pagamento (CSV) e no S-5002 é sempre `mensal`. Corrige a lacuna do 13º anual do FGTS da revisão 60. Revisão 64 (documento 263; Q263-1, D-N723): `sem_apuracao` é o lote de **cadastro** (S-1010), que não tem competência nem ano: `Competencia` e `Ano_Referencia` ficam **vazios**. Revisão 65 (documento 265; D-N729): `sem_apuracao` vale também para o lote do **S-1020** (`xml_s1020`). Revisão 66 (documentos 267 e 268; Q267-1 e Q268-1, D-N732 e D-N737): `sem_apuracao` vale também para o lote do **S-1005** (`xml_s1005`) e do **S-1070** (`xml_s1070`). Revisão 67 (documento 270; Q270-1, D-N741): `sem_apuracao` vale também para o lote do **S-1000** (`xml_s1000`). |
 | **Ano_Referencia** | *número, opcional* | Revisão 61 (documento 259; D-N710): O ano (AAAA) do lote quando `Indicador_Apuracao` = `anual_13o`. Exatamente um entre `Competencia` e `Ano_Referencia` é preenchido. Revisão 64 (documento 263; D-N723): **vazio também** no lote de cadastro do S-1010 (`Indicador_Apuracao` = `sem_apuracao`): nesse lote **nenhum** dos dois é preenchido. |
-| **Formato_Arquivo** | *enumeração {xml_s5003, csv_leiaute_s5003, xml_s5001, xml_s5002, xml_s5011, xml_s5012, csv_pagamentos, xml_s1200, csv_verbas, xml_s1010, xml_s1020, xml_s1005, xml_s1070, xml_s1000}* | `xml_s5003`: XML do eSocial (um por trabalhador, ou pasta compactada); `csv_leiaute_s5003`: CSV de 14 colunas derivado do esquema do S-5003 (seção 3.8 do documento 252). Revisão 61 (documento 259; D-N710): `xml_s5001` e `xml_s5002` (retorno por trabalhador, só conferência), `xml_s5011` e `xml_s5012` (consolidados que geram o título de INSS e de IRRF) e `csv_pagamentos` (CSV de 11 colunas: líquido, pensão alimentícia, consignado e outro). Revisão 62 (documento 259; D-N712): `xml_s1200` (XML do evento de remuneração, com `codRubr` e `vrRubr`) e `csv_verbas` (arquivo de colunas de verbas; delimitado ou posicional vem do layout, `ID_Layout`). Revisão 64 (documento 263; Q263-1, D-N723): `xml_s1010` é o XML do evento S-1010 (`evtTabRubrica`, esquema S-1.3): um por rubrica, o **envio de lote** (`envioLoteEventos`, vários eventos; Q263-8) ou uma pasta compactada com os dois. O lote **cadastra as verbas** (`Cad_Rh_Verba`) e **não gera título, lançamento nem retorno**. Valida-se **só o conteúdo do evento** (sem exigir assinatura nem o espaço de nomes oficial; Q263-7); leiaute 2.x (2017) é barrado (Q263-9). Revisão 65 (documento 265; Q265-2, D-N729): `xml_s1020` é o XML do evento S-1020 (`evtTabLotacao`, esquema S-1.3): um por lotação, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra as lotações tributárias** (`Cad_Rh_Lotacao_Tributaria` e `Cad_Rh_Lotacao_Terceiros`) com as **mesmas regras do `xml_s1010`**: inclusão cria, alteração cria nova versão, exclusão só avisa; **um tipo de evento por lote** (evento de outro tipo, inclusive S-1010, é `xml_fora_do_esquema`; Q265-5); o leiaute 2.x (2017) é barrado. Revisão 66 (documento 267; Q267-1, D-N732): `xml_s1005` é o XML do evento S-1005 (`evtTabEstab`, esquema S-1.3): um por estabelecimento, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra os dados do eSocial da filial** (`Cad_Rh_Estabelecimento_Esocial`) e **não cria filial** nem obra (CNPJ e CNO entram; **CAEPF é barrado**), com as **mesmas regras do `xml_s1010`**. Revisão 66 (documento 268; Q268-1, D-N737): `xml_s1070` é o XML do evento S-1070 (`evtTabProcesso`, esquema S-1.3): um por processo, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra o processo** (`Cad_Processo`), o juízo inicial (`Mov_Processo_Juizo`, só na inclusão) e as **suspensões** (`Mov_Processo_Suspensao`), com as **mesmas regras do `xml_s1010`**; processo que já existe só é **comparado** nos campos do evento. Em ambos: **um tipo de evento por lote**, leiaute 2.x barrado, **não gera título, lançamento nem retorno**. Revisão 67 (documento 270; Q270-1, D-N741): `xml_s1000` é o XML do evento S-1000 (`evtInfoEmpregador`, esquema S-1.3): um por empregador, o **envio de lote** ou uma pasta compactada com os dois (o pacote pode trazer inclusão e alterações do mesmo empregador). O lote **cadastra o empregador no eSocial** (`Cad_Rh_Empregador_Esocial`) e a isenção (`Cad_Rh_Empregador_Esocial_Isencao`) e **não cria empresa** nem filial: a empresa é a do lote e a raiz do CNPJ do evento tem de ser a do participante da matriz. **Só pessoa jurídica** (CPF e classificações 21 e 22 são barrados), com as **mesmas regras do `xml_s1010`**. Um tipo de evento por lote, leiaute 2.x barrado, **não gera título, lançamento nem retorno**. |
+| **Formato_Arquivo** | *enumeração {xml_s5003, csv_leiaute_s5003, xml_s5001, xml_s5002, xml_s5011, xml_s5012, csv_pagamentos, xml_s1200, csv_verbas, xml_s1010, xml_s1020, xml_s1005, xml_s1070, xml_s1000, xml_s2200, xml_s2205, xml_s2206}* | `xml_s5003`: XML do eSocial (um por trabalhador, ou pasta compactada); `csv_leiaute_s5003`: CSV de 14 colunas derivado do esquema do S-5003 (seção 3.8 do documento 252). Revisão 61 (documento 259; D-N710): `xml_s5001` e `xml_s5002` (retorno por trabalhador, só conferência), `xml_s5011` e `xml_s5012` (consolidados que geram o título de INSS e de IRRF) e `csv_pagamentos` (CSV de 11 colunas: líquido, pensão alimentícia, consignado e outro). Revisão 62 (documento 259; D-N712): `xml_s1200` (XML do evento de remuneração, com `codRubr` e `vrRubr`) e `csv_verbas` (arquivo de colunas de verbas; delimitado ou posicional vem do layout, `ID_Layout`). Revisão 64 (documento 263; Q263-1, D-N723): `xml_s1010` é o XML do evento S-1010 (`evtTabRubrica`, esquema S-1.3): um por rubrica, o **envio de lote** (`envioLoteEventos`, vários eventos; Q263-8) ou uma pasta compactada com os dois. O lote **cadastra as verbas** (`Cad_Rh_Verba`) e **não gera título, lançamento nem retorno**. Valida-se **só o conteúdo do evento** (sem exigir assinatura nem o espaço de nomes oficial; Q263-7); leiaute 2.x (2017) é barrado (Q263-9). Revisão 65 (documento 265; Q265-2, D-N729): `xml_s1020` é o XML do evento S-1020 (`evtTabLotacao`, esquema S-1.3): um por lotação, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra as lotações tributárias** (`Cad_Rh_Lotacao_Tributaria` e `Cad_Rh_Lotacao_Terceiros`) com as **mesmas regras do `xml_s1010`**: inclusão cria, alteração cria nova versão, exclusão só avisa; **um tipo de evento por lote** (evento de outro tipo, inclusive S-1010, é `xml_fora_do_esquema`; Q265-5); o leiaute 2.x (2017) é barrado. Revisão 66 (documento 267; Q267-1, D-N732): `xml_s1005` é o XML do evento S-1005 (`evtTabEstab`, esquema S-1.3): um por estabelecimento, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra os dados do eSocial da filial** (`Cad_Rh_Estabelecimento_Esocial`) e **não cria filial** nem obra (CNPJ e CNO entram; **CAEPF é barrado**), com as **mesmas regras do `xml_s1010`**. Revisão 66 (documento 268; Q268-1, D-N737): `xml_s1070` é o XML do evento S-1070 (`evtTabProcesso`, esquema S-1.3): um por processo, o **envio de lote** ou uma pasta compactada com os dois. O lote **cadastra o processo** (`Cad_Processo`), o juízo inicial (`Mov_Processo_Juizo`, só na inclusão) e as **suspensões** (`Mov_Processo_Suspensao`), com as **mesmas regras do `xml_s1010`**; processo que já existe só é **comparado** nos campos do evento. Em ambos: **um tipo de evento por lote**, leiaute 2.x barrado, **não gera título, lançamento nem retorno**. Revisão 67 (documento 270; Q270-1, D-N741): `xml_s1000` é o XML do evento S-1000 (`evtInfoEmpregador`, esquema S-1.3): um por empregador, o **envio de lote** ou uma pasta compactada com os dois (o pacote pode trazer inclusão e alterações do mesmo empregador). O lote **cadastra o empregador no eSocial** (`Cad_Rh_Empregador_Esocial`) e a isenção (`Cad_Rh_Empregador_Esocial_Isencao`) e **não cria empresa** nem filial: a empresa é a do lote e a raiz do CNPJ do evento tem de ser a do participante da matriz. **Só pessoa jurídica** (CPF e classificações 21 e 22 são barrados), com as **mesmas regras do `xml_s1010`**. Um tipo de evento por lote, leiaute 2.x barrado, **não gera título, lançamento nem retorno**. Revisão 90 (documento 336; Q336-7): xml_s2200, xml_s2205 e xml_s2206: admissão e alterações já enviadas por outro sistema. |
 | **Nome_Arquivo** | *texto (200)* | O nome do arquivo (ou da pasta compactada) importado. |
 | **Hash_Arquivo** | *texto (64)* | O SHA-256 do arquivo; o mesmo hash já importado e não cancelado **barra** a importação (R20 a). |
 | **Quantidade_Registros** | *número* | Linhas do CSV ou eventos do XML lidos. Revisão 64 (documento 263; D-N723): no lote do S-1010, os **eventos** `evtTabRubrica` lidos (um por rubrica, também dentro do envio de lote). Revisão 65 (documento 265; D-N729): no lote do S-1020, os **eventos** `evtTabLotacao` lidos (um por lotação, também dentro do envio de lote). Revisão 66 (documentos 267 e 268; D-N732 e D-N737): nos lotes do S-1005 e do S-1070, os **eventos** `evtTabEstab` e `evtTabProcesso` lidos (um por estabelecimento ou processo, também dentro do envio de lote). Revisão 67 (documento 270; D-N741): no lote do S-1000, os **eventos** `evtInfoEmpregador` lidos (também dentro do envio de lote). |
@@ -8079,7 +8111,7 @@ Revisão 60 (documento 252; Q252-10; D-N705; R20): **As ocorrências da conferê
 | **ID_Lote_Ocorrencia** | *identificador* | --- |
 | **ID_Lote_Folha_Externa** | *referência (Mov_Rh_Folha_Externa_Lote)* | O lote em que o problema foi achado. |
 | **Numero_Linha** | *número, opcional* | A linha do CSV; no XML, a ordem do arquivo dentro do lote. |
-| **Codigo_Ocorrencia** | *enumeração {arquivo_duplicado, empresa_divergente, competencia_divergente, cpf_nao_encontrado, vinculo_ambiguo, tipo_valor_invalido, valor_invalido, chave_repetida, estabelecimento_nao_encontrado, xml_fora_do_esquema, favorecido_nao_encontrado, natureza_invalida, tipo_folha_invalido, data_pagamento_invalida, coluna_ausente, filial_nao_encontrada, dimensao_nao_encontrada, dimensao_obrigatoria_ausente, valor_nao_mapeado, conta_nao_resolvida, rubrica_divergente, rubrica_nao_cadastrada, versao_mesmo_inicio, natureza_rubrica_desconhecida, codigo_incidencia_invalido, lotacao_divergente, lotacao_nao_cadastrada, tipo_lotacao_desconhecido, fpas_desconhecido, codigo_terceiros_desconhecido, campo_sem_destino, estabelecimento_divergente, cnae_desconhecido, inscricao_nao_suportada, obra_nao_cadastrada, processo_divergente, processo_nao_cadastrado, numero_processo_invalido, municipio_desconhecido, empregador_divergente, empregador_nao_cadastrado, classificacao_desconhecida, ente_desconhecido, participante_divergente}* | O tipo do problema (R20 b): hash já importado, empresa ou competência diferentes da escolhida, CPF sem vínculo na competência, mais de um vínculo sem matrícula, `tpValor` fora da lista, valor negativo ou ausente, chave repetida no arquivo, estabelecimento desconhecido ou XML que não confere com o esquema S-1.3. Revisão 61 (documento 259; R6): cinco valores novos para as conferências do CSV de pagamentos: favorecido sem cadastro, natureza fora da lista, tipo de folha fora da lista, data de pagamento inválida e coluna obrigatória ausente. Revisão 62 (documento 259; R21 e R22): quatro valores novos: filial da folha sem de-para e sem código igual no ERP, valor de dimensão (centro de custo, unidade de negócio ou outra) idem, dimensão que a conta exige e o arquivo não traz, e valor (tipo de folha, natureza…) sem de-para e fora da lista. Revisão 63 (documento 259; Q259-16 f, D-N718, R25): `conta_nao_resolvida` é a verba contabilizável em que alguma perna de algum lançamento não achou conta no Motor de Regras: o lote não confirma (tudo ou nada). Revisão 64 (documento 263; Q263-2 a Q263-4, D-N723): conferências do S-1010. `rubrica_divergente`: inclusão de verba que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `rubrica_nao_cadastrada`: alteração de rubrica que o ERP não tem; `versao_mesmo_inicio`: alteração com o **mesmo início** de uma versão que já existe no ERP (a Fase 0 exige início único por registro; dentro do pacote os eventos da mesma rubrica e do mesmo início se dobram numa versão só); `natureza_rubrica_desconhecida`: `natRubr` que o domínio `natureza_rubrica_esocial` não tem; `codigo_incidencia_invalido`: código de incidência que não existe, não vigora no mês de `iniValid` ou é restrito a outro tipo de rubrica (`Restrito_Ao_Tipo_Rubrica`). Erro de estrutura, tipo, tamanho ou valor do XML, leiaute antigo e evento de outro tipo no lote continuam `xml_fora_do_esquema`, com a mensagem própria. Revisão 65 (documento 265; Q265-2 a Q265-4, D-N729): conferências do S-1020. `lotacao_divergente`: inclusão de lotação que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `lotacao_nao_cadastrada`: alteração de lotação que o ERP não tem; `tipo_lotacao_desconhecido`, `fpas_desconhecido` e `codigo_terceiros_desconhecido`: código de `tpLotacao`, `fpas` ou `codTercs` que o domínio (`tipo_lotacao_esocial`, `fpas_esocial` ou `codigo_terceiros_esocial`) não tem; `campo_sem_destino`: o evento traz **operador portuário** (`dadosOpPort`, com a alíquota RAT e o FAP), que o dicionário não tem onde guardar. `versao_mesmo_inicio` (revisão 64) vale também para a lotação. O **proprietário da obra** (`tpInscProp`) e a **suspensão de terceiros** (`codTercsSusp`) geram **aviso**, não ocorrência. Revisão 66 (documento 267; Q267-1 a Q267-4, D-N732 e D-N733): conferências do S-1005. `estabelecimento_divergente`: inclusão de estabelecimento que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `cnae_desconhecido`: `cnaePrep` que `Cad_CNAE` não tem; `inscricao_nao_suportada`: estabelecimento por **CAEPF** (`tpInsc` 3); `obra_nao_cadastrada`: estabelecimento por **CNO** de obra que `Cad_Cno_Obra` não tem (o S-1005 **nunca cria nem altera a obra**). `estabelecimento_nao_encontrado` (revisão 60) vale também para a **filial** que não existe (ou do `cnpjResp` sem filial) e para a alteração de estabelecimento que o ERP não tem; `versao_mesmo_inicio` e `arquivo_duplicado` valem também para o S-1005. Os **processos** (RAT, FAP, aprendiz e PCD) e as **entidades educativas** geram **aviso**, não ocorrência. Revisão 66 (documento 268; Q268-1 a Q268-8, D-N737): conferências do S-1070. `processo_divergente`: inclusão de processo que já existe **com conteúdo diferente** nos campos do evento (tipo, autoria, área, vara, suspensões por `codSusp`); o ERP não sobrescreve e mostra a diferença campo a campo; `processo_nao_cadastrado`: alteração de processo que o ERP não tem; `numero_processo_invalido`: número do CNJ (20 dígitos) com dígito verificador (módulo 97) errado; `municipio_desconhecido`: `codMunic` que `Cad_Municipio` não tem. As regras do leiaute que o esquema não impõe (dígitos do `nrProc` por tipo, `indAutoria` obrigatório no judicial, `dadosProcJud` e `infoSusp` obrigatórios ou proibidos conforme a matéria, `indSusp` na lista do tipo, `indDeposito`, `dtDecisao` e `codSusp` repetido) dão `xml_fora_do_esquema` com a mensagem da regra. Vara diferente da do juízo vigente, suspensão que sumiu de uma alteração, exclusão e depósito integral informado geram **aviso**, não ocorrência. Revisão 67 (documento 270; Q270-1, Q270-3 e Q270-7, D-N741 a D-N745): conferências do S-1000. `empregador_divergente`: inclusão de empregador que já existe **com conteúdo diferente** no mesmo período, ou com período que se **sobrepõe** a versão de outro início (o ERP não sobrescreve e não grava versões sobrepostas; mostra a diferença campo a campo, a da isenção inclusive); `empregador_nao_cadastrado`: alteração de empregador que o ERP não tem em nenhuma versão; `classificacao_desconhecida`: `classTrib` que o domínio `classificacao_tributaria_contribuinte` não tem; `ente_desconhecido`: `cnpjEFR` que `Cad_Ente_Federativo_Responsavel` não tem; `participante_divergente`: `cnpjEFR` **diferente do ente federativo do participante da matriz** na versão vigente no `iniValid` (barra o lote; o participante sem ente gera **aviso**, não ocorrência). `empresa_divergente` (raiz do CNPJ diferente da do participante da matriz), `versao_mesmo_inicio`, `arquivo_duplicado` e `xml_fora_do_esquema` valem também para o S-1000; `inscricao_nao_suportada` vale para o **CPF** (`tpInsc` 2) e para as classificações **21 e 22**. As doze conferências do leiaute que o esquema não impõe (`infoCadastro`, `indCoop` e `indConstr`, `indDesFolha`, `indOpcCP`, `indOptRegEletron`, `cnpjEFR` por natureza, `dtTrans11096`, `indPertIRRF`, `dadosIsencao`, `infoOrgInternacional`, `nrInsc` e `indSiafi`) dão `xml_fora_do_esquema` com a mensagem da regra; a natureza jurídica vem do participante da matriz (`Cad_Participante.ID_Natureza_Juridica`, versão vigente no `iniValid`) ou, se vazia, de `Cad_Empresa`; **sem natureza** nos dois, as conferências que dependem dela não rodam e o lote **avisa**. Exclusão, natureza diferente entre o participante e `Cad_Empresa` e a data de início dos eventos não periódicos em branco geram **aviso**, não ocorrência. |
+| **Codigo_Ocorrencia** | *enumeração {arquivo_duplicado, empresa_divergente, competencia_divergente, cpf_nao_encontrado, vinculo_ambiguo, tipo_valor_invalido, valor_invalido, chave_repetida, estabelecimento_nao_encontrado, xml_fora_do_esquema, favorecido_nao_encontrado, natureza_invalida, tipo_folha_invalido, data_pagamento_invalida, coluna_ausente, filial_nao_encontrada, dimensao_nao_encontrada, dimensao_obrigatoria_ausente, valor_nao_mapeado, conta_nao_resolvida, rubrica_divergente, rubrica_nao_cadastrada, versao_mesmo_inicio, natureza_rubrica_desconhecida, codigo_incidencia_invalido, lotacao_divergente, lotacao_nao_cadastrada, tipo_lotacao_desconhecido, fpas_desconhecido, codigo_terceiros_desconhecido, campo_sem_destino, estabelecimento_divergente, cnae_desconhecido, inscricao_nao_suportada, obra_nao_cadastrada, processo_divergente, processo_nao_cadastrado, numero_processo_invalido, municipio_desconhecido, empregador_divergente, empregador_nao_cadastrado, classificacao_desconhecida, ente_desconhecido, participante_divergente, vinculo_divergente, alteracao_sem_admissao, cargo_nao_cadastrado, sindicato_nao_cadastrado}* | O tipo do problema (R20 b): hash já importado, empresa ou competência diferentes da escolhida, CPF sem vínculo na competência, mais de um vínculo sem matrícula, `tpValor` fora da lista, valor negativo ou ausente, chave repetida no arquivo, estabelecimento desconhecido ou XML que não confere com o esquema S-1.3. Revisão 61 (documento 259; R6): cinco valores novos para as conferências do CSV de pagamentos: favorecido sem cadastro, natureza fora da lista, tipo de folha fora da lista, data de pagamento inválida e coluna obrigatória ausente. Revisão 62 (documento 259; R21 e R22): quatro valores novos: filial da folha sem de-para e sem código igual no ERP, valor de dimensão (centro de custo, unidade de negócio ou outra) idem, dimensão que a conta exige e o arquivo não traz, e valor (tipo de folha, natureza…) sem de-para e fora da lista. Revisão 63 (documento 259; Q259-16 f, D-N718, R25): `conta_nao_resolvida` é a verba contabilizável em que alguma perna de algum lançamento não achou conta no Motor de Regras: o lote não confirma (tudo ou nada). Revisão 64 (documento 263; Q263-2 a Q263-4, D-N723): conferências do S-1010. `rubrica_divergente`: inclusão de verba que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `rubrica_nao_cadastrada`: alteração de rubrica que o ERP não tem; `versao_mesmo_inicio`: alteração com o **mesmo início** de uma versão que já existe no ERP (a Fase 0 exige início único por registro; dentro do pacote os eventos da mesma rubrica e do mesmo início se dobram numa versão só); `natureza_rubrica_desconhecida`: `natRubr` que o domínio `natureza_rubrica_esocial` não tem; `codigo_incidencia_invalido`: código de incidência que não existe, não vigora no mês de `iniValid` ou é restrito a outro tipo de rubrica (`Restrito_Ao_Tipo_Rubrica`). Erro de estrutura, tipo, tamanho ou valor do XML, leiaute antigo e evento de outro tipo no lote continuam `xml_fora_do_esquema`, com a mensagem própria. Revisão 65 (documento 265; Q265-2 a Q265-4, D-N729): conferências do S-1020. `lotacao_divergente`: inclusão de lotação que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `lotacao_nao_cadastrada`: alteração de lotação que o ERP não tem; `tipo_lotacao_desconhecido`, `fpas_desconhecido` e `codigo_terceiros_desconhecido`: código de `tpLotacao`, `fpas` ou `codTercs` que o domínio (`tipo_lotacao_esocial`, `fpas_esocial` ou `codigo_terceiros_esocial`) não tem; `campo_sem_destino`: o evento traz **operador portuário** (`dadosOpPort`, com a alíquota RAT e o FAP), que o dicionário não tem onde guardar. `versao_mesmo_inicio` (revisão 64) vale também para a lotação. O **proprietário da obra** (`tpInscProp`) e a **suspensão de terceiros** (`codTercsSusp`) geram **aviso**, não ocorrência. Revisão 66 (documento 267; Q267-1 a Q267-4, D-N732 e D-N733): conferências do S-1005. `estabelecimento_divergente`: inclusão de estabelecimento que já existe **com conteúdo diferente** no mesmo período (o ERP não sobrescreve; mostra a diferença campo a campo); `cnae_desconhecido`: `cnaePrep` que `Cad_CNAE` não tem; `inscricao_nao_suportada`: estabelecimento por **CAEPF** (`tpInsc` 3); `obra_nao_cadastrada`: estabelecimento por **CNO** de obra que `Cad_Cno_Obra` não tem (o S-1005 **nunca cria nem altera a obra**). `estabelecimento_nao_encontrado` (revisão 60) vale também para a **filial** que não existe (ou do `cnpjResp` sem filial) e para a alteração de estabelecimento que o ERP não tem; `versao_mesmo_inicio` e `arquivo_duplicado` valem também para o S-1005. Os **processos** (RAT, FAP, aprendiz e PCD) e as **entidades educativas** geram **aviso**, não ocorrência. Revisão 66 (documento 268; Q268-1 a Q268-8, D-N737): conferências do S-1070. `processo_divergente`: inclusão de processo que já existe **com conteúdo diferente** nos campos do evento (tipo, autoria, área, vara, suspensões por `codSusp`); o ERP não sobrescreve e mostra a diferença campo a campo; `processo_nao_cadastrado`: alteração de processo que o ERP não tem; `numero_processo_invalido`: número do CNJ (20 dígitos) com dígito verificador (módulo 97) errado; `municipio_desconhecido`: `codMunic` que `Cad_Municipio` não tem. As regras do leiaute que o esquema não impõe (dígitos do `nrProc` por tipo, `indAutoria` obrigatório no judicial, `dadosProcJud` e `infoSusp` obrigatórios ou proibidos conforme a matéria, `indSusp` na lista do tipo, `indDeposito`, `dtDecisao` e `codSusp` repetido) dão `xml_fora_do_esquema` com a mensagem da regra. Vara diferente da do juízo vigente, suspensão que sumiu de uma alteração, exclusão e depósito integral informado geram **aviso**, não ocorrência. Revisão 67 (documento 270; Q270-1, Q270-3 e Q270-7, D-N741 a D-N745): conferências do S-1000. `empregador_divergente`: inclusão de empregador que já existe **com conteúdo diferente** no mesmo período, ou com período que se **sobrepõe** a versão de outro início (o ERP não sobrescreve e não grava versões sobrepostas; mostra a diferença campo a campo, a da isenção inclusive); `empregador_nao_cadastrado`: alteração de empregador que o ERP não tem em nenhuma versão; `classificacao_desconhecida`: `classTrib` que o domínio `classificacao_tributaria_contribuinte` não tem; `ente_desconhecido`: `cnpjEFR` que `Cad_Ente_Federativo_Responsavel` não tem; `participante_divergente`: `cnpjEFR` **diferente do ente federativo do participante da matriz** na versão vigente no `iniValid` (barra o lote; o participante sem ente gera **aviso**, não ocorrência). `empresa_divergente` (raiz do CNPJ diferente da do participante da matriz), `versao_mesmo_inicio`, `arquivo_duplicado` e `xml_fora_do_esquema` valem também para o S-1000; `inscricao_nao_suportada` vale para o **CPF** (`tpInsc` 2) e para as classificações **21 e 22**. As doze conferências do leiaute que o esquema não impõe (`infoCadastro`, `indCoop` e `indConstr`, `indDesFolha`, `indOpcCP`, `indOptRegEletron`, `cnpjEFR` por natureza, `dtTrans11096`, `indPertIRRF`, `dadosIsencao`, `infoOrgInternacional`, `nrInsc` e `indSiafi`) dão `xml_fora_do_esquema` com a mensagem da regra; a natureza jurídica vem do participante da matriz (`Cad_Participante_Situacao_Cnpj.ID_Natureza_Juridica`, versão vigente no `iniValid`) ou, se vazia, de `Cad_Empresa`; **sem natureza** nos dois, as conferências que dependem dela não rodam e o lote **avisa**. Exclusão, natureza diferente entre o participante e `Cad_Empresa` e a data de início dos eventos não periódicos em branco geram **aviso**, não ocorrência. Revisão 90 (documento 336; Q336-7): vinculo_divergente, alteracao_sem_admissao, cargo_nao_cadastrado e sindicato_nao_cadastrado. |
 | **Nome_Campo** | *texto (60), opcional* | A coluna do CSV (ou a tag do XML) em que o problema está. |
 | **Valor_Informado** | *texto (100), opcional* | O valor que veio no arquivo. |
 | **Mensagem** | *texto (255)* | O texto da ocorrência, para o usuário corrigir o arquivo. |
@@ -8168,7 +8200,8 @@ Revisão 61 (documento 259; Q259-1 a Q259-6; D-N707 e D-N710; R6 e R7): **As lin
 | **Numero_Linha** | *número* | A linha do CSV |
 | **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | O colaborador de cuja folha vem o valor |
 | **ID_Filial** | *referência (Cad_Filial), opcional* | Revisão 62 (documento 259; Q259-9, D-N713): A filial que o arquivo de pagamentos informa (depois do de-para da empresa); vazio vale a filial atual do vínculo (R7 e R22). |
-| **Tipo_Folha** | *enumeração {mensal, decimo_terceiro_primeira_parcela, decimo_terceiro_segunda_parcela, ferias, rescisao, plr, pagamento_autonomo, salario_adicional, inativos}* | Os mesmos valores de Mov_Rh_Folha_Apuracao.Tipo_Folha |
+| **Tipo_Folha** | *enumeração {mensal, decimo_terceiro_primeira_parcela, decimo_terceiro_segunda_parcela, ferias, rescisao, plr, pagamento_autonomo, adiantamento_salarial, salario_adicional}* | Os mesmos valores de Mov_Rh_Folha_Apuracao.Tipo_Folha Revisão 92 (documento 342): adiantamento_salarial: o vale, pago antes do fechamento do mês. |
+| **Grupo_Folha** | *enumeração {ativos, inativos}* | Revisão 90 (documento 337; Q337-1, IN1): de quem é a folha: quem está em função ou os aposentados e pensionistas. Substitui o valor `inativos` de Tipo_Folha, que sai: cada grupo tem a sua folha mensal, o seu 13º e o seu fechamento. |
 | **Competencia** | *competência* | O mês da folha |
 | **Natureza_Titulo_Folha** | *enumeração {liquido_colaborador, pensao_alimenticia, consignado, outro}* | Subconjunto do campo de mesmo nome em Mov_Titulo |
 | **ID_Participante_Favorecido** | *referência (Cad_Participante)* | Quem recebe (colaborador ou beneficiário do óbito, pensionista ou consignatária) |
@@ -8202,8 +8235,10 @@ Revisão 62 (documento 259; Q259-8 a, Q259-9, Q259-12 e Q259-14; D-N712, D-N713 
 | **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | O colaborador de cuja folha vem a verba |
 | **ID_Filial** | *referência (Cad_Filial), opcional* | A filial que o arquivo informa para a verba (R22); vazio quando o layout não traz a filial (vale a filial atual do vínculo na competência) |
 | **ID_Verba** | *referência (Cad_Rh_Verba), opcional* | A verba cadastrada (R17); vazio enquanto a verba está em pendência de classificação e preenchido quando o contador responde |
-| **Tipo_Folha** | *enumeração {mensal, decimo_terceiro_primeira_parcela, decimo_terceiro_segunda_parcela, ferias, rescisao, plr, pagamento_autonomo, salario_adicional, inativos}* | Os mesmos valores de Mov_Rh_Folha_Apuracao.Tipo_Folha |
+| **Tipo_Folha** | *enumeração {mensal, decimo_terceiro_primeira_parcela, decimo_terceiro_segunda_parcela, ferias, rescisao, plr, pagamento_autonomo, adiantamento_salarial, salario_adicional}* | Os mesmos valores de Mov_Rh_Folha_Apuracao.Tipo_Folha Revisão 92 (documento 342): adiantamento_salarial: o vale, pago antes do fechamento do mês. |
+| **Grupo_Folha** | *enumeração {ativos, inativos}* | Revisão 90 (documento 337; Q337-1, IN1): de quem é a folha: quem está em função ou os aposentados e pensionistas. Substitui o valor `inativos` de Tipo_Folha, que sai: cada grupo tem a sua folha mensal, o seu 13º e o seu fechamento. |
 | **Competencia** | *competência* | O mês da folha |
+| **Competencia_Referencia** | *competência, opcional* | Revisão 92 (documento 340): perRef do XML: o mês a que a verba pertence, quando é de mês anterior. |
 | **Identificador_Demonstrativo** | *texto (30), opcional* | O ideDmDev |
 | **Codigo_Rubrica_Informado** | *texto (30)* | O codRubr como veio no arquivo |
 | **Identificador_Tabela_Rubrica_Informado** | *texto (8), opcional* | O ideTabRubr como veio |
@@ -8252,6 +8287,8 @@ Cad_Rh_Folha_Externa_Layout
 Revisão 62 (documento 259; Q259-8 a, Q259-9, Q259-12 e Q259-14; D-N712, D-N713 e D-N714; R21): **O layout de importação de uma empresa para um tipo de arquivo** (verbas, pagamentos ou o CSV do FGTS do documento 252): texto delimitado ou posicional, **separador de campo de qualquer caractere** (vírgula, ponto e vírgula, barra vertical, tabulação ou outro), delimitador de texto, separador decimal, formato de data, codificação e cabeçalho. O ERP exige só os campos obrigatórios e **ignora as colunas a mais**; um layout ativo por empresa e tipo de arquivo. Um **assistente** detecta o separador e sugere o mapeamento a partir de um arquivo de amostra (R21). O XML do eSocial não é configurável.
 
 *Vigência: não.*
+
+*Único: (ID_Empresa, Nome).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -8398,8 +8435,8 @@ Revisão 68 (documento 277, seção 5.2): **cada evento que o pedido devolveu**,
 | EC 141/2026: limites e repouso | Parâmetros `jornada_semanal_maxima_horas`, `jornada_diaria_maxima_horas`, `repouso_semanal_dias`, `repouso_compensatorio_media_dias_mes`, `repouso_compensatorio_maximo_dias_semana_sem_gozo` (documento 01, seção 42.3). Cargo mantido acima do limite vigente gera **aviso** (nunca bloqueio), salvo as exceções que o ERP já distingue; quem decide é o RH e o contador. **Regra do Motor bloqueante:** nenhum evento de alteração de jornada reduz o salário-base (art. 2º da Emenda). O divisor do valor-hora sai das horas do contrato: o mesmo salário dividido por menos horas faz o valor-hora subir, e o ERP calcula, não decide. |
 | Regime de jornada do eSocial (`tpRegJor`) | Domínio `regime_jornada_esocial` (1 a 4) e parâmetro `esocial_regime_jornada_por_motivo` (chave = `Motivo_Exclusao_Jornada`): sujeito a controle = 1; atividade_externa = 2; cargo_confianca e ec141_art8 = 3; teletrabalho_tarefa = 4. Os nomes do mapeamento são leitura minha (`provisorio`), os códigos são do MOS. |
 | Art. 8º da EC 141 | Elegibilidade **conferida, não decidida**: aviso (ocorrência, não bloqueio) quando o motivo é `ec141_art8` e o cadastro não tem grau de instrução superior ou a remuneração mensal é menor que o múltiplo do parâmetro `ec141_art8_multiplo_teto_rgps` vezes o teto do RGPS. Não dispara para empregado público nem para servidor. Quem decide é o RH, porque a Emenda deixa a empresa manter o controle por liberalidade ou norma coletiva (então o vínculo fica sujeito a controle, `tpRegJor` 1). |
-| Transição de jornada no eSocial | A regra depende da **data de referência** (admissão, transferência ou mudança de CPF no S-2200; data da alteração no S-2206), não do fim da vigência do código: contrato existente continua com os códigos 3 a 6. Só o admitido na janela de transição com 3 a 6 envia S-2206 até a data do parâmetro `esocial_s2206_transicao_jornada_prazo` (ocorrência, não bloqueio). O `qtdHrsSem` muda de significado a partir da vigência da regra do Motor; o `dscJorn` do S-2206 de transição usa o texto do parâmetro `esocial_dscjorn_texto_padrao_transicao`. |
-| Mudança de CPF | Desligamento com o motivo 36 da Tabela 19 e `Novo_Cpf`; `Cpf_Desvinculado` quando os CPFs não estão vinculados na Receita. S-2200 no dia seguinte, com `tpAdmissao` 6 e o grupo `mudancaCPF`; matrícula nova obrigatória; categoria, regime e data de admissão iguais ao contrato anterior. **O motivo 36 vem da carga da Tabela 19** (tabelas oficiais): **a conferir** que a carga o traz. |
+| Transição de jornada no eSocial | **Corrigida na revisão 90 (documento 336, seção 2.1; Q336-8).** A mudança da EC 141 vai por **S-2206 para os contratos que já existiam**, com data da alteração 16/12/2026 e prazo no parâmetro `esocial_s2206_transicao_jornada_prazo`: as horas passam ao limite vigente e o código passa a um de dois descansos (13 a 19), mesmo para quem já fazia 40 horas de segunda a sexta. **Única exceção:** jornada até `esocial_ec141_horas_dispensa_maximo` com código da lista `esocial_ec141_jornada_dispensada` (2, 7 e 9). O ERP abre as alterações **em lote** (AT14) e o RH confirma; nenhuma reduz o salário. O código do evento continua dependendo da **data de referência** (admissão, transferência ou mudança de CPF no S-2200; data da alteração no S-2206). O `qtdHrsSem` muda de significado a partir da vigência da regra do Motor; o `dscJorn` usa o texto do parâmetro `esocial_dscjorn_texto_padrao_transicao`, e o `dscAlt`, o de `esocial_dscalt_texto_ec141`. Fonte: perguntas 5.9 e 5.10 do eSocial (25/11/2026). Empregado sem controle de jornada: em consulta ao contador (C391). |
+| Mudança de CPF | Desligamento com o motivo 36 da Tabela 19 e `Mov_Rh_Desligamento.Novo_Cpf`; `Cpf_Desvinculado` quando os CPFs não estão vinculados na Receita. S-2200 no dia seguinte, com `tpAdmissao` 6 e o grupo `mudancaCPF`; matrícula nova obrigatória; categoria, regime e data de admissão iguais ao contrato anterior. O motivo 36 está na carga da Tabela 19 (anexo 44; revisão 91). |
 | Perda do DSR é decisão do RH (D-N760) | A apuração de ponto **só sugere** (faltas e atrasos acima da tolerância e sem abono); **a confirmação do RH** (`Mov_Rh_Dsr_Perda_Confirmacao`, com a quantidade e a justificativa) é o que desconta; recusada, o DSR não é descontado. O gestor do ponto continua só abonando; o contador não confirma nem altera. A quantidade confirmada não passa do máximo vigente. |
 | Mudança de limite | Mudar o multiplicador, as horas-padrão, a tolerância, o máximo de DSR ou a cota só cria linha nova com vigência, nunca altera a linha em vigor; o cálculo usa a linha vigente na data do fato e a folha fechada não é recalculada. |
 | Ambiente de teste e oficial (D-N759) | O sistema está **sempre** preparado para os dois: o oficial é o padrão, sem preferência gravada; a tela de envio mostra a faixa “AMBIENTE DE TESTE: nada disto vale perante o eSocial” ao trocar para teste. O teste guarda o XML enviado, o resultado do esquema, o retorno (recibo, ocorrências, mensagens MS) e a data, e o mesmo fato pode ser reenviado em `producao` depois. Pré-requisito do eSocial: o empregador precisa ter o S-1000 aceito naquele ambiente (aviso, não bloqueio). O S-1000 com `classTrib` 00 (remover empregador da base de testes) só é aceito em `producao_restrita`; em `producao` o ERP barra. Regra do Motor: **só evento aceito em `producao` conta para o ERP**. Importação de arquivo com `tpAmb` diferente de 1: **barrada** quando alimenta o cadastro (Q277-6 c); pode ser registrada como evento de `producao_restrita`, sem aplicar ao cadastro. |
@@ -8510,6 +8547,8 @@ Seção 36.1. **A Tabela 12 do eSocial**: o tipo de lotação (Tabela 10) que **
 
 *Vigência: sim.*
 
+*Único: (ID_Tipo_Lotacao, ID_Classificacao_Tributaria, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Lotacao_Classificacao_Permitida** | *identificador* | --- |
@@ -8526,6 +8565,8 @@ Cad_Rh_Fpas_Classificacao_Permitida
 Seção 36.1. **A Tabela 22 do eSocial**: o **FPAS** que cabe em cada classificação tributária (regra `REGRA_TABLOTACAO_VALIDA_FPASTERCEIROS`). **Uma linha por par permitido** (a carga, que **não entrou na revisão 72**, sai do Anexo I do MOS: **269 pares**, 26 FPAS); o que não está na tabela **barra** a lotação (`xml_fora_do_esquema`). **Com vigência**, pelo mesmo motivo.
 
 *Vigência: sim.*
+
+*Único: (ID_Fpas, ID_Classificacao_Tributaria, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -8549,3 +8590,3726 @@ Seção 36.1. **A Tabela 22 do eSocial**: o **FPAS** que cabe em cada classifica
 | **RM11 (Q270-10, D-N777)** | **Conferências do Anexo II no S-1000:** natureza que **não pode ser empregador** (13 códigos), `classTrib` **70** só com a raiz 07752497, **85** só com natureza do grupo 1, administração pública só **80, 85 e 99** (**barram**); validade posterior à data de geração do evento, que está no `Id` (**aviso**). |
 
 *Revisão 72 --- entidades novas: Cad_Rh_Lotacao_Classificacao_Permitida e Cad_Rh_Fpas_Classificacao_Permitida; regras RM3, RM10, RM11 e RL7 aplicadas ao texto dos documentos 265 e 270.*
+
+37\. Anexo --- Documentos 317 e 318: a regra da folha para e-mail e WhatsApp (revisão 81)
+
+Revisão 81 do dicionário (consolidação de 11/12/2026, depois das D-N876, D-N878 e D-N880). Alberto decidiu que **a regra de dado sensível mora na origem, não no mensageiro**: o motor de e-mail (arquivo 01, anexo 52) e o de WhatsApp (seção 45) **não barram** conteúdo da folha. **Nenhuma entidade e nenhum campo novo.**
+
+37.1. Regra (FE1)
+
+| **Nº** | **Regra** |
+|---|---|
+| **FE1** | **Não permite** anexar **holerite** nem **dado sensível** (salário, líquido, desconto, dado de saúde) em **e-mail nem em WhatsApp** (**canal nenhum**); o texto também não leva valor. Permite aviso de disponibilidade, comunicados e documento para assinatura eletrônica. O holerite continua **autoacesso** no portal do colaborador (documento 11, seção 18) |
+
+**Leitura minha (a confirmar):** o destinatário do aviso é o e-mail cadastrado do colaborador (`Cad_Participante`, classe funcionário), com `Base_Envio = execucao_contrato`. **O cartão de Natal e o documento para assinatura eletrônica continuam permitidos** (D-N876); o texto de cada caso é montado **pela folha** (D-N874). **Não achei** esta regra escrita no desenho da folha antes desta revisão; a resposta da Q288-2 («nada de holerite por WhatsApp, só comunicado básico») era regra do motor de WhatsApp e **passou para cá**.
+
+*Revisão 81 --- regra nova FE1 (sem entidade e sem campo).*
+
+38\. Anexo --- Documento 320: a regra do pagamento da folha ao banco (revisão 82)
+
+Revisão 82 do dicionário (consolidação de 18/12/2026, depois das D-N882 e D-N883). **Nenhuma entidade e nenhum campo novo.** As R124, R147 e R149 do documento 250 (motor de envio bancário) eram regra **da folha e do Financeiro** escrita no motor; passam a estar escritas aqui.
+
+38.1. Regra (BE7)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **BE7** | Folha e Financeiro | O **RH processa e aprova**; o **Financeiro transmite** e é o único que vê conta e canal; o Financeiro **não altera** o aprovado (devolve ao RH); a folha pode sair de qualquer conta, dividida ou não | R124, R147, R149 |
+
+**Q320-5 (aprovada):** a **FE1** (seção 37: nada de holerite nem dado sensível por canal nenhum) vale para **e-mail e WhatsApp**, que são canais de **comunicação**. O **arquivo de pagamento ao banco** (CNAB, com o valor de cada funcionário) **não é canal de comunicação**: o banco **precisa** dele para pagar, e quem o transmite é o Financeiro. O convênio de cada banco e a escolha do canal já estão em `Cad_Rh_Parametro_Pagamento_Folha` (R148 e R151) e **não mudam**.
+
+*Revisão 82 --- regra nova BE7 (sem entidade e sem campo).*
+
+39\. Anexo --- Documento 322: a regra da Folha para a transmissão do eSocial (revisão 83)
+
+Revisão 83 do dicionário (consolidação de 18/12/2026, depois das D-N885 e D-N886). **Nenhuma entidade e nenhum campo novo.** As partes que a FO2 reúne estavam **espalhadas** na descrição das entidades da Folha (`Cad_Rh_Tipo_Evento_Ficha`, `Mov_Esocial_Evento`, regras «só vale se» do leiaute); **o mensageiro do eSocial** (`Mov_Esocial_Evento` no envio, `Mov_Esocial_Mensagem`, lote, recibo, ordem exigida pela Receita) **fica como está**.
+
+39.1. Regra (FO2)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **FO2** | Folha e RH | O evento do eSocial **só vai ao envio** depois das regras «só vale se» do Motor de Regras e **quando o tipo de evento da ficha manda** (imediato ou ao fechar a folha); a **retificação e a exclusão** são decididas pelo RH, que passa o **motivo** ao motor | `Cad_Rh_Tipo_Evento_Ficha`, `Mov_Esocial_Evento` |
+
+**Risco que o desenho assume:** o motor **não barra mais** evento que o RH não liberou; **se a Folha esquecer a regra, o evento é enviado**.
+
+*Revisão 83 --- regra nova FO2 (sem entidade e sem campo); campo alterado (só texto): Mov_Esocial_Evento.Status.*
+
+
+40\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+40.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Rh_Ferias_Gozo.Justificativa_Urgencia` | passa a **opcional** (F3) |
+| `Cad_Rh_Parametro_Dsr.Falta_Faz_Perder_Feriado_Da_Semana` | tipo escrito: booleano (F14) |
+| `Mov_Esocial_Evento.ID_Empresa` | **campo novo** |
+| `Mov_Rh_Estabilidade_Provisoria.Vigencia_Fim` | texto: não fica vazia (F13) |
+| `Cad_Rh_Salario_Adicional.Vigencia_Fim` | texto: não fica vazia (F13) |
+| `Cad_Rh_Pensao_Alimenticia.Vigencia_Fim` | texto: não fica vazia (F13) |
+| `Cad_Rh_Tabela_Salarial.Vigencia_Fim` | texto: não fica vazia (F13) |
+| `Cad_Rh_Parametro_Dsr.Regime_Trabalhista` | texto (F13) |
+| `Mov_Rh_Folha_Item.Valor` | texto (F13) |
+| `Mov_Rh_Folha_Externa_Lote_Ocorrencia.Codigo_Ocorrencia` | texto (F13) |
+| `Cad_Rh_Empregador_Esocial.ID_Ente_Federativo_Responsavel` | texto (F13) |
+| `Mov_Rh_Folha_Item` | único: (ID_Apuracao, ID_Vinculo, ID_Verba, ID_Origem_Ocorrencia) |
+| `Mov_Fgts_Guia` | único: (ID_Empresa, Numero_Guia) |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).
+
+
+41\. Anexo --- Documento 334: chave das entidades com vigência (revisão 89)
+
+Revisão 89 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N909 a D-N911; documento 334).
+
+41.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Rh_Plano_Acao_Equidade.Numero_Meta` | **campo novo** |
+| `Cad_Rh_Beneficio_Valor.Idade_Inicial` | **campo novo**, no lugar de `Faixa_Etaria`, que sai (Q334-3) |
+| `Cad_Rh_Beneficio_Valor.Idade_Final` | **campo novo** |
+| `Cad_Rh_Pensao_Alimenticia.ID_Participante_Pensionista` | só quem tem direito à pensão (Q334-4) |
+| `Cad_Rh_Pensao_Alimenticia.ID_Participante_Recebedor` | **campo novo** |
+| `Cad_Rh_Politica_Retencao_Candidato` | único: (ID_Empresa, Vigencia_Inicio) |
+| `Cad_Rh_Tabela_Progressiva_Faixa` | único: (ID_Tabela_Progressiva, Ordem, Vigencia_Inicio) |
+| `Cad_Rh_Parametro_Irrf` | único: (Vigencia_Inicio) |
+| `Cad_Rh_Escala` | único: (ID_Vinculo, Dia_Semana, Natureza_Periodo, Vigencia_Inicio) |
+| `Cad_Rh_Politica_Ferias` | único: (ID_Empresa, Vigencia_Inicio) |
+| `Cad_Vinculo_Lotacao` | único: (ID_Vinculo, Vigencia_Inicio) |
+| `Mov_Rh_Processo_Trabalhista` | único: (ID_Processo, ID_Participante_Trabalhador, Sequencial_Trabalhador, Vigencia_Inicio) |
+| `Cad_Rh_Plano_Acao_Equidade` | único: (ID_Declaracao, Numero_Meta, Vigencia_Inicio) |
+| `Cad_Rh_Salario_Minimo` | único: (ID_Estado, Vigencia_Inicio) |
+| `Cad_Rh_Limite_Renda_Dependente_Irrf` | único: (Vigencia_Inicio) |
+| `Cad_Rh_Beneficio_Valor` | único: (ID_Beneficio, Tipo_Titularidade, Idade_Inicial, Vigencia_Inicio) |
+| `Mov_Rh_Beneficio_Adesao_Contribuicao` | único: (ID_Adesao, Vigencia_Inicio) |
+| `Cad_Rh_Pensao_Alimenticia` | único: (ID_Vinculo, ID_Participante_Pensionista, ID_Processo_Judicial, ID_Pensao_Origem, Vigencia_Inicio) |
+| `Cad_Rh_Estabelecimento_Esocial` | único: (ID_Filial, Tipo_Inscricao_Esocial, ID_Cno_Obra, Vigencia_Inicio) |
+| `Cad_Rh_Lotacao_Terceiros` | único: (ID_Lotacao, ID_Codigo_Terceiros, Suspenso, Vigencia_Inicio) |
+| `Cad_Vinculo_Horario_Contratual` | único: (ID_Vinculo, Vigencia_Inicio) |
+| `Cad_Vinculo_Historico_Funcao` | único: (ID_Vinculo, Vigencia_Inicio) |
+| `Cad_Rh_Lotacao_Classificacao_Permitida` | único: (ID_Tipo_Lotacao, ID_Classificacao_Tributaria, Vigencia_Inicio) |
+| `Cad_Rh_Fpas_Classificacao_Permitida` | único: (ID_Fpas, ID_Classificacao_Tributaria, Vigencia_Inicio) |
+
+A convenção da linha «Único» com período está no arquivo 01, seção 2.2; as regras EB1 a EB6, no anexo 61 dele.
+
+42\. Anexo --- Documento 336: admissão, alterações do trabalhador no eSocial e temporário do serviço público (revisão 90)
+
+Revisão 90 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N912 a D-N917; documento 336).
+
+42.1. Entidades novas
+
+Cad_Vinculo_Contrato
+
+As condições do contrato que mudam durante o vínculo, por período. O vínculo guarda o que não muda (pessoa, matrícula, admissão, desligamento); aqui ficam a categoria, o prazo, o local e o regime de jornada.
+
+*Vigência: sim --- cada alteração contratual abre uma linha; nunca se edita a anterior (D-N744). O vínculo de inativo não tem linha aqui (documento 337).*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Vinculo_Contrato** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | O vínculo. |
+| **Tipo_Vinculo** | *enumeração {clt, estagio, terceirizado, autonomo, intermitente, safrista, cooperado, outro, pro_labore, estatutario_efetivo, cargo_comissionado, temporario_administrativo, inativo_estatutario}* | Estrutura fixa do próprio mecanismo --- decide, por exemplo, se férias/13º (seções 3 e 6) se aplicam. Ganhou três valores nesta revisão (4), pedidos pela verificação de legislação trabalhista: intermitente (art. 452-A CLT --- convocação esporádica, sem jornada contínua); safrista (contrato de safra, Lei 5.889/1973 --- trabalhador rural por prazo ligado ao ciclo agrícola, regime distinto de intermitente apesar de ambos não terem jornada contínua regular, por isso valores separados); cooperado (TSVE --- trabalhador sem vínculo, cooperativa contratada por prazo determinado, cobrindo o caso concreto de Alberto). Os três, junto de estagio quando aplicável, tipicamente vêm acompanhados de Tipo_Contrato_Prazo=determinado, abaixo. Ganhou também pro_labore nesta revisão (6), pedido pela especificação do processo de Recrutamento e Seleção (seção 3): sócio-administrador/diretor não empregado --- sem FGTS, sem férias/13º por obrigação CLT (a empresa pode pagar por política própria), INSS como contribuinte individual, evento eSocial S-2300 (TSVE) em vez de S-2200; processo seletivo por trás de um vínculo pro_labore é opcional, como para qualquer outro Tipo_Vinculo --- não há amarração estrutural entre tipo de vínculo e obrigatoriedade de vaga. Ganhou quatro valores nesta revisão (12), pedidos por Alberto para o regime de servidor estatutário/RJU (seção 20): estatutario_efetivo, cargo_comissionado, temporario_administrativo e inativo_estatutario --- espelham os códigos 301/302/306 (categoria de trabalhador --- agente público) da tabela do eSocial, distinguindo o servidor de carreira do ocupante só de cargo em comissão, do contratado temporário (arts. 37, IX CF) e do inativo mantido pela própria folha (ver Natureza_Inativo, abaixo). Distinto de empresa pública/sociedade de economia mista, que já é clt comum (ver Cad_Rh_Motivo_Desligamento.Exige_Motivacao_Formal, abaixo). Revisão 90 (documento 337; IN2): o valor inativo_estatutario não é gravado aqui. O Motor o deduz de Cad_Vinculo_Emprego.Natureza_Inativo e ele continua servindo à amarração das verbas (Cad_Rh_Verba_Tipo_Vinculo). |
+| **ID_Categoria_Esocial** | *referência (Cad_Classe_Sistema, domínio = categoria_trabalhador_esocial)* | A categoria do trabalhador exigida pelo evento de admissão do eSocial (S-2200) --- ex.: empregado CLT geral, aprendiz, doméstico, dirigente sindical, entre as demais categorias da tabela oficial. Domínio aberto, mesmo padrão já usado para os demais cadastros oficiais externos deste dicionário. |
+| **ID_Regime_Previdenciario** | *referência (Cad_Classe_Sistema, domínio = regime_previdenciario), opcional* | Revisão 13 (D-N219): tpRegPrev do S-2200: rgps (1), rpps (2: RPPS, parlamentares e proteção social dos militares dos Estados e do DF), exterior (3: previdência no exterior) e spsmfa (4: sistema de proteção social dos militares das Forças Armadas). Obrigatório. O regime trabalhista (tpRegTrab) sai da categoria e do tipo de vínculo, sem campo próprio. Revisão 17 (D-N305): vira domínio de Cad_Classe_Sistema (regime_previdenciario: rgps 1, rpps 2, exterior 3, spsmfa 4, cada valor com o código do eSocial), para o eSocial poder ampliar a lista por nota técnica sem mudar o dicionário. |
+| **Natureza_Atividade** | *enumeração {urbano, rural}, opcional* | Revisão 13 (D-N219): natAtividade do S-2200. Obrigatório no celetista; a categoria 104 exige urbano e a 102 exige rural. |
+| **Tipo_Contrato_Prazo** | *enumeração {determinado, indeterminado, determinado_por_fato}* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista: cobre contrato de experiência (art. 445, parágrafo único, CLT --- até 90 dias, uma única prorrogação dentro do limite), contrato de safra e qualquer outro vínculo por prazo determinado. Uma prorrogação (ex.: experiência) **abre uma versão nova** desta entidade, com a nova Data_Fim_Prevista_Contrato, sem criar novo Cad_Vinculo_Emprego; uma efetivação abre outra, sem data de fim e com este campo em indeterminado (revisão 90, D-N744) --- em nenhum dos dois casos nasce vínculo novo, é a mesma matrícula continuando, diferente do padrão de recontratação (que sempre gera vínculo novo). Revisão 13 (documento 75, D-N219): determinado_por_fato, para tpContr = 3 do S-2200 (contrato por prazo determinado vinculado à ocorrência de um fato, informado em Objeto_Contrato_Determinado). O valor determinado passa a significar prazo determinado em dias (tpContr = 2). |
+| **Data_Fim_Prevista_Contrato** | *data, opcional* | Preenchida só quando Tipo_Contrato_Prazo=determinado --- a data-fim prevista do contrato (experiência, safra, TSVE cooperado), atualizada em cada prorrogação dentro do limite legal do tipo de contrato. Revisão 90 (documento 336; AT16): no temporário do serviço público (categoria 306), o prazo fica só no ERP; não vai ao eSocial. Revisão 96 (documento 355): no estágio, é o dtPrevTerm do S-2300, e é obrigatória. |
+| **Clausula_Assecuratoria** | *booleano, opcional* | Revisão 13 (D-N219): clauAssec: o contrato por prazo determinado tem cláusula assecuratória do direito recíproco de rescisão antecipada. Obrigatório quando o contrato é determinado (em dias ou por fato). |
+| **Objeto_Contrato_Determinado** | *texto (255), opcional* | Revisão 13 (D-N219): objDet: o fato que determina o fim do contrato. Obrigatório e exclusivo quando o contrato é por fato (determinado_por_fato). |
+| **Local_Regime_Trabalho** | *enumeração {presencial, teletrabalho, hibrido, externo}* | Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista (arts. 75-A a 75-E e 62, I, CLT): descreve ONDE o trabalho acontece --- deliberadamente um campo separado de Sujeito_Controle_Jornada/Motivo_Exclusao_Jornada, abaixo, porque teletrabalho não exclui automaticamente o vínculo do controle de jornada (só teletrabalho POR TAREFA exclui, ver abaixo). |
+| **ID_Estabelecimento_Esocial_Trabalho** | *referência (Cad_Rh_Estabelecimento_Esocial, opcional)* | Revisão 13 (D-N219): localTrabGeral do S-2200: estabelecimento (CNPJ, CAEPF ou CNO) onde o trabalhador atua. Vazio: o estabelecimento da filial do vínculo. |
+| **Descricao_Complemento_Local_Trabalho** | *texto (80), opcional* | Revisão 13 (D-N219): descComp do S-2200: descrição complementar do local de trabalho. |
+| **ID_Endereco_Trabalho** | *referência (Cad_Participante_Endereco, opcional)* | Revisão 13 (D-N219): localTempDom do S-2200: endereço de trabalho do doméstico e do temporário. Obrigatório nas categorias 104 e 106 (mesmo padrão do processo trabalhista). |
+| **Numero_Processo_Alvara_Judicial** | *código (20), opcional* | Revisão 13 (D-N219): alvaraJudicial/nrProcJud do S-2200: alvará para menor de 14 anos em qualquer categoria, e de 14 a 16 anos em categoria diferente de aprendiz. |
+| **Sujeito_Controle_Jornada** | *booleano* | Adicionado nesta revisão (4): falso quando este vínculo está fora do capítulo de duração do trabalho da CLT --- sem ponto obrigatório, sem hora extra, sem banco de horas (seção 7). Quando falso, Motivo_Exclusao_Jornada, abaixo, é preenchido. |
+| **Motivo_Exclusao_Jornada** | *enumeração {cargo_confianca, atividade_externa, teletrabalho_tarefa, ec141_art8}, opcional* | Preenchido só quando Sujeito_Controle_Jornada=falso: ec141_art8 (revisão 68, documento 277, seção 3.2; art. 8º da EC 141/2026 --- empregado com diploma de nível superior e remuneração mensal igual ou superior ao múltiplo do teto do RGPS do parâmetro `ec141_art8_multiplo_teto_rgps`, salvo liberalidade do empregador ou norma coletiva; não vale para empregado público; no eSocial vira `tpRegJor` 3 pelo parâmetro `esocial_regime_jornada_por_motivo`; **o ERP só avisa, não bloqueia, quando o cadastro não mostra o grau de instrução superior ou a remuneração; quem decide é o RH**); cargo_confianca (art. 62, II --- gestão, gratificação ≥40% do salário do cargo efetivo); atividade_externa (art. 62, I --- incompatibilidade ontológica de fixar horário, ex. vendedor externo); teletrabalho_tarefa (art. 62, III, Lei 14.442/2022 --- só teletrabalho POR PRODUÇÃO OU TAREFA exclui; teletrabalho por jornada, com controle remoto de horário, continua sujeito a ponto/hora extra normalmente, por isso este campo é independente de Local_Regime_Trabalho=teletrabalho). |
+| **Afastamento_Suspende_Prazo** | *booleano, opcional* | Só no contrato por prazo determinado: as partes acertaram que o tempo de afastamento não conta no prazo (CLT, art. 472, § 2º). |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O aditivo ou o documento que formaliza esta versão do contrato (CLT, arts. 468 e 75-C). |
+| **Justificativa_Prorrogacao** | *texto (999), opcional* | justProrr do S-2206: por que o contrato do trabalhador temporário (categoria 106) foi prorrogado. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Alteracao_Trabalhador
+
+Cada alteração cadastral (S-2205) ou contratual (S-2206) a informar ao eSocial.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Participante, Tipo_Alteracao, Data_Alteracao) quando ID_Vinculo vazio; (ID_Vinculo, Tipo_Alteracao, Data_Alteracao, Data_Efeito) quando ID_Vinculo preenchido.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Alteracao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | O empregador declarante. |
+| **ID_Participante** | *referência (Cad_Participante)* | O trabalhador. |
+| **Tipo_Alteracao** | *enumeração {cadastral, contratual, beneficiario, beneficio}* | cadastral: S-2205, uma por trabalhador e empregador. contratual: S-2206, uma por vínculo. Revisão 90 (documento 337; 5.2): beneficiario: S-2405, uma por beneficiário e órgão. beneficio: S-2416, uma por benefício. Revisão 96 (documento 355): no trabalhador sem vínculo, a contratual vira S-2306. |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego), opcional* | Obrigatório na contratual e na do benefício; vazio nas outras duas. |
+| **Data_Alteracao** | *data* | dtAlteracao: quando o fato ocorreu; no reajuste coletivo, a data da celebração do instrumento. |
+| **Data_Efeito** | *data, opcional* | dtEf: a partir de quando o novo salário é devido, só quando é anterior à data da alteração (FAQ 5.7). Aumento futuro não leva data de efeito: a alteração abre no dia em que ele começa (AT6). |
+| **Descricao_Alteracao** | *texto (150), opcional* | dscAlt: a alteração ou o instrumento que a gerou. |
+| **Origem** | *enumeração {automatica, manual, importada}* | Se o ERP abriu ao ver a mudança no cadastro, se o RH abriu ou se veio de XML importado. |
+| **ID_Reajuste_Coletivo** | *referência (Cad_Rh_Reajuste_Coletivo), opcional* | O reajuste que causou a alteração. |
+| **Situacao** | *enumeração {aberta, liberada, dispensada}* | aberta: esperando o RH. liberada: gera o evento. dispensada: não precisa ir ao eSocial. |
+| **Motivo_Dispensa** | *texto (255), opcional* | Obrigatório quando dispensada. |
+| **ID_Usuario_Decisao** | *referência (Cad_Usuario), opcional* | Quem liberou ou dispensou. |
+| **Data_Hora_Decisao** | *data/hora, opcional* | Quando. |
+
+Cad_Rh_Temporario_Publico_Lei
+
+A lei de cada ente que autoriza a contratação por tempo determinado (Constituição, art. 37, IX).
+
+*Vigência: sim.*
+
+*Único: (ID_Ente_Federativo, Numero_Lei, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lei_Temporario** | *identificador* | --- |
+| **ID_Ente_Federativo** | *referência (Cad_Ente_Federativo_Responsavel)* | A União, o estado ou o município da lei. |
+| **Numero_Lei** | *texto (60)* | Ex.: Lei 8.745/1993. |
+| **Meses_Intersticio_Recontratacao** | *número, opcional* | Meses entre o fim de um contrato e o seguinte com base na mesma lei (24 na federal). |
+| **Meses_Minimo_Intersticio** | *número, opcional* | Mínimo quando o contrato anterior foi menor que o interstício (6 na federal). |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O texto da lei. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Temporario_Publico_Hipotese
+
+As hipóteses de cada lei, com os prazos.
+
+*Vigência: sim.*
+
+*Único: (ID_Lei_Temporario, Codigo_Dispositivo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Hipotese_Temporario** | *identificador* | --- |
+| **ID_Lei_Temporario** | *referência (Cad_Rh_Temporario_Publico_Lei)* | A lei. |
+| **Codigo_Dispositivo** | *código (30)* | Ex.: art2_vi_i. |
+| **Descricao_Hipotese** | *texto (500)* | O que a lei diz. |
+| **Prazo_Maximo_Meses** | *número, opcional* | Prazo máximo do contrato. |
+| **Prazo_Total_Meses** | *número, opcional* | Prazo máximo com as prorrogações. |
+| **Forma_Selecao** | *enumeração {processo_seletivo, analise_curriculo, dispensada}* | Como a lei manda escolher. |
+| **Dispensa_Intersticio** | *booleano* | A lei admite recontratar antes do interstício, com autorização. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Vinculo_Temporario_Publico
+
+Os dados próprios do contratado por tempo determinado do serviço público (categoria 306).
+
+*Vigência: não --- a hipótese e a autorização não mudam; a prorrogação abre um período em Cad_Vinculo_Contrato.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego), chave primária compartilhada* | Extensão 1:1. |
+| **ID_Hipotese_Temporario** | *referência (Cad_Rh_Temporario_Publico_Hipotese)* | A hipótese legal. |
+| **Justificativa_Contratacao** | *texto (999)* | A necessidade temporária. |
+| **Numero_Autorizacao** | *texto (60), opcional* | O ato que autorizou. |
+| **Data_Autorizacao** | *data, opcional* | --- |
+| **ID_Documento_Autorizacao** | *referência (Cad_Documento), opcional* | --- |
+| **Numero_Processo_Seletivo** | *texto (60), opcional* | O edital. |
+| **Data_Homologacao_Selecao** | *data, opcional* | --- |
+| **ID_Documento_Selecao** | *referência (Cad_Documento), opcional* | --- |
+| **Descricao_Projeto** | *texto (255), opcional* | Quando a lei exige contratação por projeto. |
+| **ID_Participante_Substituido** | *referência (Cad_Participante), opcional* | O servidor substituído (ex.: professor substituto). |
+| **Data_Publicacao_Contrato** | *data, opcional* | Publicação do extrato. |
+
+42.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **AT1** | Os dados do evento saem do participante, do vínculo e dos históricos. Ninguém digita de novo |
+| **AT2** | **S-2200 direto** quando o cadastro está completo; **S-2190** só quando falta dado e a pessoa já vai começar. O ERP cobra o S-2200 depois. CPF, nascimento, admissão, matrícula, categoria e natureza errados se corrigem **no S-2190, antes** do S-2200 |
+| **AT3** | Mudou o cadastro, o ERP abre a alteração. Mudanças **contratuais** da mesma data viram um evento só; de datas diferentes, um evento para cada. As **cadastrais** do mês podem ir juntas num S-2205, se o RH quiser |
+| **AT4** | O RH libera ou dispensa. A remuneração (S-1200) do trabalhador espera as alterações contratuais dele estarem decididas, porque o manual manda o S-2206 ir antes |
+| **AT5** | No S-2206, o **salário** é o da data do efeito; **o resto** é o da data da alteração. Observação e treinamento, só os novos |
+| **AT6** | Reajuste retroativo: um S-2206 para **cada período em que o salário devido é diferente**. Entra também **quem já saiu**, se o efeito alcança o contrato dele. A data de efeito só vai quando é **anterior** à da alteração; aumento futuro se envia quando começa |
+| **AT7** | **Erro** se retifica no evento de origem; **mudança** vai por S-2205 ou S-2206. Matrícula errada não se retifica: exclui e envia de novo. Categoria errada: primeiro o S-2200, depois os S-2206, depois a remuneração. As respostas 4.20 e 4.27 do governo divergem sobre excluir antes os S-2206; o ERP exclui e reenvia, que é o caminho mais seguro |
+| **AT8** | Admissão que não aconteceu: exclui. Se houve S-2190, ele é excluído **antes** do S-2200. Com folha ou evento de segurança do trabalho já enviado, o S-2190 não pode ser excluído. A exclusão leva o recibo da **última retificação** e derruba o evento inteiro; para voltar atrás, envia-se de novo |
+| **AT9** | **Não abrem alteração:** o filho que faz 14 anos (salário-família), o trabalho eventual em outro local e a substituição temporária de cargo (Q336-6). **Abre e o RH costuma dispensar:** a experiência que passa do prazo e vira indeterminada (o manual só recomenda o envio) |
+| **AT10** | **Abrem sempre:** o treinamento da Tabela 28 (com a data do certificado), o dependente que deixa de valer para o IRRF, a efetivação do aprendiz e o fim do contrato rural de pequeno prazo. O ERP só aceita as trocas de categoria que o eSocial aceita. Mudança de celetista para estatutário é desligamento e vínculo novo |
+| **AT11** | O ERP mostra o **prazo** de cada evento e avisa o RH (parâmetro `esocial_prazo_evento`) |
+| **AT12** | Mudança de nome: o cadastro do CPF na Receita tem de ser atualizado antes, senão o evento é recusado. O ERP lembra o RH |
+| **AT13** | **Alteração com data anterior a outra já enviada:** o ERP mostra os períodos seguintes, o RH diz até onde a mudança vale, e o ERP retifica os S-2206 deles |
+| **AT14** | **Mudança por lei que atinge muitos** (como a EC 141): o ERP abre as alterações em lote, sugere os valores pela escala, e o RH confirma. Nenhuma reduz o salário |
+| **AT15** | **Avisos da CLT** (parâmetros `clt_*`, arquivo 01, anexo 62; prorrogação, afastamento, menor de 18 anos, gerente e transferência): o ERP avisa e não bloqueia. Quem decide é o RH |
+| **AT16** | **Temporário do serviço público:** prazos e intervalo saem do cadastro da lei, nunca do programa. A prorrogação abre um período no contrato e não vai ao eSocial |
+
+42.3. Carga da lei federal do temporário (Carga90; Q336-13)
+
+`Cad_Rh_Temporario_Publico_Lei`: **1 linha**: União, Lei 8.745/1993, interstício de 24 meses, mínimo de 6 meses (art. 9º, III e § 1º, na redação da Lei 15.367/2026). As leis de estados e municípios são cadastradas pelo cliente.
+
+`Cad_Rh_Temporario_Publico_Hipotese`: **23 linhas** (arts. 2º a 4º e 9º). O prazo vem do art. 4º, caput, e o total, do parágrafo único. Provisórias: as três de emergência, cujo total de 2 anos vem da Medida Provisória 1.401/2026.
+
+| **Dispositivo** | **Hipótese** | **Prazo (meses)** | **Total (meses)** | **Seleção** | **Dispensa o interstício** | **Situação** |
+|---|---|---|---|---|---|---|
+| art2_i | Assistência a situações de calamidade pública | 6 | 24 | dispensada | sim | provisorio |
+| art2_ii | Assistência a emergências em saúde pública | 6 | 24 | dispensada | não | provisorio |
+| art2_iii | Recenseamentos e pesquisas estatísticas do IBGE | 12 | 48 | processo_seletivo | não | validado |
+| art2_iv | Professor substituto e professor visitante (o visitante pode ser escolhido por análise de currículo) | 12 | 24 | processo_seletivo | não | validado |
+| art2_v | Professor e pesquisador visitante estrangeiro | 48 | 48 | analise_curriculo | não | validado |
+| art2_vi_a | Forças Armadas: área industrial, obras e serviços de engenharia | 48 | 48 | analise_curriculo | não | validado |
+| art2_vi_b | Identificação e demarcação territorial | 24 | 24 | processo_seletivo | não | validado |
+| art2_vi_d | Atividades finalísticas do Hospital das Forças Armadas | 12 | 24 | analise_curriculo | não | validado |
+| art2_vi_e | Segurança de sistemas de informações (CEPESC) | 24 | 36 | analise_curriculo | não | validado |
+| art2_vi_f | Vigilância e inspeção da defesa agropecuária, em emergência ou risco iminente | 12 | 24 | processo_seletivo | não | validado |
+| art2_vi_g | SIVAM e SIPAM | 48 | 60 | analise_curriculo | não | validado |
+| art2_vi_h | Projetos de cooperação com acordos internacionais (contratação por projeto) | 36 | 48 | processo_seletivo | não | validado |
+| art2_vi_i | Implantação de órgãos, novas atribuições ou aumento transitório de trabalho | 48 | 60 | processo_seletivo | não | validado |
+| art2_vi_j | Tecnologia da informação, comunicação e revisão de processos | 48 | 60 | processo_seletivo | não | validado |
+| art2_vi_l | Atividades didático-pedagógicas em escolas de governo | 36 | 48 | analise_curriculo | não | validado |
+| art2_vi_m | Assistência à saúde e proteção etnoambiental de povos indígenas | 48 | 60 | analise_curriculo | não | validado |
+| art2_vi_n | Obras e engenharia em estabelecimentos penais | 48 | 48 | processo_seletivo | não | validado |
+| art2_vii | Substitutos de professor, pesquisador ou tecnólogo em licença para inovação | 36 | 72 | processo_seletivo | não | validado |
+| art2_viii | Pesquisador, técnico ou tecnólogo para projeto de pesquisa | 36 | 48 | analise_curriculo | não | validado |
+| art2_ix | Combate a emergências ambientais | 6 | 24 | dispensada | sim | provisorio |
+| art2_x | Professor para expansão das instituições federais de ensino | 12 | 24 | processo_seletivo | não | validado |
+| art2_xi | Professor para aperfeiçoamento de médicos na atenção básica | 36 | 72 | processo_seletivo | não | validado |
+| art2_xii | Profissional especializado para atendimento a pessoas com deficiência no ensino federal | 12 | 60 | processo_seletivo | não | validado |
+
+42.4. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Vinculo_Contrato`, `Mov_Rh_Alteracao_Trabalhador`, `Cad_Rh_Temporario_Publico_Lei`, `Cad_Rh_Temporario_Publico_Hipotese` e `Cad_Vinculo_Temporario_Publico` | **entidades novas** |
+| `Cad_Vinculo_Emprego` | saem 15 campos para `Cad_Vinculo_Contrato`; **campo novo** `ID_Empresa`; único: (ID_Empresa, Matricula) e (ID_Empresa, Matricula_Esocial) |
+| `Cad_Vinculo_Estatutario` e `Cad_Vinculo_Aprendiz` | identificador próprio, vigência e trava de período (**muda a Q75-7**) |
+| `Cad_Vinculo_Observacao_Contrato` | **campo novo** `ID_Alteracao` |
+| `Cad_Vinculo_Treinamento_Capacitacao` | **campos novos** `Data_Conclusao` e `ID_Alteracao` |
+| `Cad_Rh_Reajuste_Coletivo` | **campo novo** `Data_Celebracao` |
+| `Cad_Rh_Categoria_Sindical.Data_Base` | passa a opcional |
+| `Mov_Esocial_Evento` | **campos novos** `ID_Evento_Excluido`, `Motivo_Correcao`, `ID_Usuario_Liberacao` e `Data_Hora_Liberacao`; situação `excluido`; origens novas; o XML importado é guardado (**muda a D-N218**) |
+| `Mov_Rh_Folha_Externa_Lote` e a sua ocorrência | 3 formatos e 4 ocorrências novas |
+| Anexo 35, seção 35.3 | regra da transição de jornada **corrigida** (**muda a D-N756**) |
+
+
+43\. Anexo --- Documento 337: folha dos ativos e dos inativos no setor público (revisão 90)
+
+Revisão 90 do dicionário (documento 337; D-N916 e D-N917).
+
+43.1. Entidades novas
+
+Cad_Rh_Beneficiario_Publico
+
+O beneficiário perante o órgão que paga (S-2400 e S-2405): um por CPF e declarante. Nome, endereço e dependentes saem do participante.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Participante, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Beneficiario_Publico** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | O órgão ou a entidade que paga. |
+| **ID_Participante** | *referência (Cad_Participante)* | O aposentado ou pensionista. |
+| **Data_Inicio_Cadastro** | *data* | dtInicio do S-2400; para quem já recebia, a data de início dos eventos não periódicos do órgão. |
+| **Doenca_Incapacitante** | *booleano* | incFisMen: doença incapacitante que isenta da contribuição previdenciária, no todo ou em parte. |
+| **Data_Reconhecimento_Incapacidade** | *data, opcional* | dtIncFisMen: quando a incapacidade foi reconhecida. Obrigatória com a doença. |
+| **Data_Ultima_Prova_Vida** | *data, opcional* | Último recadastramento. Leitura minha: serve ao aviso de suspensão por falta de recadastramento. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Vinculo_Beneficio_Publico
+
+O benefício (S-2410 e S-2420): o que não muda.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Numero_Beneficio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego), chave primária compartilhada* | Extensão 1:1 do vínculo de inativo. |
+| **ID_Empresa** | *referência (Cad_Empresa)* | O declarante. |
+| **Numero_Beneficio** | *código (20)* | nrBeneficio: único no órgão que paga. |
+| **Data_Inicio_Beneficio** | *data* | dtIniBeneficio: a partir de quando o benefício é devido. |
+| **Data_Publicacao** | *data, opcional* | dtPublic: só quando a concessão tem efeito retroativo (IN2). |
+| **Cadastramento_Inicial** | *booleano* | cadIni: o benefício já existia no início do eSocial do órgão. |
+| **Situacao_Origem** | *enumeração {concedido, transferido, mudanca_cpf}, opcional* | indSitBenef: concedido pelo órgão, transferido de outro ou mudança de CPF. Vazio no cadastramento inicial. |
+| **Decisao_Judicial** | *booleano, opcional* | indDecJud: concedido por decisão judicial. |
+| **Cnpj_Orgao_Origem** | *código (14), opcional* | cnpjOrigem: o órgão da matrícula que deu origem. |
+| **Matricula_Origem** | *código (30), opcional* | matricula do servidor; na pensão, a de quem faleceu. Vem do vínculo de origem quando ele está no ERP. |
+| **Cpf_Instituidor** | *CPF, opcional* | cpfInst: quem faleceu, na pensão por morte. |
+| **Data_Obito_Instituidor** | *data, opcional* | dtInst: a data do óbito. |
+| **Cnpj_Orgao_Anterior** | *código (14), opcional* | cnpjOrgaoAnt, quando o benefício veio de outro órgão. |
+| **Numero_Beneficio_Anterior** | *código (20), opcional* | nrBeneficioAnt, no órgão anterior ou no CPF anterior. |
+| **Data_Transferencia** | *data, opcional* | dtTransf: o dia seguinte ao término no órgão anterior. |
+| **Cpf_Anterior** | *CPF, opcional* | cpfAnt, na mudança de CPF. |
+| **Data_Alteracao_Cpf** | *data, opcional* | dtAltCPF. |
+| **Observacao_Origem** | *texto (255), opcional* | observacao. |
+| **Situacao_Homologacao** | *enumeração {nao_homologado, homologado, nao_requer}, opcional* | sitHomolog: a situação no Tribunal de Contas. |
+| **Data_Homologacao** | *data, opcional* | dtHomolog. Obrigatória quando homologado. |
+| **Data_Termino** | *data, opcional* | dtTermBeneficio. No óbito, a data do óbito (IN7). |
+| **ID_Motivo_Termino** | *referência (Cad_Classe_Sistema, domínio = motivo_cessacao_beneficio_esocial), opcional* | mtvTermino, Tabela 26. |
+| **Cnpj_Orgao_Sucessor** | *código (14), opcional* | cnpjOrgaoSuc, quando o benefício passa para outro órgão. |
+| **ID_Documento_Ato** | *referência (Cad_Documento), opcional* | O ato de concessão. |
+
+Cad_Vinculo_Beneficio_Publico_Condicao
+
+As condições do benefício que mudam (S-2416).
+
+*Vigência: sim.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Beneficio_Condicao** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Beneficio_Publico)* | O benefício. |
+| **ID_Tipo_Beneficio** | *referência (Cad_Classe_Sistema, domínio = tipo_beneficio_publico_esocial)* | tpBeneficio, Tabela 25. |
+| **ID_Tipo_Plano_Rpps** | *referência (Cad_Classe_Sistema, domínio = plano_rpps)* | tpPlanRP. |
+| **Descricao_Beneficio** | *texto (255), opcional* | dsc: a lei, o ato ou a decisão. Obrigatória nos códigos 0909, 1001 e 1009. |
+| **Forma_Reajuste** | *enumeração {paridade, indice_geral, lei_propria, nenhuma}* | Como o provento é reajustado. |
+| **ID_Step_Referencia** | *referência (Cad_Rh_Tabela_Salarial_Step), opcional* | Na paridade: o cargo e o nível cujo aumento o provento acompanha. |
+| **Percentual_Provento** | *número, opcional* | Proporcional ao tempo ou a cota da pensão; 100 no integral. |
+| **Reduz_Por_Acumulacao** | *booleano* | Revisão 97 (documento 359): este é o benefício menor de quem acumula dois (EC 103/2019, art. 24): o ERP paga só a parte de cada faixa de salário mínimo e refaz a conta quando o mínimo muda. O RH marca. Padrão falso. |
+| **Tipo_Pensao** | *enumeração {vitalicia, temporaria}, opcional* | tpPenMorte. Só na pensão por morte. |
+| **ID_Tipo_Dependente_Instituidor** | *referência (Cad_Classe_Sistema, domínio = dependente_instituidor_pensao_esocial), opcional* | tpDepInst: a relação do pensionista com quem faleceu. |
+| **Descricao_Dependente_Instituidor** | *texto (100), opcional* | descrDepInst. Só no código 99. |
+| **Suspenso** | *booleano* | indSuspensao: suspenso não gera folha (IN6). |
+| **Motivo_Suspensao** | *enumeração {nao_recadastramento, outros}, opcional* | mtvSuspensao: 01 ou 99. |
+| **Descricao_Suspensao** | *texto (255), opcional* | dscSuspensao. Só em outros motivos. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Vinculo_Beneficio_Publico_Parcela
+
+As parcelas do provento: o que veio da folha do ativo e com que valor.
+
+*Vigência: sim.*
+
+*Único: (ID_Vinculo, ID_Verba, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Beneficio_Parcela** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Beneficio_Publico)* | O benefício. |
+| **ID_Verba** | *referência (Cad_Rh_Verba)* | A verba do inativo. |
+| **Forma_Valor** | *enumeração {valor_fixo, percentual, acompanha_ativo}* | Como a parcela se calcula. |
+| **Valor_Parcela** | *número, opcional* | --- |
+| **Percentual_Parcela** | *número, opcional* | Ex.: adicional por tempo de serviço. |
+| **Fundamento_Legal** | *texto (255), opcional* | A lei ou o ato que incorporou. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Beneficio_Publico_Reativacao
+
+A reativação de um benefício cessado (S-2418).
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo, Data_Reativacao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Reativacao** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Beneficio_Publico)* | O benefício. |
+| **Data_Reativacao** | *data* | dtEfetReativ: quando o benefício voltou. |
+| **Data_Efeito_Financeiro** | *data* | dtEfeito: desde quando os valores são devidos; igual ou anterior à reativação. |
+| **Data_Termino_Anulado** | *data* | A cessação que perdeu o efeito. |
+| **ID_Motivo_Termino_Anulado** | *referência (Cad_Classe_Sistema, domínio = motivo_cessacao_beneficio_esocial)* | --- |
+| **Motivo** | *texto (255)* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+43.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **IN1** | Uma apuração é de **um grupo só**: ativos ou inativos |
+| **IN2** | A aposentadoria encerra o vínculo do ativo e abre o do inativo, com a data do ato. O ERP avisa se o mesmo mês foi pago nas duas folhas |
+| **IN3** | **Com paridade:** mudou o valor do nível do cargo, o ERP propõe o novo provento na mesma data e proporção, e o RH confirma. **Sem paridade:** reajuste pelo índice, por lei |
+| **IN4** | Hora extra, férias e adicionais de condição de trabalho **não entram** na folha dos inativos. O 13º entra |
+| **IN5** | O S-1207 só sai com o S-2400 e o S-2410 aceitos. Cada benefício tem o seu demonstrativo |
+| **IN6** | Benefício suspenso não gera folha. Quando volta, o ERP mostra os meses devidos |
+| **IN7** | No óbito, o benefício termina na data do óbito. A pensão nasce como benefício novo, um para cada dependente, com a sua cota |
+| **IN8** | Contribuição, isenção dos 65 anos e teto são parâmetros com vigência; a alíquota do regime próprio é a da lei de cada ente |
+
+43.3. Domínios novos de `Cad_Classe_Sistema` (Carga90)
+
+**Domínio `tipo_beneficio_publico_esocial`.** O `tpBeneficio`, Tabela 25 do eSocial (leiaute S-1.3, NT 08/2026), 65 valores. O grupo 08 só vale no cadastramento inicial.
+
+| **Codigo** | **Descrição** | **Situação** |
+|---|---|---|
+| 0101 | Aposentadoria por idade e tempo de contribuição - Proventos com integralidade, revisão pela paridade | validado |
+| 0102 | Aposentadoria por idade e tempo de contribuição - Proventos pela média, reajuste manter valor real | validado |
+| 0103 | Aposentadoria por idade - Proventos proporcionais calculado sobre integralidade, revisão pela paridade | validado |
+| 0104 | Aposentadoria por idade - Proventos proporcionais calculado sobre a média, reajuste manter valor real | validado |
+| 0105 | Aposentadoria compulsória - Proventos proporcionais calculado sobre integralidade, revisão pela paridade | validado |
+| 0106 | Aposentadoria compulsória - Proventos proporcionais calculado sobre a média, reajuste manter valor real | validado |
+| 0107 | Aposentadoria de professor - Proventos com integralidade, revisão pela paridade | validado |
+| 0108 | Aposentadoria de professor - Proventos pela média, reajuste manter valor real | validado |
+| 0109 | Aposentadoria de servidor vinculado a RPC - Proventos limitados ao teto do RGPS | validado |
+| 0201 | Aposentadoria especial - Risco | validado |
+| 0202 | Aposentadoria especial - Exposição a agentes nocivos | validado |
+| 0203 | Aposentadoria da pessoa com deficiência | validado |
+| 0204 | Aposentadoria especial do policial civil | validado |
+| 0205 | Aposentadoria especial - Risco - Servidor vinculado a RPC - Proventos limitados ao teto do RGPS | validado |
+| 0206 | Aposentadoria especial - Exposição a agentes nocivos - Servidor vinculado a RPC - Proventos limitados ao teto do RGPS | validado |
+| 0207 | Aposentadoria da pessoa com deficiência - Servidor vinculado a RPC - Proventos limitados ao teto do RGPS | validado |
+| 0208 | Aposentadoria especial de policial - Servidor vinculado a RPC - Proventos limitados ao teto do RGPS | validado |
+| 0301 | Aposentadoria por invalidez - Proventos com integralidade, revisão pela paridade | validado |
+| 0302 | Aposentadoria por invalidez - Proventos pela média, reajuste manter valor real | validado |
+| 0303 | Aposentadoria por invalidez - Proventos proporcionais calculado sobre integralidade, revisão pela paridade | validado |
+| 0304 | Aposentadoria por invalidez - Proventos proporcionais calculado sobre a média, reajuste manter valor real | validado |
+| 0305 | Aposentadoria por invalidez - Servidor vinculado a RPC - Proventos limitados ao teto do RGPS | validado |
+| 0401 | Reforma por invalidez | validado |
+| 0402 | Reforma | validado |
+| 0403 | Reforma compulsória proporcional | validado |
+| 0404 | Reforma compulsória integral | validado |
+| 0405 | Reforma por incapacidade definitiva | validado |
+| 0501 | Reserva remunerada compulsória integral | validado |
+| 0502 | Reserva remunerada integral | validado |
+| 0503 | Reserva remunerada proporcional | validado |
+| 0504 | Reserva remunerada compulsória proporcional | validado |
+| 0601 | Pensão por morte (art. 40, § 7º, da CF/1988) | validado |
+| 0602 | Pensão por morte com paridade, decorrente do art. 6º-A da EC 41/2003 | validado |
+| 0603 | Pensão por morte com paridade, decorrente do art. 3º da EC 47/2005 | validado |
+| 0604 | Pensão por morte militar | validado |
+| 0605 | Pensão por morte - Plano próprio | validado |
+| 0606 | Pensão por morte - EC 103/2019 | validado |
+| 0701 | Complementação de aposentadoria do RGPS | validado |
+| 0702 | Complementação de pensão por morte do RGPS | validado |
+| 0801 | Aposentadoria sem paridade concedida antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0802 | Aposentadoria com paridade concedida antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0803 | Aposentadoria por invalidez com paridade concedida antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0804 | Aposentadoria por invalidez sem paridade concedida antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0805 | Transferência para reserva concedida antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0806 | Reforma concedida antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0807 | Pensão por morte com paridade concedida antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0808 | Pensão por morte sem paridade concedida antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0809 | Outros benefícios previdenciários concedidos antes da obrigatoriedade de envio dos eventos não periódicos para entes públicos no eSocial | validado |
+| 0810 | Aposentadoria de parlamentar - Plano próprio | validado |
+| 0811 | Aposentadoria de servidor vinculado ao Poder Legislativo - Plano próprio | validado |
+| 0812 | Pensão por morte - Plano próprio | validado |
+| 0901 | Benefício especial proporcional - Servidor pertencente a RPPS que opta pelo RPC da União | validado |
+| 0902 | Benefício especial proporcional - Servidor pertencente a RPPS que opta pelo RPC - Demais entes da Federação, de acordo com as disposições das leis específicas | validado |
+| 0909 | Outros benefícios especiais com vínculo previdenciário | validado |
+| 1001 | Pensão especial sem vínculo previdenciário | validado |
+| 1002 | Anistiado político (Lei 10.559/2002) | validado |
+| 1009 | Outros benefícios sem vínculo previdenciário | validado |
+| 1101 | Aposentadoria voluntária com proventos proporcionais ao tempo de mandato - Leis próprias | validado |
+| 1102 | Aposentadoria voluntária com proventos integrais ao tempo de mandato - Leis próprias | validado |
+| 1103 | Aposentadoria por invalidez permanente - Proventos integrais - Leis próprias | validado |
+| 1104 | Aposentadoria por invalidez permanente - Proventos proporcionais ao tempo de mandato - Leis próprias | validado |
+| 1105 | Pensão por morte de parlamentar - Lei específica | validado |
+| 1106 | Pensão por morte de parlamentar - Planos anteriores à EC 20/1998 | validado |
+| 1201 | Pensão por morte ficta | validado |
+| 1202 | Pensão especial | validado |
+
+**Domínio `motivo_cessacao_beneficio_esocial`.** O `mtvTermino`, Tabela 26 do eSocial, 12 valores.
+
+| **Codigo** | **Descrição** | **Situação** |
+|---|---|---|
+| 01 | Óbito | validado |
+| 02 | Reversão | validado |
+| 03 | Por decisão judicial | validado |
+| 04 | Cassação | validado |
+| 05 | Término do prazo do benefício | validado |
+| 06 | Extinção de quota | validado |
+| 07 | Não homologado pelo Tribunal de Contas | validado |
+| 08 | Renúncia expressa | validado |
+| 09 | Transferência de órgão administrador | validado |
+| 10 | Mudança de CPF do beneficiário | validado |
+| 11 | Não recadastramento | validado |
+| 12 | Revisão de reforma de militar | validado |
+
+**Domínio `dependente_instituidor_pensao_esocial`.** O `tpDepInst` do S-2410 e do S-2416, 18 valores.
+
+| **Codigo** | **Descrição** | **Situação** |
+|---|---|---|
+| 01 | Cônjuge | validado |
+| 02 | Companheiro(a) | validado |
+| 03 | Filho(a) até 21 anos | validado |
+| 04 | Enteado(a) | validado |
+| 05 | Ex-companheiro(a) | validado |
+| 06 | Irmão(a) | validado |
+| 07 | Neto(a) | validado |
+| 08 | Filha maior solteira | validado |
+| 09 | Pais | validado |
+| 10 | Menor sob guarda ou tutela | validado |
+| 11 | Filho(a) maior inválido ou com deficiência | validado |
+| 12 | Ex-cônjuge | validado |
+| 13 | Avós | validado |
+| 14 | Bisavós | validado |
+| 15 | Bisneto(a) | validado |
+| 16 | Curatelado(a) | validado |
+| 17 | Designado(a) | validado |
+| 99 | Agregados/Outros | validado |
+
+43.4. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Rh_Beneficiario_Publico`, `Cad_Vinculo_Beneficio_Publico`, `Cad_Vinculo_Beneficio_Publico_Condicao`, `Cad_Vinculo_Beneficio_Publico_Parcela` e `Mov_Rh_Beneficio_Publico_Reativacao` | **entidades novas** |
+| `Mov_Rh_Folha_Apuracao`, `Mov_Rh_Folha_Externa_Pagamento` e `Mov_Rh_Folha_Externa_Verba` | **campo novo** `Grupo_Folha`; o valor `inativos` sai de `Tipo_Folha` |
+| `Cad_Rh_Verba` | **campo novo** `Vai_Para_Provento` |
+| `Cad_Vinculo_Emprego.Natureza_Inativo` | valores novos `complementacao_rgps` e `outro_beneficio` |
+| Seção 20, «Folha de inativos» | texto refeito |
+
+44\. Anexo --- Documento 339: afastamento, cessão, desligamento e reintegração (revisão 91)
+
+Revisão 91 do dicionário (documento 339).
+
+44.1. Entidades novas
+
+Cad_Rh_Motivo_Afastamento
+
+O catálogo dos motivos de afastamento e o que cada um provoca na folha. Mesmo papel de Cad_Rh_Motivo_Desligamento.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Motivo_Afastamento** | *identificador* | --- |
+| **ID_Motivo_Afastamento_Versao** | *identificador da versão* | Chave primária da versão. |
+| **Nome** | *texto* | Ex.: Férias; Licença-paternidade. |
+| **ID_Motivo_Esocial** | *referência (Cad_Classe_Sistema, domínio = motivo_afastamento_esocial), opcional* | codMotAfast, Tabela 18. Vazio no motivo que só interessa ao controle interno. |
+| **Grupo_Motivo** | *enumeração {doenca, acidente_trabalho, maternidade, paternidade, ferias, licenca_remunerada, licenca_sem_remuneracao, mandato, servico_militar, suspensao, outro}* | Agrupa para telas e relatórios. |
+| **Quem_Paga** | *enumeração {empresa, empresa_reembolsada, previdencia, ninguem}* | Quem paga a partir do dia seguinte ao último pago pela empresa (Dias_Pagos_Empresa). |
+| **Dias_Pagos_Empresa** | *número, opcional* | Dias iniciais pagos pela empresa antes de Quem_Paga: 15 na doença e no acidente. |
+| **Deposita_Fgts** | *booleano* | O FGTS continua devido mesmo sem salário: acidente e doença do trabalho, serviço militar, licença-maternidade paga pelo INSS (MOS, S-1200, item 36). |
+| **Efeito_Periodo_Aquisitivo** | *enumeração {conta, perde_acima_30_dias, perde_acima_6_meses, suspende}* | O que o afastamento faz com as férias (CLT, arts. 131 e 133). |
+| **Conta_Decimo_Terceiro** | *booleano* | O período conta para o 13º pago pela empresa. |
+| **Exige_Observacao** | *booleano* | O eSocial obriga a observação: código 21. |
+| **Dias_Antecedencia_Envio** | *número* | Quantos dias antes do início o evento pode ir: 60 nas férias, 120 no código 18, zero nos outros. |
+| **ID_Tipo_Estabilidade** | *referência (Cad_Classe_Sistema, domínio = tipo_estabilidade_provisoria), opcional* | A estabilidade que o afastamento gera. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Motivo_Afastamento_Envio
+
+Para que categorias o motivo é obrigatório, facultativo ou proibido no S-2230 (quadro do item 2.1 do manual do eSocial). É dado, não programa: a tabela muda a cada nota orientativa.
+
+*Vigência: sim.*
+
+*Único: (ID_Motivo_Afastamento, Faixa_Categoria, Regime_Trabalhista, ID_Regime_Previdenciario, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Motivo_Envio** | *identificador* | --- |
+| **ID_Motivo_Afastamento** | *referência (Cad_Rh_Motivo_Afastamento)* | O motivo. |
+| **Faixa_Categoria** | *código (3)* | 1XX, 2XX, 3XX, 410, 901; XXX para todas as outras. Vale a linha mais específica. |
+| **Regime_Trabalhista** | *enumeração {clt, estatutario}, opcional* | tpRegTrab, quando o quadro depende dele. |
+| **ID_Regime_Previdenciario** | *referência (Cad_Classe_Sistema, domínio = regime_previdenciario), opcional* | tpRegPrev, quando o quadro depende dele. |
+| **Envio** | *enumeração {obrigatorio, facultativo, nao_enviar}* | --- |
+| **Condicao_Envio** | *enumeração {sempre, acima_15_dias, acima_30_dias, mes_inteiro, gera_auxilio_reclusao, so_empregado_publico}* | Quando a obrigação vale. |
+| **So_Onus_Cessionario** | *booleano* | A obrigação só existe quando quem paga é o cessionário (categoria 410). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Afastamento
+
+Um período em que o colaborador esteve afastado (S-2230). O eSocial não aceita dois ao mesmo tempo, e o banco também não: férias interrompidas pelo parto são dois períodos.
+
+*Vigência: sim --- é o próprio período; aberto, termina em 31/12/9999.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio) quando Situacao igual a valido.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Afastamento** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | Um registro por vínculo. |
+| **ID_Motivo_Afastamento** | *referência (Cad_Rh_Motivo_Afastamento)* | --- |
+| **Situacao** | *enumeração {valido, cancelado}* | cancelado: registrado por engano ou desfeito; sai do eSocial por exclusão. |
+| **Data_Fim_Prevista** | *data, opcional* | A previsão do atestado ou da licença. Não vai ao eSocial; serve ao aviso de retorno. |
+| **Mesma_Doenca_Afastamento_Anterior** | *booleano, opcional* | infoMesmoMtv: o afastamento decorre da mesma doença do anterior. A partir da data do parâmetro `esocial_infomesmomtv_inicio`, é obrigatório nos códigos 01 e 03 quando o mesmo vínculo teve outro afastamento com o mesmo código e o novo começa até 60 dias (parâmetro `afastamento_mesma_doenca_prazo_dias`) depois do **término** do anterior (AF4; manual do eSocial, S-2230, itens 4.2 e 5.2; Q339-1). Até a revisão 90 contava do início do anterior (D-N207). É declaração do RH: o sistema só cobra o preenchimento e acusa o excesso. |
+| **Tipo_Acidente_Transito** | *enumeração {atropelamento, colisao, outro}, opcional* | tpAcidTransito. Só nos códigos 01 e 03. |
+| **Observacao** | *texto (255), opcional* | observacao. Obrigatória no código 21. Nunca leva o CID. |
+| **Data_Inicio_Responsabilidade_Inss** | *data, opcional* | Primeiro dia pago pelo INSS. Vem de Mov_Rh_Ficha_Evento (revisão 91). Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista: para afastamento longo (licença médica) ou acidente de trabalho, marca a partir de quando a responsabilidade deixa de ser da empresa (folha normal, tipicamente os primeiros 15 dias) e passa a ser do INSS (auxílio-doença, art. 60 §3º Lei 8.213/91) --- vazio para afastamento curto ou quando não aplicável. Conecta-se à estabilidade provisória pós-acidente (Mov_Rh_Estabilidade_Provisoria, seção 3, tipo acidentado, 12 meses após a alta, art. 118 Lei 8.213/91). |
+| **Numero_Beneficio_Inss** | *código (10), opcional* | O número do benefício que o INSS concedeu. |
+| **ID_Gozo** | *referência (Mov_Rh_Ferias_Gozo), opcional* | Obrigatório nas férias. O período aquisitivo (perAquis) sai daqui. |
+| **ID_Licenca_Parental** | *referência (Mov_Rh_Licenca_Parental), opcional* | A licença de que este período faz parte. |
+| **ID_Evento_Ficha** | *referência (Mov_Rh_Ficha_Evento), opcional* | O atestado ou o acidente que o justifica. |
+| **ID_Participante_Entidade** | *referência (Cad_Participante), opcional* | cnpjSind ou cnpjMandElet: o sindicato ou o órgão do mandato. Obrigatório no 24; no 22, só para declarante público. |
+| **Onus_Remuneracao** | *enumeração {empregador, sindicato, ambos}, opcional* | infOnusRemun. Só no mandato sindical. |
+| **Optou_Remuneracao_Cargo** | *booleano, opcional* | indRemunCargo. Só no mandato eletivo da categoria 301. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Afastamento_Mudanca_Motivo
+
+A troca do motivo de um afastamento já informado (infoRetif). Doença comum que vira doença do trabalho gera FGTS dos meses passados, por isso fica registrada.
+
+*Vigência: não.*
+
+*Único: (ID_Afastamento, Data_Mudanca).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mudanca_Motivo** | *identificador* | --- |
+| **ID_Afastamento** | *referência (Mov_Rh_Afastamento)* | --- |
+| **Data_Mudanca** | *data* | --- |
+| **ID_Motivo_Anterior** | *referência (Cad_Rh_Motivo_Afastamento)* | --- |
+| **ID_Motivo_Novo** | *referência (Cad_Rh_Motivo_Afastamento)* | --- |
+| **Origem_Mudanca** | *enumeração {empregador, revisao_administrativa, decisao_judicial}* | origRetif. |
+| **ID_Processo** | *referência (Cad_Processo), opcional* | nrProc, no processo administrativo ou judicial. |
+| **Numero_Beneficio_Inss** | *código (10), opcional* | nrProc, quando o INSS mudou a espécie do benefício. |
+
+Mov_Rh_Licenca_Parental
+
+A licença-maternidade ou paternidade: o fato, os avisos e os documentos. Os dias saem dela para Mov_Rh_Afastamento, um período para cada código do eSocial.
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo, Tipo_Licenca, Data_Fato) quando Data_Fato preenchido.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Licenca_Parental** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Tipo_Licenca** | *enumeração {maternidade, paternidade}* | --- |
+| **Fato_Gerador** | *enumeração {nascimento, adocao, guarda_adocao, aborto_nao_criminoso}* | --- |
+| **Data_Prevista** | *data, opcional* | Data provável do parto ou do termo de guarda. |
+| **Data_Comunicacao** | *data, opcional* | Quando o colaborador avisou. Na paternidade, a proteção contra a dispensa começa a contar aqui (LP5). |
+| **Data_Fato** | *data, opcional* | O nascimento, a adoção ou a guarda. Vazia até acontecer. |
+| **ID_Dependente** | *referência (Cad_Participante_Dependente), opcional* | A criança ou o adolescente. Em gêmeos, o primeiro. |
+| **Crianca_Com_Deficiencia** | *booleano* | Soma um terço na paternidade. |
+| **Situacao_Especial** | *enumeração {nenhuma, sem_mae_no_registro, adocao_so_pelo_pai, falecimento_do_outro}* | As duas primeiras dão ao pai a duração da licença-maternidade; na última, quem assume fica com o tempo todo ou o que falta, o que for melhor. |
+| **Data_Falecimento_Outro** | *data, opcional* | Só em falecimento_do_outro. |
+| **Prorrogacao_Empresa_Cidada** | *enumeração {nao, integral, compartilhada, meia_jornada}* | Só na empresa que aderiu. compartilhada e meia_jornada: só na maternidade (Lei 14.457/2022). |
+| **Data_Pedido_Prorrogacao** | *data, opcional* | Quando foi pedida; tem prazo (LP4). |
+| **Dias_Prorrogacao** | *número, opcional* | Diferente do total quando compartilhada. |
+| **Ferias_Em_Seguida** | *booleano* | O pai pediu férias logo depois da licença (CLT, art. 134, § 4º). |
+| **Situacao** | *enumeração {prevista, em_gozo, encerrada, suspensa, cancelada}* | suspensa: por decisão, nos casos de violência ou abandono (Lei 15.371, art. 2º, § 3º). |
+| **ID_Documento_Previsao** | *referência (Cad_Documento), opcional* | O atestado ou a certidão da Vara. |
+| **ID_Documento_Comprovante** | *referência (Cad_Documento), opcional* | A certidão de nascimento ou o termo de guarda. |
+
+Mov_Rh_Licenca_Parental_Internacao
+
+A internação da mãe ou do recém-nascido, que suspende a contagem.
+
+*Vigência: não.*
+
+*Único: (ID_Licenca_Parental, Quem_Internado, Data_Internacao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Internacao** | *identificador* | --- |
+| **ID_Licenca_Parental** | *referência (Mov_Rh_Licenca_Parental)* | --- |
+| **Quem_Internado** | *enumeração {mae, recem_nascido}* | --- |
+| **Data_Internacao** | *data* | --- |
+| **Data_Alta** | *data, opcional* | Vale a alta que acontecer por último. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O comprovante. |
+
+Mov_Rh_Cessao
+
+O colaborador que trabalha em outro órgão ou empresa sem perder o vínculo (S-2231). Vale para celetista e estatutário.
+
+*Vigência: sim --- é o próprio período.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio) quando Situacao igual a valido.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Cessao** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **ID_Participante_Cessionario** | *referência (Cad_Participante)* | cnpjCess: quem recebe o colaborador. |
+| **Situacao** | *enumeração {valido, cancelado}* | --- |
+| **Onus_Remuneracao** | *enumeração {cedente, cessionario, ambos}* | Quem arca com a remuneração. Decide quem informa o afastamento durante a cessão (CE2). |
+| **Continua_Na_Folha** | *booleano* | respRemun: a empresa segue informando a remuneração. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O ato ou o acordo. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Desligamento
+
+O desligamento (S-2299), do aviso à saída. Um vínculo reintegrado pode ter mais de um; só um vale por vez.
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo) quando Data_Anulacao vazio.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Desligamento** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Situacao** | *enumeração {em_aviso, efetivado}* | em_aviso: a data ainda é prevista. |
+| **ID_Motivo_Desligamento** | *referência (Cad_Rh_Motivo_Desligamento)* | mtvDeslig. |
+| **Data_Desligamento** | *data* | dtDeslig: o último dia do contrato; prevista enquanto em aviso. |
+| **Data_Aviso** | *data, opcional* | dtAvPrv: quando o aviso foi dado. |
+| **Tipo_Aviso_Previo** | *enumeração {trabalhado, indenizado, misto, descontado, dispensado_cumprimento}, opcional* | misto: parte trabalhada, parte indenizada (novo na revisão 91). Vem do vínculo (revisão 91). Adicionado nesta revisão (4), pedido pela verificação de legislação trabalhista (Lei 12.506/2011): trabalhado/indenizado/dispensado_cumprimento no desligamento por iniciativa da empresa; descontado quando o colaborador pede demissão sem cumprir o aviso --- descontado dele, não pago pela empresa. |
+| **Dias_Aviso_Previo** | *número, opcional* | 30 dias e mais 3 por ano, até 90 (Lei 12.506/2011). |
+| **Dias_Aviso_Indenizados** | *número, opcional* | Só no misto; no indenizado, são todos. |
+| **Reducao_Aviso** | *enumeração {duas_horas_por_dia, sete_dias, sem_reducao}, opcional* | A escolha do colaborador no aviso trabalhado (CLT, art. 488). |
+| **Data_Projecao_Termino** | *data, opcional* | dtProjFimAPI. Obrigatória quando há dias indenizados. Serve também à contagem de estabilidade e de prazos. |
+| **Adesao_Pdv** | *booleano* | indPDV. |
+| **ID_Processo** | *referência (Cad_Processo), opcional* | nrProcTrab: o desligamento veio de decisão judicial. |
+| **Observacao** | *texto (255), opcional* | observacao. |
+| **ID_Participante_Sucessor** | *referência (Cad_Participante), opcional* | sucessaoVinc: a empresa que recebe o colaborador na transferência. |
+| **Novo_Cpf** | *CPF, opcional* | Revisão 68 (documento 277, lacuna L2): novoCPF do S-2299. Preenchido só quando o motivo de desligamento é o 36 da Tabela 19 do eSocial (mudança de CPF do trabalhador). O S-2200 seguinte, no dia seguinte ao S-2299, leva `tpAdmissao` 6 e o grupo `mudancaCPF` (CPF e matrícula anteriores e data, já em `Cad_Vinculo_Transferencia`); matrícula nova obrigatória, categoria, regime e data de admissão iguais ao contrato anterior. |
+| **Cpf_Desvinculado** | *booleano, opcional* | Revisão 68 (documento 277, lacuna L2): indCPFDesvinc do S-2299. Verdadeiro quando o CPF novo e o antigo **não estão vinculados na Receita**: nesse caso não há efeito automático no CNIS e na CTPS Digital. Só com `Novo_Cpf` preenchido. |
+| **Motivo_Remuneracao_Posterior** | *enumeração {quarentena, decisao_judicial, aposentadoria_retroativa}, opcional* | indRemun. |
+| **Data_Fim_Remuneracao** | *data, opcional* | dtFimRemun. |
+| **Data_Ciencia_Obito** | *data, opcional* | Quando a empresa soube do óbito: o prazo do evento conta daqui. |
+| **ID_Evento_Ficha_Origem_Obito** | *referência (Mov_Rh_Ficha_Evento), opcional* | Vem do vínculo (revisão 91). Adicionado nesta revisão (5), pedido por Alberto: preenchido só quando ID_Motivo_Desligamento aponta para um motivo de óbito --- aponta para o evento de acidente de trabalho (Mov_Rh_Ficha_Evento com Tipo_Cat preenchido, seção 12) que originou a morte, quando aplicável. Vazio para óbito de causa não relacionada ao trabalho; também vazio para qualquer desligamento que não seja por óbito. |
+| **ID_Usuario_Liberacao_Estabilidade** | *referência (Cad_Usuario), opcional* | Quem liberou a dispensa de colaborador com estabilidade (DE3). |
+| **Justificativa_Estabilidade** | *texto (500), opcional* | Obrigatória com a liberação. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | A carta de aviso ou o pedido de demissão. |
+| **Data_Anulacao** | *data, opcional* | Vazia enquanto o desligamento vale. |
+| **Motivo_Anulacao** | *enumeração {aviso_reconsiderado, reintegracao, registrado_por_engano}, opcional* | --- |
+
+Mov_Rh_Desligamento_Recebedor
+
+Quem recebe as verbas do colaborador falecido. A lei manda dividir em cotas iguais entre os dependentes (Lei 6.858/1980); o vínculo só guardava uma pessoa.
+
+*Vigência: não.*
+
+*Único: (ID_Desligamento, ID_Participante).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Desligamento_Recebedor** | *identificador* | --- |
+| **ID_Desligamento** | *referência (Mov_Rh_Desligamento)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | Quem tem direito. É ele o favorecido do título. |
+| **Qualificacao_Recebedor** | *enumeração {dependente_habilitado_inss, herdeiro_por_alvara, inventariante}* | Vem do vínculo (revisão 91). Adicionado nesta revisão (5), pedido por Alberto (\"a tesouraria tem que confirmar quem foi o fiel depositário deste dinheiro, pois depois a empresa pode ser notificada judicialmente para identificar quem foi que recolheu o dinheiro, que deveria ser o inventariante\"): a que título cada recebedor está recebendo --- dependente habilitado perante o INSS (Lei 8.213/91 art. 16, pagamento direto, sem inventário), herdeiro por alvará judicial (small estate, sem inventário formal) ou inventariante (quando há inventário aberto). É esta qualificação, junto do comprovante correspondente (GED, seção 13 da Fase 0), que documenta o fiel depositário do pagamento para uma eventual notificação judicial futura à empresa. |
+| **Percentual_Quota** | *número* | As cotas somam 100. |
+| **Conta_Poupanca_Menor** | *booleano* | A cota do menor fica em poupança até os 18 anos, salvo ordem do juiz. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | A certidão de dependentes do INSS, o alvará ou a nomeação. |
+
+Mov_Rh_Reintegracao
+
+A volta de quem foi desligado, com a mesma matrícula (S-2298).
+
+*Vigência: não.*
+
+*Único: (ID_Desligamento).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Reintegracao** | *identificador* | --- |
+| **ID_Desligamento** | *referência (Mov_Rh_Desligamento)* | O desligamento que perdeu o efeito. |
+| **Tipo_Reintegracao** | *enumeração {decisao_judicial, anistia_legal, reversao_servidor, reconducao_servidor, reinclusao_militar, revisao_reforma_militar, outros}* | tpReint: 1 a 6 e 9. Por iniciativa da empresa, outros. |
+| **ID_Processo** | *referência (Cad_Processo), opcional* | nrProcJud. Só na decisão judicial. |
+| **Lei_Anistia** | *código (13), opcional* | nrLeiAnistia. Só na anistia. |
+| **Data_Retorno** | *data* | dtEfetRetorno: a volta ao trabalho. |
+| **Data_Efeito** | *data* | dtEfeito: desde quando o salário é devido. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | A decisão ou o ato. |
+
+44.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **AF1** | Um afastamento por vez no vínculo. O parto durante as férias encerra as férias na véspera e abre a licença |
+| **AF2** | Doença e acidente: a empresa paga os 15 primeiros dias, somando os afastamentos da mesma doença dentro do prazo de 60 dias. Do 16º em diante, o INSS |
+| **AF3** | A carga de `Cad_Rh_Motivo_Afastamento_Envio` decide se o evento vai. No opcional, o ERP não envia, salvo se a empresa escolher (`Cad_Rh_Empregador_Esocial.Envia_Afastamento_Facultativo`) |
+| **AF4** | Doença ou acidente dentro de 60 dias do término do anterior, com o mesmo código: o RH responde se é a mesma doença. Fora disso, não se informa «sim» |
+| **AF5** | A data de fim é o **último dia afastado**, não o dia da volta |
+| **AF6** | Início e fim podem ir juntos ou separados. A retificação repete a mesma parte do evento original |
+| **AF7** | Trocar o motivo entre 01 e 03 exige dizer a origem da mudança |
+| **AF8** | O **CID** fica na ficha de saúde. Não vai para o afastamento, para a observação nem para o eSocial |
+| **AF9** | No acidente, no serviço militar e na maternidade paga pelo INSS, a folha leva uma rubrica informativa, para o FGTS continuar |
+| **AF10** | As férias confirmadas pelo RH abrem o afastamento; o evento pode ir até 60 dias antes |
+| **LP1** | O dia do nascimento é o primeiro dia da licença (leitura minha; a lei diz «contado da data do nascimento») |
+| **LP2** | A internação suspende a contagem e vira um período próprio: código 35 na maternidade e 49 na paternidade |
+| **LP3** | O pai sem mãe no registro usa o código 51; a adoção só pelo pai, o 52, com a duração da maternidade |
+| **LP4** | O ERP avisa os prazos do pedido da Empresa Cidadã: 2 dias úteis para o pai, 1 mês para a mãe |
+| **LP5** | A estabilidade abre sozinha. Entre o aviso e o início da licença, o ERP mostra a indenização em dobro |
+| **CE1** | Início e fim da cessão vão em eventos separados. Só declarante com CNPJ |
+| **CE2** | Durante a cessão, quem paga informa o afastamento; se os dois pagam, os dois informam |
+| **DE1** | O ERP confere, antes de enviar: afastamento em aberto, evento com data posterior, motivo que aceita ou não verbas |
+| **DE2** | Data de projeção do aviso: último dia do contrato mais os dias indenizados. Afastamento durante a projeção obriga a retificar o desligamento antes |
+| **DE3** | Dispensa sem justa causa de quem tem estabilidade: o ERP **barra**, e só segue com a liberação de um responsável e a justificativa escrita |
+| **DE4** | No óbito, a data é a do falecimento, e o prazo conta de quando a empresa soube |
+| **RE1** | Reintegrar anula o desligamento, mas **não apaga o que foi pago**. O ERP mostra os meses devidos e o que foi pago na saída, e o RH decide o desconto |
+| **RE2** | Desligamento enviado por engano, sem saque de FGTS nem seguro-desemprego: exclui-se o evento, sem reintegração |
+
+44.3. Domínios carregados em `Cad_Classe_Sistema` (Carga91)
+
+Os dois domínios já existiam, sem carga. Os valores encerrados entram para o histórico importado. Quando o eSocial só trocou a descrição, vale a mais nova.
+
+**Domínio `motivo_afastamento_esocial`.** O `codMotAfast`, Tabela 18 do eSocial (NT 08/2026), 49 valores, 41 em vigor.
+
+| **Codigo** | **Descrição** | **Início** | **Término** | **Situação** |
+|---|---|---|---|---|
+| 01 | Acidente/doença do trabalho | 01/01/2014 | 31/12/9999 | validado |
+| 03 | Acidente/doença não relacionada ao trabalho | 01/01/2014 | 31/12/9999 | validado |
+| 05 | Afastamento/licença de servidor público ou militar prevista em estatuto, sem remuneração | 01/01/2014 | 31/12/9999 | validado |
+| 06 | Aposentadoria por invalidez | 01/01/2014 | 31/12/9999 | validado |
+| 07 | Licença para acompanhamento de membro da família enfermo | 01/01/2014 | 31/12/9999 | validado |
+| 08 | Atividade do Conselho Curador do FGTS | 01/01/2014 | 18/07/2021 | validado |
+| 10 | Afastamento/licença de servidor público ou militar prevista em estatuto, com remuneração | 01/01/2014 | 31/12/9999 | validado |
+| 11 | Cárcere | 01/01/2014 | 31/12/9999 | validado |
+| 12 | Candidato a cargo eletivo, celetistas em geral (Lei 7.664/1988, art. 25, parágrafo único) | 01/01/2014 | 31/12/9999 | validado |
+| 13 | Candidato a cargo eletivo, servidor público, estatutário ou não (LC 64/1990, art. 1º, II, l) | 01/01/2014 | 31/12/9999 | validado |
+| 14 | Cessão/requisição | 01/01/2014 | 09/03/2022 | validado |
+| 15 | Gozo de férias ou recesso | 01/01/2014 | 31/12/9999 | validado |
+| 16 | Licença remunerada: lei, liberalidade da empresa ou acordo/convenção coletiva | 01/01/2014 | 31/12/9999 | validado |
+| 17 | Licença-maternidade | 01/01/2014 | 31/12/9999 | validado |
+| 18 | Licença-maternidade: prorrogação por 60 dias, Lei 11.770/2008 (Empresa Cidadã), inclusive para o responsável parental sobrevivente | 01/01/2018 | 31/12/9999 | validado |
+| 19 | Licença-maternidade: aborto não criminoso | 01/01/2014 | 31/12/9999 | validado |
+| 20 | Licença-maternidade para o responsável parental sobrevivente ou decorrente de adoção ou de guarda judicial de criança ou adolescente | 01/01/2014 | 31/12/9999 | validado |
+| 21 | Licença não remunerada ou suspensão contratual por obrigação legal incompatível com a continuação do serviço | 01/01/2014 | 31/12/9999 | validado |
+| 22 | Mandato eleitoral | 01/01/2014 | 31/12/9999 | validado |
+| 23 | Mandato eleitoral, com remuneração | 01/01/2014 | 18/07/2021 | validado |
+| 24 | Mandato sindical | 01/01/2014 | 31/12/9999 | validado |
+| 25 | Mulher vítima de violência (Lei 11.340/2006, art. 9º, § 2º, II) | 01/01/2014 | 31/12/9999 | validado |
+| 26 | Participação no Conselho Nacional de Previdência Social | 01/01/2014 | 21/04/2024 | validado |
+| 27 | Qualificação: suspensão do contrato (CLT, art. 476-A) | 01/01/2014 | 31/12/9999 | validado |
+| 28 | Representante sindical em reunião de organismo internacional | 01/01/2014 | 21/04/2024 | validado |
+| 29 | Serviço militar obrigatório | 01/01/2014 | 31/12/9999 | validado |
+| 30 | Suspensão disciplinar (CLT, art. 474) | 01/01/2014 | 18/07/2021 | validado |
+| 31 | Servidor público em disponibilidade | 01/01/2014 | 31/12/9999 | validado |
+| 33 | Licença-maternidade de 180 dias (Lei 13.301/2016) | 01/06/2016 | 18/07/2021 | validado |
+| 34 | Inatividade do trabalhador avulso por mais de 90 dias | 01/01/2014 | 31/12/9999 | validado |
+| 35 | Licença-maternidade: antecipação e/ou prorrogação mediante atestado médico | 01/07/2018 | 31/12/9999 | validado |
+| 36 | Exercente de mandato eletivo afastado para cargo em comissão | 10/05/2021 | 31/12/9999 | validado |
+| 37 | Suspensão temporária do contrato (programas de emergência de 2020 e 2021) | 01/04/2020 | 25/08/2021 | validado |
+| 38 | Impedimento de concorrência à escala para trabalho avulso | 04/04/2020 | 31/12/9999 | validado |
+| 39 | Suspensão de pagamento de servidor por não recadastramento | 01/01/2014 | 31/12/9999 | validado |
+| 40 | Exercício em outro órgão de servidor ou empregado público cedido | 01/01/2014 | 31/12/9999 | validado |
+| 41 | Qualificação: suspensão do contrato (Lei 14.457/2022, art. 15) | 05/05/2022 | 31/12/9999 | validado |
+| 42 | Qualificação: suspensão do contrato (Lei 14.457/2022, art. 17) | 05/05/2022 | 31/12/9999 | validado |
+| 43 | Licença-maternidade: prorrogação por 60 dias, Lei 15.156/2025 (síndrome congênita associada ao vírus Zika) | 02/07/2025 | 31/12/9999 | validado |
+| 44 | Suspensão contratual por reclamação trabalhista que pede rescisão indireta | 01/01/2014 | 31/12/9999 | validado |
+| 45 | Suspensão contratual para inquérito de apuração de falta grave | 01/01/2014 | 31/12/9999 | validado |
+| 46 | Licença-paternidade | 01/01/2027 | 31/12/9999 | validado |
+| 47 | Licença-paternidade: prorrogação prevista na Lei 11.770/2008 (Empresa Cidadã), inclusive para o responsável parental sobrevivente | 01/01/2027 | 31/12/9999 | validado |
+| 48 | Licença-paternidade para o responsável parental sobrevivente ou decorrente de adoção ou de guarda judicial de criança ou adolescente | 01/01/2027 | 31/12/9999 | validado |
+| 49 | Licença-paternidade: antecipação e/ou prorrogação mediante atestado médico | 01/01/2027 | 31/12/9999 | validado |
+| 50 | Licença-paternidade: prorrogação de 1/3 por criança ou adolescente com deficiência (Lei 15.371/2026, art. 12) | 01/01/2027 | 31/12/9999 | validado |
+| 51 | Licença-paternidade equiparada à licença-maternidade por ausência materna no registro civil de nascimento | 01/01/2027 | 31/12/9999 | validado |
+| 52 | Licença-paternidade equiparada à licença-maternidade por adoção ou guarda judicial apenas pelo pai | 01/01/2027 | 31/12/9999 | validado |
+| 53 | Licença-maternidade: afastamento de atividade insalubre sem local salubre, durante a gestação/lactação (CLT, art. 394-A, § 3º) | 01/01/2014 | 31/12/9999 | validado |
+
+**Domínio `motivo_desligamento_esocial`.** O `mtvDeslig`, Tabela 19 do eSocial (NT 08/2026), 49 valores, 41 em vigor.
+
+| **Codigo** | **Descrição** | **Início** | **Término** | **Situação** |
+|---|---|---|---|---|
+| 01 | Rescisão com justa causa, por iniciativa do empregador | 01/01/2014 | 31/12/9999 | validado |
+| 02 | Rescisão sem justa causa, por iniciativa do empregador | 01/01/2014 | 31/12/9999 | validado |
+| 03 | Rescisão antecipada do contrato a termo por iniciativa do empregador | 01/01/2014 | 31/12/9999 | validado |
+| 04 | Rescisão antecipada do contrato a termo por iniciativa do empregado | 01/01/2014 | 31/12/9999 | validado |
+| 05 | Rescisão por culpa recíproca | 01/01/2014 | 31/12/9999 | validado |
+| 06 | Rescisão por término do contrato a termo | 01/01/2014 | 31/12/9999 | validado |
+| 07 | Rescisão do contrato de trabalho por iniciativa do empregado | 01/01/2014 | 31/12/9999 | validado |
+| 08 | Rescisão por interesse do empregado (CLT, arts. 394 e 483, § 1º) | 01/01/2014 | 31/12/9999 | validado |
+| 09 | Rescisão por opção do empregado em virtude de falecimento do empregador individual ou doméstico | 01/01/2014 | 31/12/9999 | validado |
+| 10 | Rescisão por falecimento do empregado | 01/01/2014 | 31/12/9999 | validado |
+| 11 | Transferência para empresa do mesmo grupo empresarial, sem rescisão | 01/01/2014 | 31/12/9999 | validado |
+| 12 | Transferência entre empresa consorciada e consórcio, sem rescisão | 01/01/2014 | 31/12/9999 | validado |
+| 13 | Transferência por sucessão (fusão, cisão ou incorporação), sem rescisão | 01/01/2014 | 31/12/9999 | validado |
+| 14 | Rescisão por encerramento da empresa ou falecimento do empregador sem continuação | 01/01/2014 | 21/01/2024 | validado |
+| 15 | Rescisão da aprendizagem por desempenho insuficiente, inadaptação ou ausência à escola | 01/01/2014 | 18/07/2021 | validado |
+| 16 | Declaração de nulidade do contrato, mantido o direito ao salário | 01/01/2014 | 31/12/9999 | validado |
+| 17 | Rescisão indireta do contrato de trabalho | 01/01/2014 | 31/12/9999 | validado |
+| 18 | Aposentadoria compulsória | 01/01/2014 | 18/07/2021 | validado |
+| 19 | Aposentadoria por idade | 01/01/2014 | 18/07/2021 | validado |
+| 20 | Aposentadoria por idade e tempo de contribuição | 01/01/2014 | 18/07/2021 | validado |
+| 21 | Reforma militar | 01/01/2014 | 31/12/9999 | validado |
+| 22 | Reserva militar | 01/01/2014 | 31/12/9999 | validado |
+| 23 | Exoneração | 01/01/2014 | 31/12/9999 | validado |
+| 24 | Demissão (servidor) | 01/01/2014 | 31/12/9999 | validado |
+| 25 | Vacância de cargo efetivo | 01/01/2014 | 31/12/9999 | validado |
+| 26 | Rescisão por paralisação da empresa motivada por ato de autoridade | 01/01/2014 | 31/12/9999 | validado |
+| 27 | Rescisão por motivo de força maior | 01/01/2014 | 31/12/9999 | validado |
+| 28 | Término da cessão/requisição | 01/01/2014 | 18/07/2021 | validado |
+| 29 | Redistribuição ou reforma administrativa | 01/01/2014 | 31/12/9999 | validado |
+| 30 | Mudança de regime trabalhista | 01/01/2014 | 31/12/9999 | validado |
+| 31 | Reversão de reintegração | 01/01/2014 | 17/09/2024 | validado |
+| 32 | Extravio de militar | 01/01/2014 | 31/12/9999 | validado |
+| 33 | Rescisão por acordo entre as partes (CLT, art. 484-A) | 11/11/2017 | 31/12/9999 | validado |
+| 34 | Transferência de titularidade do empregado doméstico | 01/10/2015 | 31/12/9999 | validado |
+| 35 | Extinção do contrato de trabalho intermitente | 08/01/2018 | 30/06/2018 | validado |
+| 36 | Mudança de CPF | 21/01/2019 | 31/12/9999 | validado |
+| 37 | Remoção, em caso de alteração do órgão declarante | 10/05/2021 | 31/12/9999 | validado |
+| 38 | Aposentadoria, exceto por invalidez | 10/05/2021 | 31/12/9999 | validado |
+| 39 | Aposentadoria de servidor estatutário, por invalidez | 10/05/2021 | 31/12/9999 | validado |
+| 40 | Término de exercício de mandato | 10/05/2021 | 31/12/9999 | validado |
+| 41 | Rescisão da aprendizagem por desempenho insuficiente ou inadaptação | 10/05/2021 | 31/12/9999 | validado |
+| 42 | Rescisão da aprendizagem por ausência injustificada à escola com perda do ano letivo | 10/05/2021 | 31/12/9999 | validado |
+| 43 | Transferência de empregado de empresa considerada inapta por inexistência de fato | 01/01/2014 | 31/12/9999 | validado |
+| 44 | Agrupamento contratual | 01/01/2014 | 31/12/9999 | validado |
+| 45 | Exclusão de militar das Forças Armadas, com efeitos financeiros | 01/01/2014 | 31/12/9999 | validado |
+| 46 | Exclusão de militar das Forças Armadas, sem efeitos financeiros | 01/01/2014 | 31/12/9999 | validado |
+| 47 | Rescisão por encerramento da empresa, de estabelecimentos ou de parte das atividades | 01/01/2014 | 31/12/9999 | validado |
+| 48 | Falecimento do empregador individual sem continuação da atividade | 01/01/2014 | 31/12/9999 | validado |
+| 49 | Falecimento do empregador doméstico sem continuação da atividade | 01/01/2014 | 31/12/9999 | validado |
+
+**Domínio `tipo_estabilidade_provisoria`.** Valores novos: `paternidade` (Lei 15.371/2026, art. 4º: do início da licença até 1 mês depois do fim) e `dirigente_sindical` (CLT, art. 543, § 3º: do registro da candidatura até 1 ano depois do mandato).
+
+44.4. Carga de `Cad_Rh_Motivo_Afastamento` (41 linhas; **provisória**, C394)
+
+Os efeitos na folha são leitura minha da CLT, da Lei 8.213, do manual do eSocial e da prática, e esperam o contador (C394). O `Deposita_Fgts` diz se o FGTS é devido mesmo quando a empresa não paga salário. O código 21 é o único com `Exige_Observacao`. No código 25 (violência doméstica), quem paga depois do 15º dia precisa ser confirmado.
+
+| **Código** | **Grupo** | **Quem paga** | **Dias da empresa** | **FGTS sem salário** | **Período aquisitivo** | **Conta 13º** | **Antecedência (dias)** | **Estabilidade** |
+|---|---|---|---|---|---|---|---|---|
+| 01 | acidente_trabalho | previdencia | 15 | sim | perde_acima_6_meses | sim | 0 | acidentado |
+| 03 | doenca | previdencia | 15 | não | perde_acima_6_meses | não | 0 | --- |
+| 05 | licenca_sem_remuneracao | ninguem | --- | não | suspende | não | 0 | --- |
+| 06 | suspensao | previdencia | --- | não | suspende | não | 0 | --- |
+| 07 | licenca_remunerada | empresa | --- | não | perde_acima_30_dias | sim | 0 | --- |
+| 10 | licenca_remunerada | empresa | --- | não | conta | sim | 0 | --- |
+| 11 | suspensao | ninguem | --- | não | suspende | não | 0 | --- |
+| 12 | mandato | ninguem | --- | não | suspende | não | 0 | --- |
+| 13 | mandato | empresa | --- | não | conta | sim | 0 | --- |
+| 15 | ferias | empresa | --- | não | conta | sim | 60 | --- |
+| 16 | licenca_remunerada | empresa | --- | não | perde_acima_30_dias | sim | 0 | --- |
+| 17 | maternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | gestante |
+| 18 | maternidade | empresa | --- | não | conta | sim | 120 | --- |
+| 19 | maternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | --- |
+| 20 | maternidade | previdencia | --- | sim | conta | sim | 0 | gestante |
+| 21 | licenca_sem_remuneracao | ninguem | --- | não | suspende | não | 0 | --- |
+| 22 | mandato | ninguem | --- | não | suspende | não | 0 | --- |
+| 24 | mandato | ninguem | --- | não | suspende | não | 0 | dirigente_sindical |
+| 25 | outro | previdencia | 15 | não | conta | sim | 0 | --- |
+| 27 | suspensao | ninguem | --- | não | suspende | não | 0 | --- |
+| 29 | servico_militar | ninguem | --- | sim | suspende | não | 0 | --- |
+| 31 | outro | empresa | --- | não | conta | sim | 0 | --- |
+| 34 | outro | ninguem | --- | não | suspende | não | 0 | --- |
+| 35 | maternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | --- |
+| 36 | mandato | ninguem | --- | não | suspende | não | 0 | --- |
+| 38 | outro | ninguem | --- | não | suspende | não | 0 | --- |
+| 39 | suspensao | ninguem | --- | não | suspende | não | 0 | --- |
+| 40 | outro | empresa | --- | não | conta | sim | 0 | --- |
+| 41 | suspensao | ninguem | --- | não | suspende | não | 0 | --- |
+| 42 | suspensao | ninguem | --- | não | suspende | não | 0 | --- |
+| 43 | maternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | --- |
+| 44 | suspensao | ninguem | --- | não | suspende | não | 0 | --- |
+| 45 | suspensao | ninguem | --- | não | suspende | não | 0 | --- |
+| 46 | paternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | paternidade |
+| 47 | paternidade | empresa | --- | não | conta | sim | 0 | --- |
+| 48 | paternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | paternidade |
+| 49 | paternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | --- |
+| 50 | paternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | --- |
+| 51 | paternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | paternidade |
+| 52 | paternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | paternidade |
+| 53 | maternidade | empresa_reembolsada | --- | sim | conta | sim | 0 | --- |
+
+44.5. Carga de `Cad_Rh_Motivo_Afastamento_Envio` (155 linhas; quadro do item 2.1 do S-2230, manual com a NO 13/2026)
+
+XXX vale para as categorias sem linha própria. Início: o do código, ou 02/12/2026, a data do manual lido, quando o código é anterior.
+
+| **Código** | **Categoria** | **Regime** | **Previdência** | **Envio** | **Condição** | **Só com ônus do cessionário** |
+|---|---|---|---|---|---|---|
+| 01 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 01 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 01 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 01 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 01 | XXX | --- | --- | facultativo | sempre | não |
+| 03 | 1XX | --- | --- | obrigatorio | acima_15_dias | não |
+| 03 | 2XX | --- | --- | obrigatorio | acima_15_dias | não |
+| 03 | 3XX | --- | rgps | obrigatorio | acima_15_dias | não |
+| 03 | 410 | --- | --- | obrigatorio | acima_15_dias | sim |
+| 03 | XXX | --- | --- | facultativo | sempre | não |
+| 05 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 05 | 410 | --- | --- | obrigatorio | sempre | não |
+| 05 | XXX | --- | --- | nao_enviar | sempre | não |
+| 06 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 06 | 3XX | clt | --- | obrigatorio | sempre | não |
+| 06 | 3XX | estatutario | --- | facultativo | sempre | não |
+| 06 | XXX | --- | --- | nao_enviar | sempre | não |
+| 07 | XXX | --- | --- | facultativo | sempre | não |
+| 10 | 3XX | estatutario | --- | obrigatorio | acima_30_dias | não |
+| 10 | 410 | --- | --- | obrigatorio | acima_30_dias | não |
+| 10 | XXX | --- | --- | nao_enviar | sempre | não |
+| 11 | XXX | --- | --- | obrigatorio | gera_auxilio_reclusao | não |
+| 12 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 12 | XXX | --- | --- | nao_enviar | sempre | não |
+| 13 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 13 | 3XX | clt | --- | obrigatorio | sempre | não |
+| 13 | XXX | --- | --- | nao_enviar | sempre | não |
+| 15 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 15 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 15 | 901 | --- | --- | obrigatorio | sempre | não |
+| 15 | 902 | --- | --- | obrigatorio | sempre | não |
+| 15 | 3XX | clt | --- | obrigatorio | sempre | não |
+| 15 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 15 | XXX | --- | --- | facultativo | sempre | não |
+| 16 | XXX | --- | --- | facultativo | sempre | não |
+| 17 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 17 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 17 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 17 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 17 | XXX | --- | --- | facultativo | sempre | não |
+| 18 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 18 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 18 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 18 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 18 | XXX | --- | --- | facultativo | sempre | não |
+| 19 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 19 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 19 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 19 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 19 | XXX | --- | --- | facultativo | sempre | não |
+| 20 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 20 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 20 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 20 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 20 | XXX | --- | --- | facultativo | sempre | não |
+| 21 | 1XX | --- | --- | obrigatorio | mes_inteiro | não |
+| 21 | 2XX | --- | --- | obrigatorio | mes_inteiro | não |
+| 21 | 3XX | --- | --- | obrigatorio | mes_inteiro | não |
+| 21 | 410 | --- | --- | obrigatorio | mes_inteiro | sim |
+| 21 | XXX | --- | --- | facultativo | sempre | não |
+| 22 | 1XX | --- | --- | obrigatorio | so_empregado_publico | não |
+| 22 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 22 | XXX | --- | --- | nao_enviar | sempre | não |
+| 24 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 24 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 24 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 24 | 721 | --- | --- | obrigatorio | sempre | não |
+| 24 | XXX | --- | --- | nao_enviar | sempre | não |
+| 25 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 25 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 25 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 25 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 25 | XXX | --- | --- | facultativo | sempre | não |
+| 27 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 27 | XXX | --- | --- | nao_enviar | sempre | não |
+| 29 | 1XX | --- | --- | obrigatorio | mes_inteiro | não |
+| 29 | 2XX | --- | --- | obrigatorio | mes_inteiro | não |
+| 29 | 3XX | --- | --- | obrigatorio | mes_inteiro | não |
+| 29 | 410 | --- | --- | obrigatorio | mes_inteiro | sim |
+| 29 | XXX | --- | --- | facultativo | sempre | não |
+| 31 | 301 | --- | --- | obrigatorio | sempre | não |
+| 31 | 307 | --- | --- | obrigatorio | sempre | não |
+| 31 | XXX | --- | --- | nao_enviar | sempre | não |
+| 34 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 34 | XXX | --- | --- | nao_enviar | sempre | não |
+| 35 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 35 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 35 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 35 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 35 | XXX | --- | --- | facultativo | sempre | não |
+| 36 | 303 | --- | --- | obrigatorio | sempre | não |
+| 36 | 304 | --- | --- | obrigatorio | sempre | não |
+| 36 | XXX | --- | --- | nao_enviar | sempre | não |
+| 38 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 38 | XXX | --- | --- | nao_enviar | sempre | não |
+| 39 | 101 | --- | --- | obrigatorio | sempre | não |
+| 39 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 39 | 410 | --- | --- | obrigatorio | sempre | não |
+| 39 | XXX | --- | --- | nao_enviar | sempre | não |
+| 40 | 410 | --- | --- | obrigatorio | sempre | não |
+| 40 | XXX | --- | --- | nao_enviar | sempre | não |
+| 41 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 41 | XXX | --- | --- | nao_enviar | sempre | não |
+| 42 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 42 | XXX | --- | --- | nao_enviar | sempre | não |
+| 43 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 43 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 43 | 3XX | --- | --- | obrigatorio | sempre | não |
+| 43 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 43 | XXX | --- | --- | facultativo | sempre | não |
+| 44 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 44 | 3XX | clt | --- | obrigatorio | sempre | não |
+| 44 | XXX | --- | --- | nao_enviar | sempre | não |
+| 45 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 45 | 3XX | clt | --- | obrigatorio | sempre | não |
+| 45 | XXX | --- | --- | nao_enviar | sempre | não |
+| 46 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 46 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 46 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 46 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 46 | XXX | --- | --- | facultativo | sempre | não |
+| 47 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 47 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 47 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 47 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 47 | XXX | --- | --- | facultativo | sempre | não |
+| 48 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 48 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 48 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 48 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 48 | XXX | --- | --- | facultativo | sempre | não |
+| 49 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 49 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 49 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 49 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 49 | XXX | --- | --- | facultativo | sempre | não |
+| 50 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 50 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 50 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 50 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 50 | XXX | --- | --- | facultativo | sempre | não |
+| 51 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 51 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 51 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 51 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 51 | XXX | --- | --- | facultativo | sempre | não |
+| 52 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 52 | 2XX | --- | --- | obrigatorio | sempre | não |
+| 52 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 52 | 410 | --- | --- | obrigatorio | sempre | sim |
+| 52 | XXX | --- | --- | facultativo | sempre | não |
+| 53 | 1XX | --- | --- | obrigatorio | sempre | não |
+| 53 | 4XX | --- | --- | obrigatorio | sempre | sim |
+| 53 | 3XX | --- | rgps | obrigatorio | sempre | não |
+| 53 | XXX | --- | --- | facultativo | sempre | não |
+
+44.6. Marcas de `Cad_Rh_Motivo_Desligamento` pelo código do eSocial
+
+Da REGRA_DESLIG_TRABALHADOR_AFASTADO, da REGRA_EXISTE_EVENTO_DESLIGAMENTO e das condições dos grupos do S-2299. `Leva verbas` não é campo novo: confere com `Gera_Verbas_Rescisorias`. Só os códigos em vigor.
+
+| **Código** | **Aceita afastado** | **Exige sucessor** | **Permite reintegração** | **Leva verbas no S-2299** |
+|---|---|---|---|---|
+| 01 | sim | não | sim | sim |
+| 02 | não | não | sim | sim |
+| 03 | não | não | sim | sim |
+| 04 | não | não | sim | sim |
+| 05 | não | não | sim | sim |
+| 06 | não | não | sim | sim |
+| 07 | sim | não | sim | sim |
+| 08 | não | não | sim | sim |
+| 09 | sim | não | sim | sim |
+| 10 | sim | não | não | sim |
+| 11 | sim | sim | não | não |
+| 12 | sim | sim | não | não |
+| 13 | sim | sim | não | não |
+| 16 | sim | não | sim | sim |
+| 17 | sim | não | sim | sim |
+| 21 | sim | não | sim | sim |
+| 22 | sim | não | sim | sim |
+| 23 | sim | não | sim | sim |
+| 24 | sim | não | sim | sim |
+| 25 | sim | não | sim | não |
+| 26 | sim | não | sim | sim |
+| 27 | não | não | sim | sim |
+| 29 | sim | sim | não | não |
+| 30 | sim | não | não | não |
+| 32 | sim | não | sim | sim |
+| 33 | não | não | sim | sim |
+| 34 | sim | não | não | não |
+| 36 | sim | não | não | não |
+| 37 | sim | sim | não | sim |
+| 38 | sim | não | sim | sim |
+| 39 | sim | não | sim | sim |
+| 40 | sim | não | não | sim |
+| 41 | não | não | sim | sim |
+| 42 | não | não | sim | sim |
+| 43 | sim | sim | não | não |
+| 44 | sim | não | não | não |
+| 45 | não | não | sim | sim |
+| 46 | não | não | sim | sim |
+| 47 | sim | não | sim | sim |
+| 48 | sim | não | sim | sim |
+| 49 | sim | não | sim | sim |
+
+44.7. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Rh_Motivo_Afastamento`, `Cad_Rh_Motivo_Afastamento_Envio`, `Mov_Rh_Afastamento`, `Mov_Rh_Afastamento_Mudanca_Motivo`, `Mov_Rh_Licenca_Parental`, `Mov_Rh_Licenca_Parental_Internacao`, `Mov_Rh_Cessao`, `Mov_Rh_Desligamento`, `Mov_Rh_Desligamento_Recebedor` e `Mov_Rh_Reintegracao` | **entidades novas** |
+| `Cad_Vinculo_Emprego` | saem 9 campos do desligamento e do óbito; `Data_Desligamento` passa a ser calculada |
+| `Mov_Rh_Ficha_Evento` | saem `Data_Inicio_Responsabilidade_Inss`, `ID_Motivo_Afastamento_Esocial` e `Mesma_Doenca_Afastamento_Anterior` para `Mov_Rh_Afastamento` |
+| `Mesma_Doenca_Afastamento_Anterior` | os 60 dias contam do **término** do afastamento anterior (**muda a D-N207**) |
+| `Cad_Vinculo_Estatutario` | sai `Data_Inicio_Cessao` para `Mov_Rh_Cessao`, que vale também para celetista |
+| `Cad_Rh_Motivo_Desligamento` | **campos novos** `Aceita_Afastado`, `Exige_Sucessor` e `Permite_Reintegracao` |
+| `Cad_Rh_Empregador_Esocial` | **campos novos** `Empresa_Cidada` e `Envia_Afastamento_Facultativo` |
+| `Cad_Rh_Pensao_Alimenticia` | **campos novos** `Percentual_Fgts` e `Valor_Fgts` |
+| `Mov_Rh_Estabilidade_Provisoria` | **campos novos** `ID_Afastamento` e `ID_Licenca_Parental` |
+| `Cad_Rh_Tipo_Ausencia` | **campo novo** `ID_Motivo_Afastamento` |
+| `Mov_Esocial_Evento` | **campo novo** `Parte_Informada`; 4 origens novas |
+
+45\. Anexo --- Documento 340: verbas da folha, da rescisão e empréstimo consignado (revisão 92)
+
+Revisão 92 do dicionário (documento 340).
+
+45.1. Entidades novas
+
+Mov_Rh_Folha_Trabalhador
+
+O que a empresa deve informar de um trabalhador num período: um S-1200, S-1202 ou S-1207 por CPF, ou um S-2299 por desligamento, mesmo com dois vínculos ou duas filiais. É a origem do evento de remuneração.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Participante, Evento_Remuneracao, Competencia, Ano_Referencia, ID_Desligamento).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Folha_Trabalhador** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | O declarante. |
+| **ID_Participante** | *referência (Cad_Participante)* | O trabalhador ou o beneficiário. |
+| **Evento_Remuneracao** | *enumeração {s1200, s1202, s1207, s2299, s2399}* | Para qual evento as verbas vão (VF2). |
+| **Competencia** | *competência, opcional* | perApur mensal. |
+| **Ano_Referencia** | *número, opcional* | perApur anual, no 13º. Exatamente um dos dois. |
+| **ID_Desligamento** | *referência (Mov_Rh_Desligamento), opcional* | Só no S-2299. |
+| **Desconto_Outros_Vinculos** | *enumeração {nao_se_aplica, sobre_a_propria_remuneracao, sobre_a_diferenca_ate_o_teto, sem_desconto}* | indMV: como o INSS do trabalhador é descontado quando ele tem outro emprego. O ERP escolhe pela ordem de Cad_Rh_Outra_Remuneracao (VF7). |
+| **Situacao** | *enumeração {aberta, conferida, liberada}* | liberada: o evento pode sair. |
+
+Mov_Rh_Demonstrativo
+
+Um demonstrativo de valores (dmDev): um para cada data de pagamento, e outro só para rendimento de anos anteriores. É a chave que liga a remuneração ao pagamento (S-1210).
+
+*Vigência: não.*
+
+*Único: (ID_Folha_Trabalhador, Identificador_Demonstrativo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Demonstrativo** | *identificador* | --- |
+| **ID_Folha_Trabalhador** | *referência (Mov_Rh_Folha_Trabalhador)* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | A matrícula e a categoria saem daqui. |
+| **Identificador_Demonstrativo** | *código (30)* | ideDmDev. Único no trabalhador e no período. |
+| **Tipo_Demonstrativo** | *enumeração {normal, rendimento_acumulado, notificacao_fgts}* | indRRA e notAFT. |
+| **Data_Prevista_Pagamento** | *data* | Verbas pagas em datas diferentes ficam em demonstrativos diferentes (VF3). |
+| **Numero_Notificacao_Fgts** | *código (9), opcional* | notAFT: a notificação da fiscalização do trabalho. |
+| **Origem_Rendimento_Acumulado** | *enumeração {administrativa, judicial}, opcional* | tpProcRRA. Obrigatória no rendimento acumulado. |
+| **ID_Processo** | *referência (Cad_Processo), opcional* | nrProcRRA. Obrigatório na origem judicial. Processo da Justiça do Trabalho não entra aqui: vai no S-2500. |
+| **Descricao_Rendimento_Acumulado** | *texto (50), opcional* | descRRA. |
+| **Quantidade_Meses_Acumulados** | *número, opcional* | qtdMesesRRA, com uma casa decimal; o 13º conta um mês. Pago em parcelas, divide na proporção (VF5). |
+| **Valor_Custas** | *número, opcional* | vlrDespCustas. |
+| **Valor_Honorarios** | *número, opcional* | vlrDespAdvogados. |
+
+Mov_Rh_Demonstrativo_Advogado
+
+Os advogados do rendimento acumulado (ideAdv).
+
+*Vigência: não.*
+
+*Único: (ID_Demonstrativo, ID_Participante).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Demonstrativo_Advogado** | *identificador* | --- |
+| **ID_Demonstrativo** | *referência (Mov_Rh_Demonstrativo)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | CPF ou CNPJ do advogado. |
+| **Valor_Advogado** | *número, opcional* | vlrAdv. |
+
+Mov_Rh_Diferenca_Anterior
+
+O que obrigou a pagar agora valores de meses passados (ideADC): convenção, lei, sentença, doença que virou acidente.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Diferenca_Anterior** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Tipo_Diferenca** | *enumeração {acordo_coletivo, legislacao, convencao_coletiva, sentenca_normativa, conversao_em_acidente, antecipacao_de_diferencas, base_fgts_anterior, sentenca_judicial, complemento_pos_fechamento}* | tpAcConv, letras A, B, C, D, E, G, H, I e J. |
+| **Data_Instrumento** | *data, opcional* | dtAcConv. Obrigatória de A a E. |
+| **Descricao_Diferenca** | *texto (255)* | dsc. |
+| **Empregado_Da_Sucedida** | *booleano* | remunSuc: verba devida a quem saiu ainda na empresa sucedida. |
+| **ID_Reajuste_Coletivo** | *referência (Cad_Rh_Reajuste_Coletivo), opcional* | O reajuste retroativo. |
+| **ID_Mudanca_Motivo** | *referência (Mov_Rh_Afastamento_Mudanca_Motivo), opcional* | A doença que virou acidente do trabalho: gera FGTS dos meses passados. |
+| **ID_Processo** | *referência (Cad_Processo), opcional* | A sentença. |
+
+Cad_Rh_Outra_Remuneracao
+
+O outro emprego do trabalhador, que conta para o teto do INSS (infoMV). É declaração dele.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Participante, ID_Participante_Empregador, ID_Categoria_Esocial, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Outra_Remuneracao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa que recebeu a declaração. |
+| **ID_Participante** | *referência (Cad_Participante)* | O trabalhador. |
+| **ID_Participante_Empregador** | *referência (Cad_Participante)* | O outro empregador. |
+| **ID_Categoria_Esocial** | *referência (Cad_Classe_Sistema, domínio = categoria_trabalhador_esocial)* | codCateg na outra empresa. |
+| **Valor_Remuneracao** | *número* | vlrRemunOE. |
+| **Ordem_Desconto** | *número* | Só entram no evento os empregadores que descontam antes desta empresa. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | A declaração assinada. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Trabalhador_Processo
+
+A decisão que suspende o desconto de imposto ou de INSS de um trabalhador (procJudTrab).
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Participante, Tributo_Suspenso, ID_Processo_Suspensao, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Trabalhador_Processo** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | O trabalhador. |
+| **Tributo_Suspenso** | *enumeração {irrf, contribuicao_do_trabalhador}* | tpTrib. |
+| **ID_Processo_Suspensao** | *referência (Mov_Processo_Suspensao)* | nrProcJud e codSusp, do cadastro do Jurídico (S-1070). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Convocacao_Intermitente
+
+A convocação do trabalhador intermitente (CLT, art. 452-A).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Convocacao** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Data_Hora_Convocacao** | *data/hora* | Pelo menos 3 dias corridos antes do início. |
+| **Data_Inicio_Servico** | *data* | --- |
+| **Data_Fim_Servico** | *data* | --- |
+| **Descricao_Jornada** | *texto (255)* | A jornada oferecida. |
+| **Valor_Hora** | *número* | --- |
+| **Situacao** | *enumeração {enviada, aceita, recusada, cumprida, descumprida_pela_empresa, descumprida_pelo_trabalhador}* | Sem resposta em 1 dia útil, vira recusada. |
+| **Data_Hora_Resposta** | *data/hora, opcional* | --- |
+| **Valor_Multa** | *número, opcional* | 50% da remuneração, para quem descumpre sem justo motivo o que foi aceito. |
+
+Cad_Rh_Consignado_Contrato
+
+O contrato de empréstimo do colaborador descontado em folha: o do Crédito do Trabalhador e o do convênio da empresa com o banco.
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo, Codigo_Instituicao, Numero_Contrato).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Contrato_Consignado** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | Revisão 93 (documento 346): empregado, ou diretor com FGTS (categoria 721) (CN11). |
+| **Programa** | *enumeração {credito_do_trabalhador, convenio}* | credito_do_trabalhador: natureza 9253, recolhido na guia do FGTS Digital. convenio: natureza 9254, pago ao banco (CN7). |
+| **Codigo_Instituicao** | *código (3)* | instFinanc. |
+| **ID_Participante_Instituicao** | *referência (Cad_Participante), opcional* | O banco. Obrigatório no convênio, que gera título. |
+| **Numero_Contrato** | *código (40)* | nrDoc. O eSocial aceita de 2 a 15 posições. |
+| **Data_Averbacao** | *data, opcional* | Decide a ordem do desconto: do mais antigo para o mais novo (CN4). |
+| **Situacao** | *enumeração {ativo, suspenso, encerrado}* | Só o banco suspende, reativa ou encerra; o ERP acompanha. |
+| **Garantia_Fgts_Lei_13313** | *booleano* | O contrato antigo, com garantia do FGTS: vai no grupo consigFGTS do S-2299. Nunca no Crédito do Trabalhador. |
+| **Matricula_Consignataria_Caixa** | *código (5), opcional* | insConsig, só com a garantia antiga. |
+
+Mov_Rh_Consignado_Consulta
+
+A consulta ao Portal Emprega Brasil: a do mês, obrigatória, e a da rescisão.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consulta** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | O arquivo traz matriz e filiais juntas. |
+| **Tipo_Consulta** | *enumeração {mensal, rescisao}* | --- |
+| **Competencia** | *competência, opcional* | Obrigatória na mensal. |
+| **Meio_Consulta** | *enumeração {arquivo_csv, arquivo_xls, arquivo_json, api, digitacao}* | --- |
+| **Data_Hora_Consulta** | *data/hora* | --- |
+| **Quantidade_Contratos** | *número* | Zero também se registra: prova que a consulta foi feita. |
+| **Situacao** | *enumeração {importada, com_ocorrencia, conferida, sem_contratos}* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O arquivo baixado. |
+| **ID_Usuario** | *referência (Cad_Usuario)* | Quem consultou. |
+
+Mov_Rh_Consignado_Parcela
+
+A parcela do mês de um contrato: o que o Portal mandou descontar e o que foi descontado.
+
+*Vigência: não.*
+
+*Único: (ID_Contrato_Consignado, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consignado_Parcela** | *identificador* | --- |
+| **ID_Contrato_Consignado** | *referência (Cad_Rh_Consignado_Contrato)* | --- |
+| **Competencia** | *competência* | --- |
+| **ID_Consulta** | *referência (Mov_Rh_Consignado_Consulta), opcional* | Vazio no convênio. |
+| **Valor_Parcela** | *número* | O que o Portal ou o banco informou. |
+| **Valor_Provisionado_Ferias** | *número, opcional* | Reserva feita no recibo de férias (CN6). |
+| **Valor_Reservado_Adiantamento** | *número, opcional* | Revisão 93 (documento 346): reserva feita no adiantamento de salário, na mesma proporção dele (CN6). |
+| **Parcela_Do_Mes_Anterior** | *booleano* | Revisão 93 (documento 346): verdadeiro quando a parcela do mês ainda não estava no Portal e o ERP usou a do mês anterior na reserva. A folha do mês troca pelo valor certo. Padrão falso. |
+| **Valor_Remuneracao_Disponivel** | *número, opcional* | A base da margem, como calculada. |
+| **Valor_Descontado** | *número, opcional* | Zero ou parcial quando a margem não chega. |
+| **Motivo_Desconto_Menor** | *enumeração {margem_insuficiente, sem_remuneracao, afastado, outro}, opcional* | --- |
+| **Data_Aviso_Colaborador** | *data, opcional* | A empresa tem de avisar que não descontou tudo. |
+| **Data_Repasse** | *data, opcional* | Revisão 93 (documento 346): o dia em que a empresa pagou a parcela ao FGTS Digital ou ao banco. |
+| **Valor_Encargos_Atraso** | *número, opcional* | Revisão 93 (documento 346): só quando o repasse atrasou: IPCA, juros por dia e multa, para conferir a guia (CN10). |
+
+Mov_Rh_Consignado_Rescisao
+
+O desconto do consignado na rescisão, pela garantia dada (CN8).
+
+*Vigência: não.*
+
+*Único: (ID_Desligamento, ID_Contrato_Consignado).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consignado_Rescisao** | *identificador* | --- |
+| **ID_Desligamento** | *referência (Mov_Rh_Desligamento)* | --- |
+| **ID_Contrato_Consignado** | *referência (Cad_Rh_Consignado_Contrato)* | --- |
+| **ID_Consulta** | *referência (Mov_Rh_Consignado_Consulta)* | A consulta do dia do cálculo. Depois do S-2299, o Portal deixa de mostrar o contrato. |
+| **Valor_Saldo_Devedor** | *número, opcional* | Vazio quando o Portal não informou. |
+| **Percentual_Garantia** | *número, opcional* | Zero: sem garantia. Vazio: não informado. |
+| **Valor_Remuneracao_Disponivel** | *número* | A base da rescisão, com férias e aviso indenizados. |
+| **Valor_Descontado** | *número* | O menor entre a garantia e o saldo. |
+| **Motivo_Sem_Desconto** | *enumeração {sem_garantia, saldo_ou_garantia_nao_informados}, opcional* | --- |
+
+45.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **VF1** | Um evento por pessoa, empresa e período. O 13º anual é um evento à parte, em dezembro |
+| **VF2** | No mês da saída, as verbas do celetista vão no S-2299. As do servidor estatutário vão no S-1200 ou no S-1202 |
+| **VF3** | Um demonstrativo para cada data de pagamento. Mudou a data ou dividiu o pagamento: o ERP refaz os demonstrativos e retifica |
+| **VF4** | Verba de mês anterior leva o mês de referência e a causa. Correção de erro não: retifica o mês errado. Saldo negativo de mês anterior não abate o mês atual |
+| **VF5** | Rendimento de anos anteriores fica em demonstrativo próprio. Os meses contam o 13º como um; pago em parcelas, dividem na proporção do valor |
+| **VF6** | Doença que virou acidente do trabalho: o ERP propõe a base do FGTS dos meses passados, que é cobrada desde cada mês |
+| **VF7** | Com outro emprego, entram no evento só os empregadores que descontam antes. Acima do teto, não há desconto |
+| **VF8** | Falecido: o evento vai no CPF dele, sem apurar imposto. Quem recebeu vai pela EFD-Reinf |
+| **VF9** | Depois do pagamento informado, só se acrescenta demonstrativo. Para mudar um que já foi pago, exclui-se antes o S-1210 |
+| **CN1** | A consulta do mês fica registrada, com arquivo, data e usuário |
+| **CN2** | Contrato novo no arquivo abre o cadastro. Contrato que sumiu do arquivo não é descontado |
+| **CN3** | Margem: percentual em parâmetro, sobre a remuneração disponível. Desconto que o empregado autorizou por conta própria não entra na conta |
+| **CN4** | Não coube tudo: desconta do mais antigo para o mais novo, com desconto parcial do último, e abre o aviso ao trabalhador |
+| **CN5** | No 13º não há desconto |
+| **CN6** | Nas férias e no **adiantamento de salário**, o ERP reserva a parcela no recibo e acerta na folha do mês. No adiantamento, a reserva segue a proporção: adiantou 40% do salário, reserva 40% da parcela. Sem a parcela do mês no Portal, usa a do mês anterior (revisão 93) |
+| **CN7** | Crédito do Trabalhador vai na guia do FGTS; convênio gera título ao banco |
+| **CN8** | Rescisão: por contrato, desconta o menor entre a garantia (até 35% da remuneração disponível, com férias e aviso indenizados) e o saldo devedor. Sem garantia, ou sem o saldo ou o percentual no Portal, não desconta nada. O ERP não envia o S-2299 com consulta de outro dia sem avisar |
+| **CN9** | Transferência para outra empresa do grupo: só se desconta quando o contrato aparecer no Portal com o CNPJ novo |
+| **CN10** | Repasse atrasado: IPCA, juros de 0,033% ao dia e multa de 2%, pelos parâmetros. O valor serve para conferir a guia do FGTS Digital, que é quem cobra (revisão 93) |
+| **CN11** | O diretor com FGTS (categoria 721) também pode ter consignado: entram na base o pró-labore e o INSS dele. Outro sócio ou autônomo, não (revisão 93) |
+| **CN12** | Na rescisão, a base não inclui a indenização do art. 479 da CLT e perde os descontos do aviso não cumprido e do art. 480 (revisão 93) |
+| **IT1** | Intermitente: convocação com 3 dias corridos de antecedência; sem resposta em 1 dia útil, é recusa; quem descumpre o que aceitou paga 50%. O evento leva os dias trabalhados, que saem do ponto |
+
+45.3. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Rh_Folha_Trabalhador`, `Mov_Rh_Demonstrativo`, `Mov_Rh_Demonstrativo_Advogado`, `Mov_Rh_Diferenca_Anterior`, `Cad_Rh_Outra_Remuneracao`, `Cad_Rh_Trabalhador_Processo`, `Mov_Rh_Convocacao_Intermitente`, `Cad_Rh_Consignado_Contrato`, `Mov_Rh_Consignado_Consulta`, `Mov_Rh_Consignado_Parcela` e `Mov_Rh_Consignado_Rescisao` | **entidades novas** |
+| `Mov_Rh_Folha_Item` | **campos novos** `ID_Demonstrativo`, `Competencia_Referencia`, `ID_Diferenca_Anterior`, `ID_Estabelecimento_Esocial`, `ID_Lotacao` e `Irrf_Pela_Reinf`; a chave única passa a incluir demonstrativo, mês de referência, estabelecimento e lotação |
+| `Cad_Vinculo_Lotacao` | **campos novos** `Grau_Exposicao` e `Indicador_Simples` |
+| `Cad_Rh_Verba` | **campo novo** `Compoe_Remuneracao_Disponivel` |
+| `Mov_Rh_Folha_Externa_Verba` | **campo novo** `Competencia_Referencia` |
+| `Mov_Esocial_Evento` | origem nova `mov_rh_folha_trabalhador`: o S-1200, o S-1202 e o S-1207 saem dela |
+
+
+46\. Anexo --- Documento 342: verbas principais, fórmulas e parametrização inicial da folha (revisão 92)
+
+Revisão 92 do dicionário (documento 342).
+
+46.1. Entidades novas
+
+Cad_Rh_Verba_Tipo_Folha
+
+Em quais folhas a verba é calculada. Sem linha nenhuma, a verba não é calculada em folha nenhuma.
+
+*Vigência: não.*
+
+*Único: (ID_Verba, Tipo_Folha).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Verba_Tipo_Folha** | *identificador* | --- |
+| **ID_Verba** | *referência (Cad_Rh_Verba)* | --- |
+| **Tipo_Folha** | *enumeração {mensal, decimo_terceiro_primeira_parcela, decimo_terceiro_segunda_parcela, ferias, rescisao, plr, pagamento_autonomo, adiantamento_salarial, custo_empresa, salario_adicional}* | Os mesmos valores de Mov_Rh_Folha_Apuracao. |
+
+Mov_Rh_Folha_Lancamento
+
+O valor que alguém informa para a folha: gratificação, comissão que não veio do CRM, prêmio, convênio, mensalidade do sindicato. A fórmula lê com LANCADO.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Folha_Lancamento** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **ID_Verba** | *referência (Cad_Rh_Verba)* | Só verba cuja fórmula usa LANCADO. |
+| **Competencia_Inicio** | *competência* | O primeiro mês. |
+| **Competencia_Fim** | *competência, opcional* | Vazia: repete todo mês até alguém encerrar. Igual ao início: uma vez só. |
+| **Valor** | *número, opcional* | Por mês. Duas linhas da mesma verba no mesmo mês somam. Um dos dois, valor ou quantidade, é obrigatório. |
+| **Quantidade** | *número, opcional* | Horas ou dias, quando a verba calcula o valor (sobreaviso). A fórmula lê com QTD_LANCADA. |
+| **Origem_Lancamento** | *enumeração {digitado, planilha, comissao, convenio, outro}* | De onde veio. |
+| **Referencia_Origem** | *texto (60), opcional* | Número da fatura, do lote ou do cálculo. |
+| **ID_Adesao** | *referência (Mov_Rh_Beneficio_Adesao), opcional* | Revisão 93 (documento 344): o plano de saúde a que a coparticipação pertence. |
+| **ID_Dependente** | *referência (Cad_Participante_Dependente), opcional* | Revisão 93 (documento 344): coparticipação de um dependente. Vazio: o titular. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O comprovante ou a autorização de desconto. Revisão 93 (documento 345): no prêmio, é o critério de desempenho escrito. Sem ele, o ERP sugere a verba de gratificação (CT3). |
+| **ID_Usuario** | *referência (Cad_Usuario)* | Quem lançou. |
+| **Data_Cancelamento** | *data, opcional* | Lançamento cancelado não entra na folha; o registro fica. |
+
+Cad_Rh_Folha_Caso_Teste
+
+Um caso para testar as fórmulas: os dados de uma pessoa e o que a folha tem de dar. Os casos do documento 342 vêm prontos; a empresa pode criar os dela.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo_Caso).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Caso_Teste** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: caso do modelo do ERP. |
+| **Codigo_Caso** | *código (20)* | --- |
+| **Descricao** | *texto (255)* | --- |
+| **Tipo_Folha** | *enumeração {mensal, decimo_terceiro_primeira_parcela, decimo_terceiro_segunda_parcela, ferias, rescisao, plr, pagamento_autonomo, adiantamento_salarial, custo_empresa, salario_adicional}* | --- |
+| **Competencia** | *competência* | Decide a versão das verbas e das tabelas. |
+| **Fonte** | *texto (255)* | De onde vem o valor esperado: manual, lei, holerite conferido. |
+| **Ativo** | *booleano* | --- |
+
+Cad_Rh_Folha_Caso_Teste_Dado
+
+Os dados de entrada e os valores esperados de um caso.
+
+*Vigência: não.*
+
+*Único: (ID_Caso_Teste, Papel, Nome).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Caso_Teste_Dado** | *identificador* | --- |
+| **ID_Caso_Teste** | *referência (Cad_Rh_Folha_Caso_Teste)* | --- |
+| **Papel** | *enumeração {entrada, esperado}* | --- |
+| **Nome** | *código (80)* | Entrada: o nome do dado (SALARIO). Esperado: o código da verba (D010) ou LIQUIDO. |
+| **Valor_Numero** | *número, opcional* | --- |
+| **Valor_Texto** | *texto (100), opcional* | --- |
+
+Mov_Rh_Folha_Simulacao
+
+A simulação que libera uma verba nova ou alterada. Sem uma simulação aprovada, a versão não entra em folha.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Simulacao** | *identificador* | --- |
+| **ID_Verba** | *referência (Cad_Rh_Verba)* | --- |
+| **Vigencia_Testada** | *data* | O início da versão que foi simulada. |
+| **Data_Hora_Simulacao** | *data/hora* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | Quem simulou. |
+| **Quantidade_Casos** | *número* | --- |
+| **Quantidade_Diferencas** | *número* | Casos em que o valor não bateu com o esperado. |
+| **Situacao** | *enumeração {aprovada, reprovada, aceita_com_justificativa}* | Com diferença, só passa com justificativa. |
+| **Justificativa** | *texto (500), opcional* | Obrigatória em aceita_com_justificativa. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O relatório da simulação. |
+
+46.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **FF1** | A fórmula usa só os nomes e as funções das seções 46.4 e 46.5. Nome novo é desenvolvimento, não cadastro |
+| **FF2** | Quantidade, base e fator são gravados na linha da folha e vão para o eSocial |
+| **FF3** | A ordem do cálculo sai das próprias fórmulas e fica guardada |
+| **FF4** | Fórmula com erro, com nome desconhecido ou que dependa dela mesma não é gravada |
+| **FF5** | Resultado zero não gera linha. Resultado negativo para o cálculo daquela pessoa e aparece como erro |
+| **FF6** | Valor de lei não fica na fórmula: vem de tabela ou parâmetro com vigência. Percentual que é escolha da empresa, como os 40% do adiantamento, pode ficar |
+| **FF7** | O modelo tem a empresa vazia e nunca entra em folha. A verba da empresa nasce copiada dele |
+| **FF8** | INSS e FGTS somam o que é da mesma **competência**. O imposto soma o que é **pago** no mesmo mês, inclusive o adiantamento |
+| **FF9** | Pensão sobre o líquido e imposto são resolvidos juntos, até fechar no centavo |
+| **FF10** | Férias pagas num mês e gozadas no outro: o recibo sai com adiantamento, e o mês do gozo lança as férias e desconta o adiantamento |
+| **FF11** | Antes de valer, a verba nova ou alterada passa por uma simulação, e o contador diz se ela contabiliza (regra que já existe) |
+| **FF12** | Vencimentos e FGTS arredondam **para cima**. Descontos do trabalhador, inclusive pensão calculada por percentual, **para baixo**. Imposto de renda, ao centavo mais próximo. INSS, **para cima**. Sempre uma vez só, no fim da conta, depois de limpar a divisão em 8 casas, para conta exata não mudar de centavo |
+| **FF13** | No horista, férias, 13º e aviso usam as horas do contrato, que já incluem o repouso. Se a jornada varia, a média de horas do período corrige a diferença. Salário por dia, semana, quinzena ou tarefa para o cálculo com erro, até ter verba própria |
+| **FF14** | Cada verba é arredondada antes de entrar na folha, e o **salário a pagar é vencimentos menos descontos**. Todo centavo de ajuste cai nele: débito e crédito fecham sempre, sem conta de diferença na folha. Na chegada do retorno do eSocial vale a regra que já existe: o título do INSS nasce pelo valor oficial. Até 5 centavos por pessoa não abre pendência (parâmetro) |
+| **FF15** | Toda verba, tabela e parâmetro tem vigência. Lei nova cria versão nova com a data de início da lei, e a anterior termina na véspera. Folha antiga recalculada usa a versão da época |
+| **FF16** | A data que escolhe a versão: no INSS e no FGTS, a **competência**; no imposto, o mês do **pagamento**; na rescisão, o dia do desligamento; em hora e em falta, o **dia** em que aconteceu; na diferença de mês passado, o mês a que ela se refere. Lei que começa no meio do mês, como a EC 141 em 16/12/2026, divide a conta por dia |
+| **FF17** | Quando a versão nova do modelo é cadastrada, o ERP **avisa** o RH e o contador de cada empresa: o que muda, desde quando e quais verbas. Lei com data anterior a uma folha já fechada não reabre a folha: a diferença sai em folha complementar |
+| **FF18** | Verba que a empresa mudou não troca sozinha. Quando a lei muda, a folha com a data da lei nova **não fecha** até alguém conferir a verba, nem que seja para dizer que continua igual |
+| **FF19** | Verba nova ou alterada só entra em folha depois de **simulada**. Os casos ficam guardados. Se algum valor não bater, só passa com justificativa |
+| **FP1** | Dias de direito pelas faltas sem justificativa: até 5, 30 dias; 6 a 14, 24; 15 a 23, 18; 24 a 32, 12; acima, nenhum (CLT, art. 130) |
+| **FP2** | Base: remuneração fixa mais a média das variáveis, na data do descanso (art. 142) |
+| **FP3** | **Venda de dias:** até um terço do direito (10 de 30, 8 de 24, 6 de 18, 4 de 12). Pedida até 15 dias antes do fim do período aquisitivo, a empresa tem de aceitar. Não tem INSS nem FGTS |
+| **FP4** | Pagamento até 2 dias antes do início. O título nasce com essa data, e o ERP avisa se ela estiver perto e o recibo não estiver pronto |
+| **FP5** | Até 3 períodos, um com 14 dias ou mais e os outros com 5 ou mais. Não começa nos 2 dias antes de feriado ou repouso. O ERP confere |
+| **FP6** | Dias concedidos fora do prazo são pagos em dobro, com um terço (`P026`) |
+| **FP7** | No recibo entram INSS, imposto, pensão e a reserva do consignado. Vale-transporte, plano e os outros descontos ficam para a folha do mês |
+| **FP8** | Primeira parcela do 13º pedida em janeiro sai junto com as férias, mas em folha própria |
+| **PV1** | Uma folha de provisão por filial e por mês, depois das folhas do mês (mensal, férias, 13º e rescisão) e antes do fechamento contábil |
+| **PV2** | Conta pelo saldo: valor devido hoje menos o que já está provisionado. Se for maior, provisiona; se for menor, reverte. Aumento de salário, falta e média de variáveis se corrigem sozinhos |
+| **PV3** | Encargos entram junto, pelo percentual da lotação e do estabelecimento do colaborador. Onde o INSS da empresa é pago dentro do Simples, só o FGTS |
+| **PV4** | Férias, 13º e verbas da rescisão, quando pagos, **consomem a provisão**: o débito vai na conta de provisão, e não na despesa |
+| **PV5** | Primeira parcela do 13º e férias pagas no mês anterior são **adiantamento**. Só consomem a provisão quando viram definitivos. O FGTS da primeira parcela consome na hora |
+| **PV6** | Rescisão zera tudo. Férias indenizadas não têm INSS nem FGTS, então os encargos provisionados sobre elas voltam |
+| **PV7** | Na entrada do ERP, o saldo do sistema antigo é carregado por colaborador, como apuração migrada. Sem ele, a provisão não roda: o primeiro mês jogaria o passado todo na despesa |
+| **PV8** | Provisão não vai para holerite, eSocial nem projeção de caixa (como já diz a regra CX11) |
+| **PV9** | INSS da empresa, RAT e terceiros do mês são calculados na mesma folha de custo, sobre a base de INSS de todas as folhas da competência |
+
+46.3. Verba que veio de fora
+
+A verba criada pelo S-1010 ou pela folha externa continua com `Formula` = «folha externa». É o único texto fora da linguagem que o ERP aceita: a verba **não tem linha** em `Cad_Rh_Verba_Tipo_Folha` e nunca é calculada. Valores de criação dos campos da revisão 92: `Arredondamento` = `para_cima`, `Compoe_Remuneracao_Fixa` = falso, `Consome_Provisao` = `nao`, `Compoe_Remuneracao_Disponivel` = `nao`, `Segue_Modelo` = falso; as contas e `ID_Verba_Modelo` ficam vazias.
+
+46.4. Nomes que a fórmula pode usar
+
+`QTD`, `BASE` e `FATOR` são os resultados das três contas da própria verba. Todos os outros nomes são calculados pelo motor e nunca guardados.
+
+| **Nome** | **O que é** | **De onde vem** |
+|---|---|---|
+| `SALARIO` | Salário cadastral, na unidade de pagamento | Cad_Participante_Historico_Salario |
+| `UNIDADE_PAGAMENTO` | 'mes' ou 'hora' | Cad_Participante_Historico_Salario |
+| `SALARIO_MES` | Salário do mês cheio (no horista, salário × divisor) | calculado |
+| `REMUNERACAO_FIXA` | Soma das verbas marcadas como remuneração fixa, pelo mês cheio | calculado pelas próprias verbas |
+| `VALOR_HORA` | Remuneração fixa ÷ divisor | calculado |
+| `DIVISOR_HORA` | Horas semanais × multiplicador (44 × 5 = 220) | Cad_Vinculo_Horario_Contratual e Cad_Rh_Parametro_Jornada |
+| `DIAS_SALARIO` | Dias de salário no mês, em base 30, sem férias, afastamento e dias fora do contrato | vínculo, férias e afastamento |
+| `DIAS_VINCULO_MES` | Dias de contrato no mês, em base 30 | vínculo |
+| `HORAS_NORMAIS` | Horas normais pagas ao horista | ponto |
+| `HORAS_ATRASO` | Horas de atraso e saída antecipada, já sem a tolerância e sem abono | ponto |
+| `DIAS_FALTA` | Faltas que descontam | Mov_Rh_Ausencia |
+| `DSR_PERDIDOS_MES` | Repousos perdidos | Mov_Rh_Dsr_Perda_Confirmacao |
+| `DIAS_UTEIS_MES` | Dias úteis pelo critério da empresa | escala, feriados e Cad_Rh_Parametro_Dsr |
+| `DIAS_REPOUSO_MES` | Repousos e feriados | escala e feriados |
+| `SALARIO_MINIMO` | Salário mínimo da data | Cad_Rh_Salario_Minimo |
+| `PERCENTUAL_PERICULOSIDADE` | 30, ou mais por norma coletiva. **Zero se a pessoa recebe a insalubridade** (regra IP1) | Cad_Rh_Condicao_Risco e Mov_Rh_Adicional_Risco_Opcao |
+| `PERCENTUAL_INSALUBRIDADE` | 10, 20 ou 40: **só o maior grau** entre os riscos da pessoa. Ruído acima de `ruido_limite_insalubridade_db` (parâmetro) na jornada de 8 horas dá 20, mesmo com protetor (regra IP18). Zero se ela recebe a periculosidade (regra IP1) | Cad_Rh_Condicao_Risco e Mov_Rh_Adicional_Risco_Opcao |
+| `BASE_INSALUBRIDADE` | Salário mínimo **nacional** da data; o salário, no agente de saúde e quando a norma manda; ou o valor da norma coletiva | Cad_Rh_Condicao_Risco (Base_Adicional) |
+| `DIAS_PERICULOSIDADE`  ·  `DIAS_INSALUBRIDADE` | Dias de salário do mês em que a pessoa estava na condição. Exposição intermitente conta o mês inteiro. No horista, descontam-se os dias de falta da insalubridade | condições e exceções vigentes |
+| `DIAS_INSALUBRIDADE_GESTANTE` | Dos dias acima, os da gestante ou lactante afastada do risco | Mov_Rh_Vinculo_Condicao_Risco |
+| `PERCENTUAL_APOSENTADORIA_ESPECIAL` | 12, 9, 6 ou zero. Ruído acima do limite dá 6 (regra IP18) | Cad_Vinculo_Lotacao (Grau_Exposicao) |
+| `VALOR_HORA_SEM_RISCO` | Valor da hora sem a periculosidade, para o sobreaviso (Súmula 132, II, do TST) | calculado |
+| `MEDIA_FERIAS` | Média das verbas variáveis, para férias. No horista de jornada variável, soma também a diferença entre a média de horas do período e as horas do contrato. Se o adicional de insalubridade ou de periculosidade mudou, começou ou acabou no período aquisitivo, soma também a diferença, para mais ou para menos, entre a média de 12 meses dele e o valor de hoje (CLT, art. 142, § 6º) | Mov_Rh_Folha_Item |
+| `MEDIA_13` | Média das verbas variáveis, para o 13º. No horista de jornada variável, soma também a diferença entre a média de horas do período e as horas do contrato. Se o adicional de insalubridade ou de periculosidade mudou, começou ou acabou no ano, soma também a diferença, para mais ou para menos, entre a média dele nos meses trabalhados do ano e o valor de hoje (Q356-4, decisão de Alberto) | Mov_Rh_Folha_Item |
+| `MEDIA_AVISO` | Média das verbas variáveis, para o aviso. No horista de jornada variável, soma também a diferença entre a média de horas do período e as horas do contrato | Mov_Rh_Folha_Item |
+| `MEDIA_MATERNIDADE` | Média das verbas variáveis, para a licença | Mov_Rh_Folha_Item |
+| `DIAS_FERIAS_MES` | Dias de férias gozados no mês e ainda não lançados | Mov_Rh_Ferias_Gozo |
+| `DIAS_FERIAS_SEGUINTE` | Dias de férias já pagos e gozados no mês seguinte | Mov_Rh_Ferias_Gozo |
+| `DIAS_ABONO` | Dias vendidos, até um terço do direito | Mov_Rh_Ferias_Gozo |
+| `DIAS_FERIAS_FORA_DO_PRAZO` | Dias concedidos depois do prazo da lei | Mov_Rh_Ferias_Periodo (Data_Limite_Concessao) |
+| `DIAS_MATERNIDADE` | Dias de licença no mês | Mov_Rh_Licenca_Parental |
+| `DIAS_RECESSO` | Dias de recesso do estagiário | Mov_Rh_Ferias_Gozo |
+| `FILHOS_SALARIO_FAMILIA` | Filhos com direito e documento em dia | Cad_Participante_Dependente |
+| `DEPENDENTES_IRRF` | Dependentes do imposto | Cad_Participante_Dependente |
+| `VALOR_DEPENDENTE` | Dedução por dependente | Cad_Rh_Parametro_Irrf |
+| `DESCONTO_SIMPLIFICADO` | Desconto simplificado do mês | Cad_Rh_Parametro_Irrf |
+| `AVOS_13` | Meses com 15 dias ou mais no ano | vínculo e afastamento |
+| `AVOS_13_AVISO` | Avos ganhos com a projeção do aviso | Mov_Rh_Desligamento |
+| `AVOS_FERIAS` | Avos do período em aberto, com a projeção do aviso | Mov_Rh_Ferias_Periodo |
+| `DIAS_DIREITO_FERIAS` | 30, 24, 18 ou 12, pelas faltas | Mov_Rh_Ferias_Periodo e Mov_Rh_Ausencia |
+| `DIAS_FERIAS_VENCIDAS` | Dias de períodos completos não gozados | Mov_Rh_Ferias_Periodo |
+| `DIAS_FERIAS_EM_DOBRO` | Dias vencidos fora do prazo de concessão | Mov_Rh_Ferias_Periodo |
+| `DIAS_AVISO_INDENIZADO` | Dias de aviso pagos sem trabalho | Mov_Rh_Desligamento |
+| `DIAS_AVISO_DESCONTADO` | Dias de aviso que o empregado não cumpriu | Mov_Rh_Desligamento |
+| `PERCENTUAL_AVISO` | 100, ou 50 no acordo | Cad_Rh_Motivo_Desligamento |
+| `DIAS_ATE_O_TERMO` | Dias que faltavam no contrato a prazo | Cad_Vinculo_Contrato |
+| `QUEBRA_DO_PRAZO` | 'empresa', 'empregado' ou vazio | Mov_Rh_Desligamento |
+| `RESCISAO_ATRASADA` | Pagou depois de 10 dias do fim do contrato | Mov_Rh_Desligamento e pagamento |
+| `CATEGORIA` | Categoria do eSocial (101, 103…) | vínculo |
+| `OUTRAS_REMUNERACOES_TABELA` | O que outros empregadores já descontaram pela tabela | Cad_Rh_Outra_Remuneracao (doc. 340) |
+| `OUTRAS_REMUNERACOES_TETO` | O mesmo, contando também o serviço como autônomo | Cad_Rh_Outra_Remuneracao (doc. 340) |
+| `CUSTO_VALE_TRANSPORTE` | Custo do vale no mês | benefício |
+| `CONSIGNADO_PARCELA` | Parcela do mês | Mov_Rh_Consignado_Parcela (doc. 340) |
+| `DIAS_FERIAS_DEVIDOS` | Dias de férias já ganhos (2,5 por mês, conforme as faltas) e ainda não gozados | Mov_Rh_Ferias_Periodo e Mov_Rh_Ferias_Gozo |
+| `AVOS_13_DEVIDOS` | Meses de 13º ganhos no ano; zero depois de pago | vínculo e afastamento |
+| `PERCENTUAL_INSS_EMPRESA` | INSS da empresa (20%); zero onde ele é pago no Simples | parâmetro e Cad_Rh_Empregador_Esocial |
+| `PERCENTUAL_RAT` | Alíquota do RAT × FAP | Cad_Rh_Estabelecimento_Esocial |
+| `PERCENTUAL_TERCEIROS` | Soma das alíquotas de terceiros | Cad_Rh_Lotacao_Tributaria |
+| `PERCENTUAL_TRANSFERENCIA` | 25 enquanto durar a transferência provisória | Cad_Vinculo_Transferencia e parâmetro |
+| `MEDIA_13_FINAL` | Média do ano inteiro, conhecida depois da segunda parcela. Se o adicional de insalubridade ou de periculosidade mudou, começou ou acabou no ano, soma também a diferença, para mais ou para menos, entre a média dele nos meses trabalhados do ano e o valor de hoje (Q356-4, decisão de Alberto) | Mov_Rh_Folha_Item |
+| `PERCENTUAL_ENCARGOS_EMPRESA` | Soma do INSS da empresa, do RAT, do acréscimo da aposentadoria especial e dos terceiros | Cad_Rh_Empregador_Esocial, Cad_Rh_Estabelecimento_Esocial, Cad_Vinculo_Lotacao e Cad_Rh_Lotacao_Tributaria |
+| `RETEM_NESTA_FOLHA` | Falso só no vale cujo saldo é pago no mesmo mês | data de pagamento da folha |
+| `LIQUIDO_PARCIAL` | Vencimentos menos descontos, antes da insuficiência | calculado |
+
+46.5. Funções
+
+Operadores: `+ - * /`, `= <> < <= > >=`, `E`, `OU` e parênteses. O decimal usa vírgula e os argumentos se separam com ponto e vírgula.
+
+| **Função** | **O que faz** |
+|---|---|
+| `SE(condição; então; senão)` | Escolhe entre dois valores |
+| `MIN(a; b)`  ·  `MAX(a; b)` | O menor ou o maior |
+| `ARRED(valor)`  ·  `TRUNC(valor)` | Duas casas no meio da conta; o fim da conta segue a coluna Arredonda |
+| `V('P001')` | Valor de outra verba na mesma folha |
+| `LANCADO('P018')`  ·  `QTD_LANCADA('P009')` | Valor ou quantidade informados em Mov_Rh_Folha_Lancamento |
+| `HORAS('dia_util')`  ·  `ADICIONAL_HORA('dia_util')` | Horas do ponto e percentual, por tipo de hora |
+| `SOMA_CP(11)`  ·  `SOMA_FGTS(11)`  ·  `SOMA_IRRF(11)` | Soma das verbas da folha com aquele código de incidência: vencimento soma, desconto subtrai |
+| `SOMA_DEDUCAO(41)` | Soma das deduções do imposto com aquele código |
+| `SOMA_DSR('P016')` | Verbas que geram repouso naquela verba |
+| `CP_NO_MES(11)`  ·  `NO_MES('D010')` | O mesmo, em outras folhas da mesma competência |
+| `IRRF_NO_MES(11)`  ·  `DEDUCAO_NO_MES(41)`  ·  `NO_MES_PAGO('D015')` | O mesmo, em outras folhas pagas no mesmo mês |
+| `CP_NO_ANO(12)`  ·  `IRRF_NO_ANO(12)`  ·  `DEDUCAO_NO_ANO(42)` | O mesmo, em outras folhas do ano (13º) |
+| `NO_ANO('P074')`  ·  `NO_ANTERIOR('P022')` | Verba já paga no ano, ou na competência anterior |
+| `TABELA('inss_empregado'; base; já na tabela; já no teto)` | Aplica a tabela progressiva vigente |
+| `TETO('inss_empregado')` | Teto da tabela |
+| `IRRF('mensal'; rendimento; deduções)` | Imposto com o desconto simplificado e a redução da Lei 15.270/2025 |
+| `PENSAO('mensal'; rendimento; INSS)` | Soma das pensões, resolvendo a dependência com o imposto |
+| `PARAM('nome'; chave)` | Parâmetro legal vigente |
+| `BENEFICIO_DESCONTO('saude')`  ·  `BENEFICIO_TOTAL('saude')` | Parte do colaborador e valor total do benefício |
+| `SALDO_PROVISAO('ferias')` | O que já foi provisionado menos o que foi pago ou revertido, até agora |
+| `BASE_BAIXA('encargos_ferias')` | Férias ou 13º pagos no mês que têm INSS ou FGTS |
+| `REMUNERACAO_DISPONIVEL()` | Base da margem do consignado |
+
+46.6. Carga do modelo de `Cad_Rh_Verba` (Carga92, 110 verbas; revisão 93: 111, com a `D047` e sete mudadas; revisão 96: 113, com a `I007` e a `R014` e quatro mudadas; revisão 97: **201**, com as 88 do setor público, que estão na seção 50.4, e nove ampliadas; **provisória**, C398 a C406)
+
+Entram com `ID_Empresa` vazio, `Origem` = `legal`, `Segue_Modelo` verdadeiro, `Contabilizavel` vazio e início em 01/01/2026. As linhas de `Cad_Rh_Verba_Tipo_Folha` e `Cad_Rh_Verba_Tipo_Vinculo` saem das colunas Folhas e Vínculos. Ao criar uma empresa, o ERP copia as verbas, aponta `ID_Verba_Modelo` e usa `P003` em `Cad_Rh_Parametro_Dsr.ID_Verba_Dsr_Horista`. Os códigos valem dentro da empresa: `V('P001')` acha a verba dela. Incidências na ordem INSS / imposto / FGTS.
+
+| **Código** | **Nome** | **Tipo** | **Natureza** | **Incidências** | **Folhas** | **Vínculos** | **Quantidade** | **Base** | **Fator** | **Fórmula** | **Arredonda** | **Marcas** | **Fundamento** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `P001` | Salário mensal | provento | 1000 | 11 / 11 / 11 | mensal | clt, intermitente, safrista | `DIAS_SALARIO` | `SALARIO` | --- | `SE(UNIDADE_PAGAMENTO = 'mes'; SE(QTD = 30; BASE; BASE / 30 * QTD); 0)` | cima | remuneração fixa; margem: soma | CLT art. 457 |
+| `P002` | Salário por hora | provento | 1000 | 11 / 11 / 11 | mensal | clt, intermitente, safrista | `HORAS_NORMAIS` | `SALARIO` | --- | `SE(UNIDADE_PAGAMENTO = 'hora'; BASE * QTD; 0)` | cima | remuneração fixa; margem: soma | CLT art. 457 |
+| `P003` | Repouso semanal do horista | provento | 1012 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_REPOUSO_MES - DSR_PERDIDOS_MES` | `SALARIO` | --- | `SE(UNIDADE_PAGAMENTO = 'hora'; HORAS_NORMAIS / DIAS_UTEIS_MES * QTD * BASE; 0)` | cima | margem: soma | Lei 605/1949 art. 7º, b |
+| `P004` | Adicional de periculosidade | provento | 1203 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_PERICULOSIDADE` | `V('P001') + V('P002') + V('P003') + V('P050')` | `PERCENTUAL_PERICULOSIDADE` | `SE(QTD >= DIAS_SALARIO; BASE * FATOR / 100; BASE * FATOR / 100 / DIAS_SALARIO * QTD)` | cima | remuneração fixa; margem: soma | CLT art. 193, § 1º |
+| `P005` | Adicional de insalubridade | provento | 1202 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_INSALUBRIDADE` | `BASE_INSALUBRIDADE` | `PERCENTUAL_INSALUBRIDADE` | `BASE * FATOR / 100 / 30 * QTD` | cima | remuneração fixa; margem: soma | CLT art. 192 |
+| `P006` | Gratificação de função | provento | 1201 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_SALARIO` | `LANCADO('P006')` | --- | `BASE / 30 * QTD` | cima | remuneração fixa; margem: soma | CLT art. 457, § 1º |
+| `P007` | Adicional por tempo de serviço | provento | 1206 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_SALARIO` | `LANCADO('P007')` | --- | `BASE / 30 * QTD` | cima | remuneração fixa; margem: soma | Convenção ou contrato |
+| `P008` | Adicional de transferência | provento | 1204 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_SALARIO` | `SALARIO_MES` | `PERCENTUAL_TRANSFERENCIA` | `BASE * FATOR / 100 / 30 * QTD` | cima | remuneração fixa; margem: soma | CLT art. 469, § 3º |
+| `P009` | Sobreaviso | provento | 1011 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `QTD_LANCADA('P009')` | `VALOR_HORA_SEM_RISCO` | --- | `QTD * BASE / 3` | cima | média de férias e 13º; repouso em `P016`; margem: soma | CLT art. 244, § 2º |
+| `P010` | Hora extra em dia útil | provento | 1003 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `HORAS('dia_util')` | `VALOR_HORA` | `ADICIONAL_HORA('dia_util')` | `QTD * BASE * (1 + FATOR / 100)` | cima | média de férias e 13º; repouso em `P016`; margem: soma | CLT art. 59, § 1º |
+| `P011` | Hora extra em repouso ou feriado | provento | 1003 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `HORAS('descanso_semanal') + HORAS('feriado')` | `VALOR_HORA` | `ADICIONAL_HORA('descanso_semanal')` | `QTD * BASE * (1 + FATOR / 100)` | cima | média de férias e 13º; repouso em `P016`; margem: soma | Lei 605/1949 art. 9º |
+| `P012` | Adicional noturno | provento | 1205 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `HORAS('noturna')` | `VALOR_HORA` | `ADICIONAL_HORA('noturna')` | `QTD * BASE * FATOR / 100` | cima | média de férias e 13º; repouso em `P016`; margem: soma | CLT art. 73 |
+| `P013` | Hora extra noturna | provento | 1003 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `HORAS('dia_util_noturna')` | `VALOR_HORA` | `ADICIONAL_HORA('dia_util_noturna')` | `QTD * BASE * (1 + FATOR / 100)` | cima | média de férias e 13º; repouso em `P016`; margem: soma | CLT art. 59 e 73 |
+| `P014` | Banco de horas pago | provento | 1004 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `HORAS('banco_pago')` | `VALOR_HORA` | `ADICIONAL_HORA('dia_util')` | `QTD * BASE * (1 + FATOR / 100)` | cima | média de férias e 13º; repouso em `P016`; margem: soma | CLT art. 59, § 3º |
+| `P015` | Comissão | provento | 1207 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `LANCADO('P015')` | cima | média de férias e 13º; repouso em `P017`; margem: soma | CLT art. 457, § 1º |
+| `P016` | Repouso sobre horas extras e noturnas | provento | 1012 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_REPOUSO_MES` | `SOMA_DSR('P016')` | --- | `BASE / DIAS_UTEIS_MES * QTD` | cima | média de férias e 13º; margem: soma | Lei 605/1949 art. 7º; Súmula 172 do TST |
+| `P017` | Repouso sobre comissão | provento | 1012 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_REPOUSO_MES` | `SOMA_DSR('P017')` | --- | `BASE / DIAS_UTEIS_MES * QTD` | cima | média de férias e 13º; margem: soma | Lei 605/1949 art. 7º |
+| `P018` | Gratificação | provento | 1211 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `LANCADO('P018')` | cima | média de férias e 13º; margem: soma | CLT art. 457, § 1º |
+| `P019` | Prêmio por desempenho | provento | 2501 | 00 / 11 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `LANCADO('P019')` | cima | --- | CLT art. 457, §§ 2º e 4º |
+| `P020` | Férias gozadas no mês | provento | 1016 | 11 / 13 / 11 | mensal, férias | clt, intermitente, safrista | `DIAS_FERIAS_MES` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `BASE / 30 * QTD` | cima | margem: soma; consome a provisão de férias | CLT art. 142 |
+| `P021` | Um terço das férias gozadas no mês | provento | 1017 | 11 / 13 / 11 | mensal, férias | clt, intermitente, safrista | --- | `V('P020')` | --- | `BASE / 3` | cima | margem: soma; consome a provisão de um terço | CF art. 7º, XVII |
+| `P022` | Adiantamento de férias (dias do mês seguinte, com 1/3) | provento | 1015 | 00 / 13 / 00 | férias | clt, intermitente, safrista | `DIAS_FERIAS_SEGUINTE` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `BASE / 30 * QTD * 4 / 3` | cima | --- | CLT art. 145 |
+| `P023` | Abono pecuniário de férias | provento | 1023 | 00 / 75 / 00 | férias | clt, intermitente, safrista | `DIAS_ABONO` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `BASE / 30 * QTD` | cima | consome a provisão de férias | CLT art. 143 |
+| `P024` | Um terço do abono pecuniário | provento | 1023 | 00 / 13 / 00 | férias | clt, intermitente, safrista | --- | `V('P023')` | --- | `BASE / 3` | cima | consome a provisão de um terço | CF art. 7º, XVII |
+| `P025` | Compensação da provisão de INSS das férias | provento | 9205 | 00 / 43 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `NO_ANTERIOR('D014')` | cima | --- | MOS S-1010, 15 e 23 (leitura minha) |
+| `P026` | Dobra das férias concedidas fora do prazo, com 1/3 | provento | 1024 | 00 / 13 / 00 | férias | clt, intermitente, safrista | `DIAS_FERIAS_FORA_DO_PRAZO` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `BASE / 30 * QTD * 4 / 3` | cima | --- | CLT art. 137 |
+| `P028` | Gorjeta | provento | 1209 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `LANCADO('P028')` | cima | média de férias e 13º; margem: soma | CLT art. 457, § 3º; Súmula 354 do TST |
+| `P030` | Salário-família | provento | 1409 | 51 / 79 / 00 | mensal, rescisão | clt, intermitente, safrista | `FILHOS_SALARIO_FAMILIA` | `PARAM('salario_familia_cota')` | --- | `SE(SOMA_CP(11; 21) + CP_NO_MES(11; 21) > 0 E SOMA_CP(11; 21) + CP_NO_MES(11; 21) <= PARAM('salario_familia_limite'); QTD * BASE / 30 * DIAS_VINCULO_MES; 0)` | cima | --- | Lei 8.213/1991 art. 65 a 70 |
+| `P031` | Salário-maternidade pago pela empresa | provento | 4050 | 21 / 11 / 11 | mensal | clt, intermitente, safrista | `DIAS_MATERNIDADE` | `REMUNERACAO_FIXA + MEDIA_MATERNIDADE` | --- | `BASE / 30 * QTD` | cima | margem: soma | Lei 8.213/1991 art. 72 |
+| `P035` | Adiantamento de salário | provento | 5501 | 00 / 11 / 00 | adiantamento | clt, intermitente, safrista | --- | `SALARIO_MES` | `40` | `BASE * FATOR / 100` | cima | --- | Contrato ou convenção |
+| `P036` | Insuficiência de saldo | provento | 2930 | 00 / 9 / 00 | mensal, rescisão | todos | --- | --- | --- | `MAX(0; 0 - LIQUIDO_PARCIAL)` | cima | --- | Tabela 03 do eSocial |
+| `P037` | Devolução da reserva do consignado (férias e adiantamento) | provento | 1629 | 00 / 9 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `NO_MES('D045') + NO_ANTERIOR('D046') + NO_MES('D047')` | cima | --- | Manual do Empregador 2.1, exemplo 3; regra CN6 |
+| `P040` | 13º salário, primeira parcela | provento | 5504 | 00 / 9 / 12 | 13º 1ª | clt, intermitente, safrista | `AVOS_13` | `REMUNERACAO_FIXA + MEDIA_13` | --- | `BASE / 12 * QTD / 2` | cima | --- | Lei 4.749/1965 art. 2º |
+| `P041` | 13º salário | provento | 5001 | 12 / 12 / 12 | 13º 2ª | clt, intermitente, safrista | `AVOS_13` | `REMUNERACAO_FIXA + MEDIA_13` | --- | `BASE / 12 * QTD` | cima | consome a provisão de 13º | Lei 4.090/1962 art. 1º |
+| `P042` | 13º salário complementar | provento | 5005 | 12 / 12 / 12 | mensal | clt, intermitente, safrista | `AVOS_13` | `REMUNERACAO_FIXA + MEDIA_13_FINAL` | --- | `SE(MEDIA_13_FINAL <> 0; MAX(0; BASE / 12 * QTD - NO_ANO('P041')); 0)` | cima | consome a provisão de 13º | Lei 4.749/1965; MOS S-1200, 19.2 |
+| `P050` | Saldo de salário | provento | 6000 | 11 / 11 / 11 | rescisão | clt, intermitente, safrista | `SE(UNIDADE_PAGAMENTO = 'hora'; HORAS_NORMAIS; DIAS_SALARIO)` | `SALARIO` | --- | `SE(UNIDADE_PAGAMENTO = 'hora'; BASE * QTD; BASE / 30 * QTD)` | cima | margem: soma | CLT art. 477 |
+| `P051` | Aviso-prévio indenizado | provento | 6003 | 00 / 74 / 21 | rescisão | clt, intermitente, safrista | `DIAS_AVISO_INDENIZADO` | `REMUNERACAO_FIXA + MEDIA_AVISO` | `PERCENTUAL_AVISO` | `BASE / 30 * QTD * FATOR / 100` | cima | margem: soma | CLT art. 487, § 1º; Lei 12.506/2011; art. 484-A |
+| `P052` | 13º salário proporcional | provento | 6002 | 12 / 12 / 12 | rescisão | clt, intermitente, safrista | `AVOS_13` | `REMUNERACAO_FIXA + MEDIA_13` | --- | `BASE / 12 * QTD` | cima | margem: soma; consome a provisão de 13º | Lei 4.090/1962 art. 3º |
+| `P053` | 13º salário sobre o aviso indenizado | provento | 6001 | 12 / 12 / 21 | rescisão | clt, intermitente, safrista | `AVOS_13_AVISO` | `REMUNERACAO_FIXA + MEDIA_13` | --- | `BASE / 12 * QTD` | cima | margem: soma; consome a provisão de 13º | CLT art. 487, § 1º |
+| `P054` | Férias vencidas na rescisão | provento | 6007 | 00 / 74 / 00 | rescisão | clt, intermitente, safrista | `DIAS_FERIAS_VENCIDAS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `BASE / 30 * QTD` | cima | margem: soma; consome a provisão de férias | CLT art. 146 |
+| `P055` | Um terço das férias vencidas | provento | 6007 | 00 / 74 / 00 | rescisão | clt, intermitente, safrista | --- | `V('P054')` | --- | `BASE / 3` | cima | margem: soma; consome a provisão de um terço | CF art. 7º, XVII |
+| `P056` | Férias proporcionais, com a projeção do aviso | provento | 6006 | 00 / 74 / 00 | rescisão | clt, intermitente, safrista | `AVOS_FERIAS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | `DIAS_DIREITO_FERIAS` | `BASE / 30 * FATOR / 12 * QTD` | cima | margem: soma; consome a provisão de férias | CLT art. 146 e 147 |
+| `P057` | Um terço das férias proporcionais | provento | 6006 | 00 / 74 / 00 | rescisão | clt, intermitente, safrista | --- | `V('P056')` | --- | `BASE / 3` | cima | margem: soma; consome a provisão de um terço | CF art. 7º, XVII |
+| `P058` | Dobra das férias fora do prazo, com 1/3 | provento | 6004 | 00 / 74 / 00 | rescisão | clt, intermitente, safrista | `DIAS_FERIAS_EM_DOBRO` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `BASE / 30 * QTD * 4 / 3` | cima | margem: soma; consome a provisão de férias | CLT art. 137 e 146 |
+| `P059` | Indenização do contrato a prazo (art. 479) | provento | 6104 | 00 / 74 / 00 | rescisão | clt, intermitente, safrista | `DIAS_ATE_O_TERMO` | `REMUNERACAO_FIXA` | --- | `SE(QUEBRA_DO_PRAZO = 'empresa'; BASE / 30 * QTD / 2; 0)` | cima | --- | CLT art. 479 |
+| `P060` | Multa por atraso da rescisão | provento | 6106 | 00 / 74 / 00 | rescisão | clt, intermitente, safrista | --- | `SALARIO_MES` | --- | `SE(RESCISAO_ATRASADA; BASE; 0)` | cima | --- | CLT art. 477, § 8º |
+| `P070` | Bolsa de estágio | provento | 1350 | 00 / 11 / 00 | mensal | estagio | `DIAS_SALARIO` | `SALARIO` | --- | `SE(QTD = 30; BASE; BASE / 30 * QTD)` | cima | --- | Lei 11.788/2008 art. 12 |
+| `P071` | Recesso do estagiário | provento | 1350 | 00 / 11 / 00 | mensal, rescisão | estagio | `DIAS_RECESSO` | `SALARIO` | --- | `BASE / 30 * QTD` | cima | --- | Lei 11.788/2008 art. 13 |
+| `P072` | Pró-labore | provento | 3508 | 11 / 11 / 00 | mensal | pro_labore | --- | `SALARIO` | --- | `BASE` | cima | margem: soma | Lei 8.212/1991 art. 12, V, f |
+| `P073` | Serviço de autônomo | provento | 3501 | 11 / 11 / 00 | autônomo | autonomo | --- | --- | --- | `LANCADO('P073')` | cima | --- | Lei 8.212/1991 art. 12, V, g |
+| `P074` | Participação nos lucros ou resultados | provento | 1300 | 00 / 14 / 00 | plr | clt, intermitente, safrista | --- | --- | --- | `LANCADO('P074')` | cima | --- | Lei 10.101/2000 |
+| `D001` | Faltas | desconto | 9207 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DIAS_FALTA` | `REMUNERACAO_FIXA` | --- | `SE(UNIDADE_PAGAMENTO = 'mes'; BASE / 30 * QTD; 0)` | baixo | margem: subtrai | CLT art. 462 |
+| `D002` | Repouso perdido por falta | desconto | 9211 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `DSR_PERDIDOS_MES` | `REMUNERACAO_FIXA` | --- | `SE(UNIDADE_PAGAMENTO = 'mes'; BASE / 30 * QTD; 0)` | baixo | margem: subtrai | Lei 605/1949 art. 6º |
+| `D003` | Atrasos e saídas antecipadas | desconto | 9208 | 11 / 11 / 11 | mensal, rescisão | clt, intermitente, safrista | `HORAS_ATRASO` | `VALOR_HORA` | --- | `SE(UNIDADE_PAGAMENTO = 'mes'; BASE * QTD; 0)` | baixo | margem: subtrai | CLT art. 58 e 462 |
+| `D010` | INSS do empregado | desconto | 9201 | 31 / 41 / 00 | mensal, férias, rescisão | clt, intermitente, safrista, cargo_comissionado, temporario_administrativo | --- | `SOMA_CP(11; 21) + CP_NO_MES(11; 21)` | --- | `MAX(0; TABELA('inss_empregado'; BASE; OUTRAS_REMUNERACOES_TABELA; OUTRAS_REMUNERACOES_TETO) - V('D012') - NO_MES('D010') - NO_MES('D012'))` | cima | margem: subtrai | EC 103/2019 art. 28; Lei 8.212/1991 art. 20 |
+| `D011` | INSS do contribuinte individual | desconto | 9201 | 31 / 41 / 00 | mensal, autônomo | pro_labore, autonomo | --- | `SOMA_CP(11) + CP_NO_MES(11)` | `PARAM('inss_individual_percentual')` | `MAX(0; MIN(BASE; MAX(0; TETO('inss_empregado') - OUTRAS_REMUNERACOES_TETO)) * FATOR / 100 - NO_MES('D011'))` | cima | margem: subtrai | Lei 10.666/2003 art. 4º |
+| `D012` | INSS das férias | desconto | 9201 | 31 / 43 / 00 | mensal, férias | clt, intermitente, safrista, cargo_comissionado, temporario_administrativo | --- | `V('P020') + V('P021') + V('P115') + V('P116') + V('P117') - V('D107') - V('D108') + NO_MES('P020') + NO_MES('P021')` | --- | `MAX(0; TABELA('inss_empregado'; BASE; OUTRAS_REMUNERACOES_TABELA; OUTRAS_REMUNERACOES_TETO) - NO_MES('D012'))` | cima | margem: subtrai | Decreto 3.048/1999 art. 214, § 14 |
+| `D013` | INSS do 13º salário | desconto | 9201 | 32 / 42 / 00 | 13º 2ª, rescisão, mensal | clt, intermitente, safrista, cargo_comissionado, temporario_administrativo | --- | `SOMA_CP(12) + CP_NO_ANO(12)` | --- | `MAX(0; TABELA('inss_empregado'; BASE; 0; 0) - NO_ANO('D013'))` | cima | margem: subtrai | Lei 8.620/1993 art. 7º, § 2º |
+| `D014` | Provisão de INSS das férias do mês seguinte | desconto | 9205 | 00 / 43 / 00 | férias | clt, intermitente, safrista | --- | `V('P022')` | --- | `TABELA('inss_empregado'; BASE; 0; 0)` | cima | --- | Tabela 03 do eSocial |
+| `D015` | Imposto de renda | desconto | 9203 | 00 / 31 / 00 | mensal, adiantamento, rescisão, autônomo | todos | --- | `SOMA_IRRF(11) + IRRF_NO_MES(11)` | `SOMA_DEDUCAO(41; 46; 51; 61; 63) + DEDUCAO_NO_MES(41; 46; 51; 61; 63) + DEPENDENTES_IRRF * VALOR_DEPENDENTE` | `SE(RETEM_NESTA_FOLHA; MAX(0; IRRF('mensal'; BASE; FATOR) - NO_MES_PAGO('D015')); 0)` | próximo | margem: subtrai | Lei 7.713/1988; Lei 9.250/1995 art. 3º-A e 4º |
+| `D016` | Imposto de renda das férias | desconto | 9203 | 00 / 33 / 00 | mensal, férias | clt, intermitente, safrista, estatutario_efetivo, cargo_comissionado, temporario_administrativo | --- | `SOMA_IRRF(13)` | `SOMA_DEDUCAO(43; 48; 53; 65; 66) + DEPENDENTES_IRRF * VALOR_DEPENDENTE` | `IRRF('ferias'; MAX(0; BASE); FATOR)` | próximo | margem: subtrai | IN RFB 1.500/2014 art. 29, § 1º |
+| `D017` | Imposto de renda do 13º salário | desconto | 9203 | 00 / 32 / 00 | 13º 2ª, rescisão, mensal | clt, intermitente, safrista, estatutario_efetivo, cargo_comissionado, temporario_administrativo, inativo_estatutario | --- | `SOMA_IRRF(12) + IRRF_NO_ANO(12)` | `SOMA_DEDUCAO(42; 47; 52; 62; 64) + DEDUCAO_NO_ANO(42; 47; 52; 62; 64) + DEPENDENTES_IRRF * VALOR_DEPENDENTE` | `MAX(0; IRRF('decimo_terceiro'; BASE; FATOR) - NO_ANO('D017'))` | próximo | margem: subtrai | Lei 8.134/1990 art. 16 |
+| `D018` | Imposto de renda da participação nos lucros | desconto | 9203 | 00 / 34 / 00 | plr | clt, intermitente, safrista | --- | `SOMA_IRRF(14) + NO_ANO('P074')` | --- | `MAX(0; TABELA('irrf_plr'; BASE; 0; 0) - NO_ANO('D018'))` | próximo | --- | Lei 10.101/2000 art. 3º, §§ 5º a 7º |
+| `D020` | Desconto do adiantamento de salário | desconto | 9200 | 00 / 11 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `NO_MES('P035')` | cima | --- | CLT art. 462 |
+| `D021` | Desconto do adiantamento de férias | desconto | 9221 | 00 / 13 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `NO_ANTERIOR('P022')` | cima | --- | MOS S-1010, 23 |
+| `D022` | Desconto da primeira parcela do 13º | desconto | 9214 | 00 / 9 / 12 | 13º 2ª, rescisão | clt, intermitente, safrista | --- | --- | --- | `NO_ANO('P040')` | cima | margem: subtrai | Lei 4.749/1965 art. 1º e 3º |
+| `D030` | Vale-transporte, parte do empregado | desconto | 9216 | 00 / 9 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | `SALARIO_MES / 30 * DIAS_SALARIO` | `PARAM('vale_transporte_percentual')` | `MIN(BASE * FATOR / 100; CUSTO_VALE_TRANSPORTE)` | baixo | --- | Lei 7.418/1985 art. 4º, parágrafo único |
+| `D031` | Plano de saúde e odontológico, parte do empregado | desconto | 9219 | 00 / 67 / 00 | mensal, rescisão | todos | --- | --- | --- | `BENEFICIO_DESCONTO('saude')` | baixo | --- | Contrato do benefício |
+| `D032` | Alimentação pelo PAT, parte do empregado | desconto | 9241 | 00 / 9 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `BENEFICIO_DESCONTO('alimentacao')` | baixo | --- | Lei 6.321/1976 |
+| `D033` | Pensão alimentícia | desconto | 9213 | 00 / 51 / 00 | mensal, rescisão | todos | --- | `SOMA_IRRF(11)` | `SOMA_DEDUCAO(41)` | `PENSAO('mensal'; BASE; FATOR)` | baixo | margem: subtrai | Decisão judicial |
+| `D034` | Pensão alimentícia sobre o 13º | desconto | 9213 | 00 / 52 / 00 | 13º 2ª, rescisão | todos | --- | `SOMA_IRRF(12)` | `SOMA_DEDUCAO(42)` | `PENSAO('decimo_terceiro'; BASE; FATOR)` | baixo | margem: subtrai | Decisão judicial |
+| `D035` | Pensão alimentícia sobre as férias | desconto | 9213 | 00 / 53 / 00 | férias, mensal | todos | --- | `MAX(0; SOMA_IRRF(13))` | `SOMA_DEDUCAO(43)` | `PENSAO('ferias'; BASE; FATOR)` | baixo | margem: subtrai | Decisão judicial |
+| `D037` | Mensalidade sindical | desconto | 9231 | 00 / 9 / 00 | mensal | clt, intermitente, safrista, estatutario_efetivo, cargo_comissionado, temporario_administrativo, inativo_estatutario | --- | --- | --- | `LANCADO('D037')` | cima | --- | CLT art. 545 |
+| `D038` | Contribuição assistencial | desconto | 9232 | 00 / 9 / 00 | mensal | clt, intermitente, safrista | --- | --- | --- | `LANCADO('D038')` | cima | --- | Convenção coletiva |
+| `D039` | Empréstimo Crédito do Trabalhador | desconto | 9253 | 00 / 9 / 31 | mensal, rescisão | clt, intermitente, safrista, pro_labore | --- | `MAX(0; REMUNERACAO_DISPONIVEL())` | `PARAM('consignado_margem_percentual')` | `MIN(CONSIGNADO_PARCELA; BASE * FATOR / 100)` | baixo | --- | Lei 10.820/2003; documento 340 |
+| `D041` | Previdência complementar, parte do empregado | desconto | 9223 | 00 / 46 / 00 | mensal | todos | --- | --- | --- | `BENEFICIO_DESCONTO('previdencia')` | cima | --- | Lei 9.250/1995 art. 4º, V |
+| `D042` | Convênios (farmácia e outros) | desconto | 9258 | 00 / 9 / 00 | mensal, rescisão | todos | --- | --- | --- | `LANCADO('D042')` | cima | --- | CLT art. 462 |
+| `D043` | Desconto da insuficiência do mês anterior | desconto | 2930 | 00 / 9 / 00 | mensal, rescisão | todos | --- | --- | --- | `NO_ANTERIOR('P036')` | cima | --- | Tabela 03 do eSocial |
+| `D044` | Outros descontos | desconto | 9299 | 00 / 9 / 00 | mensal, rescisão | todos | --- | --- | --- | `LANCADO('D044')` | cima | --- | CLT art. 462 |
+| `D045` | Reserva da parcela do consignado, férias deste mês | desconto | 9299 | 00 / 9 / 00 | férias | clt, intermitente, safrista | --- | `SE(DIAS_FERIAS_SEGUINTE = 0; MAX(0; REMUNERACAO_DISPONIVEL()); 0)` | `PARAM('consignado_margem_percentual')` | `MIN(CONSIGNADO_PARCELA; BASE * FATOR / 100)` | baixo | --- | Documento 340, regra CN6 |
+| `D046` | Reserva da parcela do consignado, férias do mês seguinte | desconto | 9299 | 00 / 9 / 00 | férias | clt, intermitente, safrista | --- | `MAX(0; V('P022') - V('D014') - V('D016') - V('D035'))` | `PARAM('consignado_margem_percentual')` | `MIN(CONSIGNADO_PARCELA; BASE * FATOR / 100)` | baixo | --- | Documento 340, regra CN6 |
+| `D047` | Reserva da parcela do consignado, adiantamento de salário | desconto | 9299 | 00 / 9 / 00 | adiantamento | clt, intermitente, safrista | `V('P035') / SALARIO_MES` | `V('P035')` | `PARAM('consignado_margem_percentual')` | `MIN(CONSIGNADO_PARCELA * QTD; BASE * FATOR / 100)` | baixo | --- | Manual do Empregador 2.1, item 5.3; regra CN6 |
+| `D050` | Aviso-prévio não cumprido pelo empregado | desconto | 6901 | 00 / 9 / 00 | rescisão | clt, intermitente, safrista | `DIAS_AVISO_DESCONTADO` | `SALARIO_MES` | --- | `BASE / 30 * QTD` | baixo | margem: subtrai | CLT art. 487, § 2º |
+| `D051` | Indenização do contrato a prazo (art. 480) | desconto | 6904 | 00 / 9 / 00 | rescisão | clt, intermitente, safrista | `DIAS_ATE_O_TERMO` | `SALARIO_MES` | --- | `SE(QUEBRA_DO_PRAZO = 'empregado'; MIN(BASE / 30 * QTD / 2; LANCADO('D051')); 0)` | baixo | margem: subtrai | CLT art. 480 |
+| `I001` | FGTS do mês | informativa | 9908 | 00 / 9 / 00 | mensal, férias, rescisão | clt, intermitente, safrista | --- | `SOMA_FGTS(11; 21)` | `PARAM('fgts_percentual'; CATEGORIA)` | `MAX(0; BASE) * FATOR / 100` | cima | --- | Lei 8.036/1990 art. 15 |
+| `I002` | FGTS do 13º salário | informativa | 9908 | 00 / 9 / 00 | 13º 1ª, 13º 2ª, rescisão, mensal | clt, intermitente, safrista | --- | `SOMA_FGTS(12)` | `PARAM('fgts_percentual'; CATEGORIA)` | `MAX(0; BASE) * FATOR / 100` | cima | --- | Lei 8.036/1990 art. 15 |
+| `I003` | Desconto simplificado aplicado no mês | informativa | 9989 | 00 / 68 / 00 | mensal, rescisão, autônomo | todos | --- | `SOMA_IRRF(11) + IRRF_NO_MES(11)` | `SOMA_DEDUCAO(41; 46; 51; 61; 63) + DEDUCAO_NO_MES(41; 46; 51; 61; 63) + DEPENDENTES_IRRF * VALOR_DEPENDENTE` | `SE(BASE > 0 E DESCONTO_SIMPLIFICADO > FATOR; DESCONTO_SIMPLIFICADO; 0)` | cima | --- | Lei 9.250/1995 art. 4º, § 2º |
+| `I004` | Plano de saúde, valor total | informativa | 9911 | 00 / 9 / 00 | mensal, rescisão | todos | --- | --- | --- | `BENEFICIO_TOTAL('saude')` | cima | --- | MOS S-1010, 8.2 |
+| `I005` | Vale-transporte, valor total | informativa | 1810 | 00 / 9 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `CUSTO_VALE_TRANSPORTE` | cima | --- | MOS S-1010, 8.1 |
+| `I006` | Alimentação pelo PAT, valor total | informativa | 1806 | 00 / 9 / 00 | mensal, rescisão | clt, intermitente, safrista | --- | --- | --- | `BENEFICIO_TOTAL('alimentacao')` | cima | --- | MOS S-1010, 8.1 |
+| `I007` | Dedução do adicional de insalubridade da gestante ou lactante | informativa | 1202 | 51 / 9 / 00 | mensal, rescisão | clt, intermitente, safrista | `DIAS_INSALUBRIDADE_GESTANTE` | `V('P005')` | --- | `SE(DIAS_INSALUBRIDADE = 0; 0; BASE / DIAS_INSALUBRIDADE * QTD)` | cima | --- | CLT art. 394-A, § 2º; MOS S-1010, 10.1 |
+| `R011` | INSS da empresa no mês | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista, pro_labore, autonomo, cargo_comissionado, temporario_administrativo | --- | `CP_NO_MES(11; 12)` | `PERCENTUAL_INSS_EMPRESA` | `MAX(0; BASE) * FATOR / 100` | cima | --- | Lei 8.212/1991 art. 22, I e III |
+| `R012` | RAT no mês (alíquota × FAP) | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista, cargo_comissionado, temporario_administrativo | --- | `CP_NO_MES(11; 12)` | `PERCENTUAL_RAT` | `MAX(0; BASE) * FATOR / 100` | cima | --- | Lei 8.212/1991 art. 22, II |
+| `R013` | Terceiros no mês (Sesi, Senai, Sebrae, Incra e outros) | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista, cargo_comissionado, temporario_administrativo | --- | `CP_NO_MES(11; 12)` | `PERCENTUAL_TERCEIROS` | `MAX(0; BASE) * FATOR / 100` | cima | --- | Lei 11.457/2007 art. 3º |
+| `R014` | Adicional do RAT para aposentadoria especial | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | --- | `CP_NO_MES(11; 12)` | `PERCENTUAL_APOSENTADORIA_ESPECIAL` | `MAX(0; BASE) * FATOR / 100` | cima | --- | Lei 8.213/1991 art. 57, §§ 6º e 7º |
+| `R001` | Provisão de férias | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `MAX(0; BASE / 30 * QTD - SALDO_PROVISAO('ferias'))` | cima | --- | CLT art. 142 e 146 |
+| `R002` | Provisão de um terço das férias | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `MAX(0; BASE / 30 * QTD / 3 - SALDO_PROVISAO('terco_ferias'))` | cima | --- | CF art. 7º, XVII |
+| `R003` | Provisão dos encargos sobre férias (INSS da empresa, RAT e terceiros) | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | `PERCENTUAL_ENCARGOS_EMPRESA` | `MAX(0; BASE / 30 * QTD * 4 / 3 * FATOR / 100 - SALDO_PROVISAO('encargos_ferias'))` | cima | --- | Lei 8.212/1991 art. 22 |
+| `R004` | Provisão do FGTS sobre férias | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | `PARAM('fgts_percentual'; CATEGORIA)` | `MAX(0; BASE / 30 * QTD * 4 / 3 * FATOR / 100 - SALDO_PROVISAO('fgts_ferias'))` | cima | --- | Lei 8.036/1990 art. 15 |
+| `R005` | Provisão do 13º salário | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `AVOS_13_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_13` | --- | `MAX(0; BASE / 12 * QTD - SALDO_PROVISAO('decimo_terceiro'))` | cima | --- | Lei 4.090/1962 art. 1º |
+| `R006` | Provisão dos encargos sobre o 13º (INSS da empresa, RAT e terceiros) | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `AVOS_13_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_13` | `PERCENTUAL_ENCARGOS_EMPRESA` | `MAX(0; BASE / 12 * QTD * FATOR / 100 - SALDO_PROVISAO('encargos_13'))` | cima | --- | Lei 8.212/1991 art. 22 |
+| `R007` | Provisão do FGTS sobre o 13º | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `AVOS_13_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_13` | `PARAM('fgts_percentual'; CATEGORIA)` | `MAX(0; MAX(0; BASE / 12 * QTD * FATOR / 100 - NO_ANO('R207') - V('R207')) - SALDO_PROVISAO('fgts_13'))` | cima | --- | Lei 8.036/1990 art. 15 |
+| `R101` | Reversão da provisão de férias | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `MAX(0; SALDO_PROVISAO('ferias') - BASE / 30 * QTD)` | baixo | --- | Ajuste da R001 |
+| `R102` | Reversão da provisão de um terço | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | --- | `MAX(0; SALDO_PROVISAO('terco_ferias') - BASE / 30 * QTD / 3)` | baixo | --- | Ajuste da R002 |
+| `R103` | Reversão dos encargos sobre férias | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | `PERCENTUAL_ENCARGOS_EMPRESA` | `MAX(0; SALDO_PROVISAO('encargos_ferias') - BASE / 30 * QTD * 4 / 3 * FATOR / 100)` | baixo | --- | Ajuste da R003 |
+| `R104` | Reversão do FGTS sobre férias | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_FERIAS` | `PARAM('fgts_percentual'; CATEGORIA)` | `MAX(0; SALDO_PROVISAO('fgts_ferias') - BASE / 30 * QTD * 4 / 3 * FATOR / 100)` | baixo | --- | Ajuste da R004 |
+| `R105` | Reversão da provisão do 13º | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `AVOS_13_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_13` | --- | `MAX(0; SALDO_PROVISAO('decimo_terceiro') - BASE / 12 * QTD)` | baixo | --- | Ajuste da R005 |
+| `R106` | Reversão dos encargos sobre o 13º | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `AVOS_13_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_13` | `PERCENTUAL_ENCARGOS_EMPRESA` | `MAX(0; SALDO_PROVISAO('encargos_13') - BASE / 12 * QTD * FATOR / 100)` | baixo | --- | Ajuste da R006 |
+| `R107` | Reversão do FGTS sobre o 13º | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | `AVOS_13_DEVIDOS` | `REMUNERACAO_FIXA + MEDIA_13` | `PARAM('fgts_percentual'; CATEGORIA)` | `MAX(0; SALDO_PROVISAO('fgts_13') - MAX(0; BASE / 12 * QTD * FATOR / 100 - NO_ANO('R207') - V('R207')))` | baixo | --- | Ajuste da R007 |
+| `R203` | Baixa dos encargos sobre férias pagas | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | --- | `BASE_BAIXA('encargos_ferias')` | `PERCENTUAL_ENCARGOS_EMPRESA` | `BASE * FATOR / 100` | cima | --- | Lei 8.212/1991 art. 22 |
+| `R204` | Baixa do FGTS sobre férias pagas | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | --- | `BASE_BAIXA('fgts_ferias')` | `PARAM('fgts_percentual'; CATEGORIA)` | `BASE * FATOR / 100` | cima | --- | Lei 8.036/1990 art. 15 |
+| `R206` | Baixa dos encargos sobre o 13º pago | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | --- | `BASE_BAIXA('encargos_13')` | `PERCENTUAL_ENCARGOS_EMPRESA` | `BASE * FATOR / 100` | cima | --- | Lei 8.212/1991 art. 22 |
+| `R207` | Baixa do FGTS sobre o 13º pago | custo_empresa | --- | --- / --- / --- | custo | clt, intermitente, safrista | --- | `BASE_BAIXA('fgts_13')` | `PARAM('fgts_percentual'; CATEGORIA)` | `BASE * FATOR / 100` | cima | --- | Lei 8.036/1990 art. 15 |
+
+46.7. Carga das tabelas progressivas e do imposto (provisória)
+
+| **Tabela** | **Método** | **Ordem** | **De** | **Até** | **Alíquota** | **Parcela a deduzir** | **Início** | **Ato** |
+|---|---|---|---|---|---|---|---|---|
+| `inss_empregado` | faixa_marginal | 1 | 0 | 1621,00 | 7,5 | --- | 01/01/2026 | Portaria Interministerial MPS/MF 13/2026 |
+| `inss_empregado` | faixa_marginal | 2 | 1621,00 | 2902,84 | 9 | --- | 01/01/2026 | Portaria Interministerial MPS/MF 13/2026 |
+| `inss_empregado` | faixa_marginal | 3 | 2902,84 | 4354,27 | 12 | --- | 01/01/2026 | Portaria Interministerial MPS/MF 13/2026 |
+| `inss_empregado` | faixa_marginal | 4 | 4354,27 | 8475,55 | 14 | --- | 01/01/2026 | Portaria Interministerial MPS/MF 13/2026 |
+| `irrf_mensal` | aliquota_parcela_deduzir | 1 | 0 | 2428,80 | 0 | 0 | 01/05/2025 | MP 1.294/2025; Lei 15.191/2025 |
+| `irrf_mensal` | aliquota_parcela_deduzir | 2 | 2428,81 | 2826,65 | 7,5 | 182,16 | 01/05/2025 | MP 1.294/2025; Lei 15.191/2025 |
+| `irrf_mensal` | aliquota_parcela_deduzir | 3 | 2826,66 | 3751,05 | 15 | 394,16 | 01/05/2025 | MP 1.294/2025; Lei 15.191/2025 |
+| `irrf_mensal` | aliquota_parcela_deduzir | 4 | 3751,06 | 4664,68 | 22,5 | 675,49 | 01/05/2025 | MP 1.294/2025; Lei 15.191/2025 |
+| `irrf_mensal` | aliquota_parcela_deduzir | 5 | 4664,69 | --- | 27,5 | 908,73 | 01/05/2025 | MP 1.294/2025; Lei 15.191/2025 |
+| `irrf_plr` | aliquota_parcela_deduzir | 1 | 0 | 8214,40 | 0 | 0 | 01/05/2025 | Tabela divulgada pela Receita em 12/09/2025 |
+| `irrf_plr` | aliquota_parcela_deduzir | 2 | 8214,41 | 9922,28 | 7,5 | 616,08 | 01/05/2025 | Tabela divulgada pela Receita em 12/09/2025 |
+| `irrf_plr` | aliquota_parcela_deduzir | 3 | 9922,29 | 13167,00 | 15 | 1360,25 | 01/05/2025 | Tabela divulgada pela Receita em 12/09/2025 |
+| `irrf_plr` | aliquota_parcela_deduzir | 4 | 13167,01 | 16380,38 | 22,5 | 2347,78 | 01/05/2025 | Tabela divulgada pela Receita em 12/09/2025 |
+| `irrf_plr` | aliquota_parcela_deduzir | 5 | 16380,39 | --- | 27,5 | 3166,80 | 01/05/2025 | Tabela divulgada pela Receita em 12/09/2025 |
+
+`Cad_Rh_Parametro_Irrf`, a partir de 01/01/2026 (Lei 15.270/2025): desconto simplificado 607,20; dependente 189,59; redução total até 5.000,00 e parcial até 7.350,00; parte fixa 978,62; coeficiente 0,133145; `Simplificado_Ferias`, `Simplificado_Decimo`, `Reducao_Ferias` e `Reducao_Decimo` verdadeiros (C398 e C399; revisão 93, documento 345: o do 13º era falso). `Cad_Rh_Salario_Minimo`: 1.621,00 em 2026.
+
+46.8. Carga de `Cad_Rh_Codigo_Incidencia`
+
+As descrições são as do S-1010 e da Tabela 21 do eSocial (NT 08/2026). Só os códigos em vigor.
+
+| **Tributo** | **Incide** | **Códigos** |
+|---|---|---|
+| contribuicao_previdenciaria | sim | 11, 12, 13, 14, 15, 16, 21, 22, 23, 24, 25, 26, 27, 28 |
+| contribuicao_previdenciaria | não | 00, 01, 31, 32, 34, 35, 51, 91, 92, 93, 94, 95, 96, 97, 98 |
+| fgts | sim | 11, 12, 21 |
+| fgts | não | 00, 31, 91, 92, 93 |
+| contribuicao_rpps (revisão 97) | sim | 11, 12 |
+| contribuicao_rpps (revisão 97) | não | 00, 31, 32, 91, 92 |
+| irrf | sim | 11, 12, 13, 14 |
+| irrf | não | 9, 31, 32, 33, 34, 41, 42, 43, 46, 47, 48, 51, 52, 53, 54, 61, 62, 63, 64, 65, 66, 67, 68, 70, 71, 72, 73, 74, 75, 76, 77, 79, 700, 701, 702, 703, 704, 9011, 9012, 9013, 9014, 9031, 9032, 9033, 9034, 9041, 9042, 9043, 9046, 9047, 9048, 9051, 9052, 9053, 9831, 9832, 9833, 9834 |
+
+46.9. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Rh_Verba_Tipo_Folha`, `Mov_Rh_Folha_Lancamento`, `Cad_Rh_Folha_Caso_Teste`, `Cad_Rh_Folha_Caso_Teste_Dado` e `Mov_Rh_Folha_Simulacao` | **entidades novas** |
+| `Cad_Rh_Verba` | `ID_Empresa` opcional (vazio = modelo); **campos novos** `Formula_Quantidade`, `Formula_Base`, `Formula_Fator`, `Arredondamento`, `Compoe_Remuneracao_Fixa`, `Consome_Provisao`, `ID_Verba_Modelo`, `Segue_Modelo` e `Modelo_Conferido_Ate`; tipo novo `custo_empresa`, sem natureza nem incidência; o código não se repete na mesma empresa e data |
+| `Cad_Rh_Codigo_Incidencia` | `Codigo` com 4 posições; a identidade é o tributo mais o código |
+| `Mov_Rh_Folha_Apuracao` | valores novos de `Tipo_Folha`: `adiantamento_salarial` e `custo_empresa`; o primeiro vale também na folha externa (2 entidades) |
+| `Cad_Rh_Parametro_Irrf` | **campos novos** `Simplificado_Ferias`, `Simplificado_Decimo`, `Reducao_Ferias` e `Reducao_Decimo` |
+| `Cad_Rh_Pensao_Alimenticia` | base nova `remuneracao_liquida` |
+| `Mov_Rh_Ferias_Gozo` | **campos novos** `Data_Pedido_Abono` e `ID_Apuracao_Ferias` |
+| `Cad_Rh_Lotacao_Tributaria` | **campo novo** `Percentual_Terceiros` |
+
+47\. Anexo --- Documentos 344 e 345: pagamento do trabalhador (S-1210), fechamento do mês e escolhas do contador (revisão 93)
+
+Revisão 93 do dicionário (documentos 344 e 345).
+
+47.1. Entidades novas
+
+Mov_Rh_Pagamento_Mes
+
+Tudo o que a empresa pagou a uma pessoa num mês: um S-1210 por CPF. O mês é o do pagamento, não o da folha.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Participante, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pagamento_Mes** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | O declarante. |
+| **ID_Participante** | *referência (Cad_Participante)* | O trabalhador ou o beneficiário (cpfBenef). |
+| **Competencia** | *competência* | perApur: o mês em que o dinheiro foi pago. |
+| **Situacao** | *enumeração {aberto, conferido, liberado}* | liberado: o evento pode sair. |
+
+Mov_Rh_Pagamento_Demonstrativo
+
+Cada demonstrativo pago no mês (infoPgto).
+
+*Vigência: não.*
+
+*Único: (ID_Pagamento_Mes, ID_Demonstrativo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pagamento_Demonstrativo** | *identificador* | --- |
+| **ID_Pagamento_Mes** | *referência (Mov_Rh_Pagamento_Mes)* | --- |
+| **ID_Demonstrativo** | *referência (Mov_Rh_Demonstrativo)* | ideDmDev. O tipo do pagamento (tpPgto) e o mês de origem (perRef) saem da folha do demonstrativo. |
+| **Data_Pagamento** | *data* | dtPgto: o dia em que o banco pagou, e não o dia do processamento (PG3). |
+| **Valor_Liquido** | *número* | vrLiq: vencimentos menos descontos do demonstrativo. Zero é aceito; negativo, não. |
+| **Sem_Pagamento** | *booleano* | Líquido zero: a data é a do vencimento (PG4). |
+
+Mov_Rh_Pagamento_Complemento
+
+As informações de imposto do mês (infoIRComplem), que substituem a DIRF. Em janeiro, pode haver outra para corrigir cada mês do ano anterior.
+
+*Vigência: não.*
+
+*Único: (ID_Pagamento_Mes, Competencia_Ajuste).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Complemento** | *identificador* | --- |
+| **ID_Pagamento_Mes** | *referência (Mov_Rh_Pagamento_Mes)* | --- |
+| **Competencia_Ajuste** | *competência, opcional* | perRefAjuste: o mês do ano anterior que está sendo corrigido. Vazia: o próprio mês. |
+| **ID_Evento_Original** | *referência (Mov_Esocial_Evento), opcional* | nrRec1210Orig: o S-1210 corrigido. Obrigatório com a competência de ajuste. |
+| **ID_Isencao_Molestia** | *referência (Cad_Rh_Isencao_Molestia_Grave), opcional* | dtLaudo. |
+
+Mov_Rh_Pagamento_Irrf
+
+O imposto do mês por código de receita (infoIRCR).
+
+*Vigência: não.*
+
+*Único: (ID_Complemento, Codigo_Receita).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pagamento_Irrf** | *identificador* | --- |
+| **ID_Complemento** | *referência (Mov_Rh_Pagamento_Complemento)* | --- |
+| **Codigo_Receita** | *código (6)* | tpCR: 056107 salário, 13º e férias; 058806 sem vínculo; 353301 aposentadoria; 356201 lucros; 188901 rendimento acumulado; 047301 exterior. |
+
+Mov_Rh_Pagamento_Deducao_Dependente
+
+A dedução de cada dependente (dedDepen).
+
+*Vigência: não.*
+
+*Único: (ID_Pagamento_Irrf, Tipo_Rendimento, ID_Dependente).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Deducao_Dependente** | *identificador* | --- |
+| **ID_Pagamento_Irrf** | *referência (Mov_Rh_Pagamento_Irrf)* | --- |
+| **Tipo_Rendimento** | *enumeração {mensal, decimo_terceiro, ferias}* | tpRend 11, 12 e 13. |
+| **ID_Dependente** | *referência (Cad_Participante_Dependente)* | cpfDep. |
+| **Valor_Deducao** | *número* | vlrDedDep: até o valor por dependente da lei. Vai mesmo quando a folha usou o desconto simplificado (PG7). |
+
+Mov_Rh_Pagamento_Pensao
+
+A pensão alimentícia de cada pensionista (penAlim).
+
+*Vigência: não.*
+
+*Único: (ID_Pagamento_Irrf, Tipo_Rendimento, ID_Pensao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pagamento_Pensao** | *identificador* | --- |
+| **ID_Pagamento_Irrf** | *referência (Mov_Rh_Pagamento_Irrf)* | --- |
+| **Tipo_Rendimento** | *enumeração {mensal, decimo_terceiro, ferias, plr, rendimento_acumulado, isento}* | tpRend 11, 12, 13, 14, 18 e 79. |
+| **ID_Pensao** | *referência (Cad_Rh_Pensao_Alimenticia)* | O CPF é o do pensionista, mesmo quando outro recebe o dinheiro. |
+| **Valor_Pensao** | *número* | vlrDedPenAlim. |
+
+Mov_Rh_Pagamento_Previdencia
+
+A previdência complementar descontada (previdCompl).
+
+*Vigência: não.*
+
+*Único: (ID_Pagamento_Irrf, Tipo_Previdencia, ID_Participante_Entidade).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pagamento_Previdencia** | *identificador* | --- |
+| **ID_Pagamento_Irrf** | *referência (Mov_Rh_Pagamento_Irrf)* | --- |
+| **Tipo_Previdencia** | *enumeração {privada, fapi, servidor_publico}* | tpPrev 1, 2 e 3. |
+| **ID_Participante_Entidade** | *referência (Cad_Participante)* | cnpjEntidPC. |
+| **Valor_Deducao** | *número, opcional* | vlrDedPC. |
+| **Valor_Deducao_13** | *número, opcional* | vlrDedPC13. Um dos dois é obrigatório. |
+| **Valor_Patrocinador** | *número, opcional* | vlrPatrocFunp: a parte do órgão. Só no servidor público. |
+| **Valor_Patrocinador_13** | *número, opcional* | vlrPatrocFunp13. |
+
+Mov_Rh_Pagamento_Retencao_Suspensa
+
+O imposto que deixou de ser retido por decisão, ou foi depositado em juízo (infoProcRet e infoValores).
+
+*Vigência: não.*
+
+*Único: (ID_Pagamento_Irrf, ID_Processo_Suspensao, Indicador_Apuracao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Retencao_Suspensa** | *identificador* | --- |
+| **ID_Pagamento_Irrf** | *referência (Mov_Rh_Pagamento_Irrf)* | --- |
+| **ID_Processo_Suspensao** | *referência (Mov_Processo_Suspensao)* | tpProcRet, nrProcRet e codSusp, do cadastro do Jurídico. |
+| **Indicador_Apuracao** | *enumeração {mensal, anual_decimo_terceiro}* | indApuracao. |
+| **Valor_Nao_Retido** | *número, opcional* | vlrNRetido. |
+| **Valor_Deposito_Judicial** | *número, opcional* | vlrDepJud. Só quando a suspensão tem depósito. |
+| **Valor_Compensado_Ano_Calendario** | *número, opcional* | vlrCmpAnoCal. Só em processo judicial. |
+| **Valor_Compensado_Ano_Anterior** | *número, opcional* | vlrCmpAnoAnt. Só em processo judicial. |
+| **Valor_Rendimento_Suspenso** | *número, opcional* | vlrRendSusp. |
+
+Mov_Rh_Pagamento_Deducao_Suspensa
+
+As deduções que a decisão deixou suspensas (dedSusp e benefPen).
+
+*Vigência: não.*
+
+*Único: (ID_Retencao_Suspensa, Tipo_Deducao, ID_Participante_Entidade, ID_Participante_Beneficiario).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Deducao_Suspensa** | *identificador* | --- |
+| **ID_Retencao_Suspensa** | *referência (Mov_Rh_Pagamento_Retencao_Suspensa)* | --- |
+| **Tipo_Deducao** | *enumeração {previdencia_oficial, previdencia_privada, fapi, previdencia_servidor, pensao_alimenticia, dependentes}* | indTpDeducao 1, 2, 3, 4, 5 e 7. |
+| **ID_Participante_Entidade** | *referência (Cad_Participante), opcional* | cnpjEntidPC. Obrigatória nas previdências complementares. |
+| **ID_Participante_Beneficiario** | *referência (Cad_Participante), opcional* | O dependente ou o pensionista. O total do evento é a soma das linhas. |
+| **Valor_Deducao_Suspensa** | *número, opcional* | vlrDedSusp ou vlrDepenSusp. |
+| **Valor_Patrocinador** | *número, opcional* | vlrPatrocFunp. Só no servidor público. |
+
+Mov_Rh_Pagamento_Plano_Saude
+
+O que foi descontado de plano de saúde no mês, do titular e de cada dependente (planSaude e infoDepSau).
+
+*Vigência: não.*
+
+*Único: (ID_Complemento, ID_Participante_Operadora, Registro_Ans, ID_Dependente).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pagamento_Plano_Saude** | *identificador* | --- |
+| **ID_Complemento** | *referência (Mov_Rh_Pagamento_Complemento)* | --- |
+| **ID_Participante_Operadora** | *referência (Cad_Participante)* | cnpjOper. |
+| **Registro_Ans** | *código (6), opcional* | regANS. |
+| **ID_Dependente** | *referência (Cad_Participante_Dependente), opcional* | Vazio: o titular. |
+| **Valor_Saude** | *número* | Mensalidade e coparticipação somadas. A do titular pode ser zero quando há dependente. |
+
+Mov_Rh_Reembolso_Saude
+
+O reembolso de despesa médica ou de plano de saúde que a empresa pagou ao trabalhador (infoReembMed).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Reembolso_Saude** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Competencia** | *competência* | O mês em que foi pago. |
+| **ID_Origem_Reembolso** | *referência (Cad_Classe_Sistema, domínio = origem_reembolso_saude)* | indOrgReemb: 1 operadora, 2 benefício da empresa, 3 plano contratado pelo trabalhador. |
+| **ID_Participante_Operadora** | *referência (Cad_Participante), opcional* | Obrigatória quando a origem é a operadora. |
+| **Registro_Ans** | *código (6), opcional* | regANS. |
+| **ID_Dependente** | *referência (Cad_Participante_Dependente), opcional* | Vazio: despesa do titular. |
+| **ID_Participante_Prestador** | *referência (Cad_Participante), opcional* | Médico, clínica ou hospital. Obrigatório nas origens 1 e 2. |
+| **Valor_Reembolso** | *número, opcional* | vlrReemb: despesa do ano. |
+| **Valor_Reembolso_Anos_Anteriores** | *número, opcional* | vlrReembAnt. Um dos dois é obrigatório. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O recibo. |
+
+Cad_Rh_Residencia_Fiscal_Exterior
+
+O trabalhador que mora em outro país para o fisco (paisResidExt e infoPgtoExt). O número fiscal estrangeiro vem dos documentos do participante.
+
+*Vigência: sim.*
+
+*Único: (ID_Participante, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Residencia_Fiscal** | *identificador* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **ID_Pais** | *referência (Cad_Pais)* | Qualquer um, menos o Brasil. |
+| **ID_Forma_Tributacao** | *referência (Cad_Classe_Sistema, domínio = forma_tributacao_exterior)* | frmTribut (Tabela 30). |
+| **ID_Endereco** | *referência (Cad_Participante_Endereco), opcional* | endExt. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Isencao_Molestia_Grave
+
+O laudo que isenta de imposto a aposentadoria ou a pensão. Dado de saúde: só RH autorizado vê.
+
+*Vigência: sim.*
+
+*Único: (ID_Participante, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Isencao_Molestia** | *identificador* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | O aposentado ou pensionista. |
+| **Data_Laudo** | *data* | dtLaudo. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O laudo, em classe de documento sensível. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Esocial_Fechamento
+
+O fechamento do mês no eSocial (S-1299) e a reabertura (S-1298). Cada fechamento é uma linha; reabrir e fechar de novo cria outra.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Indicador_Apuracao, Competencia, Ano_Referencia, Numero_Fechamento).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fechamento** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Indicador_Apuracao** | *enumeração {mensal, anual_13o}* | --- |
+| **Competencia** | *competência, opcional* | perApur mensal. |
+| **Ano_Referencia** | *número, opcional* | perApur anual, no 13º. Exatamente um dos dois. |
+| **Numero_Fechamento** | *número* | 1 no primeiro. |
+| **Transmite_Dctfweb** | *booleano* | transDCTFWeb. |
+| **Situacao** | *enumeração {em_preparo, enviado, fechado, com_erro, reaberto}* | --- |
+| **Motivo_Reabertura** | *texto (255), opcional* | Obrigatório ao reabrir. |
+| **ID_Usuario_Reabertura** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Hora_Reabertura** | *data/hora, opcional* | --- |
+
+Cad_Rh_Parametro_Contabil_Folha
+
+Como o contador de cada empresa quer lançar o que é pago antes da hora. As contas continuam no Motor de Regras.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Parametro_Contabil** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Primeira_Parcela_13** | *enumeração {adiantamento, baixa_da_provisao}* | A primeira parcela do 13º paga em novembro. |
+| **Primeira_Parcela_13_Nas_Ferias** | *enumeração {adiantamento, baixa_da_provisao}* | A primeira parcela paga junto com as férias. |
+| **Ferias_Do_Mes_Seguinte** | *enumeração {adiantamento, baixa_da_provisao}* | As férias pagas num mês e gozadas no outro. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+47.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **PG1** | Um S-1210 por CPF e mês de pagamento, até o dia 15 do mês seguinte. Se cair em dia não útil, passa para o próximo |
+| **PG2** | Só sai depois de o eSocial aceitar a remuneração ou a rescisão que ele paga |
+| **PG3** | A data é a do **dia em que o banco pagou**. Na baixa manual, a data informada. Nunca a do processamento |
+| **PG4** | Líquido zero também vai, quando há rendimento ou imposto, com a data do vencimento |
+| **PG5** | O líquido do demonstrativo tem de ser igual ao dos títulos dele. Diferença não sai |
+| **PG6** | Cada demonstrativo aparece uma vez só. Pagamento em duas datas exige dois demonstrativos, como já diz a VF3 |
+| **PG7** | Dependentes, pensão e previdência vão **mesmo quando a folha usou o desconto simplificado** |
+| **PG8** | Plano de saúde: mensalidade mais coparticipação, separadas por pessoa |
+| **PG9** | O imposto é do mês do pagamento. Se a data mudar de mês, a folha recalcula antes |
+| **PG10** | Pagamento devolvido pelo banco sai do mês. Se o evento já foi, o ERP retifica |
+| **PG11** | Para corrigir um demonstrativo já pago: tira-se do S-1210, corrige-se a remuneração e envia-se de novo. Só acrescentar demonstrativo dispensa isso, desde a folha de 09/2025 |
+| **PG12** | Em janeiro, o próprio S-1210 corrige as informações de imposto de qualquer mês do ano anterior. Vai tudo de novo, não só o que mudou |
+| **PG13** | Falecido: o que a família recebe vai pela EFD-Reinf. O depósito em juízo em nome dele vai no S-1210 |
+| **PG14** | Pago a quem já saiu: lucros, diferença de convenção e quarentena seguem a remuneração, como manda o manual. O resto vai pela EFD-Reinf (C407) |
+| **FM1** | O mês só fecha com todos os eventos aceitos. Antes, o ERP mostra quem está ativo e sem remuneração |
+| **FM2** | Mês fechado só muda com reabertura, com motivo e nome de quem pediu. Cada fechamento fica guardado |
+| **FM3** | Prazo: dia 15 do mês seguinte. A folha do 13º fecha até 20 de dezembro e, em dia não útil, **antecipa** |
+| **FM4** | Mês sem movimento só se informa na primeira competência do ano em que acontece |
+| **CT1** | A empresa escolhe, com vigência, entre **adiantamento** e **baixa da provisão** na primeira parcela do 13º, na parcela paga nas férias e nas férias do mês seguinte. A despesa do mês é a mesma nas duas formas. Toda empresa começa em «adiantamento» |
+| **CT2** | Se o valor pago é maior que a provisão, baixa até o saldo, e o resto fica em adiantamento até a provisão alcançar |
+| **CT3** | O prêmio exige o critério de desempenho escrito, em documento anexado. Sem ele, ou se o prêmio vem de contrato ou convenção, o ERP sugere a verba de gratificação, que tem INSS e FGTS |
+| **CT4** | O desconto simplificado do imposto de renda vale também no 13º |
+
+As regras FM1 a FM4 são as FE1 a FE4 do documento 344. O nome mudou porque `FE1` já existe neste arquivo, seção 37.
+
+47.3. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| As 15 entidades da seção 47.1 | **entidades novas** |
+| `Cad_Rh_Beneficio` | **campos novos** `Registro_Ans` e `Tipo_Previdencia` |
+| `Mov_Rh_Beneficio_Adesao_Dependente` | **campos novos** `Data_Inicio` e `Data_Fim` |
+| `Mov_Rh_Folha_Lancamento` | **campos novos** `ID_Dependente` e `ID_Adesao` |
+| `Mov_Rh_Consignado_Parcela` | **campos novos** `Valor_Reservado_Adiantamento`, `Parcela_Do_Mes_Anterior`, `Data_Repasse` e `Valor_Encargos_Atraso` |
+| `Mov_Esocial_Evento` | origens novas `mov_rh_pagamento_mes` (S-1210) e `mov_esocial_fechamento` (S-1299 e S-1298) |
+| Carga de `Cad_Rh_Verba` | entra a `D047`; mudam a `P037` (natureza 1629), a `P059`, a `P072`, a `D011`, a `D039`, a `D050` e a `D051` |
+| Carga de `Cad_Rh_Parametro_Irrf` | `Simplificado_Decimo` passa a verdadeiro |
+
+**A conferir:** o pró-labore do diretor da categoria 721 tem FGTS, e a verba `P072` não tem essa incidência. A empresa que tiver esse caso cria a própria verba.
+
+
+48\. Anexo --- Documento 355: trabalhador sem vínculo e segurança do trabalho (revisão 96)
+
+Revisão 96 do dicionário (documento 355).
+
+48.1. Trabalhador sem vínculo de emprego (S-2300, S-2306 e S-2399)
+
+Cad_Rh_Categoria_Esocial_Regra
+
+O que cada categoria de trabalhador pede ao eSocial: qual evento abre o contrato, quais grupos vão nele e se a segurança do trabalho se aplica.
+
+*Vigência: sim.*
+
+*Único: (ID_Categoria_Esocial, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Categoria_Regra** | *identificador* | --- |
+| **ID_Categoria_Esocial** | *referência (Cad_Classe_Sistema, domínio = categoria_trabalhador_esocial)* | Tabela 01. |
+| **Evento_Inicio** | *enumeração {s2200, s2300_obrigatorio, s2300_se_remunerado, s2300_opcional, sem_evento}* | s2300_se_remunerado: conselheiro, dirigente sindical, sócio e associado eleito só vão quando a empresa os paga. |
+| **Grupo_Complementar** | *enumeração {nenhum, estagio, dirigente_sindical, cedido_ou_conselho, mandato_eletivo}* | O grupo próprio da categoria no S-2300. |
+| **Cargo** | *enumeração {obrigatorio, opcional}* | --- |
+| **Remuneracao_Contratual** | *enumeração {obrigatoria, opcional}* | Obrigatória em 721, 722, 771 e 906. |
+| **Natureza_Atividade** | *enumeração {obrigatoria, opcional, proibida}* | Urbana ou rural. |
+| **Exige_Opcao_Fgts** | *booleano* | Só na categoria 721. |
+| **Envia_Cat** | *booleano* | S-2210. |
+| **Envia_Exame_Ocupacional** | *booleano* | S-2220. |
+| **Envia_Exposicao** | *booleano* | S-2240. |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Vinculo_Estagio
+
+Os dados do estágio (infoEstagiario do S-2300) e do termo de compromisso. O prazo fica em Cad_Vinculo_Contrato, a bolsa no salário e as horas no horário contratual.
+
+*Vigência: sim.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Vinculo_Estagio** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Natureza_Estagio** | *enumeração {obrigatorio, nao_obrigatorio}* | natEstagio. No não obrigatório, bolsa e auxílio-transporte são devidos (Lei 11.788, art. 12). |
+| **Nivel_Estagio** | *enumeração {fundamental, medio, formacao_profissional, superior, especial, mae_social}, opcional* | nivEstagio. Vazio só no serviço civil voluntário. |
+| **Area_Atuacao** | *texto (100), opcional* | areaAtuacao. |
+| **Numero_Apolice** | *código (30), opcional* | nrApol: o seguro contra acidentes pessoais é obrigatório (art. 9º, IV). |
+| **Seguro_Pago_Pela_Escola** | *booleano* | Só no estágio obrigatório. Padrão falso. |
+| **ID_Participante_Instituicao_Ensino** | *referência (Cad_Participante)* | instEnsino. Sem CNPJ, vão o nome e o endereço do cadastro. |
+| **ID_Vinculo_Supervisor** | *referência (Cad_Vinculo_Emprego), opcional* | supervisorEstagio: até 10 estagiários por supervisor (art. 9º, III). |
+| **Professor_Orientador** | *texto (70), opcional* | Da escola. |
+| **Curso_Alterna_Teoria_Pratica** | *booleano* | Permite até 40 horas por semana sem aula presencial (art. 10, § 1º). Padrão falso. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O termo de compromisso assinado pelos três. Sem ele, o ERP avisa. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Estagio_Acompanhamento
+
+O que a lei manda fazer durante o estágio: relatório a cada seis meses, recesso de 30 dias por ano e termo de realização na saída.
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo, Tipo_Acompanhamento, Data_Prevista).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Estagio_Acompanhamento** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Tipo_Acompanhamento** | *enumeração {relatorio, recesso, termo_realizacao}* | Arts. 9º, V e VII, e 13. |
+| **Data_Prevista** | *data* | O ERP calcula e avisa. |
+| **Data_Realizada** | *data, opcional* | No recesso, o primeiro dia. |
+| **Dias_Recesso** | *número, opcional* | Só no recesso: 30 por ano, ou proporcional. |
+| **Recesso_Remunerado** | *booleano, opcional* | Verdadeiro quando há bolsa. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Cad_Vinculo_Origem_Externa
+
+O vínculo de origem de quem veio de outro empregador: dirigente sindical, trabalhador cedido, servidor em conselho ou em mandato eletivo.
+
+*Vigência: sim.*
+
+*Único: (ID_Vinculo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Vinculo_Origem_Externa** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Tipo_Origem** | *enumeração {dirigente_sindical, cedido_ou_conselho, mandato_eletivo}* | Qual grupo do S-2300. |
+| **ID_Categoria_Origem** | *referência (Cad_Classe_Sistema, domínio = categoria_trabalhador_esocial)* | categOrig. |
+| **ID_Participante_Origem** | *referência (Cad_Participante), opcional* | nrInsc, cnpjCednt ou cnpjOrig. Vazio só no dirigente que não é empregado, servidor, avulso nem diretor com FGTS. |
+| **Matricula_Origem** | *código (30), opcional* | matricOrig ou matricCed. |
+| **Data_Admissao_Origem** | *data, opcional* | dtAdmOrig, dtAdmCed ou dtExercOrig. |
+| **Regime_Trabalhista_Origem** | *enumeração {clt, estatutario}, opcional* | tpRegTrab. |
+| **ID_Regime_Previdenciario_Origem** | *referência (Cad_Classe_Sistema, domínio = regime_previdenciario)* | tpRegPrev. É o único dado que o S-2306 altera, com a opção abaixo. |
+| **Optou_Remuneracao_Cargo** | *booleano, opcional* | indRemunCargo: só no mandato de prefeito, vice-prefeito ou vereador. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+48.2. Segurança e saúde no trabalho (S-2210, S-2220, S-2221 e S-2240)
+
+Cad_Rh_Profissional_Sst
+
+Médico, dentista, engenheiro ou técnico que assina atestado, exame, laudo ou programa.
+
+*Vigência: não.*
+
+*Único: (Orgao_Classe, Numero_Registro, ID_Estado).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Profissional_Sst** | *identificador* | --- |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | Quando é empregado ou fornecedor. |
+| **Nome** | *texto (70)* | --- |
+| **Cpf** | *CPF, opcional* | Obrigatório no responsável pelos registros ambientais. |
+| **Orgao_Classe** | *enumeração {crm, cro, rms, crea, outro}* | --- |
+| **Descricao_Orgao** | *texto (20), opcional* | Só em outro. |
+| **Numero_Registro** | *código (14)* | --- |
+| **ID_Estado** | *referência (Cad_Estado), opcional* | Vazio só no RMS. |
+
+Cad_Rh_Programa_Sst
+
+Os programas e laudos: gerenciamento de riscos (PGR), controle médico (PCMSO), condições ambientais (LTCAT), ergonomia (AEP) ou a declaração de que não há risco.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Estabelecimento_Esocial, Tipo_Programa, ID_Participante_Contratada, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Sst** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Estabelecimento_Esocial** | *referência (Cad_Rh_Estabelecimento_Esocial), opcional* | Vazio: vale para todos. |
+| **Tipo_Programa** | *enumeração {pgr, pcmso, ltcat, ergonomia, laudo_insalubridade, laudo_periculosidade, emergencia, declaracao_sem_risco}* | A insalubridade e a periculosidade saem dos laudos próprios, e não do PGR (NR-1, 1.5.2). |
+| **ID_Participante_Contratada** | *referência (Cad_Participante), opcional* | Quando se usa o programa da empresa contratada que trabalha no local (NR-1, 1.5.8.1). |
+| **Tem_Certificacao_Sst** | *booleano* | Verdadeiro: a revisão do PGR passa de 2 para 3 anos. Padrão falso. |
+| **ID_Profissional_Responsavel** | *referência (Cad_Rh_Profissional_Sst), opcional* | No PCMSO, o médico coordenador (respMonit). |
+| **Data_Emissao** | *data* | --- |
+| **Data_Proxima_Revisao** | *data, opcional* | O ERP avisa antes. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Programa_Sst_Responsavel
+
+Quem elaborou o laudo (respReg do S-2240), até 99.
+
+*Vigência: não.*
+
+*Único: (ID_Programa_Sst, ID_Profissional_Sst).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Responsavel** | *identificador* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst)* | --- |
+| **ID_Profissional_Sst** | *referência (Cad_Rh_Profissional_Sst)* | --- |
+
+Cad_Rh_Programa_Exame
+
+A grade de exames do PCMSO: por cargo ou por risco, o que se faz e de quanto em quanto tempo.
+
+*Vigência: não.*
+
+*Único: (ID_Programa_Sst, ID_Cargo, ID_Condicao, Tipo_Exame, ID_Procedimento).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Exame** | *identificador* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst)* | O PCMSO. |
+| **ID_Cargo** | *referência (Cad_Rh_Cargo), opcional* | Vazio: todos os cargos. |
+| **ID_Condicao** | *referência (Cad_Rh_Condicao_Risco), opcional* | Vazio: não depende de risco. |
+| **Tipo_Exame** | *enumeração {admissional, periodico, retorno_trabalho, mudanca_risco, demissional}* | --- |
+| **ID_Procedimento** | *referência (Cad_Classe_Sistema, domínio = procedimento_diagnostico_esocial)* | Tabela 27. |
+| **Periodicidade_Meses** | *número, opcional* | Só no periódico. |
+
+Cad_Rh_Epi
+
+O equipamento de proteção individual e o seu certificado de aprovação (CA).
+
+*Vigência: não.*
+
+*Único: (ID_Produto_Servico, Numero_Ca).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Epi** | *identificador* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | O item do estoque. |
+| **Descricao** | *texto (100)* | --- |
+| **Numero_Ca** | *código (10), opcional* | docAval. |
+| **Documento_Avaliacao** | *texto (255), opcional* | docAval, quando não há CA. |
+| **Data_Validade_Ca** | *data, opcional* | O ERP avisa na compra e na entrega. |
+| **Dias_Troca** | *número, opcional* | De quanto em quanto tempo se troca. |
+
+Cad_Rh_Condicao_Risco_Avaliacao
+
+A avaliação de um risco num laudo: a medição e as proteções (agNoc e epcEpi do S-2240). Laudo novo abre uma linha; a antiga nunca é editada.
+
+*Vigência: sim.*
+
+*Único: (ID_Condicao, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Avaliacao_Risco** | *identificador* | --- |
+| **ID_Condicao** | *referência (Cad_Rh_Condicao_Risco)* | O risco; o código da Tabela 24 está nele. |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst), opcional* | O laudo. |
+| **Descricao_Agente** | *texto (100), opcional* | dscAgNoc: obrigatória nos códigos genéricos. |
+| **Tipo_Avaliacao** | *enumeração {quantitativa, qualitativa}* | tpAval. |
+| **Intensidade** | *número, opcional* | intConc: sem descontar o EPI. |
+| **Limite_Tolerancia** | *número, opcional* | limTol: só na sílica livre e no calor. |
+| **ID_Unidade_Medida_Agente** | *referência (Cad_Classe_Sistema, domínio = unidade_medida_agente_nocivo_esocial), opcional* | unMed. |
+| **Tecnica_Medicao** | *texto (40), opcional* | tecMedicao: a norma do método. |
+| **Acima_Nivel_Acao** | *booleano* | Nos agentes com limite, o risco só vai ao eSocial acima do nível de ação (MOS, S-2240, 3.5). |
+| **Conclusao_Adicional** | *enumeração {nao_se_aplica, caracterizado, neutralizado, nao_caracterizado}* | Revisão 96 (documento 356): o que o laudo de insalubridade ou de periculosidade conclui. Só caracterizado gera adicional. |
+| **Grau_Exposicao** | *enumeração {nao_enseja, fae_15_anos_12, fae_20_anos_09, fae_25_anos_06}, opcional* | Revisão 96 (documento 356): o que o LTCAT conclui sobre a aposentadoria especial. O ERP confere com Cad_Vinculo_Lotacao.Grau_Exposicao. É outra conta: há insalubridade sem aposentadoria especial, e o contrário. |
+| **Numero_Processo** | *código (21), opcional* | nrProcJud: só no agente incluído por decisão. |
+| **Uso_Epc** | *enumeração {nao_se_aplica, nao_implementa, implementa}* | utilizEPC. |
+| **Epc_Eficaz** | *booleano, opcional* | eficEpc. |
+| **Uso_Epi** | *enumeração {nao_se_aplica, nao_utilizado, utilizado}* | utilizEPI. |
+| **Epi_Eficaz** | *booleano, opcional* | eficEpi. |
+| **Protecao_Coletiva_Tentada** | *booleano, opcional* | medProtecao. |
+| **Condicoes_Funcionamento** | *booleano, opcional* | condFuncto. |
+| **Uso_Ininterrupto** | *booleano, opcional* | usoInint. |
+| **Validade_Ca_Observada** | *booleano, opcional* | przValid. |
+| **Troca_Periodica** | *booleano, opcional* | periodicTroca: com recibo assinado. |
+| **Higienizacao** | *booleano, opcional* | higienizacao. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Condicao_Risco_Epi
+
+Os EPIs que protegem de um risco, até 50.
+
+*Vigência: não.*
+
+*Único: (ID_Avaliacao_Risco, ID_Epi).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Condicao_Epi** | *identificador* | --- |
+| **ID_Avaliacao_Risco** | *referência (Cad_Rh_Condicao_Risco_Avaliacao)* | --- |
+| **ID_Epi** | *referência (Cad_Rh_Epi)* | --- |
+
+Mov_Rh_Epi_Entrega
+
+A ficha de entrega de EPI, com a assinatura do colaborador.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Epi_Entrega** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **ID_Epi** | *referência (Cad_Rh_Epi)* | --- |
+| **Data_Entrega** | *data* | --- |
+| **Quantidade** | *número* | --- |
+| **Motivo_Entrega** | *enumeração {primeira, troca_periodica, dano, extravio}* | --- |
+| **Data_Proxima_Troca** | *data, opcional* | Calculada por Dias_Troca. |
+| **Data_Devolucao** | *data, opcional* | --- |
+| **ID_Movimento_Item** | *referência (Mov_Estoque_Movimento_Item), opcional* | A saída do estoque. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O recibo assinado. |
+
+Mov_Rh_Exposicao
+
+A condição de trabalho de uma pessoa a partir de uma data (S-2240). Qualquer mudança de cargo, ambiente, risco, proteção ou responsável abre outra, completa. É daqui que sai o histórico do PPP.
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo, Data_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Exposicao** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Data_Inicio** | *data* | dtIniCondicao. |
+| **Data_Fim** | *data, opcional* | dtFimCondicao: só no avulso. Nos demais, vale até a próxima. |
+| **Motivo_Abertura** | *enumeração {admissao, mudanca_cargo, mudanca_ambiente, novo_laudo, novo_responsavel, gestante, transferencia, retorno, outro}* | --- |
+| **Descricao_Atividades** | *texto (999)* | dscAtivDes, copiada do cargo; o usuário ajusta. |
+| **Observacao** | *texto (999), opcional* | obsCompl. |
+| **Situacao** | *enumeração {aberta, liberada, dispensada}* | aberta: espera a conferência. |
+| **Motivo_Dispensa** | *texto (255), opcional* | Obrigatório quando dispensada. |
+| **ID_Usuario_Decisao** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Hora_Decisao** | *data/hora, opcional* | --- |
+
+Mov_Rh_Exposicao_Ambiente
+
+O ambiente da exposição. Um só; no avulso, até nove.
+
+*Vigência: não.*
+
+*Único: (ID_Exposicao, ID_Ambiente).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Exposicao_Ambiente** | *identificador* | --- |
+| **ID_Exposicao** | *referência (Mov_Rh_Exposicao)* | --- |
+| **ID_Ambiente** | *referência (Cad_Rh_Ambiente_Trabalho)* | --- |
+
+Mov_Rh_Exposicao_Agente
+
+Os riscos da exposição. Sem nenhum, o evento leva o código 09.01.001, ausência de agente nocivo.
+
+*Vigência: não.*
+
+*Único: (ID_Exposicao, ID_Avaliacao_Risco).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Exposicao_Agente** | *identificador* | --- |
+| **ID_Exposicao** | *referência (Mov_Rh_Exposicao)* | --- |
+| **ID_Avaliacao_Risco** | *referência (Cad_Rh_Condicao_Risco_Avaliacao)* | A medição e as proteções que valiam na data. |
+
+Mov_Rh_Exposicao_Responsavel
+
+Os responsáveis pelos registros ambientais naquela data (respReg).
+
+*Vigência: não.*
+
+*Único: (ID_Exposicao, ID_Profissional_Sst).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Exposicao_Responsavel** | *identificador* | --- |
+| **ID_Exposicao** | *referência (Mov_Rh_Exposicao)* | --- |
+| **ID_Profissional_Sst** | *referência (Cad_Rh_Profissional_Sst)* | --- |
+
+Mov_Rh_Cat
+
+A comunicação de acidente de trabalho (S-2210). Uma por evento da ficha; a reabertura e o óbito são outros eventos, ligados ao primeiro. O tipo da CAT, o óbito e a CAT de origem ficam na ficha.
+
+*Vigência: não.*
+
+*Único: (ID_Evento_Ficha).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Cat** | *identificador* | --- |
+| **ID_Evento_Ficha** | *referência (Mov_Rh_Ficha_Evento)* | Data do acidente, tipo da CAT e óbito. |
+| **Numero_Recibo_Anterior** | *código (23), opcional* | nrRecCatOrig, quando a CAT anterior foi feita em outro sistema. |
+| **Tipo_Acidente** | *enumeração {tipico, doenca, trajeto}* | tpAcid. |
+| **Hora_Acidente** | *hora, opcional* | Vazia só na doença. |
+| **Horas_Trabalhadas_Antes** | *código (4), opcional* | hrsTrabAntesAcid, em HHMM; 0000 antes da jornada. |
+| **Comunicou_Policia** | *booleano* | --- |
+| **ID_Situacao_Geradora** | *referência (Cad_Classe_Sistema, domínio = situacao_geradora_acidente_esocial)* | Tabela 15. |
+| **Iniciativa** | *enumeração {empregador, ordem_judicial, orgao_fiscalizador}* | iniciatCAT. |
+| **Observacao** | *texto (999), opcional* | obsCAT. No trajeto, o percurso e os desvios. |
+| **Ultimo_Dia_Trabalhado** | *data* | ultDiaTrab: também sem afastamento. |
+| **Houve_Afastamento** | *booleano* | Verdadeiro exige o afastamento (S-2230). |
+| **Tipo_Local** | *enumeração {estabelecimento_brasil, estabelecimento_exterior, terceiro, via_publica, area_rural, embarcacao, outro}* | tpLocal, de 1 a 6 e 9. |
+| **Descricao_Local** | *texto (255), opcional* | dscLocal. |
+| **ID_Estabelecimento_Esocial** | *referência (Cad_Rh_Estabelecimento_Esocial), opcional* | O local, quando é da empresa. |
+| **ID_Participante_Local** | *referência (Cad_Participante), opcional* | O local, quando é de terceiro. |
+| **ID_Tipo_Logradouro** | *referência (Cad_Classe_Sistema, domínio = tipo_logradouro), opcional* | --- |
+| **Logradouro** | *texto (100)* | --- |
+| **Numero** | *texto (10)* | S/N quando não há. |
+| **Complemento** | *texto (30), opcional* | --- |
+| **Bairro** | *texto (90), opcional* | --- |
+| **Cep** | *código (8), opcional* | --- |
+| **ID_Municipio** | *referência (Cad_Municipio), opcional* | --- |
+| **ID_Pais** | *referência (Cad_Pais), opcional* | Só no exterior. |
+| **Codigo_Postal** | *código (12), opcional* | Só no exterior. |
+| **ID_Parte_Atingida** | *referência (Cad_Classe_Sistema, domínio = parte_atingida_esocial)* | Tabela 13: uma só. |
+| **Lateralidade** | *enumeração {nao_se_aplica, esquerda, direita, ambas}* | --- |
+| **ID_Agente_Causador** | *referência (Cad_Classe_Sistema, domínio = agente_causador_acidente_esocial), opcional* | Tabela 14, no acidente típico e no de trajeto. |
+| **ID_Agente_Causador_Doenca** | *referência (Cad_Classe_Sistema, domínio = situacao_geradora_acidente_esocial), opcional* | Na doença, quando o agente é da Tabela 15. |
+| **Data_Atendimento** | *data* | --- |
+| **Hora_Atendimento** | *hora* | --- |
+| **Houve_Internacao** | *booleano* | --- |
+| **Dias_Tratamento** | *número* | durTrat: 0 no óbito. |
+| **Medico_Indica_Afastamento** | *booleano* | indAfast: é a opinião do médico, e não o afastamento em si. |
+| **ID_Natureza_Lesao** | *referência (Cad_Classe_Sistema, domínio = natureza_lesao_esocial)* | Tabela 17. |
+| **Complemento_Lesao** | *texto (200), opcional* | --- |
+| **Diagnostico_Provavel** | *texto (100), opcional* | --- |
+| **Codigo_Cid** | *código (4)* | Obrigatório na CAT. Dado de saúde: só quem tem acesso à ficha vê. |
+| **Observacao_Atestado** | *texto (255), opcional* | --- |
+| **ID_Profissional_Sst** | *referência (Cad_Rh_Profissional_Sst)* | Quem assinou o atestado. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O atestado. |
+
+Mov_Rh_Exame_Ocupacional
+
+O atestado de saúde ocupacional, ASO (S-2220). Exame sem ASO não vai sozinho.
+
+*Vigência: não.*
+
+*Único: (ID_Evento_Ficha).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Exame_Ocupacional** | *identificador* | --- |
+| **ID_Evento_Ficha** | *referência (Mov_Rh_Ficha_Evento)* | --- |
+| **Tipo_Exame** | *enumeração {admissional, periodico, retorno_trabalho, mudanca_risco, monitoracao_pontual, demissional}* | tpExameOcup. |
+| **Data_Aso** | *data* | dtAso. |
+| **Resultado** | *enumeração {apto, inapto}, opcional* | resAso. |
+| **ID_Medico** | *referência (Cad_Rh_Profissional_Sst)* | Quem assinou. |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst), opcional* | O PCMSO; dele sai o médico coordenador. |
+| **Data_Proximo_Exame** | *data, opcional* | Calculada pela grade de exames. |
+| **Data_Entrega_Trabalhador** | *data, opcional* | A norma exige comprovar a entrega. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O ASO. O prontuário fica com o médico. |
+
+Mov_Rh_Exame_Ocupacional_Procedimento
+
+Os exames que constam do ASO, até 99.
+
+*Vigência: não.*
+
+*Único: (ID_Exame_Ocupacional, ID_Procedimento, Data_Exame).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Exame_Procedimento** | *identificador* | --- |
+| **ID_Exame_Ocupacional** | *referência (Mov_Rh_Exame_Ocupacional)* | --- |
+| **Data_Exame** | *data* | dtExm: até a data do ASO. |
+| **ID_Procedimento** | *referência (Cad_Classe_Sistema, domínio = procedimento_diagnostico_esocial)* | Tabela 27. |
+| **Observacao** | *texto (999), opcional* | obsProc: obrigatória em alguns códigos, como o 9999. |
+| **Ordem_Exame** | *enumeração {inicial, sequencial}, opcional* | ordExame: obrigatória na audiometria (0281). |
+| **Resultado_Exame** | *enumeração {normal, alterado, estavel, agravamento}, opcional* | indResult: só com autorização do trabalhador. |
+| **Autorizado_Pelo_Trabalhador** | *booleano* | Falso: o resultado não vai ao eSocial. Padrão falso. |
+
+Mov_Rh_Exame_Toxicologico
+
+O exame toxicológico do motorista profissional (S-2221). O resultado fica em Mov_Rh_Exame_Toxicologico_Resultado, com acesso restrito.
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo, Codigo_Exame).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Exame_Toxicologico** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Momento** | *enumeração {pre_admissional, periodico, desligamento}* | --- |
+| **Data_Coleta** | *data* | dtExame: a coleta; sem ela, a data do laudo. |
+| **ID_Participante_Laboratorio** | *referência (Cad_Participante)* | cnpjLab. |
+| **Codigo_Exame** | *código (11)* | codSeqExame: duas letras e nove números. |
+| **ID_Medico** | *referência (Cad_Rh_Profissional_Sst)* | --- |
+| **Aproveitado_Da_Cnh** | *booleano* | Exame do Código de Trânsito, feito nos últimos 60 dias. Padrão falso. |
+| **Data_Sorteio** | *data, opcional* | O periódico é por sorteio (Portaria MTE 612/2024). |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O laudo, com acesso restrito. |
+
+Mov_Rh_Exame_Toxicologico_Resultado
+
+O que o relatório médico conclui, e o que se fez. **Dado sensível por inteiro:** aparece mascarado, só para quem tem a permissão, e cada consulta fica registrada (Cad_Dado_Sensivel). **Não há campo para a substância nem para o nível**, porque a norma proíbe que o relatório os traga.
+
+*Vigência: não.*
+
+*Único: (ID_Exame_Toxicologico).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Toxicologico_Resultado** | *identificador* | --- |
+| **ID_Exame_Toxicologico** | *referência (Mov_Rh_Exame_Toxicologico)* | --- |
+| **Data_Relatorio** | *data* | A data do relatório do médico revisor. |
+| **Conclusao** | *enumeração {sem_uso_indevido, uso_indevido}* | Portaria MTP 672/2021, art. 64, § 5º. |
+| **Contraprova_Pedida** | *booleano* | Direito do trabalhador (CLT, art. 168, § 6º). Padrão falso. |
+| **Conclusao_Contraprova** | *enumeração {sem_uso_indevido, uso_indevido}, opcional* | Quando existe, é ela que vale. |
+| **Data_Avaliacao_Clinica** | *data, opcional* | Obrigatória depois do resultado positivo (art. 62-A). |
+| **Indica_Dependencia** | *booleano, opcional* | A conclusão da avaliação clínica. Verdadeiro abre as quatro providências do art. 62-A, § 1º. |
+| **ID_Afastamento** | *referência (Mov_Rh_Afastamento), opcional* | O afastamento do trabalho. |
+| **ID_Cat** | *referência (Mov_Rh_Cat), opcional* | Só com suspeita de origem no trabalho. |
+| **Encaminhado_Inss** | *booleano, opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O relatório médico. O laudo detalhado é do trabalhador, e a empresa não o recebe. |
+
+48.3. Inventário de riscos e plano de ação do PGR (NR-1, capítulo 1.5)
+
+Cad_Rh_Programa_Escala
+
+A escala de severidade e de probabilidade que a empresa adota. A norma manda documentar o critério e deixa a escolha livre (NR-1, 1.5.4.4.2.2).
+
+*Vigência: não.*
+
+*Único: (ID_Programa_Sst, Tipo_Escala, Grau).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Escala** | *identificador* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst), opcional* | O PGR. Vazio: modelo; ao criar o PGR, o ERP copia, e a empresa muda, inclui ou tira o que quiser (PR14). |
+| **Tipo_Escala** | *enumeração {severidade, probabilidade}* | --- |
+| **Grau** | *número* | De 1 em diante. |
+| **Nome_Grau** | *texto (60)* | --- |
+| **Criterio** | *texto (500)* | Quando usar este grau. |
+
+Cad_Rh_Programa_Nivel_Risco
+
+Os níveis de risco: a faixa de pontos (severidade vezes probabilidade), a prioridade e o prazo para agir.
+
+*Vigência: não.*
+
+*Único: (ID_Programa_Sst, Nome_Nivel).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nivel_Risco** | *identificador* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst), opcional* | Vazio: modelo, copiado ao criar o PGR. |
+| **Nome_Nivel** | *texto (60)* | Por exemplo, baixo, médio, alto e muito alto. |
+| **Pontuacao_Minima** | *número, opcional* | Vazia até o profissional de segurança definir. Sem as faixas, o ERP não calcula o nível nem libera o inventário. |
+| **Pontuacao_Maxima** | *número, opcional* | --- |
+| **Dias_Para_Agir** | *número, opcional* | Zero: imediato. |
+| **Exige_Plano_Acao** | *booleano* | --- |
+
+Cad_Rh_Perigo
+
+O catálogo de perigos e fatores de risco, com os psicossociais.
+
+*Vigência: não.*
+
+*Único: (Nome_Perigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Perigo** | *identificador* | --- |
+| **Nome_Perigo** | *texto (200)* | --- |
+| **Categoria** | *enumeração {fisico, quimico, biologico, acidente, ergonomico, psicossocial}* | --- |
+| **ID_Condicao** | *referência (Cad_Rh_Condicao_Risco), opcional* | Quando o perigo é também um agente do S-2240 ou gera adicional. |
+| **Possiveis_Lesoes** | *texto (500), opcional* | Sugestão para o inventário. |
+| **Ativo** | *booleano* | --- |
+
+Cad_Rh_Grupo_Exposicao
+
+O grupo de trabalhadores expostos aos mesmos riscos. O inventário fala do grupo, e **nunca de uma pessoa**.
+
+*Vigência: não.*
+
+*Único: (ID_Programa_Sst, Nome_Grupo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Grupo_Exposicao** | *identificador* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst)* | O PGR. |
+| **Nome_Grupo** | *texto (100)* | --- |
+| **ID_Ambiente** | *referência (Cad_Rh_Ambiente_Trabalho)* | --- |
+| **Descricao_Processo** | *texto (999)* | O processo e o ambiente (1.5.7.3.2, a). |
+| **Descricao_Atividades** | *texto (999)* | O que se faz de fato (1.5.7.3.2, b). |
+
+Cad_Rh_Grupo_Exposicao_Cargo
+
+Os cargos do grupo. O número de pessoas o ERP conta.
+
+*Vigência: não.*
+
+*Único: (ID_Grupo_Exposicao, ID_Cargo, ID_Departamento).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Grupo_Cargo** | *identificador* | --- |
+| **ID_Grupo_Exposicao** | *referência (Cad_Rh_Grupo_Exposicao)* | --- |
+| **ID_Cargo** | *referência (Cad_Rh_Cargo)* | --- |
+| **ID_Departamento** | *referência (Cad_Dimensao_Contabil_Valor, dimensão = Departamento), opcional* | Vazio: o cargo inteiro. |
+
+Cad_Rh_Inventario_Risco
+
+O inventário de riscos: um perigo num grupo, com a avaliação. Cada revisão abre uma linha, e as antigas ficam guardadas por 20 anos (1.5.7.3.3.1).
+
+*Vigência: sim.*
+
+*Único: (ID_Grupo_Exposicao, ID_Perigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Inventario_Risco** | *identificador* | --- |
+| **ID_Grupo_Exposicao** | *referência (Cad_Rh_Grupo_Exposicao)* | --- |
+| **ID_Perigo** | *referência (Cad_Rh_Perigo)* | --- |
+| **Fonte_Circunstancia** | *texto (500)* | 1.5.7.3.2, c. |
+| **Possiveis_Lesoes** | *texto (500)* | 1.5.7.3.2, d. |
+| **Caracterizacao_Exposicao** | *texto (500)* | Duração, frequência e intensidade. |
+| **Medidas_Existentes** | *texto (999), opcional* | 1.5.7.3.2, f. |
+| **ID_Avaliacao_Risco** | *referência (Cad_Rh_Condicao_Risco_Avaliacao), opcional* | A medição, nos agentes físicos, químicos e biológicos. |
+| **ID_Severidade** | *referência (Cad_Rh_Programa_Escala)* | A da consequência mais grave possível. |
+| **ID_Probabilidade** | *referência (Cad_Rh_Programa_Escala)* | --- |
+| **Pontuacao** | *número* | Calculada. |
+| **ID_Nivel_Risco** | *referência (Cad_Rh_Programa_Nivel_Risco)* | Calculado. |
+| **Motivo_Avaliacao** | *enumeração {inicial, revisao_periodica, medida_implantada, mudanca, medida_ineficaz, acidente_ou_doenca, requisito_legal, pedido_trabalhador}* | Os casos de revisão do 1.5.4.4.6. |
+| **Data_Avaliacao** | *data* | --- |
+| **ID_Profissional_Sst** | *referência (Cad_Rh_Profissional_Sst), opcional* | Quem avaliou. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Plano_Acao_Sst
+
+O plano de ação: a medida para cada risco, com responsável, prazo e resultado (1.5.5.2).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Plano_Acao** | *identificador* | --- |
+| **ID_Inventario_Risco** | *referência (Cad_Rh_Inventario_Risco)* | --- |
+| **Descricao_Medida** | *texto (999)* | --- |
+| **Tipo_Medida** | *enumeração {eliminacao, protecao_coletiva, administrativa, epi}* | Nesta ordem. Para usar EPI, o ERP pede a justificativa. |
+| **Justificativa_Epi** | *texto (500), opcional* | Por que a proteção coletiva não serve ou não basta. |
+| **Acao** | *enumeração {introduzir, aprimorar, manter}* | --- |
+| **ID_Usuario_Responsavel** | *referência (Cad_Usuario)* | --- |
+| **Forma_Acompanhamento** | *texto (500)* | --- |
+| **Data_Prevista** | *data* | Sugerida pelo prazo do nível de risco. |
+| **Data_Conclusao** | *data, opcional* | --- |
+| **Resultado** | *enumeração {eficaz, parcial, ineficaz}, opcional* | Ineficaz ou parcial abre a revisão do risco. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | A evidência. |
+
+Mov_Rh_Programa_Participacao
+
+A consulta e a comunicação aos trabalhadores, que a norma exige (1.5.3.3), e os simulados de emergência (1.5.6.3). Pesquisa psicossocial entra só com o resultado do grupo, sem nome e sem resposta individual.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Participacao** | *identificador* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst)* | --- |
+| **Tipo_Participacao** | *enumeração {consulta, pesquisa_anonima, manifestacao_cipa, comunicacao_riscos, treinamento, simulado_emergencia}* | --- |
+| **Data_Realizacao** | *data* | --- |
+| **Quantidade_Participantes** | *número, opcional* | --- |
+| **Resumo** | *texto (999)* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Mov_Rh_Aviso_Sst
+
+O aviso de segurança do trabalho e a confirmação dele. O ERP não bloqueia, mas o aviso fica aberto, com cobrança, até alguém com permissão confirmar que viu (Q355-9).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Aviso_Sst** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Tipo_Aviso** | *enumeração {revisao_vencida, risco_a_revisar, plano_acao_atrasado, epi_ca_vencido, epi_troca_vencida, exame_vencido, adicional_sem_laudo, adicional_sem_escolha, moto_sem_adicional, prorrogacao_insalubre, grau_divergente, gestante_em_risco, laudo_pedido_pendente}* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego), opcional* | A pessoa, quando o aviso é de uma. |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst), opcional* | O programa ou o laudo. |
+| **ID_Inventario_Risco** | *referência (Cad_Rh_Inventario_Risco), opcional* | --- |
+| **ID_Plano_Acao** | *referência (Mov_Rh_Plano_Acao_Sst), opcional* | --- |
+| **ID_Epi** | *referência (Cad_Rh_Epi), opcional* | --- |
+| **Descricao** | *texto (500)* | O que está errado e desde quando. |
+| **Data_Hora_Aviso** | *data/hora* | --- |
+| **Situacao** | *enumeração {pendente, confirmado, resolvido}* | pendente: cobra o responsável. confirmado: alguém viu e decidiu. resolvido: a causa acabou. |
+| **Decisao** | *enumeração {corrigir, seguir_assim}, opcional* | Obrigatória na confirmação. |
+| **Justificativa** | *texto (500), opcional* | Obrigatória em seguir_assim. |
+| **ID_Usuario_Confirmacao** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Hora_Confirmacao** | *data/hora, opcional* | --- |
+
+Mov_Rh_Acidente_Analise
+
+A análise do acidente, da doença ou do quase acidente (1.5.5.5).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acidente_Analise** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Tipo_Ocorrencia** | *enumeração {acidente, doenca, evento_perigoso}* | evento_perigoso: ninguém se feriu, mas podia ser grave. |
+| **ID_Evento_Ficha** | *referência (Mov_Rh_Ficha_Evento), opcional* | Vazio no evento perigoso. |
+| **Data_Ocorrencia** | *data* | --- |
+| **ID_Ambiente** | *referência (Cad_Rh_Ambiente_Trabalho), opcional* | --- |
+| **Situacao_Geradora** | *texto (999)* | --- |
+| **Conclusao** | *texto (999), opcional* | --- |
+| **Exige_Revisao_Inventario** | *booleano* | --- |
+| **ID_Profissional_Sst** | *referência (Cad_Rh_Profissional_Sst), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+
+48.4. Regras da segurança do trabalho
+
+| **Nº** | **Regra** |
+|---|---|
+| **SG1** | Toda CAT é aberta, **mesmo sem afastamento**. Com afastamento, o ERP exige também o S-2230 |
+| **SG2** | Exame sem ASO não vai sozinho ao eSocial |
+| **SG3** | O **resultado do exame** só vai com autorização do trabalhador |
+| **SG4** | Exame periódico: todo ano para quem tem risco, a cada 2 anos para os demais. Retorno: depois de **30 dias ou mais** afastado por doença ou acidente. Demissional: até 10 dias depois da saída, dispensado se há exame recente, de 135 dias (grau de risco 1 e 2) ou 90 dias (3 e 4) ([NR-7](https://sau.usp.br/wp-content/uploads/sites/646/2024/09/nr-07-atualizada-2022-1.pdf)) |
+| **SG5** | Motorista: exame antes da admissão, na saída e a cada **2 anos e 6 meses**, por sorteio. O da CNH serve se foi feito nos últimos 60 dias ([Portaria MTE 612/2024](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2024/portaria-mte-no-612-exame-toxicologico-altera-portaria-mtp-no-672_21.pdf)) |
+| **SG6** | O S-2240 repete tudo a cada mudança: cargo, setor, risco, proteção ou **responsável pelo laudo**. O ERP abre um por pessoa e espera a conferência |
+| **SG7** | Mudança não é retificação. Retifica-se só o que foi informado errado |
+| **SG8** | Quem não tem risco também tem S-2240, com o código de ausência |
+| **SG9** | Risco com limite de tolerância só vai se passar do **nível de ação** |
+| **SG10** | Risco informado **mesmo com EPI eficaz**. A medição vai sem descontar a proteção |
+| **SG11** | Gestante afastada do risco: um S-2240 na saída e outro na volta. Férias e licença não abrem evento |
+| **SG12** | O S-2240 e a CAT são do **cedente**, e não de quem recebe o trabalhador cedido |
+
+48.5. Regras do inventário de riscos e dos avisos
+
+| **Nº** | **Regra** |
+|---|---|
+| **PR1** | O inventário fala do **grupo**, e nunca de uma pessoa. Trabalhadores, sindicato e fiscalização podem consultá-lo |
+| **PR2** | Os **fatores psicossociais** entram como os outros riscos: assédio, excesso de demanda, falta de apoio, pouca autonomia e outros. Avalia-se o trabalho, e não a saúde mental de cada um |
+| **PR3** | Pesquisa psicossocial é **anônima**: o ERP guarda só o resultado do grupo |
+| **PR4** | Vale a lesão **mais grave** possível, e não a mais comum |
+| **PR5** | Revisão a cada **2 anos**, ou 3 com certificação em segurança. Antes disso, se houver mudança, acidente, medida ineficaz, lei nova ou pedido justificado dos trabalhadores |
+| **PR6** | Ordem das medidas: eliminar, proteção coletiva, medida administrativa e, por último, EPI. **EPI pede justificativa** |
+| **PR7** | Medida ineficaz ou acidente abre a revisão do risco |
+| **PR8** | O histórico fica guardado por **20 anos** |
+| **PR9** | O PGR **não** define insalubridade nem periculosidade. Elas vêm de laudo próprio |
+| **PR10** | Agente nocivo medido no inventário alimenta o S-2240, e ninguém digita duas vezes |
+| **PR11** | Empresa dispensada do PGR ainda precisa da **avaliação ergonômica preliminar**, com os fatores psicossociais |
+| **PR12** | Contratada que trabalha no local: entra no PGR da empresa, ou a empresa usa o programa dela |
+| **PR13** | **O ERP avisa e pede confirmação; não bloqueia.** O aviso fica pendente, e o ERP cobra, até alguém com permissão confirmar. Quem confirma diz se vai corrigir ou seguir assim, e **seguir assim pede justificativa**. Ficam gravados a pessoa, a data e a hora (`Mov_Rh_Aviso_Sst`). Vale também para os avisos do documento 356. O único bloqueio é o do menor de 18 anos em atividade com risco (Q356-3) |
+| **PR14** | A empresa começa com a escala de exemplo e depois **muda, inclui ou tira** graus, notas e níveis. Avaliação já feita guarda a escala da época |
+
+48.6. Quem envia os quatro eventos
+
+O parâmetro `sst_quem_envia` (arquivo 01, anexo 68) diz, por empresa, se é o ERP ou a clínica. Com a clínica, o ERP importa os arquivos, guarda os recibos e avisa o que falta ou está fora do prazo. Os dois nunca enviam o mesmo evento.
+
+48.7. Carga (`Carga96`; arquivos no pacote do banco, pasta `carga_sst`)
+
+| **Entidade** | **O que entra** | **Situação** |
+|---|---|---|
+| `Cad_Classe_Sistema` (1.954 linhas) | Tabelas 13, 14, 15, 17, 24 e 27 do eSocial e as 30 unidades de medida do S-2240 | validado |
+| `Cad_Rh_Categoria_Esocial_Regra` (31 linhas) | o que cada categoria pede ao eSocial, da CLT, do avulso e do trabalhador sem vínculo. **As do serviço público ficam fora:** nelas, quem decide a CAT e o S-2240 é o regime de previdência, e não a categoria | provisorio |
+| `Cad_Rh_Perigo` (59 linhas) | os exemplos do manual do Ministério e os 13 fatores psicossociais do guia | provisorio |
+| `Cad_Rh_Programa_Escala` (10 linhas) | modelo com cinco graus de severidade e cinco de probabilidade. Os nomes são do manual; **o critério de cada grau é sugestão minha** | provisorio |
+| `Cad_Rh_Programa_Nivel_Risco` (4 linhas) | baixo, médio, alto e muito alto, **sem a faixa de pontos** | provisorio |
+| `Cad_Rh_Condicao_Risco` (5 linhas) | modelos: insalubridade mínima, média e máxima, periculosidade e agente de saúde | validado |
+| `Cad_Dado_Sensivel` (8 linhas) | toxicológico, dados médicos da CAT, resultado de exame e motivo de gestante ou lactante | validado |
+
+48.8. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| As 31 entidades das seções 48.1 a 48.3 | **entidades novas** |
+| `Cad_Rh_Cargo` | **campos novos** `Descricao_Atividades` e `Exige_Toxicologico` |
+| `Cad_Rh_Ambiente_Trabalho` | **campos novos** `Local_Ambiente`, `ID_Estabelecimento_Esocial` e `ID_Participante_Terceiro` |
+| `Cad_Rh_Motivo_Desligamento` | **campo novo** `Codigo_Termino_Tsve` |
+| `Cad_Rh_Condicao_Risco.ID_Codigo_Esocial` | domínio corrigido para `agente_nocivo_esocial` |
+| `Mov_Esocial_Evento` | origens novas do S-2210, S-2220, S-2221 e S-2240. O S-2240 deixa de sair de `condicao_risco` |
+
+49\. Anexo --- Documento 356: insalubridade e periculosidade (revisão 96)
+
+Revisão 96 do dicionário (documento 356).
+
+Mov_Rh_Vinculo_Condicao_Risco
+
+A exceção de uma pessoa: um risco que ela tem e o cargo não, ou que o cargo tem e ela não.
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo, ID_Condicao, Data_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Vinculo_Condicao** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **ID_Condicao** | *referência (Cad_Rh_Condicao_Risco)* | --- |
+| **Efeito** | *enumeração {inclui, exclui, afasta_com_adicional}* | inclui: a pessoa recebe, embora o cargo não. exclui: não recebe. afasta_com_adicional: saiu do risco, mas continua recebendo. |
+| **Motivo** | *enumeração {laudo_individual, decisao_judicial, uso_motocicleta, gestante, lactante, outro}* | gestante e lactante usam afasta_com_adicional (CLT, art. 394-A): dado de saúde, com acesso restrito. |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst), opcional* | O laudo, quando há. |
+| **Numero_Processo** | *código (20), opcional* | Obrigatório na decisão judicial. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data, opcional* | Vazia enquanto vale. |
+
+Mov_Rh_Adicional_Risco_Opcao
+
+A escolha do empregado que tem direito aos dois adicionais. Só um é pago (CLT, art. 193, § 2º; Tema 17 do TST).
+
+*Vigência: não.*
+
+*Único: (ID_Vinculo, Data_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Adicional_Opcao** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Adicional_Escolhido** | *enumeração {insalubridade, periculosidade}* | --- |
+| **Data_Inicio** | *data* | Vale até a próxima escolha. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O termo assinado. |
+
+Mov_Rh_Laudo_Disponibilizacao
+
+Cada pedido e entrega de laudo. Desde 03/04/2026, os laudos ficam à disposição dos trabalhadores, dos sindicatos e da fiscalização (NR-15, 15.4.1.3; NR-16, 16.3.1).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Laudo_Disponibilizacao** | *identificador* | --- |
+| **ID_Programa_Sst** | *referência (Cad_Rh_Programa_Sst)* | O laudo. |
+| **Tipo_Solicitante** | *enumeração {trabalhador, sindicato, inspecao_trabalho}* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego), opcional* | Quando é o trabalhador. |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | Quando é o sindicato. |
+| **Data_Pedido** | *data* | --- |
+| **Data_Entrega** | *data, opcional* | Vazia: pendente. O ERP avisa. |
+| **Canal** | *enumeração {portal, papel, email}, opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O recibo. |
+
+49.2. Regras da insalubridade e da periculosidade
+
+| **Nº** | **Regra** |
+|---|---|
+| **IP1** | **Um adicional só.** Vale a escolha assinada do empregado. Sem ela, o ERP paga o de maior valor e pede a escolha (Q356-1) |
+| **IP2** | Na insalubridade, só o maior grau |
+| **IP3** | A base é o salário mínimo **nacional**. O piso do Estado nunca entra. Outra base só por lei, norma coletiva ou norma interna, com o documento |
+| **IP4** | Norma coletiva pode melhorar, nunca ficar abaixo da lei (art. 611-B, XVIII; Súmula 364, II) |
+| **IP5** | O risco é da empresa e, se preciso, do estabelecimento, do cargo e da área **juntos**. A exceção de uma pessoa tem registro próprio |
+| **IP6** | Só o laudo que **caracteriza** gera adicional, e a atividade precisa estar no anexo da norma (Súmula 448, I) |
+| **IP7** | Pagar sem laudo é permitido, com aviso a confirmar: pagar periculosidade por conta própria a torna incontroversa na Justiça (Súmula 453) |
+| **IP8** | Tirar o adicional pede motivo e laudo. **Entregar EPI não basta** (Súmula 289) |
+| **IP9** | Exposição intermitente paga o mês inteiro (Súmulas 47 e 364, I). Quem entra ou sai do risco no meio do mês recebe pelos dias (Q356-2) |
+| **IP10** | Sobreaviso sem periculosidade |
+| **IP11** | Férias: se o adicional começou, acabou ou mudou no período, vale a média de 12 meses. **13º: vale a média dos meses trabalhados no ano** (Q356-4). Quem entrou em julho e recebeu três meses divide por seis |
+| **IP12** | Gestante e lactante: o ERP abre o afastamento do risco, **mantém o adicional** e lança a dedução. Sem lugar salubre, vale a licença com o motivo 53 do eSocial, que já existe |
+| **IP13** | Menor de 18 anos não entra em cargo ou área com risco (Q356-3) |
+| **IP14** | Hora extra ou banco de horas em atividade insalubre sem licença: aviso. As horas feitas são pagas do mesmo jeito |
+| **IP15** | Cargo com moto em via pública sem periculosidade: aviso |
+| **IP16** | O laudo fica no portal do colaborador. Todo pedido e toda entrega ficam registrados |
+| **IP17** | O grau da aposentadoria especial da lotação tem de bater com o do laudo. Se não bater, aviso |
+| **IP18** | **Ruído acima de 85 dB na jornada de 8 horas é insalubre** (decisão sua), em grau médio, **mesmo com protetor eficaz**. Conta também para os 6 pontos de INSS da aposentadoria especial. O limite é um parâmetro com vigência |
+
+49.3. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Rh_Vinculo_Condicao_Risco`, `Mov_Rh_Adicional_Risco_Opcao` e `Mov_Rh_Laudo_Disponibilizacao` | **entidades novas** |
+| `Cad_Rh_Condicao_Risco` | **7 campos novos**: empresa, grau, anexo da norma, base, valor da base, origem da regra e fundamento |
+| `Mov_Rh_Cargo_Condicao_Risco` | **6 campos novos**: empresa, estabelecimento, cargo, departamento, laudo e motivo do fim |
+| `Mov_Rh_Area_Condicao_Risco` | **3 campos novos**: estabelecimento, laudo e motivo do fim |
+| `Cad_Rh_Condicao_Risco_Avaliacao` | **2 campos** além dos do documento 355: conclusão do laudo e grau da aposentadoria especial |
+| `Cad_Rh_Cargo` | **campo novo** `Uso_Motocicleta` |
+| `Cad_Rh_Parametro_Jornada` | **campos novos** `Prorrogacao_Insalubre` e `ID_Documento_Prorrogacao` |
+| Carga de `Cad_Rh_Verba` (seção 46.6) | entram a `I007` e a `R014`; mudam a `P004`, a `P005`, a `P009` e a `P042` |
+| Nomes da fórmula (seção 46.4) | 6 nomes novos; mudam o que somam `MEDIA_FERIAS`, `MEDIA_13`, `MEDIA_13_FINAL` e `PERCENTUAL_ENCARGOS_EMPRESA` |
+
+**Na seção 13, vale agora:** as condições do cargo, da área e do ambiente continuam se somando para o S-2240, mas **só um adicional é pago** (IP1 e IP2).
+
+
+50\. Anexo --- Documento 358: folha do servidor público (revisão 97)
+
+Revisão 97 do dicionário (documento 358).
+
+50.1. Entidades novas
+
+Cad_Rh_Regime_Proprio
+
+O regime de previdência do servidor: o do ente, o dos parlamentares ou a proteção social dos militares. É para ele que o órgão repassa a contribuição.
+
+*Vigência: não.*
+
+*Único: (ID_Ente_Federativo, Tipo_Regime).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Regime_Proprio** | *identificador* | --- |
+| **ID_Ente_Federativo** | *referência (Cad_Ente_Federativo_Responsavel)* | De quem é a lei. |
+| **Tipo_Regime** | *enumeração {rpps, parlamentares, protecao_social_militares}* | --- |
+| **Nome** | *texto* | --- |
+| **ID_Participante_Gestor** | *referência (Cad_Participante)* | O instituto ou fundo que recebe o repasse. |
+| **Data_Inicio_Previdencia_Complementar** | *data, opcional* | Quem entrou depois contribui só até o teto do INSS. O ERP propõe Indicador_Teto_Rgps por esta data. |
+
+Cad_Rh_Regime_Proprio_Regra
+
+O que a lei do ente escolheu e a folha precisa saber. Muda por lei, e a folha antiga continua com a regra antiga.
+
+*Vigência: sim.*
+
+*Único: (ID_Regime_Proprio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Regime_Regra** | *identificador* | --- |
+| **ID_Regime_Proprio** | *referência (Cad_Rh_Regime_Proprio)* | --- |
+| **Percentual_Abono_Permanencia** | *número* | De 0 a 100: no máximo, a própria contribuição (CF, art. 40, § 19). |
+| **Permite_Opcao_Comissao** | *booleano* | A lei deixa contribuir sobre função, cargo em comissão e parcela temporária. |
+| **Inicio_Contribuicao_Inativo** | *enumeração {teto_inss, salario_minimo, valor_da_lei}* | A partir de quanto o aposentado e o pensionista contribuem. salario_minimo só com déficit atuarial (CF, art. 149, § 1º-A). |
+| **Valor_Inicio_Inativo** | *número, opcional* | Só com valor_da_lei. |
+| **Dobra_Limite_Doenca** | *booleano* | Revisão 97 (documento 359): a lei do ente dobra o limite para quem tem doença incapacitante (Cad_Rh_Beneficiario_Publico.Doenca_Incapacitante). Padrão falso. |
+| **Dia_Repasse** | *número, opcional* | Vazio: último dia útil do mês seguinte, que é o prazo máximo (Portaria MTP 1.467/2022, art. 7º, I, b). |
+| **ID_Indexador_Atraso** | *referência (Cad_Classe_Sistema, domínio = tipo_indexador_financeiro), opcional* | Correção do repasse atrasado. |
+| **Percentual_Juros_Mes** | *número, opcional* | --- |
+| **Percentual_Multa** | *número, opcional* | --- |
+| **Ato_Legal** | *texto (255)* | A lei do ente. |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Regime_Proprio_Custeio
+
+Quem paga quanto: uma linha para cada contribuinte e parte da contribuição, com a tabela que se aplica.
+
+*Vigência: sim.*
+
+*Único: (ID_Regime_Proprio, Contribuinte, Componente, Grupo_Segurado, ID_Tipo_Plano_Rpps, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Custeio** | *identificador* | --- |
+| **ID_Regime_Proprio** | *referência (Cad_Rh_Regime_Proprio)* | --- |
+| **Contribuinte** | *enumeração {servidor_ativo, aposentado, pensionista, ente}* | --- |
+| **Componente** | *enumeração {normal, suplementar, taxa_administracao, extraordinaria}* | suplementar e taxa_administracao são só do ente. Aporte em dinheiro não é folha: vai para o Contas a Pagar. |
+| **Grupo_Segurado** | *enumeração {todos, magisterio, militar}* | --- |
+| **ID_Tipo_Plano_Rpps** | *referência (Cad_Classe_Sistema, domínio = plano_rpps), opcional* | Quando a massa é segregada e o percentual muda. Vazio: todos. |
+| **ID_Tabela_Progressiva** | *referência (Cad_Rh_Tabela_Progressiva)* | Progressiva, escalonada ou de uma faixa só. As faixas têm a vigência delas. |
+| **Ato_Legal** | *texto (255)* | A lei. Aumento só vale 90 dias depois dela. |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Teto_Remuneratorio
+
+Um teto do serviço público: qual ente, qual poder e de quem é o subsídio que serve de limite (CF, art. 37, XI).
+
+*Vigência: não.*
+
+*Único: (ID_Ente_Federativo, Poder).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Teto_Remuneratorio** | *identificador* | --- |
+| **ID_Ente_Federativo** | *referência (Cad_Ente_Federativo_Responsavel)* | --- |
+| **Poder** | *enumeração {executivo, legislativo, judiciario, ministerio_publico, tribunal_contas, defensoria, limite_unico}* | limite_unico: o do art. 37, § 12, que o Estado pode adotar. |
+| **Nome** | *texto* | Por exemplo: subsídio do Prefeito. |
+
+Cad_Rh_Teto_Remuneratorio_Valor
+
+O valor do teto em cada época.
+
+*Vigência: sim.*
+
+*Único: (ID_Teto_Remuneratorio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Teto_Valor** | *identificador* | --- |
+| **ID_Teto_Remuneratorio** | *referência (Cad_Rh_Teto_Remuneratorio)* | --- |
+| **Valor** | *número* | --- |
+| **Ato_Legal** | *texto (255)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Rh_Teto_Outra_Renda
+
+O que a mesma pessoa recebe de outro cargo, aposentadoria ou pensão, e se soma para o teto. É declaração dela.
+
+*Vigência: sim.*
+
+*Único: (ID_Vinculo, Tipo_Renda, ID_Participante_Pagador, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Teto_Outra_Renda** | *identificador* | --- |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Emprego)* | --- |
+| **Tipo_Renda** | *enumeração {cargo_acumulavel, outro_cargo, provento, pensao_por_morte}* | cargo_acumulavel: cada cargo tem o seu teto e não soma (Tema 377 do STF). pensao_por_morte soma (Tema 359 do STF). |
+| **ID_Participante_Pagador** | *referência (Cad_Participante)* | --- |
+| **Valor_Mensal** | *número* | --- |
+| **Soma_No_Teto** | *booleano* | O ERP propõe pelo tipo; o RH confirma. |
+| **Quem_Desconta** | *enumeração {este_vinculo, outro_pagador}* | outro_pagador: o corte é feito lá, e aqui a renda não soma. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | A declaração. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Rh_Repasse_Previdencia
+
+O que o órgão deve ao regime próprio no mês. O eSocial não soma nem gera guia dessa contribuição: quem calcula é o ente (manual, S-1202, 1.5).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Regime_Proprio, Competencia, Folha_Decimo_Terceiro, Grupo_Folha, ID_Tipo_Plano_Rpps).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Repasse_Previdencia** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Regime_Proprio** | *referência (Cad_Rh_Regime_Proprio)* | --- |
+| **Competencia** | *competência* | No 13º, dezembro. |
+| **Folha_Decimo_Terceiro** | *booleano* | --- |
+| **Grupo_Folha** | *enumeração {ativos, inativos}* | --- |
+| **ID_Tipo_Plano_Rpps** | *referência (Cad_Classe_Sistema, domínio = plano_rpps), opcional* | Massa segregada: um repasse para cada fundo. |
+| **Base_Contribuicao** | *número* | --- |
+| **Valor_Segurados** | *número* | O que foi descontado. |
+| **Valor_Ente_Normal** | *número* | --- |
+| **Valor_Ente_Suplementar** | *número* | --- |
+| **Valor_Taxa_Administracao** | *número* | --- |
+| **Valor_Atraso** | *número, opcional* | Correção, juros e multa. |
+| **Data_Vencimento** | *data* | --- |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | O título no Contas a Pagar. |
+| **Situacao** | *enumeração {calculado, conferido, titulo_gerado, pago}* | --- |
+
+50.2. Regras da folha do servidor
+
+| **Nº** | **Regra** |
+|---|---|
+| **SV1** | Efetivo: regime próprio e S-1202. Só cargo em comissão e temporário: INSS e S-1200. Sem FGTS |
+| **SV2** | A alíquota, a base opcional, o abono e o teto são da lei do ente, com vigência. Sem a lei cadastrada, a folha não fecha |
+| **SV3** | A tabela pode ser linear, progressiva ou escalonada. Aumento só vale 90 dias depois da lei: o ERP avisa quando a data é anterior |
+| **SV4** | A base não fica abaixo do salário mínimo no mês cheio. Quem está na previdência complementar para no teto do INSS |
+| **SV5** | Função, cargo em comissão e parcela temporária só contribuem se a lei permite e há pedido assinado |
+| **SV6** | Subsídio é parcela única: o ERP recusa gratificação e adicional junto, e aceita o que a lei permite, como 13º, terço e indenização |
+| **SV7** | O teto vem antes do imposto e da contribuição. O corte sai primeiro das parcelas que não contribuem (Q358-2) |
+| **SV8** | Cargos acumuláveis não somam para o teto. Remuneração com pensão por morte soma. O que cada verba faz com o teto está na própria verba |
+| **SV9** | Verba marcada como fora do teto pede a lei que a criou |
+| **SV10** | Abono de permanência: percentual da lei sobre a contribuição do mês. Paga imposto, não contribui e entra no terço e no 13º |
+| **SV11** | Nas férias, o mês continua inteiro, e a contribuição é uma só, dividida entre os dias trabalhados e os de férias |
+| **SV12** | Um terço no primeiro período das férias, sobre os 30 dias, quando a lei do ente segue a da União |
+| **SV13** | 13º pela remuneração de dezembro, por mês com 15 dias ou mais. A contribuição dele é em separado |
+| **SV14** | Valor de ano anterior vai em folha e demonstrativo próprios. O do próprio ano fica na folha mensal, com o mês de referência |
+| **SV15** | Os meses contam o 13º como um. Em parcelas, dividem na proporção, com uma casa decimal |
+| **SV16** | Contribuição e INSS de mês antigo usam a tabela daquele mês, já com o que se contribuiu na época |
+| **SV17** | O ERP não fecha a folha de anos anteriores enquanto o contador não escolher se aplica a redução da Lei 15.270 |
+| **SV18** | Servidor que saiu antes da sucessão de órgãos: o vínculo guarda o órgão e a matrícula antigos, e a diferença leva a marca de sucedida |
+| **SV19** | Fechada a folha, o ERP calcula o repasse por regime e por fundo e gera o título. Repasse atrasado leva a correção, os juros e a multa da lei |
+
+50.3. Regras do aposentado, do pensionista e das obrigações por competência (continuam as da seção 43.2 e as PV da seção 46.2)
+
+| **Nº** | **Regra** |
+|---|---|
+| **IN9** | O provento sai das parcelas do ato de concessão. Mês incompleto é por dia, em base 30 |
+| **IN10** | Contribuição do inativo: alíquota pelo valor total, sobre o que passa do limite. Na pensão, sobre a pensão inteira, dividida pela cota |
+| **IN11** | Cota de quem perde a condição não passa aos outros, salvo lei do ente. O ERP propõe a nova cota, e o RH confirma |
+| **IN12** | Acumulação: quando o RH marca, o ERP paga o menor benefício pelas faixas e refaz a conta a cada mudança do mínimo |
+| **IN13** | 65 anos: a parcela isenta vale desde o mês do aniversário, uma vez por pessoa em cada órgão e mês. O 13º tem a sua |
+| **IN14** | Doença grave: isenta com laudo oficial vigente e não soma com a parcela dos 65 anos. O ERP avisa antes de o laudo vencer |
+| **IN15** | A parcela isenta sai antes de comparar com os limites da Lei 15.270 |
+| **IN16** | Cada valor isento vai ao eSocial em duas verbas: a que informa e a que reduz o tributável |
+| **IN17** | Na pensão, o provento de quem faleceu é cortado no teto antes das cotas |
+| **PV10** | Setor público: férias, terço, 13º e encargos são reconhecidos todo mês, pelo saldo, como na PV2. No relatório, o nome é obrigação, e não provisão |
+| **PV11** | Encargo do efetivo: percentual do órgão sobre a parte que contribui. Comissionado e temporário: INSS da empresa. FGTS, nunca |
+| **PV12** | Aposentado e pensionista: só o 13º, por conta de quem paga o benefício |
+| **PV13** | O corte do teto reduz a obrigação e a baixa |
+| **PV14** | O ERP lança nas contas do ente. Sem conta cadastrada, avisa e não lança |
+
+50.4. Carga do modelo de `Cad_Rh_Verba` para o setor público (Carga97, 88 verbas; **provisória**, C410 e C411)
+
+Valem as mesmas condições da seção 46.6. Todas têm FGTS 00. Incidências na ordem INSS / imposto / regime próprio. «Teto» é `Sujeita_Teto_Remuneratorio`. Nas `custo_empresa`, «empresa» é o ente.
+
+| **Código** | **Nome** | **Tipo** | **Natureza** | **Incidências** | **Teto** | **Folhas** | **Vínculos** | **Quantidade** | **Base** | **Fator** | **Fórmula** | **Arredonda** | **Marcas** | **Fundamento** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `P101` | Vencimento do cargo | provento | 1000 | 11 / 11 / 11 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_SALARIO` | `SALARIO` | --- | `SE(MODELO_REMUNERACAO = 'subsidio'; 0; BASE / 30 * QTD)` | cima | remuneração fixa; margem: soma | Lei 8.112/1990 art. 40 |
+| `P102` | Subsídio | provento | 1001 | 11 / 11 / 11 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado | `DIAS_SALARIO` | `SALARIO` | --- | `SE(MODELO_REMUNERACAO = 'subsidio'; BASE / 30 * QTD; 0)` | cima | remuneração fixa; margem: soma | CF art. 39, § 4º |
+| `P103` | Função de confiança ou cargo em comissão | provento | 1201 | 11 / 11 / 00 | sim | mensal, rescisão | estatutario_efetivo | `DIAS_SALARIO` | `LANCADO('P103')` | --- | `SE(CONTRIBUI_SOBRE_COMISSAO; 0; BASE / 30 * QTD)` | cima | remuneração fixa; margem: soma | Lei 8.112/1990 art. 62 |
+| `P104` | Função ou cargo em comissão, com opção de contribuir | provento | 1201 | 11 / 11 / 11 | sim | mensal, rescisão | estatutario_efetivo | `DIAS_SALARIO` | `LANCADO('P103')` | --- | `SE(CONTRIBUI_SOBRE_COMISSAO; BASE / 30 * QTD; 0)` | cima | remuneração fixa; margem: soma | Portaria MTP 1.467/2022 art. 12, § 1º |
+| `P105` | Gratificação permanente do cargo | provento | 1212 | 11 / 11 / 11 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_SALARIO` | `LANCADO('P105')` | --- | `BASE / 30 * QTD` | cima | remuneração fixa; margem: soma | Lei do ente |
+| `P106` | Gratificação transitória ou de desempenho | provento | 1213 | 11 / 11 / 00 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_SALARIO` | `LANCADO('P106')` | --- | `BASE / 30 * QTD` | cima | remuneração fixa; margem: soma | Lei do ente |
+| `P107` | Adicional por tempo de serviço do servidor | provento | 1206 | 11 / 11 / 11 | sim | mensal, rescisão | estatutario_efetivo | `DIAS_SALARIO` | `LANCADO('P107')` | --- | `BASE / 30 * QTD` | cima | remuneração fixa; margem: soma | Lei do ente |
+| `P108` | Vantagem pessoal nominalmente identificada (VPNI) | provento | 1212 | 11 / 11 / 11 | sim | mensal, rescisão | estatutario_efetivo | `DIAS_SALARIO` | `LANCADO('P108')` | --- | `BASE / 30 * QTD` | cima | remuneração fixa; margem: soma | Lei do ente |
+| `P109` | Adicional de insalubridade do servidor | provento | 1202 | 11 / 11 / 00 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_INSALUBRIDADE` | `BASE_INSALUBRIDADE` | `PERCENTUAL_INSALUBRIDADE` | `BASE * FATOR / 100 / 30 * QTD` | cima | remuneração fixa; margem: soma | Lei do ente; na União, Lei 8.270/1991 art. 12 |
+| `P110` | Adicional de periculosidade do servidor | provento | 1203 | 11 / 11 / 00 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_PERICULOSIDADE` | `SALARIO` | `PERCENTUAL_PERICULOSIDADE` | `BASE * FATOR / 100 / 30 * QTD` | cima | remuneração fixa; margem: soma | Lei do ente; na União, Lei 8.270/1991 art. 12 |
+| `P111` | Adicional de atividade penosa ou de localidade | provento | 1214 | 11 / 11 / 00 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_SALARIO` | `LANCADO('P111')` | --- | `BASE / 30 * QTD` | cima | remuneração fixa; margem: soma | Lei do ente; na União, Lei 8.112/1990 art. 71 |
+| `P112` | Complemento até o salário mínimo | provento | 4011 | 11 / 11 / 11 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_SALARIO` | `MAX(0; SALARIO_MINIMO - REMUNERACAO_FIXA)` | --- | `BASE / 30 * QTD` | cima | margem: soma | Lei 8.112/1990 art. 41, § 5º; Súmula Vinculante 16 |
+| `P113` | Serviço extraordinário | provento | 1003 | 11 / 11 / 00 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `HORAS('dia_util')` | `VALOR_HORA` | `ADICIONAL_HORA('dia_util')` | `QTD * BASE * (1 + FATOR / 100)` | cima | margem: soma | CF art. 7º, XVI, e 39, § 3º |
+| `P114` | Adicional noturno do servidor | provento | 1205 | 11 / 11 / 00 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `HORAS('noturna')` | `VALOR_HORA` | `ADICIONAL_HORA('noturna')` | `QTD * BASE * FATOR / 100` | cima | margem: soma | Lei do ente; na União, Lei 8.112/1990 art. 75 |
+| `P115` | Remuneração das férias, parte com contribuição | provento | 1016 | 11 / 13 / 11 | sim | mensal | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_MES` | `REMUNERACAO_FIXA_RPPS` | --- | `BASE / 30 * QTD` | cima | margem: soma; consome a provisão de férias | CF art. 7º, XVII, e 39, § 3º |
+| `P116` | Remuneração das férias, parte sem contribuição | provento | 1016 | 11 / 13 / 00 | sim | mensal | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_MES` | `REMUNERACAO_FIXA - REMUNERACAO_FIXA_RPPS` | --- | `BASE / 30 * QTD` | cima | margem: soma; consome a provisão de férias | CF art. 7º, XVII, e 39, § 3º |
+| `P117` | Um terço das férias do servidor | provento | 1017 | 11 / 13 / 00 | não | mensal | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_TERCO_FERIAS` | `REMUNERACAO_FIXA_TETO + ABONO_MES_CHEIO` | --- | `BASE / 30 * QTD / 3` | cima | margem: soma; consome a provisão de um terço | CF art. 7º, XVII; Lei 8.112/1990 art. 76 e 78, § 5º |
+| `P118` | 13º do servidor, parte com contribuição | provento | 5001 | 12 / 12 / 12 | não | 13º 2ª, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `AVOS_13` | `REMUNERACAO_FIXA_RPPS` | --- | `BASE / 12 * QTD` | cima | consome a provisão de 13º | Lei 8.112/1990 art. 63 |
+| `P119` | 13º do servidor, parte sem contribuição | provento | 5001 | 12 / 12 / 00 | não | 13º 2ª, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `AVOS_13` | `REMUNERACAO_FIXA - REMUNERACAO_FIXA_RPPS` | --- | `BASE / 12 * QTD` | cima | consome a provisão de 13º | Lei 8.112/1990 art. 63 |
+| `P120` | 13º do servidor, parte do abono de permanência | provento | 5001 | 12 / 12 / 00 | não | 13º 2ª, rescisão | estatutario_efetivo | `AVOS_13` | `ABONO_MES_CHEIO` | --- | `BASE / 12 * QTD` | cima | consome a provisão de 13º | Tema 1233 do STJ |
+| `P121` | 13º do servidor, primeira parcela | provento | 5504 | 00 / 9 / 00 | não | 13º 1ª | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `AVOS_13` | `REMUNERACAO_FIXA_TETO + ABONO_MES_CHEIO` | --- | `BASE / 12 * QTD / 2` | cima | --- | Lei do ente |
+| `P122` | Abono de permanência | provento | 1412 | 00 / 11 / 00 | não | mensal, rescisão | estatutario_efetivo | --- | `V('D101') + V('D103')` | `PERCENTUAL_ABONO_PERMANENCIA` | `BASE * FATOR / 100` | cima | margem: soma | CF art. 40, § 19 |
+| `P123` | Licença para tratamento de saúde paga pelo ente | provento | 1050 | 11 / 11 / 11 | sim | mensal | estatutario_efetivo | `DIAS_LICENCA_SAUDE` | `REMUNERACAO_FIXA_RPPS` | --- | `BASE / 30 * QTD` | cima | margem: soma | EC 103/2019 art. 9º, § 3º |
+| `P124` | Licença-maternidade paga pelo ente | provento | 4050 | 11 / 11 / 11 | sim | mensal | estatutario_efetivo | `DIAS_MATERNIDADE` | `REMUNERACAO_FIXA_RPPS` | --- | `BASE / 30 * QTD` | cima | margem: soma | EC 103/2019 art. 9º, § 3º |
+| `P125` | Férias vencidas na saída do servidor | provento | 6007 | 00 / 74 / 00 | não | rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_VENCIDAS` | `REMUNERACAO_FIXA_TETO + ABONO_MES_CHEIO` | --- | `BASE / 30 * QTD` | cima | consome a provisão de férias | Lei 8.112/1990 art. 78, §§ 3º e 4º |
+| `P126` | Férias proporcionais na saída do servidor | provento | 6006 | 00 / 74 / 00 | não | rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `AVOS_FERIAS` | `REMUNERACAO_FIXA_TETO + ABONO_MES_CHEIO` | --- | `BASE / 12 * QTD` | cima | consome a provisão de férias | Lei 8.112/1990 art. 78, §§ 3º e 4º |
+| `P131` | Um terço das férias vencidas na saída do servidor | provento | 6007 | 00 / 74 / 00 | não | rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | --- | `V('P125')` | --- | `BASE / 3` | cima | consome a provisão de um terço | CF art. 7º, XVII |
+| `P132` | Um terço das férias proporcionais na saída do servidor | provento | 6006 | 00 / 74 / 00 | não | rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | --- | `V('P126')` | --- | `BASE / 3` | cima | consome a provisão de um terço | CF art. 7º, XVII |
+| `P127` | Licença-prêmio em dinheiro | provento | 1041 | 00 / 74 / 00 | não | mensal, rescisão | estatutario_efetivo | --- | --- | --- | `LANCADO('P127')` | cima | --- | Lei do ente; Súmula 136 do STJ |
+| `P128` | Gratificação por presença em conselho (jeton) | provento | 3510 | 11 / 11 / 00 | sim | mensal | estatutario_efetivo, cargo_comissionado | --- | --- | --- | `LANCADO('P128')` | cima | --- | Lei do ente |
+| `P129` | Gratificação por curso ou concurso | provento | 1217 | 11 / 11 / 00 | sim | mensal | estatutario_efetivo, cargo_comissionado, temporario_administrativo | --- | --- | --- | `LANCADO('P129')` | cima | --- | Lei do ente; na União, Lei 8.112/1990 art. 76-A |
+| `P130` | Juros e correção de valores atrasados | provento | 1901 | 00 / 704 / 00 | não | anos anteriores | estatutario_efetivo, cargo_comissionado, temporario_administrativo, clt, intermitente, safrista, inativo_estatutario | --- | --- | --- | `LANCADO('P130')` | cima | --- | IN RFB 1.500/2014 art. 36, § 4º; Tema 808 do STF |
+| `D101` | Contribuição ao regime próprio | desconto | 9201 | 00 / 41 / 31 | não | mensal, rescisão | estatutario_efetivo | --- | `SOMA_RPPS(11) + RPPS_NO_MES(11)` | --- | `MAX(0; CONTRIBUICAO_RPPS(BASE) - V('D103') - NO_MES('D101') - NO_MES('D103'))` | cima | margem: subtrai | CF art. 149, § 1º; lei do ente |
+| `D102` | Contribuição ao regime próprio sobre o 13º | desconto | 9201 | 00 / 42 / 32 | não | 13º 2ª, rescisão | estatutario_efetivo | --- | `SOMA_RPPS(12)` | --- | `CONTRIBUICAO_RPPS(BASE)` | cima | margem: subtrai | Portaria MTP 1.467/2022 art. 12, II |
+| `D103` | Contribuição ao regime próprio sobre as férias | desconto | 9201 | 00 / 43 / 31 | não | mensal | estatutario_efetivo | `V('P115') - V('D108')` | `SOMA_RPPS(11)` | --- | `SE(BASE > 0; CONTRIBUICAO_RPPS(BASE) / BASE * QTD; 0)` | cima | margem: subtrai | CF art. 149, § 1º; lei do ente |
+| `D105` | Abate-teto, parte sem contribuição | desconto | 9291 | 11 / 11 / 00 | não | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_MES` | `EXCESSO_TETO` | --- | `MIN(BASE; SOMA_TETO(0)) - V('D107')` | baixo | margem: subtrai | CF art. 37, XI; Tema 639 do STF |
+| `D106` | Abate-teto, parte com contribuição | desconto | 9291 | 11 / 11 / 11 | não | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_MES` | `EXCESSO_TETO` | --- | `MAX(0; BASE - SOMA_TETO(0)) - V('D108')` | baixo | margem: subtrai | CF art. 37, XI; Tema 639 do STF |
+| `D107` | Abate-teto das férias, parte sem contribuição | desconto | 9291 | 11 / 13 / 00 | não | mensal | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_MES` | `EXCESSO_TETO` | --- | `MIN(BASE; SOMA_TETO(0)) / 30 * QTD` | baixo | margem: subtrai; consome a provisão de férias | CF art. 37, XI; Tema 639 do STF |
+| `D108` | Abate-teto das férias, parte com contribuição | desconto | 9291 | 11 / 13 / 11 | não | mensal | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_MES` | `EXCESSO_TETO` | --- | `MAX(0; BASE - SOMA_TETO(0)) / 30 * QTD` | baixo | margem: subtrai; consome a provisão de férias | CF art. 37, XI; Tema 639 do STF |
+| `D109` | Abate-teto do 13º, parte sem contribuição | desconto | 9291 | 12 / 12 / 00 | não | 13º 2ª, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `AVOS_13` | `REMUNERACAO_FIXA - REMUNERACAO_FIXA_TETO` | --- | `MIN(BASE / 12 * QTD; V('P119'))` | baixo | margem: subtrai; consome a provisão de 13º | CF art. 37, XI |
+| `D110` | Abate-teto do 13º, parte com contribuição | desconto | 9291 | 12 / 12 / 12 | não | 13º 2ª, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `AVOS_13` | `REMUNERACAO_FIXA - REMUNERACAO_FIXA_TETO` | --- | `MAX(0; BASE / 12 * QTD - V('D109'))` | baixo | margem: subtrai; consome a provisão de 13º | CF art. 37, XI |
+| `D111` | Desconto da primeira parcela do 13º do servidor | desconto | 9214 | 00 / 9 / 00 | não | 13º 2ª, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | --- | --- | --- | `NO_ANO('P121')` | cima | margem: subtrai | Lei do ente |
+| `D112` | Previdência complementar do servidor | desconto | 9225 | 00 / 63 / 00 | não | mensal | estatutario_efetivo | --- | --- | --- | `LANCADO('D112')` | cima | margem: subtrai | CF art. 40, §§ 14 a 16; IN RFB 1.500/2014 art. 52, V |
+| `D113` | Previdência complementar do servidor sobre o 13º | desconto | 9225 | 00 / 64 / 00 | não | 13º 2ª | estatutario_efetivo | --- | --- | --- | `LANCADO('D113')` | cima | margem: subtrai | CF art. 40, §§ 14 a 16 |
+| `D114` | Faltas e atrasos do servidor, parte com contribuição | desconto | 9209 | 11 / 11 / 11 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FALTA + HORAS_ATRASO / DIVISOR_HORA * 30` | `REMUNERACAO_FIXA_RPPS` | --- | `BASE / 30 * QTD` | baixo | margem: subtrai | Lei 8.112/1990 art. 44 |
+| `D115` | Faltas e atrasos do servidor, parte sem contribuição | desconto | 9209 | 11 / 11 / 00 | sim | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FALTA + HORAS_ATRASO / DIVISOR_HORA * 30` | `REMUNERACAO_FIXA - REMUNERACAO_FIXA_RPPS` | --- | `BASE / 30 * QTD` | baixo | margem: subtrai | Lei 8.112/1990 art. 44 |
+| `D116` | Ressarcimento ao erário | desconto | 9292 | 00 / 9 / 00 | não | mensal, rescisão | estatutario_efetivo, cargo_comissionado, temporario_administrativo | --- | --- | --- | `LANCADO('D116')` | cima | --- | Lei do ente; na União, Lei 8.112/1990 art. 46 |
+| `D117` | Empréstimo consignado do servidor | desconto | 9254 | 00 / 9 / 00 | não | mensal, rescisão | estatutario_efetivo, cargo_comissionado | --- | --- | --- | `LANCADO('D117')` | cima | --- | Lei do ente |
+| `D118` | Contribuição ao regime próprio de meses anteriores | desconto | 9201 | 00 / 41 / 31 | não | anos anteriores | estatutario_efetivo | --- | --- | --- | `CONTRIBUICAO_ATRASADA('rpps')` | cima | --- | Portaria MTP 1.467/2022 art. 13 |
+| `D119` | INSS de meses anteriores | desconto | 9201 | 31 / 41 / 00 | não | anos anteriores | cargo_comissionado, temporario_administrativo, clt, intermitente, safrista | --- | --- | --- | `CONTRIBUICAO_ATRASADA('inss_empregado')` | cima | --- | Lei 8.212/1991 art. 43, § 3º |
+| `D120` | Imposto de renda de anos anteriores (RRA) | desconto | 9203 | 00 / 31 / 00 | não | anos anteriores | estatutario_efetivo, cargo_comissionado, temporario_administrativo, clt, intermitente, safrista, inativo_estatutario | `MESES_ACUMULADOS` | `SOMA_IRRF(11; 12; 13)` | `SOMA_DEDUCAO(41; 42; 43; 51; 52; 53) + DESPESAS_ACAO` | `SE(ISENTO_MOLESTIA_GRAVE; 0; IRRF_ACUMULADO(BASE; FATOR; QTD))` | próximo | --- | Lei 7.713/1988 art. 12-A; IN RFB 1.500/2014 art. 36 a 39 |
+| `R301` | Contribuição normal do ente ao regime próprio | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo | --- | `RPPS_NO_MES(11; 12)` | --- | `CUSTEIO_ENTE('normal'; RPPS_NO_MES(11)) + CUSTEIO_ENTE('normal'; RPPS_NO_MES(12))` | cima | --- | Lei 9.717/1998 art. 2º; lei do ente |
+| `R302` | Contribuição suplementar do ente | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo | --- | `RPPS_NO_MES(11; 12)` | --- | `CUSTEIO_ENTE('suplementar'; RPPS_NO_MES(11)) + CUSTEIO_ENTE('suplementar'; RPPS_NO_MES(12))` | cima | --- | Lei do ente |
+| `R303` | Taxa de administração do regime próprio | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo | --- | `RPPS_NO_MES(11; 12)` | --- | `CUSTEIO_ENTE('taxa_administracao'; RPPS_NO_MES(11)) + CUSTEIO_ENTE('taxa_administracao'; RPPS_NO_MES(12))` | cima | --- | Lei do ente |
+| `P140` | Proventos de aposentadoria | provento | 7001 | 00 / 11 / 11 | sim | mensal | inativo_estatutario | `DIAS_BENEFICIO` | `LANCADO('P140')` | --- | `BASE / 30 * QTD` | cima | margem: soma | CF art. 40 |
+| `P141` | Vantagens incorporadas aos proventos | provento | 7001 | 00 / 11 / 11 | sim | mensal | inativo_estatutario | `DIAS_BENEFICIO` | `LANCADO('P141')` | --- | `BASE / 30 * QTD` | cima | margem: soma | Ato de concessão |
+| `P142` | Pensão por morte do servidor | provento | 7002 | 00 / 11 / 11 | sim | mensal | inativo_estatutario | `DIAS_BENEFICIO` | `PENSAO_MES` | --- | `BASE / 30 * QTD` | cima | margem: soma | CF art. 40, § 7º; EC 103/2019 art. 23 e 24 |
+| `P143` | Complementação de aposentadoria ou pensão | provento | 7008 | 00 / 11 / 00 | sim | mensal | inativo_estatutario | `DIAS_BENEFICIO` | `LANCADO('P143')` | --- | `BASE / 30 * QTD` | cima | margem: soma | Lei ou contrato; MOS S-1207, 1.4 |
+| `P144` | Pensão especial sem vínculo previdenciário | provento | 7007 | 00 / 11 / 00 | sim | mensal | inativo_estatutario | `DIAS_BENEFICIO` | `LANCADO('P144')` | --- | `BASE / 30 * QTD` | cima | margem: soma | Lei do ente |
+| `P145` | 13º do aposentado e do pensionista | provento | 5001 | 00 / 12 / 12 | não | 13º 2ª | inativo_estatutario | `AVOS_13` | `LANCADO('P140') + LANCADO('P141') + PENSAO_MES` | --- | `BASE / 12 * QTD` | cima | consome a provisão de 13º | CF art. 7º, VIII, e 201, § 6º |
+| `P146` | 13º da complementação e da pensão especial | provento | 5001 | 00 / 12 / 00 | não | 13º 2ª | inativo_estatutario | `AVOS_13` | `LANCADO('P143') + LANCADO('P144')` | --- | `BASE / 12 * QTD` | cima | consome a provisão de 13º | Lei do ente |
+| `P147` | 13º do inativo, primeira parcela | provento | 5504 | 00 / 9 / 00 | não | 13º 1ª | inativo_estatutario | `AVOS_13` | `PROVENTO_MES_TETO` | --- | `BASE / 12 * QTD / 2` | cima | --- | Lei do ente |
+| `D131` | Contribuição do inativo ao regime próprio | desconto | 9201 | 00 / 41 / 31 | não | mensal | inativo_estatutario | --- | `SOMA_RPPS(11)` | --- | `CONTRIBUICAO_INATIVO(BASE)` | cima | margem: subtrai | CF art. 40, § 18, e 149, § 1º-A |
+| `D132` | Contribuição do inativo sobre o 13º | desconto | 9201 | 00 / 42 / 32 | não | 13º 2ª | inativo_estatutario | --- | `SOMA_RPPS(12)` | --- | `CONTRIBUICAO_INATIVO(BASE)` | cima | margem: subtrai | CF art. 40, § 18 |
+| `D133` | Abate-teto do inativo | desconto | 9291 | 00 / 11 / 11 | não | mensal | inativo_estatutario | --- | `EXCESSO_TETO` | --- | `BASE` | baixo | margem: subtrai | CF art. 37, XI, e 40, § 11 |
+| `D134` | Contribuição do inativo de meses anteriores | desconto | 9201 | 00 / 41 / 31 | não | anos anteriores | inativo_estatutario | --- | --- | --- | `CONTRIBUICAO_ATRASADA('rpps_inativo')` | cima | --- | Portaria MTP 1.467/2022 art. 13 |
+| `D135` | Abate-teto do 13º do inativo | desconto | 9291 | 00 / 12 / 12 | não | 13º 2ª | inativo_estatutario | `AVOS_13` | `PROVENTO_MES - PROVENTO_MES_TETO` | --- | `BASE / 12 * QTD` | baixo | margem: subtrai; consome a provisão de 13º | CF art. 37, XI |
+| `D136` | Desconto da primeira parcela do 13º do inativo | desconto | 9214 | 00 / 9 / 00 | não | 13º 2ª | inativo_estatutario | --- | --- | --- | `NO_ANO('P147')` | cima | margem: subtrai | Lei do ente |
+| `I108` | Parcela isenta a partir dos 65 anos | informativa | 9938 | 00 / 70 / 00 | não | mensal | inativo_estatutario | --- | `MAX(0; V('P140') + V('P141') + V('P142') + V('P144') - V('D133'))` | `PARAM('irrf_aposentado_isencao_valor_mensal')` | `SE(TEM_65_ANOS E NAO_ISENTO_MOLESTIA; MIN(BASE; MAX(0; FATOR - NO_MES_PAGO('I108'))); 0)` | cima | --- | Lei 7.713/1988 art. 6º, XV; IN RFB 1.500/2014 art. 6º, I |
+| `I109` | Redutor da parcela isenta dos 65 anos | informativa_dedutora | 9938 | 00 / 11 / 00 | não | mensal | inativo_estatutario | --- | `V('I108')` | --- | `BASE` | cima | --- | Leiaute do S-5002 |
+| `I110` | Parcela isenta a partir dos 65 anos, 13º | informativa | 9938 | 00 / 71 / 00 | não | 13º 2ª | inativo_estatutario | --- | `MAX(0; V('P145') + LANCADO('P144') / 12 * AVOS_13 - V('D135'))` | `PARAM('irrf_aposentado_isencao_valor_mensal')` | `SE(TEM_65_ANOS E NAO_ISENTO_MOLESTIA; MIN(BASE; MAX(0; FATOR - NO_ANO('I110'))); 0)` | cima | --- | IN RFB 1.500/2014 art. 13, § 6º, II, e 14 |
+| `I111` | Redutor da parcela isenta dos 65 anos, 13º | informativa_dedutora | 9938 | 00 / 12 / 00 | não | 13º 2ª | inativo_estatutario | --- | `V('I110')` | --- | `BASE` | cima | --- | Leiaute do S-5002 |
+| `I112` | Provento isento por moléstia grave | informativa | 9989 | 00 / 76 / 00 | não | mensal | inativo_estatutario | --- | `V('P140') + V('P141') + V('P142') + V('P143') + V('P144') - V('D133')` | --- | `SE(ISENTO_MOLESTIA_GRAVE; BASE; 0)` | cima | --- | Lei 7.713/1988 art. 6º, XIV e XXI |
+| `I113` | Redutor do provento isento por moléstia grave | informativa_dedutora | 9989 | 00 / 11 / 00 | não | mensal | inativo_estatutario | --- | `V('I112')` | --- | `BASE` | cima | --- | Leiaute do S-5002 |
+| `I114` | 13º isento por moléstia grave | informativa | 9989 | 00 / 77 / 00 | não | 13º 2ª | inativo_estatutario | --- | `V('P145') + V('P146') - V('D135')` | --- | `SE(ISENTO_MOLESTIA_GRAVE; BASE; 0)` | cima | --- | Lei 7.713/1988 art. 6º, XIV e XXI |
+| `I115` | Redutor do 13º isento por moléstia grave | informativa_dedutora | 9989 | 00 / 12 / 00 | não | 13º 2ª | inativo_estatutario | --- | `V('I114')` | --- | `BASE` | cima | --- | Leiaute do S-5002 |
+| `R321` | Férias do servidor por competência | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA_TETO` | --- | `MAX(0; BASE / 30 * QTD - SALDO_PROVISAO('ferias'))` | cima | --- | NBC TSP 15; MCASP |
+| `R322` | Um terço das férias do servidor por competência | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA_TETO + ABONO_MES_CHEIO` | --- | `MAX(0; BASE / 30 * QTD / 3 - SALDO_PROVISAO('terco_ferias'))` | cima | --- | NBC TSP 15; MCASP |
+| `R323` | Encargos sobre as férias do servidor por competência | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_DEVIDOS` | `BASE_ENCARGO_FERIAS` | `PERCENTUAL_ENCARGOS_EMPRESA` | `MAX(0; BASE / 30 * QTD * FATOR / 100 - SALDO_PROVISAO('encargos_ferias'))` | cima | --- | NBC TSP 15; MCASP |
+| `R325` | 13º do servidor, do aposentado e do pensionista por competência | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo, inativo_estatutario | `AVOS_13_DEVIDOS` | `REMUNERACAO_FIXA_TETO + ABONO_MES_CHEIO + PROVENTO_MES_TETO` | --- | `MAX(0; BASE / 12 * QTD - SALDO_PROVISAO('decimo_terceiro'))` | cima | --- | NBC TSP 15; MCASP |
+| `R326` | Encargos sobre o 13º do servidor por competência | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `AVOS_13_DEVIDOS` | `BASE_ENCARGO_13` | `PERCENTUAL_ENCARGOS_EMPRESA` | `MAX(0; BASE / 12 * QTD * FATOR / 100 - SALDO_PROVISAO('encargos_13'))` | cima | --- | NBC TSP 15; MCASP |
+| `R331` | Reversão das férias do servidor | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA_TETO` | --- | `MAX(0; SALDO_PROVISAO('ferias') - BASE / 30 * QTD)` | baixo | --- | Ajuste da R321 |
+| `R332` | Reversão de um terço das férias do servidor | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_DEVIDOS` | `REMUNERACAO_FIXA_TETO + ABONO_MES_CHEIO` | --- | `MAX(0; SALDO_PROVISAO('terco_ferias') - BASE / 30 * QTD / 3)` | baixo | --- | Ajuste da R322 |
+| `R333` | Reversão dos encargos sobre as férias do servidor | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `DIAS_FERIAS_DEVIDOS` | `BASE_ENCARGO_FERIAS` | `PERCENTUAL_ENCARGOS_EMPRESA` | `MAX(0; SALDO_PROVISAO('encargos_ferias') - BASE / 30 * QTD * FATOR / 100)` | baixo | --- | Ajuste da R323 |
+| `R335` | Reversão do 13º do servidor, do aposentado e do pensionista | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo, inativo_estatutario | `AVOS_13_DEVIDOS` | `REMUNERACAO_FIXA_TETO + ABONO_MES_CHEIO + PROVENTO_MES_TETO` | --- | `MAX(0; SALDO_PROVISAO('decimo_terceiro') - BASE / 12 * QTD)` | baixo | --- | Ajuste da R325 |
+| `R336` | Reversão dos encargos sobre o 13º do servidor | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | `AVOS_13_DEVIDOS` | `BASE_ENCARGO_13` | `PERCENTUAL_ENCARGOS_EMPRESA` | `MAX(0; SALDO_PROVISAO('encargos_13') - BASE / 12 * QTD * FATOR / 100)` | baixo | --- | Ajuste da R326 |
+| `R343` | Baixa dos encargos sobre as férias pagas do servidor | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | --- | `BASE_BAIXA('encargos_ferias')` | `PERCENTUAL_ENCARGOS_EMPRESA` | `BASE * FATOR / 100` | cima | --- | NBC TSP 15; MCASP |
+| `R346` | Baixa dos encargos sobre o 13º pago do servidor | custo_empresa | --- | --- / --- / --- | --- | custo | estatutario_efetivo, cargo_comissionado, temporario_administrativo | --- | `BASE_BAIXA('encargos_13')` | `PERCENTUAL_ENCARGOS_EMPRESA` | `BASE * FATOR / 100` | cima | --- | NBC TSP 15; MCASP |
+
+50.5. Nomes novos da fórmula
+
+| **Nome** | **O que é** | **De onde vem** |
+|---|---|---|
+| `MODELO_REMUNERACAO` | 'subsidio' ou 'verbas_multiplas' | Cad_Vinculo_Emprego (Modelo_Remuneracao) |
+| `CONTRIBUI_SOBRE_COMISSAO` | A pessoa pediu para contribuir também sobre a função ou o cargo em comissão | Cad_Vinculo_Estatutario |
+| `REMUNERACAO_FIXA_RPPS` | A parte da remuneração fixa, no mês cheio, que contribui para o regime próprio | calculado pelas próprias verbas |
+| `REMUNERACAO_FIXA_TETO` | A remuneração fixa, no mês cheio, já cortada no teto | calculado |
+| `ABONO_MES_CHEIO` | O abono de permanência do mês cheio, que entra no terço das férias e no 13º (SV10) | calculado |
+| `PERCENTUAL_ABONO_PERMANENCIA` | Quanto da contribuição volta como abono: zero para quem não tem direito | Cad_Rh_Regime_Proprio_Regra e Cad_Vinculo_Estatutario |
+| `TETO_REMUNERATORIO` | O teto da pessoa ou do órgão, na data. Vazio: sem teto | Cad_Rh_Teto_Remuneratorio_Valor |
+| `OUTRAS_RENDAS_TETO` | O que ela recebe de outra fonte e soma para o teto (SV8) | Cad_Rh_Teto_Outra_Renda |
+| `EXCESSO_TETO` | Quanto as verbas sujeitas ao teto passam dele, já com as outras rendas | calculado |
+| `LIMITE_BASE_RPPS` | O teto do INSS, para quem entrou depois da previdência complementar. Vazio para os outros | Cad_Vinculo_Estatutario (Indicador_Teto_Rgps) e tabela do INSS |
+| `DIAS_TERCO_FERIAS` | Dias sobre os quais se paga o terço: todos no primeiro período das férias (SV12) | Mov_Rh_Ferias_Periodo e Mov_Rh_Ferias_Gozo |
+| `DIAS_LICENCA_SAUDE` | Dias de licença de saúde pagos pelo ente | afastamento |
+| `MESES_ACUMULADOS` | Meses a que se refere o valor de anos anteriores; o 13º conta como um (SV15) | Mov_Rh_Folha_Lancamento |
+| `DESPESAS_ACAO` | Despesa com a ação judicial paga pela pessoa, inclusive advogado | Mov_Rh_Folha_Lancamento |
+| `DIAS_BENEFICIO` | Dias do mês em que houve aposentadoria ou pensão, em base 30 (IN9) | Cad_Vinculo_Beneficio_Publico |
+| `PENSAO_MES` | A cota da pensão no mês, já reduzida pela acumulação (IN12) | Cad_Vinculo_Beneficio_Publico_Condicao |
+| `PROVENTO_MES` | Proventos, vantagens, complementação e pensões, no mês cheio | calculado |
+| `PROVENTO_MES_TETO` | O mesmo, cortado no teto | calculado |
+| `TEM_65_ANOS` | Verdadeiro desde o mês em que a pessoa faz 65 anos (IN13) | Cad_Participante e parâmetro |
+| `ISENTO_MOLESTIA_GRAVE` | Verdadeiro com laudo oficial vigente (IN14) | isenção por moléstia grave (revisão 93) |
+| `NAO_ISENTO_MOLESTIA` | O contrário do anterior | calculado |
+| `REDUZ_POR_ACUMULACAO` | Este é o menor de dois benefícios, e só parte dele se paga | Cad_Vinculo_Beneficio_Publico_Condicao |
+| `LIMITE_ISENCAO_INATIVO` | A partir de quanto o aposentado e o pensionista contribuem: teto do INSS, salário mínimo ou valor da lei, em dobro na doença incapacitante quando a lei manda | Cad_Rh_Regime_Proprio_Regra |
+| `VALOR_TOTAL_PENSAO` | A pensão inteira, somadas as cotas de todos os dependentes | Cad_Vinculo_Beneficio_Publico |
+| `BASE_ENCARGO_FERIAS` | A base do encargo sobre as férias por competência. Efetivo: só a parte que contribui, sem o terço. Os outros: com o terço (PV11) | calculado |
+| `BASE_ENCARGO_13` | A base do encargo sobre o 13º por competência | calculado |
+
+50.6. Funções novas
+
+| **Função** | **O que faz** |
+|---|---|
+| `SOMA_RPPS(11)`  ·  `RPPS_NO_MES(11)` | Soma das verbas com aquele código do regime próprio, nesta folha ou nas outras da mesma competência |
+| `SOMA_TETO(0)` | Soma das verbas sujeitas ao teto, pelo código do regime próprio: 0 não contribui, 11 contribui |
+| `CONTRIBUICAO_RPPS(base)` | A contribuição do ativo, pela tabela do regime dele. No mês cheio, a base não fica abaixo do salário mínimo; quem está na previdência complementar para em `LIMITE_BASE_RPPS` |
+| `CONTRIBUICAO_INATIVO(base)` | A contribuição do aposentado e do pensionista: alíquota pelo valor total, sobre o que passa do limite. Na pensão, a conta é sobre a pensão inteira, dividida pela cota (IN10) |
+| `CONTRIBUICAO_ATRASADA('rpps')` | A contribuição de meses antigos, cada um pela tabela daquele mês e já com o que se contribuiu na época (SV16). Também `'rpps_inativo'` e `'inss_empregado'` |
+| `CUSTEIO_ENTE('normal'; base)` | A parte do ente: `normal`, `suplementar` ou `taxa_administracao` |
+| `IRRF_ACUMULADO(rendimento; deduções; meses)` | Imposto sobre valores de anos anteriores: a tabela do mês multiplicada pelos meses. Usa o parâmetro `irrf_acumulado_reducao`; sem ele, a folha não fecha (SV17, C410) |
+
+50.7. Carga das tabelas (`Carga97`; provisória; arquivos no pacote do banco, pasta `carga_publica`)
+
+| **Tabela** | **O que entra** |
+|---|---|
+| `contribuicao_rpps`, da União (8 faixas) | a tabela do servidor federal desde 01/01/2026, de 7,5% a 22% (Portaria Interministerial MPS/MF 13/2026, anexo III) |
+| `acumulacao_beneficios` (5 faixas) | quanto se paga do menor benefício: 100, 60, 40, 20 e 10% (EC 103/2019, art. 24, § 2º). Os limites são 1, 2, 3 e 4 salários mínimos e ganham versão nova a cada mudança dele |
+| `Cad_Rh_Codigo_Incidencia` (7 códigos) | `contribuicao_rpps`: 00, 11, 12, 31, 32, 91 e 92 |
+
+**A tabela de Estado e de município entra com a lei do cliente.** Sem ela, a folha não fecha (SV2).
+
+50.8. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| As sete entidades da seção 50.1 | **entidades novas** |
+| `Cad_Vinculo_Estatutario` | **campos novos** `ID_Regime_Proprio`, `Contribui_Sobre_Comissao`, `ID_Documento_Opcao` e `ID_Teto_Remuneratorio` |
+| `Cad_Rh_Tabela_Progressiva` | **campo novo** `ID_Regime_Proprio`; método novo `aliquota_unica_da_faixa` |
+| `Cad_Rh_Empregador_Esocial` | **campo novo** `ID_Teto_Remuneratorio` |
+| `Cad_Vinculo_Beneficio_Publico_Condicao` | **campo novo** `Reduz_Por_Acumulacao` |
+| `Mov_Rh_Folha_Apuracao` | tipo de folha novo: `rendimento_acumulado` |
+| Carga de `Cad_Rh_Verba` | 88 verbas novas (seção 50.4); `D010`, `D012`, `D013`, `D016`, `D017`, `D037`, `R011`, `R012` e `R013` passam a valer também no setor público, e a base da `D012` soma as férias do servidor |
+| Seção 20 | corrigido o texto sobre a contribuição ao regime próprio |
+
+
+51\. Anexo --- Documento 361: compensação previdenciária (revisão 97)
+
+51.1. Entidades novas
+
+Cad_Comprev_Entidade
+
+Os regimes que o Comprev conhece: o INSS e cada regime próprio, com o código de cinco dígitos.
+
+*Vigência: não.*
+
+*Único: (Codigo_Comprev).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Entidade** | *identificador* | --- |
+| **Codigo_Comprev** | *código (5)* | 01000 é o INSS. |
+| **Nome** | *texto (150)* | --- |
+| **Tipo_Entidade** | *enumeração {inss, regime_proprio, regime_uniao}* | --- |
+| **Cnpj** | *código (14), opcional* | --- |
+| **ID_Estado** | *referência (Cad_Estado), opcional* | --- |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | Para gerar o título. |
+
+Cad_Comprev_Adesao
+
+A adesão do regime próprio ao Comprev.
+
+*Vigência: sim.*
+
+*Único: (ID_Regime_Proprio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Adesao** | *identificador* | --- |
+| **ID_Regime_Proprio** | *referência (Cad_Rh_Regime_Proprio)* | --- |
+| **ID_Comprev_Entidade** | *referência (Cad_Comprev_Entidade)* | O nosso código. |
+| **Numero_Termo** | *texto (30), opcional* | --- |
+| **Valor_Taxa_Mensal** | *número, opcional* | Taxa de uso, pela faixa do porte. |
+| **Forma_Envio** | *enumeração {api, tela}* | api: serviço da Dataprev, com chave própria. tela: digita-se no Comprev, e o ERP só controla. |
+| **Ambiente** | *enumeração {homologacao, producao}* | --- |
+| **Cpf_Responsavel** | *CPF* | A Dataprev amarra a chave a uma pessoa. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Certidao_Tempo_Contribuicao
+
+A certidão de tempo de contribuição (CTC), emitida por nós ou recebida de outro regime. Sem ela não há compensação.
+
+*Vigência: não.*
+
+*Único: (ID_Comprev_Entidade_Emissora, Numero_Certidao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Certidao_Tempo** | *identificador* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | De quem é o tempo. |
+| **Direcao** | *enumeração {recebida, emitida}* | --- |
+| **ID_Comprev_Entidade_Emissora** | *referência (Cad_Comprev_Entidade)* | --- |
+| **ID_Comprev_Entidade_Destino** | *referência (Cad_Comprev_Entidade)* | --- |
+| **Numero_Certidao** | *código (30)* | protocoloCertidao. |
+| **Data_Emissao** | *data* | --- |
+| **Certidao_Especifica** | *booleano* | ctcEspecifica: tempo do INSS que o próprio ente averbou. |
+| **Matricula** | *código (30), opcional* | --- |
+| **Data_Ingresso** | *data* | dataIngresso no regime de origem. |
+| **Data_Desvinculacao** | *data* | dataDesvinculacao. |
+| **Situacao** | *enumeração {valida, revisada, cancelada, devolvida}* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Mov_Certidao_Tempo_Periodo
+
+Os períodos da certidão.
+
+*Vigência: não.*
+
+*Único: (ID_Certidao_Tempo, Data_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Certidao_Periodo** | *identificador* | --- |
+| **ID_Certidao_Tempo** | *referência (Mov_Certidao_Tempo_Contribuicao)* | --- |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data* | --- |
+| **Dias_Desconto** | *número* | qtdDiasDesconto: falta e licença sem contribuição. |
+| **Dias_Usados** | *número* | O que a aposentadoria aproveitou. Concomitante não conta. |
+
+Mov_Comprev_Requerimento
+
+O pedido de compensação de um benefício: o que nós pedimos ou o que outro regime nos pede.
+
+*Vigência: não.*
+
+*Único: (ID_Comprev_Adesao, Protocolo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Requerimento** | *identificador* | --- |
+| **ID_Comprev_Adesao** | *referência (Cad_Comprev_Adesao)* | --- |
+| **Participacao** | *enumeração {solicitante, destinatario}* | solicitante: pagamos o benefício e temos a receber. destinatario: temos a pagar. |
+| **Tipo_Requerimento** | *enumeração {aposentadoria, pensao}* | --- |
+| **Protocolo** | *código (30), opcional* | Vem do Comprev. |
+| **ID_Comprev_Entidade** | *referência (Cad_Comprev_Entidade)* | O outro regime. |
+| **ID_Requerimento_Aposentadoria** | *referência (Mov_Comprev_Requerimento), opcional* | Obrigatório na pensão. |
+| **ID_Vinculo** | *referência (Cad_Vinculo_Beneficio_Publico), opcional* | O nosso benefício. Vazio quando somos destinatário. |
+| **ID_Participante** | *referência (Cad_Participante)* | cpf, nit, nascimento e sexo saem daqui. |
+| **ID_Certidao_Tempo** | *referência (Mov_Certidao_Tempo_Contribuicao), opcional* | --- |
+| **Matricula** | *código (30)* | --- |
+| **Tipo_Aposentadoria** | *enumeração {tempo_contribuicao, idade, invalidez, especial, professor, compulsoria}, opcional* | --- |
+| **Regra_Calculo** | *enumeração {integralidade, media}, opcional* | regraDeCalculo: só entre regimes próprios. |
+| **Fundo_Solicitante** | *enumeração {reparticao, capitalizacao}, opcional* | tipoSegregacaoSolicitante. |
+| **Data_Inicio_Beneficio** | *data* | --- |
+| **Data_Inicio_Pagamento** | *data, opcional* | --- |
+| **Data_Homologacao_Tribunal** | *data, opcional* | Começa a prescrição de cinco anos. |
+| **Renda_Mensal_Inicial** | *número* | A do benefício, na moeda da época. |
+| **Dias_Total** | *número* | tempoContribuicaoTotalDias. |
+| **Dias_Origem** | *número* | tempoContribuicaoRegimeOrigemDias. |
+| **Renda_Simulada_Origem** | *número, opcional* | Quanto seria no regime de origem, atualizado até o início do benefício. Calcula-a quem analisa. |
+| **Renda_Compensacao** | *número, opcional* | rendaMensalInicialCompensacaoPrevidenciaria. |
+| **Percentual_Participacao** | *número, opcional* | percentualParticipacao. |
+| **Pro_Rata_Inicial** | *número, opcional* | proRataInicial. |
+| **Pro_Rata_Atual** | *número, opcional* | Reajustado como os benefícios do INSS. |
+| **Estado** | *enumeração {criado, em_exigencia, alterado, aguardando_analise, aguardando_medico, em_analise, em_analise_medico, deferido, indeferido, analise_suspensa, em_compensacao, compensado, aguardando_aposentadoria, rejeitado, exigencia_indeferido, indeferido_ratificado, criado_rejeitado, em_conflito_periodo}* | Os 18 estados do Comprev. |
+| **Data_Disponivel_Analise** | *data, opcional* | Começa o prazo de análise. |
+| **Data_Deferimento** | *data, opcional* | --- |
+| **Data_Cessacao** | *data, opcional* | --- |
+| **ID_Motivo_Cessacao** | *referência (Cad_Classe_Sistema, domínio = motivo_cessacao_comprev), opcional* | motivoCessacaoManual. |
+
+Mov_Comprev_Requerimento_Dependente
+
+Os dependentes do requerimento de pensão.
+
+*Vigência: não.*
+
+*Único: (ID_Comprev_Requerimento, ID_Participante).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Dependente** | *identificador* | --- |
+| **ID_Comprev_Requerimento** | *referência (Mov_Comprev_Requerimento)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | Nome, mãe, nascimento, sexo e estado civil saem daqui. |
+| **Vinculo_Dependente** | *enumeração {conjuge, filho, pai_mae, irmao, designado, companheiro, ex_conjuge, filho_adotivo_guarda, dependente_judicial, enteado, separado_de_fato}* | vinculo. |
+| **Capacidade** | *enumeração {valido_capaz, invalido_incapaz, invalido_capaz, valido_incapaz}* | Dado de saúde: acesso restrito. |
+| **Motivo_Inclusao** | *enumeração {filho_postumo, decisao_judicial}, opcional* | --- |
+
+Mov_Comprev_Exigencia
+
+O que o outro regime pediu para corrigir ou anexar, e a resposta.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Exigencia** | *identificador* | --- |
+| **ID_Comprev_Requerimento** | *referência (Mov_Comprev_Requerimento)* | --- |
+| **ID_Tipo_Exigencia** | *referência (Cad_Classe_Sistema, domínio = exigencia_comprev)* | tipo. |
+| **ID_Comprev_Dependente** | *referência (Mov_Comprev_Requerimento_Dependente), opcional* | --- |
+| **Data_Exigencia** | *data* | --- |
+| **Data_Limite** | *data* | 60 dias. |
+| **Comentario** | *texto (500), opcional* | --- |
+| **Atendimento** | *enumeração {nao_atendida, atendida, encerrada}* | --- |
+| **Data_Atendimento** | *data, opcional* | --- |
+| **Justificativa** | *texto (500), opcional* | Obrigatória quando encerrada. |
+
+Mov_Comprev_Documento
+
+Os arquivos anexados, em PDF de até 3 MB na API.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Documento** | *identificador* | --- |
+| **ID_Comprev_Requerimento** | *referência (Mov_Comprev_Requerimento)* | --- |
+| **ID_Tipo_Documento** | *referência (Cad_Classe_Sistema, domínio = tipo_documento_comprev)* | tipoDocumento. |
+| **ID_Documento** | *referência (Cad_Documento)* | --- |
+| **Codigo_Comprev** | *código (30), opcional* | Devolvido pelo Comprev. |
+| **Data_Envio** | *data/hora, opcional* | --- |
+
+Mov_Comprev_Estado
+
+A história do requerimento, com data e quem mudou.
+
+*Vigência: não.*
+
+*Único: (ID_Comprev_Requerimento, Data_Inicio, Estado).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Estado** | *identificador* | --- |
+| **ID_Comprev_Requerimento** | *referência (Mov_Comprev_Requerimento)* | --- |
+| **Estado** | *enumeração {criado, em_exigencia, alterado, aguardando_analise, aguardando_medico, em_analise, em_analise_medico, deferido, indeferido, analise_suspensa, em_compensacao, compensado, aguardando_aposentadoria, rejeitado, exigencia_indeferido, indeferido_ratificado, criado_rejeitado, em_conflito_periodo}* | --- |
+| **Data_Inicio** | *data/hora* | --- |
+| **Motivo** | *texto (255), opcional* | --- |
+| **Nome_Usuario** | *texto (150), opcional* | --- |
+
+Mov_Comprev_Competencia
+
+O acerto do mês com cada regime: o que temos a receber, o que temos a pagar e a diferença.
+
+*Vigência: não.*
+
+*Único: (ID_Comprev_Adesao, ID_Comprev_Entidade, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Competencia** | *identificador* | --- |
+| **ID_Comprev_Adesao** | *referência (Cad_Comprev_Adesao)* | --- |
+| **ID_Comprev_Entidade** | *referência (Cad_Comprev_Entidade)* | --- |
+| **Competencia** | *competência* | --- |
+| **Total_Receber** | *número* | Nossos requerimentos, já sem as glosas. |
+| **Total_Pagar** | *número* | Os do outro regime, já sem as glosas. |
+| **Saldo_Anterior** | *número* | Valor abaixo do mínimo ou suspenso, que veio do mês anterior. Positivo a receber, negativo a pagar. |
+| **Valor_Liquido** | *número* | Positivo: recebemos. Negativo: pagamos. |
+| **Data_Vencimento** | *data* | Quinto dia útil do segundo mês seguinte. |
+| **Data_Pagamento** | *data, opcional* | --- |
+| **Valor_Atualizacao** | *número, opcional* | Selic do atraso. |
+| **Situacao** | *enumeração {em_aberto, contestado, aguardando_analise, aguardando_recurso, pago, nao_pago, rejeitado}* | --- |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | A receber ou a pagar, pelo líquido. |
+| **Conferido** | *booleano* | O relatório do Comprev bate com a conta do ERP. |
+
+Mov_Comprev_Competencia_Item
+
+Cada parcela do mês, por requerimento. A contabilidade usa estes valores, pelo bruto.
+
+*Vigência: não.*
+
+*Único: (ID_Comprev_Competencia, ID_Comprev_Requerimento, Tipo_Parcela).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Item** | *identificador* | --- |
+| **ID_Comprev_Competencia** | *referência (Mov_Comprev_Competencia)* | --- |
+| **ID_Comprev_Requerimento** | *referência (Mov_Comprev_Requerimento)* | --- |
+| **Tipo_Parcela** | *enumeração {estoque_inss, estoque_regime_proprio, fluxo_acumulado, fluxo_mensal, decimo_terceiro, glosa, glosa_em_dobro, ajuste_revisao}* | --- |
+| **Valor_Comprev** | *número* | O do relatório. |
+| **Valor_Calculado** | *número* | O do ERP. |
+| **Dias** | *número, opcional* | Dias do estoque, do fluxo acumulado ou da glosa. |
+
+Mov_Comprev_Parcelamento
+
+O estoque pago em parcelas, em até 180 meses.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprev_Parcelamento** | *identificador* | --- |
+| **ID_Comprev_Adesao** | *referência (Cad_Comprev_Adesao)* | --- |
+| **ID_Comprev_Entidade** | *referência (Cad_Comprev_Entidade)* | --- |
+| **Direcao** | *enumeração {receber, pagar}* | --- |
+| **Valor_Total** | *número* | --- |
+| **Quantidade_Parcelas** | *número* | --- |
+| **Data_Primeira** | *data* | --- |
+| **Saldo_Atual** | *número* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O termo. |
+
+51.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **CV1** | Benefício concedido com tempo de outro regime e certidão: o ERP abre a proposta de pedido, um para cada regime de origem |
+| **CV2** | Invalidez por acidente em serviço ou doença grave, e a pensão dela, não geram pedido |
+| **CV3** | Sem o registro no Tribunal de Contas, o pedido fica em espera, e o ERP cobra a data |
+| **CV4** | Cinco anos do registro: avisa com 12, 6 e 1 mês de antecedência |
+| **CV5** | Pedido em exigência: 60 dias, com aviso. Só nesse estado o Comprev aceita correção |
+| **CV6** | Pedido que recebemos: prazo de análise do ano em que ficou disponível, na ordem de chegada. Atraso custa Selic |
+| **CV7** | Antes de deferir, o ERP confere se emitimos a certidão e se o tempo já não foi usado |
+| **CV8** | Tempo concomitante não conta. A soma dos regimes de origem não passa do tempo total |
+| **CV9** | O ERP calcula, mas **vale o valor do Comprev**. Diferença abre conferência |
+| **CV10** | A pensão pede a aposentadoria antes. A data da pensão não é anterior ao fim da aposentadoria |
+| **CV11** | Óbito registrado na folha encerra o pedido no mesmo dia, para não devolver em dobro |
+| **CV12** | Revisão do benefício recalcula o pedido e avisa o outro regime |
+| **CV13** | O título é pela diferença do mês. A contabilidade é pelo bruto, com receita e despesa |
+| **CV14** | Mês em que pagamos vence no quinto dia útil do segundo mês seguinte. Não pagar suspende o que o INSS nos deve |
+| **CV15** | O dinheiro entra na fonte da previdência e só paga benefício |
+| **CV16** | Laudo e capacidade do dependente são dados de saúde, com acesso restrito |
+
+51.3. Carga (`Carga97`; pasta `carga_publica`)
+
+| **Domínio** | **Códigos** | **Fonte** |
+|---|---|---|
+| `motivo_cessacao_comprev` | 12 (8 da aposentadoria e 4 da pensão) | Guia da API do Comprev v1.0, p. 54 e 56 |
+| `tipo_documento_comprev` | 21 | p. 53. O 7, o 8 e o 9 não se usam em pedido novo |
+| `exigencia_comprev` | 81 | p. 48 a 51. O guia não traz o 1, o 23, o 53 e o 84 |
+
+Os parâmetros dos prazos estão no arquivo 01, anexo 69.
+
+51.4. O que mudou neste arquivo
+
+As 12 entidades da seção 51.1 são novas. Nada mudou nas que existiam.
+
+52\. Anexo --- Documento 412: temporário na empresa que contrata (revisão 115)
+
+
+Cad_Temporario_Tomado
+
+O temporário que a agência manda. Ele não é empregado da empresa, mas o prazo dele é.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Cpf, Data_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Temporario_Tomado** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | Onde trabalha. |
+| **ID_Participante_Agencia** | *referência (Cad_Participante)* | A empresa de trabalho temporário. |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato), opcional* | --- |
+| **Cpf** | *código (11)* | --- |
+| **Nome** | *texto (150)* | --- |
+| **Motivo** | *enumeração {substituicao, demanda_complementar}* | A demanda sazonal entra na segunda (Lei 6.019, art. 2º, § 2º). |
+| **ID_Temporada** | *referência (Cad_Temporada), opcional* | --- |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim_Prevista** | *data* | --- |
+| **Dias_Prorrogacao** | *número, opcional* | Até 90. |
+| **Data_Fim** | *data, opcional* | --- |

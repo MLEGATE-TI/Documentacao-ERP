@@ -14,6 +14,10 @@ Mlegate · Alberto Beyeler · Novembro de 2026
 - Ao responder, basta escrever no campo **Resposta do contador** e mudar a **Situação** para “respondida”. Cada resposta passa a valer na revisão seguinte (“consolidar”), e o documento 14 registra a decisão.
 - **Atualização:** a cada resposta ou pergunta nova atualizo só este documento e, para o que era dele, o 38. Pergunta respondida e aplicada sai daqui e fica no documento 14.
 
+# 1-A. Pesquisa nas soluções de consulta (23/12/2026)
+
+Por pedido de Alberto, procurei a resposta das perguntas abertas nas soluções de consulta da Receita e nas instruções normativas. O resultado está em cada pergunta, na linha «Pesquisa nas soluções de consulta e nas normas», e o quadro completo no **documento 345**. **26 perguntas** receberam essa linha. Uma solução de consulta publicada pela Cosit vincula a Receita, mas o contador ainda confirma se o caso é o mesmo.
+
 # 2. Resumo
 
 | Parte | Assunto                                                                                                                             | Perguntas | Números     |
@@ -56,9 +60,34 @@ Mlegate · Alberto Beyeler · Novembro de 2026
 | 36    | Documento 298 (Q298-3): migração do sistema anterior no meio do ano: razão do ano corrente, ECD, ECF e saldos fiscais de abertura | 1         | C384        |
 | 37    | Documento 300 (Q300-7): custo de projeto por entregável: imobilizado em andamento, custo diferido, serviço em elaboração e reflexos fiscais | 1         | C385        |
 | 38    | Documento 302 (Q302-11 e Q302-12): gestão de caixa: datas de pagamento da folha, do 13º, das férias e da rescisão; retenção, split payment e apuração prévia dos tributos sobre vendas | 2         | C386 e C387 |
-|       | **Total**                                                                                                                           | **383**   | C1 a C374, C376 e C380 a C387 (a C375, a C377, a C378 e a C379 estão reservadas a propostas dos documentos 252, 274, 276 e 292, ainda não escritas aqui) |
+| 39    | Documentos 315 e 316 (Q315-4 e Q316-2): fórmula do preço de gôndola da NF-e e da NFC-e; termo da guarda eletrônica do XML da NFC-e em contingência | 2         | C388 e C389 |
+| 40    | Documento 334 (Q334-7): embalagens do mesmo produto na EFD ICMS/IPI (0200, 0220, 0221 e Bloco K)                                                   | 1         | C390        |
+| 41    | Documento 336 (seção 2.1): S-2206 da EC 141 para empregado sem controle de jornada | 1         | C391        |
+| 42    | Documento 339 (seção 10): licença-paternidade (transição e terço) e efeitos dos motivos de afastamento | 3         | C392 a C394 |
+| 43    | Documento 340 (seção 8): empréstimo consignado | 3         | C395 a C397 |
+| 44    | Documento 342 (seção 8): verbas principais da folha, férias, 13º e provisão | 9         | C398 a C406 |
+| 45    | Documento 344 (seção 8): pagamento a quem já saiu | 1         | C407 |
+| 46    | Documento 349 (Q349-4): Dirbi no prejuízo fiscal e valor do plano de saúde | 1         | C408 |
+| 47    | Documento 356 (seção 6): dedução do adicional de insalubridade da gestante no 13º e nas férias | 1         | C409 |
+| 48    | Documento 358 (seção 5): redução da Lei 15.270 nos valores de anos anteriores | 1         | C410 |
+| 49    | Documento 359 (seção 4): parcela isenta dos 65 anos na complementação paga por empresa pública | 1         | C411 |
+| 50    | Documentos 382, 384, 386, 390, 393, 395 e 405: CBS e IBS no começo de 2027, mina, ferrovia, depósito judicial, incorporação, contrato público e valor bruto na EFD por Estado | 10        | C412 a C421 |
+| 51    | Documentos 411 e 416: ociosidade da fábrica no imposto, e crédito de quem reaproveita produto vencido | 2         | C422 e C423 |
+| 52    | Documento 420: troca de peça e de produto em garantia | 2         | C424 e C425 |
+| 53    | Documento 423: conteúdo de importação                 | 1         | C426 |
+|       | **Total**                                                                                                                           | **422**   | C1 a C374, C376 e C380 a C426 (a C375, a C377, a C378 e a C379 estão reservadas a propostas dos documentos 252, 274, 276 e 292, ainda não escritas aqui) |
 
 **Respondidas por Alberto em 18/11/2026 (D-N634, D-N635 e D-N637):** C365 a C371 (documento 247, depreciação do ativo) e C372 e C373 (documento 248, Anexo III), com a confirmação do contador aberta.
+
+**Pesquisa nas normas de 23/12/2026 (D-N937):** 97 perguntas ganharam resposta na lei, nos decretos ou nos manuais: 41 por inteiro e 56 em parte. Cada uma traz a linha «Pesquisa nas normas». O contador confirma se o caso é o mesmo. Relatórios: documentos 346 (trabalho) e 347 (IBS, CBS e Imposto Seletivo).
+
+**Terceira rodada, de 29/12/2026 (D-N986):** as 146 perguntas em aberto que faltavam: 37 respondidas, 50 em parte e 59 sem resposta. Cada uma das 87 traz a linha «Pesquisa nas leis e nas normas». Relatório no documento 380.
+
+**Segunda rodada, de 29/12/2026 (D-N983):** 66 perguntas conferidas (Mover, autopeças por Estado, combustível e EFD-Contribuições): 19 respondidas, 25 em parte e 22 sem resposta. Cada uma das 44 traz a linha «Pesquisa nas leis e nas normas». Relatório no documento 378.
+
+**Pesquisa nas leis, nos CPC e nas normas internacionais, de 29/12/2026 (D-N980):** 33 perguntas conferidas: 18 respondidas (C19, C24, C56, C64, C68, C71, C79, C85, C105, C110, C161, C178, C193, C195, C214, C335, C374 e C386) e 15 em parte. Cada uma traz a linha «Pesquisa nas leis e nas normas contábeis». Relatório no documento 376.
+
+**Soluções de consulta enviadas por Alberto em 23/12/2026 (D-N939):** respondidas pela norma a C222 (REIDI) e a C281 (exceção das autopeças, com divergência da resposta do contador); em parte, a C278 e a C280 (autopeças). Notas na C212, na C276 e na C277, que seguem abertas. Relatório: documento 348.
 
 **Respondida:** C1 (limites da ECF), por Alberto em 09/11/2026 (duas mensagens), com a parte (3) ainda aberta; C4 (NFTS: número, série e data não se alteram quando vêm de XML; vale para toda nota importada de XML), respondida por Alberto em 09/11/2026 (D-N506 e D-N510), com a conferência final do contador aberta; C3 (quem declara a vinculação), procedimento confirmado por Alberto em 09/11/2026 (D-N505), com a segunda parte aberta; e C65 (Y520 acima do que o manual exige), decidida por Alberto em 09/11/2026 (D-N504: respeitar o manual; aplicação aprovada na D-N507), com o contador só confirmando. Os números não mudam: a pergunta respondida e aplicada sai daqui só depois do “consolidar”.
 
@@ -136,9 +165,11 @@ Pergunta:
 
 **O que o ERP faz enquanto isso:** Lista aprovada como está (D-N325). Conferida por mim contra o texto do Planalto em 09/11/2026: nenhuma hipótese falta; os três ajustes de texto acima só entram depois da resposta do contador.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Os oito tipos conferem com o texto oficial ([Lei 14.596](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14596.htm), art. 4º). A lista não é fechada. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C3 · D-N312, D-N313 · Parte relacionada: quem declara a vinculação
 
@@ -320,9 +351,11 @@ Pergunta: como a CSLL do ano é repartida entre os períodos na apuração anual
 
 **O que o ERP faz enquanto isso:** Sem fórmula, o ERP não calcula o rateio; a pergunta também está na consulta à Receita (pergunta 3, item 2 do documento 98).
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A regra de 2026 não traz conta (IN 1.700, art. 30-D). Em 2008 e 2020 foi pela **proporção da receita**. **Falta:** a conta de 2026. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C13 · Q139-5, indicadores 7 e 8 · Lacuna da planilha nos indicadores 7 e 8 da CSLL
 
@@ -410,9 +443,11 @@ As contas contábeis e regras abaixo ficam com o contador:
 
 **O que o ERP faz enquanto isso:** Sem valor padrão até a resposta.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **Semestre:** 30/06 e 31/12 ([Lei 4.595](https://www.planalto.gov.br/ccivil_03/leis/l4595.htm), art. 31). São Paulo adota o **tipo 2** ([IN SUREM 17/2017](https://www.normasbrasil.com.br/norma/instrucao-normativa-17-2017-sao-paulo_350711.html), art. 3º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C17 · P-DESTDA-2, P-DESTDA-3 · DeSTDA: quais UFs exigem, prazos e penalidades
 
@@ -427,9 +462,11 @@ As contas contábeis e regras abaixo ficam com o contador:
 
 **O que o ERP faz enquanto isso:** Sem valor para as outras UFs até a resposta.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Prazo no dia 28. São Paulo dispensa o mês sem valor. Ceará exige. A multa é de cada Estado. **Falta:** os outros Estados. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C18 · P46-03, P46-04, P46-07, P46-08, P46-10, P46-11 · Contabilidade de origem: PIS/Cofins financeiro, SUP e subvenção
 
@@ -445,9 +482,11 @@ As contas contábeis e regras abaixo ficam com o contador:
 
 **O que o ERP faz enquanto isso:** Sem regra no dicionário até a resposta.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** PIS de 0,65% e Cofins de 4% sobre receita financeira no não cumulativo, com exceções ([Decreto 8.426](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/decreto/d8426.htm)). **Falta:** taxas e ISS da SUP. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C19 · DEFIS · DEFIS em 2027
 
@@ -457,9 +496,11 @@ As contas contábeis e regras abaixo ficam com o contador:
 
 **O que o ERP faz enquanto isso:** Sem decisão aplicada; o cadastro fica como está até a resposta.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** **Sim, uma última vez:** a de 2026, até **31/03/2027** ([Resolução CGSN 196](https://atlaspublico.com.br/regulacao/dou/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-938589), que incluiu o art. 144-F). Depois, os dados entram no PGDAS-D. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C20 · D-N86, Q-F-3, Q-1-2 · Crédito de PIS e Cofins pela competência da operação, e não da liquidação
 
@@ -544,9 +585,11 @@ Pergunta: qual foi o ato de prorrogação? A data de 14/07/2020 está correta pa
 
 **O que o ERP faz enquanto isso:** Entra como `ato_manual`, provisório.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** A [IN RFB 1.932/2020](https://www.planalto.gov.br/ccivil_03/portaria/in/in1932-me-serfb.htm): 10º dia útil de julho de 2020. **14/07/2020 está certo**. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C25 · P43-11 · Fim da EFD-Contribuições
 
@@ -582,9 +625,11 @@ Pergunta: o contador valida a separação em **origem** (0 a 8) e **CST/CSOSN** 
 
 **O que o ERP faz enquanto isso:** Separação aplicada, provisória.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** O CST tem três dígitos: o 1º é a **origem** e os outros dois, a tributação ([Ajuste SINIEF 39/2023](https://portalspedbrasil.com.br/forum/nf-e-nfc-e-tabela-b-cst-anexo-i-cst-anexo-iii-a-csosn-ajuste-sinief-no-39-de-29-de-setembro-de-2023/)). O CSOSN é tabela própria. **Separar está certo**. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C27 · P43-13 · Regra de decadência de 5 anos
 
@@ -658,9 +703,11 @@ Pergunta: no 0145 vale com ou sem AVP?
 
 **O que o ERP faz enquanto isso:** Guarda os dois valores; gera o 0145 sem AVP e o 0111 com AVP, e registra a escolha para o contador confirmar.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** A receita bruta **inclui** o ajuste ([Decreto-Lei 1.598](https://www.planalto.gov.br/ccivil_03/decreto-lei/del1598.htm), art. 12, § 5º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C31 · Q-0A9-3 · Critério de escrituração (IND_REG_CUM) no lucro presumido
 
@@ -670,9 +717,11 @@ Pergunta: no 0145 vale com ou sem AVP?
 
 **O que o ERP faz enquanto isso:** Campo no perfil fiscal com vigência, sem bloqueio de troca; padrão derivado da opção de caixa do IRPJ presumido.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** A opção vale para o **ano inteiro**, sem troca no meio ([Solução de Consulta Cosit 88/2019, lida em artigo](https://oliveiracardoso.com.br/irpj-lucro-presumido-e-a-impossibilidade-de-alteracao-do-regime-de-apuracao-da-receita-no-decorrer-do-ano-calendario/)). A CSLL só pode ser por caixa se o IRPJ também for ([IN RFB 1.700/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268), art. 224). Falta o contador dizer sobre o valor 9.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C32 · Q-C-1 · Chave de acesso obrigatória e modelos sem chave
 
@@ -718,9 +767,11 @@ Pergunta: entrada e saída aceitam esses modelos sem chave? Em que casos?
 
 **O que o ERP faz enquanto isso:** Gera o 62 como os modelos 21 e 22; a conferir com a versão atual do Guia.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** O modelo **62** entra no D500 e no D600 desde **01/04/2025**, com a **chave** no D500 ([Nota Técnica 9/2024](https://blog.tecnospeed.com.br/efd-contribuicoes-nota-tecnica-009-2024/)). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C35 · Q-DIP-13 · Receita bruta total do estabelecimento (R-2060 e P100)
 
@@ -734,9 +785,11 @@ Pergunta: aceita a entidade nova `Mov_Cprb_Estabelecimento_Periodo` para guardá
 
 **O que o ERP faz enquanto isso:** Entidade nova; o documento 10 é corrigido quando o Reinf for revisado.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** O **Bloco P acabou** em 01/01/2025. A dúvida só existe para período antigo. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C36 · Q-DIP-18 · Correspondência dos códigos de ajuste do Reinf com a tabela 4.3.8
 
@@ -746,9 +799,11 @@ Pergunta: aceita a entidade nova `Mov_Cprb_Estabelecimento_Periodo` para guardá
 
 **O que o ERP faz enquanto isso:** Sugere 07, 08 e 09 onde há equivalente e 05 (outras situações) nos demais; o contador confirma.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** O **Bloco P acabou** em 01/01/2025. A dúvida só existe para período antigo. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C37 · Q-F-2 · Regime de caixa (F500/F525): rateio da baixa
 
@@ -758,9 +813,11 @@ Pergunta: aceita a entidade nova `Mov_Cprb_Estabelecimento_Periodo` para guardá
 
 **O que o ERP faz enquanto isso:** Rateia o `Valor_Baixado` (sem juros e multa) na proporção dos itens; juros e multa vão ao F100 como receita financeira; adiantamento reconhecido no recebimento, sem repetir na nota.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **Juros de cliente em atraso entram na base** no cumulativo ([Cosit 134/2018](https://tabelasfiscais.com.br/decisoes/95132)). Multa, adiantamento e devolução: não achei. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C38 · Q-F-5 · Retenção agregada (código 5952): PIS e Cofins separados
 
@@ -770,9 +827,11 @@ Pergunta: aceita a entidade nova `Mov_Cprb_Estabelecimento_Periodo` para guardá
 
 **O que o ERP faz enquanto isso:** Campos novos de PIS e Cofins; preenche pela proporção 0,65/3,00 quando agregado, com revisão manual.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** 4,65% = CSLL 1% + Cofins 3% + PIS 0,65% ([Lei 10.833](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm), art. 31). Pode **abrir pela proporção**. Se o prestador tem isenção de uma delas, usa só as outras. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C39 · Q-1-7 · Retenção agregada nos registros 1300 e 1700
 
@@ -786,9 +845,11 @@ Pergunta: abrir a linha agregada por tributo pelas alíquotas vigentes (parâmet
 
 **O que o ERP faz enquanto isso:** Decidir com Alberto; até lá, abre pelas alíquotas vigentes.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** 4,65% = CSLL 1% + Cofins 3% + PIS 0,65% ([Lei 10.833](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm), art. 31). Pode **abrir pela proporção**. Se o prestador tem isenção de uma delas, usa só as outras. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C40 · Q-M-2 · Rateio do crédito por tipo no Bloco M (CST 53 a 56 e 63 a 66)
 
@@ -802,9 +863,11 @@ Pergunta: como o contador define a divisão por tipo e a parcela na apropriaçã
 
 **O que o ERP faz enquanto isso:** O item guarda o tipo do grupo do CST; a divisão fica em `Percentual_Rateio` e `Origem_Rateio`; na apropriação direta o contador informa a parcela.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Apropriação direta ou rateio pela receita, com **o mesmo método o ano todo** e para PIS e Cofins (Lei 10.833, art. 3º, §§ 8º e 9º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C41 · Q-M-3 · Débito do M205/M605 e a DCTF antiga
 
@@ -844,9 +907,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** `Base_Calculo` = `valor_recebido_sem_tributo`, provisório
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A base é o valor da parcela **sem** o IBS e a CBS ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 11, § 5º-A, incluído pelo [Decreto 13.194](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm)). Com valor cheio, divide-se por 1 mais as duas alíquotas. Os outros tributos que saem da base podem entrar por estimativa. **O ERP já faz assim.**
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C44 · Q153-C2 · Em que mês o abatimento vale
 
@@ -856,9 +921,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** Competência do débito da nota (Q153-15); excesso só avisado
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O valor definitivo é apurado **na data do fornecimento**. Se o que foi antecipado passou, vale a regra do **pagamento a maior** ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 10, § 4º, II), e não crédito automático: só se devolve se o cliente não tomou crédito e a empresa provar que assumiu o encargo ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 38), pelas regras federais de restituição (art. 491).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C45 · Q153-C3 · Contas e eventos contábeis
 
@@ -868,9 +935,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** Evento sem conta; lote pendente com aviso
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** É passivo, até entregar (CPC 47, itens 105 e 106). **Falta:** as contas do IBS e da CBS. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C46 · Q153-C4 · Competência
 
@@ -880,9 +949,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** Sem linha de parâmetro; aviso
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Na competência, só vira receita **na entrega** ([Cosit 295/2023](https://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-295-2023.htm)). No Simples, no faturamento, na entrega ou na prestação, **o que vier primeiro** ([Cosit 102/2026](https://fenacon.org.br/wp-content/uploads/2026/07/SC-Cosit-no-102-2026.pdf)). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C47 · Q153-C5 · Distrato e devolução
 
@@ -892,9 +963,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** Estorno na competência do estorno
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Distrato antes da entrega é **cancelamento** ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 10, § 5º; [Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 57). O fornecedor emite o documento. O imposto ainda não pago é estornado. O já pago volta como crédito, se foi pago em guia ou por compensação, ou em dinheiro em até 3 dias úteis, se saiu por *split payment*.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C48 · Q153-C6 · Empresa sujeita ao TEF da SAF
 
@@ -904,9 +977,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** TEF só; sem rascunho 06 para a empresa do TEF até a resposta (leitura minha)
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A SAF fica no regime próprio, com base no que recebeu no mês ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), arts. 292 e 293). Falta saber se ela emite a nota de débito 06.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C49 · Q153-C7 · Devolução do recebido de nota cancelada
 
@@ -916,9 +991,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** A devolução entra na competência em que é feita, sem refazer período fechado; o ERP avisa
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Abate no mês em que a devolução é reconhecida. O que passar da receita de vendas do mês **vai para os seguintes**. Não há restituição ([Cosit 42/2026](https://rotadajurisprudencia.com.br/wp-content/uploads/2026/03/SC-Cosit-no-42-2026.pdf)). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C50 · Q153-C8 · Evento de não ocorrência de fornecimento (cartilha, 4.4)
 
@@ -928,9 +1005,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** Estorno só com o evento autorizado; sem evento para serviço (`documento_nao_definido`); aviso
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O estorno nasce do **documento fiscal** do cancelamento, emitido pelo fornecedor, no valor da operação cancelada ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 57, §§ 2º, 3º e 6º). Leitura minha: o cancelamento de só uma parte cabe, porque a norma fala no valor. Não achei o evento equivalente na NFS-e.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C51 · Q153-C9 · Adiantamento sem item no recebimento (Cenário 6)
 
@@ -940,9 +1019,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** Imposto pendente com aviso; sem rascunho de nota 06
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O documento do pagamento antecipado sai em **5 dias**, e no máximo até o dia 3 do mês seguinte ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 11, § 5º-B). A norma não abre exceção para item ainda não definido. Se a entrega ocorre em até 5 dias, basta a nota da entrega (§ 5º-C).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C52 · Q128-7 · Nota que conta no adiantamento
 
@@ -952,9 +1033,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** O ERP identifica a nota pelo CFOP e avisa, sem bloquear
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Faturamento, entrega ou conclusão do serviço, **o que vier primeiro** ([IN RFB 1.700](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268), art. 223, § 2º). A nota de simples faturamento também conta (leitura minha). O ERP já faz assim desde a revisão 93. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C53 · Qualificação do participante
 
@@ -964,9 +1047,11 @@ Pergunta: confirmar o tratamento de períodos anteriores ao MIT (guardar só có
 
 **O que o ERP faz enquanto isso:** Os tipos vêm das leituras do documento 70, sem releitura do artigo; a carga só sai depois da conferência
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** São dez casos (art. 25). **Condomínio civil não está entre eles.** Podem optar também o condomínio edilício, o nanoempreendedor, o produtor rural e o transportador autônomo. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C54 · Q125 (§ 6) · P130 e P230: quem usa os dois registros (Refis e `IND_RED_ISEN`)
 
@@ -1012,9 +1097,11 @@ Pergunta: a redução por reinvestimento ainda se aplica e como se informa?
 
 **O que o ERP faz enquanto isso:** Linha digitada pelo contador com motivo; o ERP não calcula.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** **Sim, 30% até 31/12/2028** ([MP 2.199-14](https://www.planalto.gov.br/ccivil_03/mpv/2199-14.htm), art. 3º, com a Lei 14.753/2023). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C57 · Q125 (§ 6) · Receita do presumido por caixa e o movimento contábil das contas mapeadas
 
@@ -1028,9 +1115,11 @@ Pergunta: o contador faz o ajuste (com motivo) para a receita por caixa nas cont
 
 **O que o ERP faz enquanto isso:** O ERP usa o movimento da conta e aceita o ajuste do contador com motivo.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O valor vem dos **recebimentos**, em conta própria e com a nota de cada um (IN 1.700, art. 223, § 1º), e não do movimento por competência. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C58 · Q125 (§ 6) · Frase da seção 10 do documento 99: “ausência de incentivo no presumido”
 
@@ -1046,9 +1135,11 @@ Pergunta: o contador confirma que a frase se refere a “sem incentivos de dedu�
 
 **O que o ERP faz enquanto isso:** Sem correção no documento 99 até a resposta.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** O benefício é calculado sobre o **lucro da exploração** (MP 2.199-14, art. 1º). Leitura minha: só no lucro real. **Falta:** confirmar. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C59 · Q126 (§ 6.4) · ECF de presumido enviada: classificação dos R\$ 350.000,00 do 4º trimestre
 
@@ -1106,9 +1197,11 @@ Pergunta: o contador confirma que o ERP pode lançar a provisão do IRPJ e da CS
 
 **O que o ERP faz enquanto isso:** O ERP guarda a paridade e a cotação; a apuração é do contador
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **Cada título pela sua moeda**, com a taxa à vista do dia do encontro. A diferença vai ao resultado (CPC 02 e IAS 21, itens 21 e 28). Para o imposto, compensar é liquidar (IN 1.700, art. 160, II). A paridade só mede quanto se abate (leitura minha). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C63 · Lançamento do encontro de contas
 
@@ -1118,9 +1211,11 @@ Pergunta: o contador confirma que o ERP pode lançar a provisão do IRPJ e da CS
 
 **O que o ERP faz enquanto isso:** Retém como na baixa (Q114-4); mesma regra da baixa
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A variação cambial é a mesma da baixa em dinheiro (art. 160, II). **Falta:** se há retenção no encontro. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C64 · Q113-9 · Encontro de contas entre participantes diferentes
 
@@ -1130,9 +1225,11 @@ Pergunta: o contador confirma que o ERP pode lançar a provisão do IRPJ e da CS
 
 **O que o ERP faz enquanto isso:** Valida a leitura A (qualquer participante) até a resposta
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** A lei só compensa quando as duas são credora e devedora **uma da outra** ([Código Civil](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 368, 371 e 376). Fora disso, precisa de cessão de crédito ou acordo. O ERP passa a pedir o documento. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C65 · Q110-11 · Y520 acima do que o manual exige (Q110-11)
 
@@ -1154,9 +1251,11 @@ Pergunta: o contador confirma que o ERP pode lançar a provisão do IRPJ e da CS
 
 **O que o ERP faz enquanto isso:** Valor integral; forma escolhida pelo usuário na baixa, sem padrão (no dicionário desde a revisão 22)
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **Encontro com não residente só nos casos que o Banco Central permite** ([Lei 14.286](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14286.htm), art. 12). **Falta:** a forma no Y520. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C67 · Q100-14 · Estorno ou devolução em ano diferente do pagamento
 
@@ -1178,9 +1277,11 @@ Pergunta: o contador confirma que o ERP pode lançar a provisão do IRPJ e da CS
 
 **O que o ERP faz enquanto isso:** Provisório: PTAX de venda única (A); a série do fechamento é marcada no cadastro (`Uso_Fechamento`), então mudar o critério não muda o dicionário (revisão 22)
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** [Receita](https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/ecf/taxas-de-cambio-incluindo-valor-do-dolar-para-fins-fiscais-irpj): compra e venda do último dia do mês. Leitura minha: compra no que se recebe e venda no que se paga. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C69 · Q101-8e · Contas do desconto e dos juros em moeda na baixa
 
@@ -1202,9 +1303,11 @@ Pergunta: o contador confirma que o ERP pode lançar a provisão do IRPJ e da CS
 
 **O que o ERP faz enquanto isso:** O ERP segue a sua decisão; a conta é parâmetro do plano de contas
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Vão ao **resultado** do período (CPC 02, item 28). **Falta:** a conta. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C71 · D-N396 · Adiantamento em moeda reavaliado todo mês, dado ou recebido, isto é, a receber e a pagar
 
@@ -1214,9 +1317,13 @@ Pergunta: o contador confirma que o ERP pode lançar a provisão do IRPJ e da CS
 
 **O que o ERP faz enquanto isso:** O ERP segue a sua decisão; a confirmação do contador pode mudar só a regra, não os campos
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** A variação do adiantamento pago a fornecedor do exterior **é receita financeira**, entra no PIS e na Cofins não cumulativos e não tem alíquota zero ([Solução de Consulta Cosit 652/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/89161)). O tratamento contábil (CPC 02) continua com o contador.
+
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** O adiantamento por mercadoria ou serviço é item **não monetário** e fica pela taxa do dia do pagamento, sem reavaliar ([CPC 02](https://www.normasbrasil.com.br/norma/resolucao-91-2022_431745.html), itens 16 e 23; [ICPC 21](https://www.normasbrasil.com.br/norma/resolucao-130-2022_432353.html), item 8). Só é reavaliado o que volta em dinheiro. O ERP foi corrigido na revisão 103. No PIS e na Cofins, a variação continua tributada (Cosit 652/2017). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C72 · Q102-5 · Linhas de partida do mapa de natureza do câmbio
 
@@ -1258,9 +1365,11 @@ Pergunta: o **encontro de contas** e o crédito em conta contam como recebimento
 
 **O que o ERP faz enquanto isso:** Segue o desenho da Q127-2 como proposta.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** Conta como recebimento tudo o que vem do cliente, **a qualquer título**, até o limite do preço ([IN RFB 1.700/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268), art. 223, § 3º), e também o valor recebido em juízo ([Solução de Consulta Cosit 217/2018](https://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-217-2018.htm)). Não achei solução que cite o encontro de contas.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C75 · Q127 (§ 4.2) · Presumido por caixa: retenção, juros e multa
 
@@ -1276,9 +1385,11 @@ Pergunta: (a) onde entra o excedente de juros e multa (linhas de “demais recei
 
 **O que o ERP faz enquanto isso:** Principal na atividade; juros e multa na receita financeira; retenção como recebida.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** Juros e correção recebidos vão em **demais receitas** no IRPJ e na CSLL e ficam fora do PIS e da Cofins cumulativos, num caso de cobrança judicial ([Solução de Consulta Cosit 217/2018](https://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-217-2018.htm)). Falta a letra (b), da retenção.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C76 · Q127 (§ 4.2) · Presumido por caixa: título em moeda estrangeira
 
@@ -1292,9 +1403,11 @@ Pergunta: no presumido a regra de janeiro e da DCTF para a variação cambial ta
 
 **O que o ERP faz enquanto isso:** Segue o critério do perfil, sem bloqueio.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** A variação entra na liquidação, ou por competência se a empresa optar, **só em janeiro**, para o ano todo e para os quatro tributos, com aviso na DCTF ([IN RFB 1.700/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268), arts. 152 a 155 e 215, §§ 27 e 28). Leitura minha: vale também no presumido.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C77 · Q127 (§ 4.3) · Presumido por caixa: mudança de critério
 
@@ -1310,9 +1423,11 @@ Pergunta: o contador confirma as duas regras e o valor da transição?
 
 **O que o ERP faz enquanto isso:** O ERP só indica; o usuário confirma (Q127-4).
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** **Caixa para competência:** a receita ainda não recebida entra em **dezembro do ano anterior** ([IN RFB 1.700/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268), art. 223-A; [Solução de Consulta Cosit 62/2024](https://www.legisweb.com.br/legislacao/?id=457150)). **Entrada no caixa:** o que já foi tributado sai quando for recebido ([Solução de Consulta Cosit 163/2019](https://www.ibet.com.br/wp-content/uploads/2019/05/SC_Cosit_n_163-2019.pdf), num caso de saída do lucro real). As duas regras do ERP estão certas.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C78 · Q127 (§ 7) · Norma do caixa: IN RFB 1.700/2017 consolidada
 
@@ -1326,9 +1441,11 @@ Pergunta: o contador confirma que a opção vale para o ano-calendário inteiro 
 
 **O que o ERP faz enquanto isso:** A regra anual vale como proposta, com aviso.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** Versão consolidada lida no site da Receita: [IN RFB 1.700/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268), com alterações até a IN 2.343, de 17/09/2026. A opção vale para o ano inteiro ([Solução de Consulta Cosit 88/2019, lida em artigo](https://oliveiracardoso.com.br/irpj-lucro-presumido-e-a-impossibilidade-de-alteracao-do-regime-de-apuracao-da-receita-no-decorrer-do-ano-calendario/)).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C79 · Q127 (§ 5.2) · Transporte rodoviário de cargas a 16%: a planilha de NBS e a lei
 
@@ -1342,9 +1459,11 @@ Pergunta: qual é o percentual do IRPJ do transporte rodoviário de cargas?
 
 **O que o ERP faz enquanto isso:** Não mudo o exemplo de Alberto; a linha é “Proposto” e o código NBS está “\[confirmar\]”.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** **8%.** Os 16% são do transporte de pessoas. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C80 · Q128-7 · Adiantamento no caixa: entrega antes do faturamento
 
@@ -1358,9 +1477,11 @@ Pergunta: como esse trecho se aplica ao adiantamento quando a mercadoria ou o se
 
 **O que o ERP faz enquanto isso:** Entra no faturamento em que é aplicado, na data da aplicação (Q127-6).
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** Vale **o que ocorrer primeiro**: faturamento, entrega ou conclusão do serviço ([IN RFB 1.700/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268), art. 223, § 2º). Entregou antes de faturar, a receita é do mês da entrega. **O ERP usa só o faturamento**: correção proposta no documento 345.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C81 · Q128-4, Q128-5 · Refis: mês da adesão e da exclusão no Y680 e exclusão com lucro real
 
@@ -1375,9 +1496,11 @@ Pontos do Refis que o manual da ECF não resolve (o ingresso no meio do trimestr
 
 **O que o ERP faz enquanto isso:** O Y681 zerado é aceito (Q128-4, resposta de Alberto).
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A exclusão vale a partir do mês seguinte à ciência. O mês dela ainda conta ([Decreto 3.431](https://www.planalto.gov.br/ccivil_03/decreto/d3431.htm), art. 15). **Falta:** o trimestre no lucro real. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C82 · Conferir a carga das naturezas da ECF
 
@@ -1421,9 +1544,11 @@ Pontos do Refis que o manual da ECF não resolve (o ingresso no meio do trimestr
 
 **O que o ERP faz enquanto isso:** Só cadastro; sem cálculo de obrigação
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Declaração ao Banco Central a partir de **US$ 1 milhão em 31/12**, de 15/02 a 05/04. A partir de US$ 100 milhões, também por trimestre ([Resolução BCB 279](https://www.legisweb.com.br/legislacao/?id=440928), arts. 10 a 14). Guardar por 10 anos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C86 · Versão em vigor da Resolução BCB 277, se quiser registrá-la como fundamento da natureza
 
@@ -1433,9 +1558,11 @@ Pontos do Refis que o manual da ECF não resolve (o ingresso no meio do trimestr
 
 **O que o ERP faz enquanto isso:** Sem fundamento registrado
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A alterada pela [Resolução BCB 599](https://www.contadores.cnt.br/legislacoes/resolucao-bcb-no-599-de-08-10-2026.html), em vigor desde 09/10/2026. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C87 · Refis no trimestre
 
@@ -1445,9 +1572,11 @@ Pontos do Refis que o manual da ECF não resolve (o ingresso no meio do trimestr
 
 **O que o ERP faz enquanto isso:** a regra do documento 128
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Não acontece mais: a opção acabou em 2000 ([Lei 9.964](https://www.planalto.gov.br/ccivil_03/leis/l9964.htm), art. 2º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C88 · Exclusão do Refis no ano
 
@@ -1457,9 +1586,11 @@ Pontos do Refis que o manual da ECF não resolve (o ingresso no meio do trimestr
 
 **O que o ERP faz enquanto isso:** a regra de Alberto, com aviso e orientação para o ano seguinte
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Quem só estava no presumido por causa do Refis pode usá-lo **durante o programa** (art. 9º). Depois da exclusão, a regra atual do ERP é arriscada. **Falta:** o trimestre da mudança. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C89 · Reduções do presumido no X280
 
@@ -1525,9 +1656,11 @@ Pergunta: o contador confirma se a fórmula igual está correta ou se a Receita 
 
 **O que o ERP faz enquanto isso:** Carga provisória; CBS de 2027 e 2028 vazia até a legislação
 
+**Pesquisa nas normas (23/12/2026, D-N937):** IBS de 0,05% do Estado e 0,05% do Município ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 344). CBS de 2027: a referência é **10,5%** ([Resolução do Senado 61/2026](https://portaldori.com.br/2026/12/14/senado-fixa-em-105-a-aliquota-de-referencia-da-cbs-para-2027-e-em-397-o-redutor-das-compras-publicas/)) e se cobra 0,1 ponto a menos (LC 214, art. 347), ou seja, **10,4%**. A de 2028 ainda não saiu.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C94 · Q162-C1 · Desfazimento da alienação na NF-e ABI
 
@@ -1537,9 +1670,11 @@ Pergunta: o contador confirma se a fórmula igual está correta ou se a Receita 
 
 **O que o ERP faz enquanto isso:** O ERP registra o evento, marca `desfeita` e avisa; não estorna sozinho
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O desfazimento é um evento. Quem registra é o comprador contribuinte. Se ele não for, o vendedor (Ato 12, art. 197). **Falta:** o redutor do imóvel e a contabilidade. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C95 · Q163-C1 · Contribuinte do Regime Normal com opção pelo Simples \*\*indeferida e em discussão
 
@@ -1549,9 +1684,11 @@ Pergunta: o contador confirma se a fórmula igual está correta ou se a Receita 
 
 **O que o ERP faz enquanto isso:** O ERP apura como regime regular (como diz a NT), emite como a tabela manda e avisa; sem retificação automática
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Pendência se resolve em 30 dias. Deferida depois, a opção vale desde 01/01 e a empresa usa a 1ª faixa até informar os 12 meses ([Resolução 199](https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs)). **Falta:** como apurar enquanto discute. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C96 · Q163-C2 · O regime `hibrido_somente_cbs` (CBS regular, IBS pelo Simples; `regApIBSCBSSN` =
 
@@ -1561,9 +1698,11 @@ Pergunta: o contador confirma se a fórmula igual está correta ou se a Receita 
 
 **O que o ERP faz enquanto isso:** O ERP não escolhe: avisa e pede o preenchimento ao usuário
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A lei trata a opção como uma só: apurar «o IBS e a CBS» pelo regime regular ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 41, § 3º). **Não achei** opção só para a CBS. Falta saber por que a NFS-e tem o código 2.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C97 · Q163-C3 · Compra governamental em 2027 e 2028 (`pIBSSN` zero para a União e `pCBSSN` somad
 
@@ -1573,9 +1712,11 @@ Pergunta: o contador confirma se a fórmula igual está correta ou se a Receita 
 
 **O que o ERP faz enquanto isso:** Regra do Motor como a NT diz, provisória
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A leitura confere (LC 214, art. 473). **Novo:** uma nota para a entrega e outra para o pagamento (Ato 12, art. 206). **Falta:** o caso do Simples. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C98 · Q153-14 · Carga de partida da revisão 29
 
@@ -1617,9 +1758,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Guarda a data em que passou, regra de início como parâmetro de vigência; agrupamento manual com aviso; IPCA acumulado até o mês anterior
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Com parte relacionada, conta o valor de mercado. O limite é atualizado pelo IPCA e divulgado em ato conjunto (Decreto, art. 382, §§ 4º e 8º). **Falta:** desde quando se paga no ano em que passou. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C101 · Q144-10 · Retenções no aluguel pago
 
@@ -1629,9 +1772,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** O ERP calcula zero e avisa até haver regra
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** **Locador pessoa física:** a empresa que aluga retém pela tabela mensal, mesmo pagando por imobiliária; com vários donos, calcula por cada um, na proporção da parte dele ([Solução de Consulta Cosit 55/2020](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/110584)). O locador pessoa jurídica continua em aberto.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C102 · Q144-11 · Crédito de IBS e CBS no aluguel recebido
 
@@ -1641,9 +1786,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Sem crédito sem nota, com aviso
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O crédito depende de documento fiscal idôneo com o imposto destacado e pago ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 47, § 1º, II, e § 2º). Locador não contribuinte não destaca, e não há crédito. O ERP já faz assim.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C103 · Q144-12 · Comprovante do aluguel sem nota
 
@@ -1653,9 +1800,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Recibo no GED e aviso quando faltar, sem bloquear o pagamento
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Não. O dono é **obrigado a dar recibo** ou documento igual ([Regulamento do IR](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm), art. 43). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ## Documento 146
 
@@ -1667,9 +1816,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Carga provisória de 21 linhas (pacote `Carga27-TEF`), com a CBS de 2029 a 2032 derivada e o IBS de 2032 a confirmar; o parâmetro entrou no dicionário na revisão 27
 
+**Pesquisa nas normas (23/12/2026, D-N937):** **Conferem:** 4% federais, CBS de 1% (0,9% em 2027 e 2028) e IBS de 0,1%, 0,3%, 0,6%, 0,9% e **1,2% em 2032** ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), arts. 293 e 294; [Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 425; [Resolução CGIBS 6](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf), art. 425). A LC 227 baixou a CBS e o IBS finais para 1% e não mexeu no art. 294. De 2029 a 2032, a CBS é 1%.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ## Documento 147 (TEF da SAF)
 
@@ -1681,9 +1832,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Carga como no decreto, provisória
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Os §§ 9º e 10 estão **vetados**. Valem 4%, mais 1% de CBS e 1% de IBS, e os §§ 5º e 8º como estavam ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 293). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C106 · Q147-9 · Crédito de IBS
 
@@ -1691,9 +1844,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **A confirmar:** A LC fala em IBS e CBS, o decreto só em CBS Só CBS; IBS em zero.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** **Há crédito de IBS**, só na compra de direitos desportivos de atletas, pela alíquota da operação ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 293, § 5º; [Resolução CGIBS 6](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf), art. 426). O decreto só fala da CBS porque não trata do IBS. **O ERP está com o IBS em zero: corrigir.**
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C107 · Q147-10 · Fornecimento sem contraprestação
 
@@ -1703,9 +1858,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** O contador lança item manual, com justificativa
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** ISS e ICMS continuam por fora (art. 422). O fornecimento de graça entra na base no mês em que ocorre (art. 423, § 1º). **Falta:** a lista dos casos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C108 · Q147-11 · Obrigações acessórias da SAF e retificação
 
@@ -1715,9 +1872,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** O ERP não gera nada novo e avisa
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** A opção pelo TEF **não dispensa ECD nem ECF** ([Solução de Consulta Cosit 106/2026](https://fenacon.org.br/wp-content/uploads/2026/07/SC-Cosit-no-106-2026.pdf)). Atenção: a solução trata da Lei 14.193, que a LC 214 substitui a partir de 01/01/2027.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C109 · Q147-12 · Alíquota do crédito e transição da Lei 14.193
 
@@ -1725,9 +1884,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **A confirmar:** Alíquota do ano da aquisição; passagem em 01/01/2027.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** A mesma da operação com o atleta (LC 214, art. 293, § 5º). **Falta:** a passagem da lei antiga. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C110 · Q147-13 · Uso do crédito da SAF
 
@@ -1735,9 +1896,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **Pergunta:** Segue os arts. 47 a 61 do decreto? Saldo fica como crédito, sem ressarcimento.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Só na compra de direito de atleta, pelas regras gerais dos arts. 47 a 56 (LC 214, art. 293, § 5º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C111 · Guia da SAF
 
@@ -1761,9 +1924,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Regime geral no item vendido separado; bebida incluída na refeição é custo da refeição
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O industrializado de terceiro e **toda bebida alcoólica** ficam no regime geral, mesmo no preço único ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 397). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C113 · Q148-9 · Lavanderia, estacionamento e limpeza adicional cobrados à parte
 
@@ -1773,9 +1938,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Hotelaria, com aviso, até o contador validar a regra
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Leitura minha: **regime geral**. O regime de hotelaria alcança os serviços «incluídos no valor cobrado pela hospedagem» ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 278; [Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 408 e 409). **O ERP hoje aplica os 40%: corrigir.**
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C114 · Q148-17 · Enquadramento só do item sem regra
 
@@ -1785,9 +1952,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Só o item sem regra, com aviso, até o contador conferir
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Sem separar, **o valor total** vai ao regime geral (art. 398). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ## Documento 149 (itens da apuração do TEF)
 
@@ -1797,9 +1966,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **Pergunta:** Data em que o cliente pagou ou a do crédito na conta? A data do recebimento informada pela baixa (retorno bancário ou baixa manual).
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** No cartão, a receita entra quando a SAF **efetivamente recebe** ([Solução de Consulta Cosit 149/2025](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145807)). Trata da lei que vale até 31/12/2026.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C116 · Q149-8 · Encontro de contas, compensação, permuta, dação e doação com contrapartida
 
@@ -1807,9 +1978,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **Pergunta:** Contam como recebidos? Por qual valor? O usuário decide por tipo de baixa (`tef_saf`); permuta e dação vão como item manual com justificativa.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** Patrocínio recebido **em bens entra na receita**, pelo valor dos bens, e o direito de arena repassado ao sindicato não sai da base ([Solução de Consulta Cosit 149/2025](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145807)). Encontro de contas não é citado. Trata da lei que vale até 31/12/2026.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C117 · Q149-9 · Juros, multa e desconto
 
@@ -1819,9 +1992,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Total pago em reais (`Valor_Pago_Reais`)
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Entram. A base é **tudo o que se recebe** no mês, com as receitas financeiras (art. 423, XVII). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C118 · Q149-10 · Adiantamento de cliente
 
@@ -1831,9 +2006,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Federal na aplicação; CBS e IBS no recebimento (parâmetro por tributo e ano)
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Sim: CBS e IBS entram no recebimento. E, de 2027 em diante, a base é **uma só** para os cinco tributos, «a totalidade das receitas recebidas no mês» ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 293, §§ 1º e 3º). Leitura minha: a parte federal também passa para o recebimento.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C119 · Q149-11 · Rendimento de aplicação e variação cambial
 
@@ -1843,9 +2020,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Item `evento_a_decidir`; sem decisão automática
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** O rendimento de aplicação **fica fora do TEF** e segue a regra das outras empresas ([Solução de Consulta Cosit 106/2026](https://fenacon.org.br/wp-content/uploads/2026/07/SC-Cosit-no-106-2026.pdf)). Trata da lei que vale até 31/12/2026.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C120 · Q149-12 · Repartição por item
 
@@ -1855,9 +2034,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Por item, na data da receita
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A do **recebimento**. A repartição é sobre o valor recolhido no mês (arts. 423 a 425). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C121 · Q149-13 · Total negativo e estorno
 
@@ -1881,9 +2062,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** O Motor sugere pelo catálogo; sem cálculo próprio
 
+**Pesquisa nas normas (23/12/2026, D-N937):** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 414 e 416.) Redução de **40%** no intermunicipal e interestadual (rodoviário, ferroviário e hidroviário) e no aéreo regional, com crédito para quem compra. Redução de **100%** no ferroviário e hidroviário urbano, sem crédito.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C123 · Q164-C2 · Base de cálculo internacional
 
@@ -1893,9 +2076,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Aviso e preenchimento manual
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Ida e volta juntas: metade do valor (art. 13, § 7º). No voo nacional, um bilhete por trecho (Ato 12, art. 74). **Falta:** duas viagens no mesmo bilhete. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C124 · Q164-C3 · Excesso de bagagem
 
@@ -1905,9 +2090,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Registra serviço e tributação com `Situacao_Dado` provisório
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Excesso de bagagem é evento, e não bilhete novo (Ato 12, art. 76). **Falta:** como tributar o valor. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C125 · Q164-C4 · `vTotDFe`
 
@@ -1941,9 +2128,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** O Motor sugere; sem regra fixa
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Rodoviário e metrô, sim (art. 233). **Trem e barco urbanos não são isentos:** a alíquota é que cai a zero, sem crédito (LC 214, art. 285). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ## Documento 165 (entrada de NFGas e NF3e)
 
@@ -1955,9 +2144,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Registra o `gTribSN`; não calcula crédito; aviso
 
+**Pesquisa nas normas (23/12/2026, D-N937):** **Há crédito**, no valor do IBS e da CBS que o fornecedor paga dentro do Simples ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 47, § 9º, II). A nota informa a alíquota (LC 123, art. 23, §§ 1º-A e 2º, na redação da LC 227). **O ERP hoje não calcula.**
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C129 · Q165-C2 · PIS e Cofins efetivos da NF3e
 
@@ -1967,9 +2158,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Guarda os dois; o Motor usa o destacado
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A energia compensada tem alíquota zero ([Lei 13.169](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13169.htm), art. 8º) e a gerada pela empresa não dá crédito ([Cosit 177/2026](https://www.contadores.cnt.br/legislacoes/solucao-de-consulta-cosit-no-177-de-18-09-2026.html)). O crédito seria sobre o valor **efetivo**, e o ERP usa o destacado (leitura minha). **Falta:** consulta sobre a nota de energia. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C130 · Q165-C3 · Nota em papel referenciada
 
@@ -1979,9 +2172,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Guarda a referência; sem lançamento
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A nota substituta cita a substituída (Ato 12, art. 92). **Falta:** a nota em papel. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C131 · Q165-C4 · Faturamento agregado e agregador
 
@@ -1991,9 +2186,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Registra as duas; crédito por item com aviso de duplicidade
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O crédito vem das **agregadas**. A agregadora é só cobrança, sem imposto ([Ato Conjunto 12](https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-12-de-9-de-dezembro-de-2026-1036077), art. 111). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C132 · Q165-C5 · Créditos do SCEE
 
@@ -2003,9 +2200,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Registra sem valorar
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Vale em kWh, expira em 60 meses e não vira dinheiro ([Lei 14.300](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm), art. 13). **Falta:** o valor no balanço. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ## Documento 156 (arts. 5º, 57 e 12)
 
@@ -2029,9 +2228,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Valem, com `Origem_Regra = decreto`
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Vale como está: é o regulamento em vigor (arts. 62 e 63). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C135 · Q156-C3 · Q156-C3
 
@@ -2041,9 +2242,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Não: vale `bem_permitiu_credito` também depois do estorno
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Não reduz a base na venda: a regra olha **a data da compra** (art. 64, § 3º). O ERP já faz assim. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C136 · Q156-C4 · Q156-C4
 
@@ -2067,9 +2270,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Sem tipo de ajuste para desconto posterior
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Leitura minha: **não reduz** o imposto. Desconto sob condição entra na base ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 12, § 1º, III, e § 3º). Depois da entrega, só reduzem o imposto a devolução e a correção de erro ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 57, 59, 61 e 61-A).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C138 · Q157-C2 · A cadeia da competência do adiantamento
 
@@ -2079,9 +2284,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Cadeia como está; base `resposta_do_gestor`
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Os três passos estão no decreto: **previsão de entrega, saída, emissão** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 11, §§ 8º e 9º, na redação do [Decreto 13.194](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm)). Valem só para bem material, e a previsão vai no máximo a **90 dias** da emissão (§ 10).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C139 · Q157-C3 · Excesso da antecipação
 
@@ -2091,9 +2298,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Aviso, sem decisão
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Segue a regra do imposto pago a maior: devolve só se o cliente **não** teve crédito (Decreto, art. 38). **Falta:** o prazo. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C140 · Q157-C4 · Execução continuada
 
@@ -2103,9 +2312,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** `a_definir`
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Na **emissão da fatura**. Se o pagamento vier antes, vale o pagamento (art. 11, §§ 3º e 4º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C141 · Q157-C5 · Erro de documento
 
@@ -2115,9 +2326,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Matriz como no Anexo B
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Sim: no erro, o fornecedor **apropria crédito**, mesmo quando o imposto saiu por *split payment* ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 59, II, «b», 2, e art. 61, II, «b»). Para o comprador, os efeitos são os da devolução, e dependem do **aceite** dele (art. 59, § 1º). Novo: ato conjunto pode permitir **substituir a nota** (art. 61-A). Falta a nota de multa e juros (código 55).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C142 · Q157-C6 · Art. 57, § 7º: qual evento do destinatário conta…
 
@@ -2127,9 +2340,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Só aviso
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A **Confirmação da Operação**, em até 90 dias. Depois dela, o vendedor não pode cancelar. A Ciência não confirma nada (Ato 12, arts. 8º e 12). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C143 · Q157-C7 · Acréscimos do art
 
@@ -2139,9 +2354,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Vigência 01/01/2027; faixas genéricas sem multa nem juros presumidos
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Selic do mês seguinte ao vencimento até o mês anterior ao pagamento, mais 1%. A multa é de 0,33% por dia, até 20% (Decreto, art. 27). **Falta:** o dia inicial em cinco artigos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C144 · Q157-C8 · (a) Débito gerado ao adquirente quando o crédito já foi utilizado
 
@@ -2151,9 +2368,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** (a) Sem acréscimo; (b) sim, provisório
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Uso pessoal e perda só mandam estornar (arts. 48 e 64). Estorno por fato novo leva acréscimos desde a data do fato (art. 44, § 2º). **Falta:** se o débito do comprador também leva. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C145 · Q157-C9 · Locação abaixo do mercado
 
@@ -2163,9 +2382,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** `a_definir`; registro manual com aviso
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O percentual é **mensal**: 0,35% a 0,80% no residencial e 0,45% a 1,00% no comercial, sobre o valor de referência ([Ato Conjunto 25](https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf)). **Falta:** a prova do pagamento. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C146 · Q157-C10 · Transição de 2026
 
@@ -2175,9 +2396,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Como lido
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A dispensa vale para o IBS e a CBS ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 348, § 1º). As duas regras são coisas diferentes: os 60 dias são para o que foi **pago**; o saldo da apuração informativa se perde em 31/12/2026 ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 465 e 583). Leitura minha: «desobrigado» inclui o Simples, que está fora do teste (LC 214, art. 348, III, «c»).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C147 · Q157-C11 · Redução de 0,1 ponto
 
@@ -2187,9 +2410,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** (a) Leitura minha; (b) por cClassTrib; (c) sem linha
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) A conta do ERP está certa: a redução acompanha a redução da alíquota, (10,5 − 0,1) × (1 − redução) ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 585, § 1º, I); nos regimes específicos, vale sobre a base de cada um. (b) Ficam fora todos os combustíveis do art. 259 do decreto. (c) A CBS de 2027 foi fixada em 10,5% ([Resolução do Senado 61/2026](https://portaldori.com.br/2026/12/14/senado-fixa-em-105-a-aliquota-de-referencia-da-cbs-para-2027-e-em-397-o-redutor-das-compras-publicas/)).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C148 · Q157-C12 · Entrega do arquivo
 
@@ -2199,9 +2424,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Sem prazo; aviso por mês
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Enviar **ou** deixar disponível logo após a autorização (art. 134). A multa é por mês, e não por nota. **Falta:** o prazo em contingência. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C149 · Q157-C13 · Cadastro: (a) o prazo do art. 108 (“último dia…
 
@@ -2211,9 +2438,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Calendário da matriz; ambos os campos
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Aceita CNPJ ou CPF (art. 124). O prazo inclui venda, encerramento e paralisação (art. 108). **Falta:** o calendário do dia útil. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C150 · Q157-C14 · Pessoa física e produtor rural
 
@@ -2223,9 +2452,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Sem data para os do ato conjunto
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Produtor rural pessoa física, transportador autônomo e nanoempreendedor estão **dispensados do CNPJ até 31/12/2028**, se não optarem pelo regime regular ([Ato 6](https://www.cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf) e [Ato 8](https://mistrelloassessoria.com.br/insights/produtor-rural-cnpj-2027-e-ibs-cbs/)). **Falta:** o limite atualizado de 2027. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ## Documento 150 (B5)
 
@@ -2237,9 +2468,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** (a) total de alimentação e bebidas do documento; (b) todo o valor integra
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** O limite é sobre alimento e bebida. Leitura minha: passou, a gorjeta **toda** entra. **Falta:** confirmar. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C152 · Q150-C2 · “Valores da gorjeta retidos pelo empregador em virtude de determinação legal”
 
@@ -2249,9 +2482,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** `Valor_Retido_Por_Lei` informado, sem norma na carga
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** A CLT de hoje, art. 457, **não tem** essa regra. Não carregar nenhuma. **Falta:** convenção de cada sindicato. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C153 · Q150-C3 · Rateio do § 3º
 
@@ -2261,9 +2496,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Denominador com a gorjeta; parcela inteira se dentro do teto
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Percentual = itens do regime ÷ **valor total da operação** (art. 399, § 3º). O teto de 15% é sobre alimentação e bebidas. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C154 · Q150-C4 · A exclusão vale também para a gorjeta de bebida do regime, ou só para a de alimentação
 
@@ -2273,9 +2510,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Gorjeta de qualquer item do regime
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A lei fala da gorjeta «no fornecimento de alimentação», mas o teto e o rateio incluem bebidas (art. 399). **Falta:** se a gorjeta da bebida sai. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C155 · Q150-C5 · Valores da plataforma
 
@@ -2285,9 +2524,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Item próprio do documento, informado pelo usuário
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** São os que o aplicativo **não repassa**. Precisam estar separados na nota do restaurante (art. 399, §§ 1º e 2º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C156 · Q150-C6 · “Sob contrato, ainda que não formalizado”
 
@@ -2309,9 +2550,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** (a) só os limites do Decreto; (b) só os do período; (c) taxa do Anexo I dividida por 12
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Valem os dois limites do art. 394. Saldo antigo entra no primeiro. O imobilizado entra pela depreciação do Anexo I. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C158 · Q150-C8 · Transferência de crédito da cooperativa
 
@@ -2321,9 +2564,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Reduz o saldo; débito pelo valor transferido
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Nota de débito, com código próprio, emitida pelo associado (art. 395; Ato 12, arts. 198 e 201). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C159 · Q150-C9 · Locação por temporada
 
@@ -2333,9 +2578,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** (a) dias corridos inclusivos; (b) soma só se declarado como prorrogação; (c) vale a situação na data de início
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** A lei fala em 90 dias **ininterruptos** (LC 214, art. 253). **Falta:** contratos seguidos com a mesma pessoa. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C160 · Q150-C10 · Agência de turismo
 
@@ -2345,9 +2592,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Dois itens; margem no item de intermediação
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A base é o total menos o que se repassa aos fornecedores, com a margem dentro (LC 214, art. 289). **Falta:** o pacote com serviço próprio. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ## Documento 170 (combustíveis)
 
@@ -2361,9 +2610,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **Evidência recebida:** em 09/11/2026 Alberto enviou a **Portaria MF 3.074/2026** (documento 194). O art. 3º diz que ela “entra em vigor na data de sua publicação e produz efeitos a partir do nonagésimo primeiro dia contado da data de sua publicação” (publicada em 09/10/2026). O texto **confirma o prazo, mas não diz o que vale antes** do 91º dia. A carga usa **08/01/2027** (a publicação não conta); se a contagem incluir o dia da publicação, o 91º dia seria **07/01/2027**. **Pergunta a mais:** qual das duas datas?
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** **O problema acabou:** a CBS só começa em [01/03/2027](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C162 · Q170-C2 · O Decreto, art
 
@@ -2373,9 +2624,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** O decreto basta; `Origem_Regra = decreto`
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A lei pede ato conjunto (art. 172, § 3º). O decreto só adia a CBS. **Falta:** o ato conjunto. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C163 · Q170-C3 · O Decreto compara o EAC com a gasolina A e o EHC com a gasolina C
 
@@ -2387,9 +2640,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **Evidência recebida:** na resposta da Receita à pergunta 29 (colada por Alberto em 09/11/2026, D-N521), o item (3), sobre a alíquota de R\$ 0,7925 da gasolina servir de referência para a gasolina A (par do EAC) e para a gasolina C (par do EHC), foi respondido assim: “informação passada como referência, a ser definida e publicado”. **A Receita não confirmou que o valor é o das duas gasolinas.** O ERP segue com uma linha de gasolina.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** São **duas gasolinas**: A com o anidro e C com o hidratado (Decreto 12.955, art. 472). Biometano não tem par. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C164 · Q170-C4 · Os códigos da ANP e da NCM de cada combustível
 
@@ -2399,9 +2654,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Vínculo vazio
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O que é «corrente» está no art. 259, § 2º. **Falta:** a tabela oficial de códigos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C165 · Q170-C5 · Ressalvas da portaria
 
@@ -2427,9 +2684,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **Evidência recebida:** a **Portaria Conjunta MF/CGIBS 14/2026** (art. 12) repete a faixa de 40% a 90% e manda considerar a equivalência energética, mas **não publica o fator**. Com os números da **Portaria MF 3.074/2026**, a razão EAC/gasolina e EHC/gasolina é **24,25%** (R\$ 0,1922 contra R\$ 0,7925), abaixo do piso de 40% do art. 175, § 1º, da LC 214 e do art. 476 do Decreto; a do B100 é 42,11% (documento 194, seção 5). O ERP não confere a faixa nas alíquotas oficiais. **Resposta da Receita à pergunta 29, colada por Alberto em 09/11/2026 (D-N521):** (1) o percentual “será calculado pela eficiência energética de cada combustível, tabela que será revisada periodicamente” e “vai ter que ser um parâmetro para ajustes periódicos”; (2) o fator será publicado e revisado periodicamente em portal da Receita, “mas ainda sem definição”; (4) há previsão de revisão da Portaria MF 3.074. **Segue aberto para o contador:** quem confere o diferencial mínimo do EHC (LC, art. 175, §§ 3º a 5º) e se a faixa é sobre a alíquota bruta ou a ajustada pelo fator, enquanto o fator não sai.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A faixa é sobre a alíquota do combustível fóssil comparado ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 476), e a alíquota sai por ato do Ministro da Fazenda (art. 471, III). Leitura minha: quem confere é o ato, não o ERP. O fator de equivalência continua sem publicação.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C167 · Q170-C7 · Limite do crédito
 
@@ -2439,9 +2698,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** A data do documento do contribuinte do regime, informada
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O valor por litro vem **na nota** (art. 267, §§ 3º e 4º). O crédito não é automático: exige o evento de **solicitação** (Ato 12, art. 12, II, «f»). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C168 · Q170-C8 · IBS dos combustíveis em 2027 e 2028
 
@@ -2453,9 +2714,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **Evidência recebida:** a **Portaria Conjunta MF/CGIBS 14/2026**, art. 1º, § 1º, aplica a metodologia à CBS “para vigência a partir de 2027” e ao IBS “para vigência a partir de 2029” (documento 194). **O texto responde a pergunta:** não há IBS específico dos combustíveis em 2027 e 2028; o contador confirma.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** **A minha leitura anterior estava incompleta.** Não há IBS por litro, mas **há IBS de 0,1% sobre o valor da operação**, no momento em que a CBS incide ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 344, parágrafo único, III; [Resolução CGIBS 6](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf), art. 597). Quem paga pode deduzir esse IBS da CBS (LC 214, art. 347, § 2º). **O ERP não tem essa linha.**
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C169 · Q170-C9 · Autorização da ANP
 
@@ -2465,9 +2728,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Só registro; a suspensão é informada, e o ERP avisa
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A autorização da ANP é condição da inscrição, que pode ser suspensa (art. 268). **Falta:** o efeito na nota. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C170 · Q170-C10 · Responsabilidade solidária do adquirente
 
@@ -2477,9 +2742,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Fora deste desenho
 
+**Pesquisa nas normas (23/12/2026, D-N937):** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 264.) Vale para quem compra **direto** do contribuinte do combustível (refinaria, usina, importador). Não vale se o pagamento foi por meio que permite *split payment*, e se limita ao que ficou sem pagar. Os demais da cadeia só respondem se houver prova de que concorreram.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ## Documento 173 (programas de apoio aos combustíveis; substituem a seção do 171)
 
@@ -2491,9 +2758,13 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Só registro; sem lançamento e sem tributo
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** A [Solução de Consulta Cosit 196/2026, lida em notícia](https://analisefiscal.adv.br/noticias/tecnicas/2026/10/15/receita-federal-reconhece-que-subvencoes-para-inovacao-permanecem-livres-de-irpj-csll-pis-e-cofins-mesmo-apos-lei-14-789-2023/) tira da base só a subvenção para inovação e cita outra (216/2025), que tributa as subvenções em geral. Nenhuma trata de combustíveis.
+
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Subvenção de custeio é receita e paga IRPJ, CSLL, PIS e Cofins ([Cosit 175/2026](https://tabelasfiscais.com.br/decisoes/153640), sobre outro benefício). **Falta:** consulta sobre diesel. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C172 · Q173-C2 · O desconto dado ao comprador por causa da subvenção
 
@@ -2515,9 +2786,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** `Condicao_Aplicacao` em texto; item pendente até a regra
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** As medidas provisórias usam a NCM **2710.19.21** ([MP 1.340](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1340.htm), art. 12). **Falta:** separar o uso rodoviário. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C174 · Q173-C4 · Imposto de exportação
 
@@ -2527,9 +2800,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Só a alíquota na tabela; sem campo no item
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Paga o exportador, na saída do país, sobre o preço normal ([DL 1.578](https://www.planalto.gov.br/ccivil_03/decreto-lei/del1578.htm), arts. 1º, 2º e 5º). As datas estão no arquivo 01, seção 77. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C175 · Q173-C5 · O Planalto marca “Vigência encerrada” nas MPs 1.340, 1.349, 1.358 e 1.363
 
@@ -2539,9 +2814,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** A carga segue o texto de cada ato; sem tratamento
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** A 1.340, a 1.349 e a 1.363 **perderam o efeito** sem virar lei. O que foi feito enquanto valiam fica valendo (Constituição, art. 62, §§ 3º e 11). **Falta:** a MP 1.358, que não li. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C176 · Q173-C6 · Saldo devedor com a União quando a conta gráfica fecha em crédito para ela
 
@@ -2563,9 +2840,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Título só no protocolo
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Só com segurança razoável de que cumpre e vai receber ([CPC 07](https://www.normasbrasil.com.br/norma/resolucao-96-2022_431746.html), item 7; a [IAS 20](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias20.html) é igual). **Falta:** se a venda já basta. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C178 · Q173-C8 · A partir de 27/09/2026 convivem a MP 1.363
 
@@ -2575,9 +2854,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** O item segue o programa com adesão ativa na data; havendo dois, duas linhas
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** **Não.** A MP 1.363 perdeu o efeito em 26/09/2026, sem virar lei ([Congresso](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/174397)). Vale a MP 1.391. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C179 · Q171-C5 · Combustíveis em 2027: a subvenção continua e se soma à CBS por unidade?
 
@@ -2587,9 +2868,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Não afeta; a carga vem da Portaria MF 3.074 (que Alberto ainda não enviou).
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A regra de usar fevereiro de 2026 está na própria lei ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 174, § 12) e já entrou na conta da alíquota. Nada diz que a subvenção se soma à CBS.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ## Documento 172 (tabelas do validador da EFD-ICMS/IPI; Q172-C1, C4 e C6 respondidas em 05/11/2026)
 
@@ -2601,9 +2884,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Não mexi no campo; os dois não batem.
 
+**Pesquisa nas normas (30/12/2026, D-N1028):** as duas valem, cada uma na sua tabela. Na **5.1.1** (8 caracteres, apuração), o 4º é o tipo do ajuste, de 0 a 5 e 9. Na **5.3** (10 caracteres, ajuste da nota), o 4º é a apuração: 0 própria, 1 ST, 2 outras, 3 a 8 as apurações 1 a 6 do registro 1900, 9 informativo (lido em resumo: [Nota Técnica EFD-ICMS/IPI 2026.001](https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-icms-ipi/manuais-e-documentos-tecnicos/nt-2026-001-v1-0.pdf/@@display-file/file)). O [Guia 3.2.4](https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-icms-ipi/manuais-e-documentos-tecnicos/guia-pratico-efd-versao-3-2-4.pdf/@@display-file/file) usa o 4º dígito do C197 na regra do 1900.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C181 · Q172-C3 · Onde se informa o código do catálogo de ajustes de benefício do validador
 
@@ -2613,9 +2898,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** O arquivo só traz o catálogo.
 
+**Pesquisa nas normas (30/12/2026, D-N1028):** o catálogo **é a tabela 5.3** (leitura minha, pelo formato de 10 caracteres). O código se informa no campo COD_AJ do **C197, C597, D197 e D737** ([Nota Técnica EFD-ICMS/IPI 2026.001](https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-icms-ipi/manuais-e-documentos-tecnicos/nt-2026-001-v1-0.pdf/@@display-file/file); [Santa Catarina, tabela 5.3](https://www.sef.sc.gov.br/api-portal/Documento/ver/1190)). As 3.376 linhas passaram para `Cad_Icms_Codigo_Ajuste` na revisão 113.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C182 · Q172-C5 · O COD_MOT_REST_COMPET do registro 1255 usa a mesma tabela…
 
@@ -2675,9 +2962,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Segue a LC para todos os entes
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Vale para **todos os entes**: a CBS fica fora em 2027 e 2028, entra com 10%, 20%, 30% e 40% de 2029 a 2032 e inteira em 2033; o IBS entra **inteiro desde 2027** ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 372). Na compra da União, o IBS dos outros vai a zero e a CBS sobe na mesma medida (art. 473, § 1º, I). O ERP já segue a lei.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C187 · Q158-C2 · Com a CBS só em parte
 
@@ -2687,9 +2976,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Sim, na ordem do exemplo da seção 3.4
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O redutor vem **antes**: a alíquota do ente comprador é a soma das alíquotas «após a redução» ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 473, § 1º). A ordem do ERP está certa.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C188 · Q158-C3 · Redutor: um percentual único por ano para a CBS…
 
@@ -2699,9 +2990,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Um percentual por ano para os dois
 
+**Pesquisa nas normas (23/12/2026, D-N937):** **39,7% em 2027** ([Resolução do Senado 61/2026](https://portaldori.com.br/2026/12/14/senado-fixa-em-105-a-aliquota-de-referencia-da-cbs-para-2027-e-em-397-o-redutor-das-compras-publicas/)). É um só para os dois tributos, reduzidos «de modo uniforme» ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 472), embora a conta de 2027 use só a CBS (art. 370, § 1º) e a resolução só cite a CBS. Leitura minha: aplicar também no IBS.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C189 · Q158-C4 · Data que decide a janela
 
@@ -2711,9 +3004,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Cada pagamento pela sua data
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Cada pagamento vale pela sua data (art. 439, § 6º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C190 · Q158-C5 · Fator do art
 
@@ -2723,9 +3018,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Só os três artigos; cheio desde 2033
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Só os três artigos citados: 9/10, 8/10, 7/10 e 6/10. Depois volta ao cheio ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 474). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C191 · Q158-C6 · Crédito de IBS da produção
 
@@ -2735,9 +3032,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Crédito zero; só confere
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O crédito é um percentual do **saldo devedor** de cada grupo; leitura minha: sem saldo, é zero. O saldo a recuperar volta em 3 dias úteis da conclusão da apuração ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 450, §§ 1º e 6º).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C192 · Q158-C7 · Crédito de CBS da produção
 
@@ -2747,9 +3046,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Sim, para CBS e IBS
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Sim: apropria-se a partir da emissão da nota ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 531, § 3º), e os 5 anos contam do mês seguinte (art. 533). A mesma regra de 5 anos vale para o IBS ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 452).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C193 · Q158-C8 · Internamento
 
@@ -2759,9 +3060,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Dias corridos; 210 no total; termo em aberto
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** **210 dias no total**, e não a mais: «prorrogado para até duzentos e dez dias» ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm)). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C194 · Q158-C9 · Bens fora do regime
 
@@ -2771,9 +3074,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Sem carga; o contador monta a lista
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** As exceções do refino e da perfumaria (33.03 a 33.07) estão no art. 434. **Falta:** a lista de produtos do governo. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C195 · Q158-C10 · Fim dos benefícios
 
@@ -2783,9 +3088,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** 31/12/2073 para todos
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** A Constituição conta 25, mais 10, mais 50 anos de 05/10/1988 (ADCT, arts. 40, 92 e 92-A): **05/10/2073**. Para as áreas de livre comércio, não achei a data. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C196 · Q158-C11 · Habilitação com projeto aprovado antes da LC
 
@@ -2795,9 +3102,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** `pendente` até o ato
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Os projetos já aprovados **continuam válidos** (art. 435, § 6º). O ERP não deveria mostrá-los como pendentes. **Falta:** o prazo para adequar. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ## Documento 175 (lacunas setoriais da EFD-ICMS/IPI)
 
@@ -3027,9 +3336,11 @@ Pergunta: para cada uma das demais obrigações acessórias (**DCTFWeb, EFD-Rein
 
 **O que o ERP faz enquanto isso:** Reduzir a despesa de CSLL e excluir na Parte A; o contador confirma (junto da Q140-6)
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** É desconto no pagamento à vista, e o que sobra não passa de ano (LC 225, art. 41). O CPC 32, item 46, mede a CSLL pelo **valor que se espera pagar**: a despesa já nasce menor, no período da apuração (leitura minha). **Falta:** a linha da ECF. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 5. Itens que estavam em outras seções e são do contador
 
@@ -3053,9 +3364,15 @@ Perguntas:
 
 **O que o ERP faz enquanto isso:** O ERP guarda o desconto na baixa e não lança. Leitura que recomendo levar: redução da despesa de CSLL.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** O bônus antigo (Lei 10.637, art. 38) tem lançamento definido: débito no ativo circulante contra lucros acumulados e, no uso, débito da provisão da CSLL contra o ativo ([IN RFB 1.700/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268), art. 276). O que não couber num ano passa para os seguintes ([Solução de Consulta Cosit 34/2020](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/108295)). **O bônus da LC 225 é outro**: serve de modelo, não de resposta.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N939):** A [Solução de Consulta Cosit 275/2023](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/134730) tratava do bônus **antigo** e dizia que qualquer pagamento em atraso, mesmo já quitado com multa, tirava o direito por cinco anos. Esse bônus **acabou**: a LC 225 revogou o art. 38 da [Lei 10.637](https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm). As perguntas sobre o bônus novo continuam abertas.
+
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Igual à C211. O lançamento do bônus antigo não serve. **Falta:** a linha da ECF e a exclusão no presumido. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C213 · D-N250 · DeSTDA na Paraíba: duas leituras
 
@@ -3069,9 +3386,11 @@ Pergunta: qual das duas leituras vale para a Paraíba? (Alberto também precisa 
 
 **O que o ERP faz enquanto isso:** Sem decisão aplicada; o texto completo do documento 85 está na pasta ERP-Revisao26.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **Continua exigida.** A outra escrituração é opção só de quem está fora do Estado ([e-Auditoria](https://www.e-auditoria.com.br/blog/o-que-e-destda-quem-deve-entregar-prazo-mais/)). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C214 · D-N251 · MEI: critério de contagem do limite e efeitos do desenquadramento
 
@@ -3081,9 +3400,11 @@ Pergunta: qual das duas leituras vale para a Paraíba? (Alberto também precisa 
 
 **O que o ERP faz enquanto isso:** Sem decisão aplicada.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Avisar até o último dia útil do mês seguinte. Passou até 20%, sai em janeiro. **Passou mais, sai desde janeiro do próprio ano** ([LC 123](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm), art. 18-A, § 7º). O limite novo depende de o orçamento prever a perda. Falta só a letra (a), caixa ou emissão. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C215 · Q179-2 · Canal das perguntas de interpretação da consulta à Receita
 
@@ -3093,9 +3414,11 @@ Pergunta: qual das duas leituras vale para a Paraíba? (Alberto também precisa 
 
 **O que o ERP faz enquanto isso:** Os textos servem nos dois canais; o envio é de Alberto ou do contador.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **Consulta formal.** Só ela protege a empresa enquanto a resposta não sai (Decreto 12.955, art. 446). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 # Parte 6. Documentos 189 a 194: CNPJ, suspensão do IPI, Lei 10.485, Confia (IN RFB 2.295), REIDI, registro 0000 da ECF e IBS do EAC e do B100
 
@@ -3127,9 +3450,11 @@ Pergunta: (a) o ERP deve apenas **registrar** o percentual que o contador digita
 
 **O que o ERP faz enquanto isso:** Proposta do documento 189 (Q189-3): o percentual fica na habilitação, digitado, sem cálculo; nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** No teste dos 60%, conta só o que o **estabelecimento fabrica**; a revenda, mesmo de importado próprio, não entra ([Solução de Consulta Cosit 473/2017](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/86725)). A letra (a) é escolha de desenho.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C218 · IN 2.324, arts. 18 e 24 · Código de enquadramento legal do IPI e extinção da suspensão
 
@@ -3159,9 +3484,11 @@ Pergunta: (a) a relação do Planalto é a vigente, ou decretos posteriores (art
 
 **O que o ERP faz enquanto isso:** Proposta do documento 190 (Q190-3 e Q190-5): 66 linhas provisórias em uma lista só (`autopecas_lei_10485`), vigência inicial 01/11/2002; a retenção fica para depois da sua resposta; nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A regra de PIS e Cofins das peças acaba em 28/02/2027. **Falta:** se a lista mudou desde 2002. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C220 · IN 2.333, Anexo I · Motivos de suspensão do CNPJ: como a Receita informa
 
@@ -3191,9 +3518,11 @@ Pergunta: (a) os 12 meses do primeiro bônus contam sempre da data do ADE de adm
 
 **O que o ERP faz enquanto isso:** Proposta do documento 191 (Q191-2 e Q191-6): campo com a data do ADE de admissão, avisos de 12 meses e de 60 dias e valor de domínio do parcelamento; nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Na lei, os 12 meses contam do **selo** (art. 41, § 1º). No Confia, a instrução conta da admissão. **Falta:** código de receita das parcelas. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C222 · REIDI, ADE DRF/SOR 658/2026 · REIDI: prazo de 5 anos e conclusão do projeto
 
@@ -3207,9 +3536,11 @@ Pergunta: (a) o prazo é de 5 anos contados da habilitação, sem acréscimo, ou
 
 **O que o ERP faz enquanto isso:** Proposta do documento 191 (Q191-7): campo `Data_Conclusao_Projeto` e aviso de 30 dias; o texto de `Data_Aprovacao_Projeto` fica como está até a sua resposta; nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N939):** (a) **Cinco anos contados da habilitação do titular, sem acréscimo** ([IN RFB 2.121/2022](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/127905), art. 660). O acréscimo só vale para quem já estava habilitado em dezembro de 2009 ([Lei 11.488/2007](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11488.htm), art. 5º, parágrafo único). (b) **A data real:** os 30 dias contam do dia em que o objeto do contrato foi cumprido ([IN RFB 2.121/2022](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/127905), art. 657), e a multa é de R$ 5.000 por mês de atraso. (c) A instrução traz o que faltava: vale a **data do contrato**, e não a da entrega (art. 660, §§ 1º a 3º); há uma terceira frase de nota, a da **locação** (art. 659, III); e quem incorpora uma empresa habilitada tem 30 dias para se habilitar (art. 663-A). A [Solução de Consulta Cosit 181/2021](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122203) limita o REIDI a **obra nova**.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C223 · ECF, registro 0000 (manual do leiaute 12) · Registro 0000: indicadores da segunda ECF e valor 7 da situação especial
 
@@ -3223,9 +3554,11 @@ Pergunta: (a) na prática do PVA, quais indicadores a segunda ECF da incorporado
 
 **O que o ERP faz enquanto isso:** Proposta do documento 192 (Q192-5 e Q192-7): o ERP segue a lista do campo 6 (6, 5 e mudança de qualificação) e avisa o contador; a mesma dúvida pode ir à Receita como pergunta 27 do documento 179; nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O código 7 é a mudança de qualificação: «Transformação» saiu. A incorporadora usa o **6** ([Manual da ECF](https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecf/manuais-e-documentos-tecnicos/manual_ecf_leiaute_12_20_05_2026_ac_2025_sit_esp_2026.pdf/@@display-file/file)). **Falta:** o código da imune ou isenta. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C224 · ECF, EVENTO_SCP e IND_SIT_INI_PER 8 · Alteração do sócio ostensivo de uma SCP
 
@@ -3255,9 +3588,11 @@ Pergunta: (a) o EAC e o B100 que **não** vão para a mistura obrigatória (por 
 
 **O que o ERP faz enquanto isso:** Nenhuma linha de IBS antes de 2029 (conjunta, art. 1º, § 1º); o ERP guarda só o valor por unidade que o CGIBS publicar e a CBS de 2027 vale para o EAC e o B100 em qualquer finalidade (Portaria MF 3.074, anexo, itens II e IV). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O etanol anidro comprado para mistura e vendido para outro fim paga a CBS dele nessa saída, com documento próprio ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 266, I). Não achei alíquota diferente nem como a nota mostra o destino.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 7. Documentos 159 e 196: consulta, multas, ordem de aplicação, PNCT, documento consolidado e Imposto Seletivo (LC 227)
 
@@ -3291,6 +3626,8 @@ Pergunta: (a) depois da notificação, a multa de mora volta a correr junto com 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 157, já aprovada: o parâmetro vale até a notificação e o ERP só registra e avisa; o documento 159 não muda nada nele.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Correm pela Selic a partir do primeiro dia do **mês seguinte ao vencimento** da multa ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 29, § 2º, II, e § 5º). Era o que faltava na resposta do contador.
+
 > **Resposta do contador (recebida em 16/11/2026):** "Sim confirmo."
 >
 > **Leitura do ERP (minha):** "Sim confirmo": (a) **depois da notificação a multa de mora volta a correr** junto com a multa punitiva; (b) os juros do art. 29, § 2º, **incidem também sobre a multa punitiva** desde a LC 227.
@@ -3311,9 +3648,11 @@ Pergunta: consulta protocolada depois do vencimento perde só o efeito do inciso
 
 **O que o ERP faz enquanto isso:** Proposta do documento 159 (Q159-3): o ERP guarda a data do protocolo, o vencimento da obrigação e a data da ciência e avisa quando os efeitos estão em risco; a conclusão é do contador; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Perde a proteção contra fiscalização e o pagamento sem penalidade. A **vinculação continua**: o inciso II não traz a condição do prazo. Os 15 dias contam de quando o consulente tem ciência ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 323-C).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C229 · LC 214, arts. 149, 152, 321, 323-B, 323-C, 323-G e 341-H · Conferência dos 16 números da carga de Cad_Parametro_Legal_Ibs_Cbs
 
@@ -3327,9 +3666,11 @@ Pergunta: esses números conferem com a LC 214 consolidada, e o ERP pode usá-lo
 
 **O que o ERP faz enquanto isso:** Carga provisória até o contador responder; o ERP avisa, não bloqueia.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Conferi os 16 no texto do Planalto: **todos batem** ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), arts. 149, 152, 321, 323-B, 323-C, 323-G e 341-H). Os limites de R$ 200.000 e R$ 100.000 são atualizados em janeiro de cada ano (art. 149, § 6º).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C230 · LC 214, art. 341-G, § 5º · Multa sobre o "tributo de referência": IBS e CBS em separado ou somados
 
@@ -3343,9 +3684,11 @@ Pergunta: (a) a multa incide em separado sobre cada tributo ou sobre a soma? (b)
 
 **O que o ERP faz enquanto isso:** Proposta do documento 196 (Q196-1): o ERP só avisa e cita a multa (opção A+), sem calcular; a leitura do contador só será necessária se um cliente quiser provisionar ou simular multa (opção B); nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) Leitura minha: **em separado**, porque a lei define um tributo de referência para cada um. (b) Sim: de 2027 a 2032, o IBS usa o dobro da alíquota da CBS. (c) Sim: entra o valor da operação «ainda que» imune, isenta ou suspensa ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 341-G, § 5º).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C231 · LC 214, arts. 47 e 60, § 7º, e art. 22, § 13, I · Crédito do adquirente com documento fiscal consolidado
 
@@ -3359,9 +3702,11 @@ Pergunta: (a) o adquirente contribuinte do regime regular pode apropriar crédit
 
 **O que o ERP faz enquanto isso:** Proposta do documento 196 (Q196-5): nada no dicionário até o ato conjunto ou a nota técnica sair, ou até um cliente emitir consolidado; a lista de dez pontos para ler o ato está na seção 4.4 do documento.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Consolidação só em casos fechados: produtor rural até 31/12/2027, ônibus urbano, condomínio e imóveis do mesmo comprador. Na NFC-e, há crédito **com o CNPJ** (Ato 12). **Falta:** a nota da plataforma. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C232 · LC 214, arts. 412, 414, 424 e 434 · Imposto Seletivo: fabricante na industrialização por encomenda e valor de referência dos fumígenos
 
@@ -3374,6 +3719,8 @@ A LC 227 deu ao art. 424, I, a regra de que o contribuinte do Imposto Seletivo �
 Pergunta: (a) na industrialização por encomenda (o encomendante fornece a matéria-prima e o executor fabrica), quem é o fabricante e contribuinte do IS? (b) para os fumígenos, o valor de referência vem do preço de varejo tabelado, e enquanto não houver ato o contribuinte informa o valor? (c) o IS misto (parte ad valorem, parte específica) é lançado e apurado em duas linhas?
 
 **O que o ERP faz enquanto isso:** Proposta do documento 196 (Q196-7 e Q196-9): o ERP guarda a hipótese e a base do art. 414 em Cad_Is_Hipotese_Base e o valor de referência é informado no item, com aviso; o contador decide quem é o fabricante; nada aplicado ao dicionário.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) 15% do preço tabelado no varejo; sem tabela, o valor líquido da primeira venda entre partes não relacionadas ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 22, I). (c) Sim: as duas alíquotas são cumuladas ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 422, § 1º).
 
 > **Resposta do contador (recebida em 16/11/2026):** "No caso de industrialização em terceiros, o terceiro não esta vendendo o produto, esta cobrando a industrialização com isto no serviço que ele prestou não incide o IS, só na venda od encomentante."
 >
@@ -3397,9 +3744,11 @@ Pergunta: (a) nas seções em regime de caixa, o "faturamento bruto" é o valor 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 198 (Q198-3): o ERP calcula a aferição pelo decreto, mantém o redutor e a Estimativa como estão (D-N273) e marca a leitura como provisória; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) A fórmula de 2026 tira o PIS e a Cofins «apurados no período para os serviços da seção», sem separar cumulativo e não cumulativo ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 584). As outras letras seguem abertas.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C234 · LC 214, arts. 185 a 233, e Decreto 12.955, arts. 269 a 346 · Catálogo de 92 componentes da base: confirmação e quatro itens que só o decreto traz
 
@@ -3413,9 +3762,11 @@ Pergunta: (a) o catálogo do Anexo A está completo e correto para as seções q
 
 **O que o ERP faz enquanto isso:** Proposta do documento 198 (Q198-4): a carga sai provisória e a validação do contador troca Situacao_Dado para validado, linha a linha; a divisão por alíquota do bem só entra se você pedir; nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **A depreciação continua dedutível:** a LC 227 tirou só a provisão para perdas. Quem deduz perde o crédito do bem (art. 295, § 3º). A alíquota é a de cada bem. **Falta:** conferir as 92 linhas. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C235 · LC 214, arts. 223, 235 e 237, e Decreto 12.955, arts. 319 e 332 · Receita financeira dos ativos garantidores: quando entra e em que proporção
 
@@ -3429,9 +3780,11 @@ Pergunta: (a) na proporção do seguro, o "total dos prêmios" é o do mês da l
 
 **O que o ERP faz enquanto isso:** Proposta do documento 198 (Q198-8): o ERP guarda o que o usuário informa e calcula só a proporção do seguro e o saldo do ativo; a regra da liquidação e da redução das provisões fica como aviso até a sua leitura; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (d) Só entra a receita auferida **a partir de 01/01/2027**; a anterior fica fora ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 319, § 5º, III, e art. 332, § 3º). No seguro, o total entra inteiro no mês da liquidação ou do resgate (§ 5º, I).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C236 · Decreto 12.955, arts. 278 e 333, e LC 214, art. 301 · Base negativa: por base ou por empresa, e prazo
 
@@ -3445,9 +3798,11 @@ Pergunta: (a) a empresa que atua em mais de uma base (por exemplo, seguro e prev
 
 **O que o ERP faz enquanto isso:** Proposta do documento 198 (Q198-6): o saldo é por empresa e base, o uso é sugerido do mais antigo para o mais novo e o usuário pode trocar, e o prazo de cinco anos é parâmetro com vigência; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) A dedução só vale para a receita a que está ligada ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 273, § 3º, e 278). (b) É faculdade: «poderá». (c) Cinco anos do último dia útil do período. O ERP já faz assim.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C237 · LC 214, arts. 193, § 3º, e 219, § 3º · Perda excedente na securitização, na faturização e nos recebíveis de arranjos
 
@@ -3461,9 +3816,11 @@ Pergunta: (a) a perda que passa do valor tributável gera base negativa (com os 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 198 (Q198-6): os dois são saldos separados na mesma entidade, com Tipo_Saldo; só a base negativa tem data limite; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Na antecipação de cartão, a perda que passa da base vai para os períodos seguintes, **sem prazo** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 314, § 4º). Confirma o saldo próprio. A ordem de uso não está escrita.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C238 · LC 214, arts. 235 e 239, e Decreto 12.955, arts. 332 e 339 · Plano de saúde: documento do custo assistencial, reembolso e individualização
 
@@ -3477,9 +3834,11 @@ Pergunta: (a) para deduzir o reembolso, a operadora precisa guardar o documento 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 198 (Q198-7 e Q198-9): o ERP aceita a dedução sem documento no ERP quando o usuário descreve o comprovante, e só avisa; a alocação por coeficiente grava a data de nascimento usada; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) O reembolso só é dedutível **com documento fiscal idôneo** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 332, §§ 5º, II, e 6º). **O ERP aceita sem documento, só com aviso: corrigir.** (b) A corresponsabilidade cedida é custo assistencial (§ 9º).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 9. Documento 200: crédito do tomador do serviço financeiro, arrendamento, antecipação e plano de saúde (B0b-2)
 
@@ -3495,9 +3854,11 @@ Pergunta: (a) a Selic incide sobre o saldo do principal no início do período e
 
 **O que o ERP faz enquanto isso:** Proposta do documento 200 (Q200-3): o ERP calcula como em (a) a (d), grava o saldo, o percentual da Selic e cada dedução na linha, marca a regra como provisória e só avisa; os juros de mora ficam de fora até a sua resposta; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) A Selic é a taxa média das operações de um dia, sobre o principal. (b) Sim: a amortização do contrato. (d) **Se a parcela já inclui os tributos, divide-se por 1 mais as alíquotas**, e o decreto dá a fórmula ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 288). **O ERP não divide: corrigir.** Faltam (c) e (e).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C240 · LC 214, art. 195, e Decreto 12.955, art. 289 · Título de dívida: quem o detém e a oferta pública
 
@@ -3511,9 +3872,11 @@ Pergunta: (a) o emissor depende da informação que a Plataforma der sobre o det
 
 **O que o ERP faz enquanto isso:** Proposta do documento 200 (Q200-4): o crédito fica a apropriar até a Plataforma ou o usuário confirmar o detentor, vale o detentor na data do pagamento e a oferta de esforços restritos é tratada como oferta pública, só com aviso; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) e (b) O crédito sai das informações da DeRE do credor ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 285); não achei crédito por estimativa. (d) Vale a oferta pública «na forma regulamentada» pela CVM (art. 289, § 1º).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C241 · LC 214, art. 203, e Decreto 12.955, arts. 296 a 298 · Arrendamento mercantil: parcela inteira ou encargos, valor residual e alienação
 
@@ -3527,9 +3890,11 @@ Pergunta: (a) no arrendamento financeiro, o crédito incide sobre a parcela inte
 
 **O que o ERP faz enquanto isso:** Proposta do documento 200 (Q200-5): o crédito segue a leitura literal (parcela inteira), \`Mov_Arrendamento_Parcela\` guarda também os encargos informados pelo arrendador e o ERP avisa quando o crédito passa da proporção de encargos; a regra de alienação nasce com origem decreto; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) O crédito acompanha as **duas alíquotas**: a dos serviços financeiros sobre os encargos, e a da venda do bem sobre todo o resto, que a norma trata como valor residual e não pode ser menor que o custo do bem ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 297 e 298). **O ERP aplica uma alíquota só na parcela inteira: corrigir.** (b) e (c) Sim. (d) No regime específico, vedado.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C242 · LC 214, arts. 196 e 219, § 5º, e Decreto 12.955, arts. 290 e 314 · Curva DI: fórmula, prazo e empate de vencimentos
 
@@ -3543,9 +3908,11 @@ Pergunta: (a) o valor da curva DI é o valor líquido antecipado capitalizado pe
 
 **O que o ERP faz enquanto isso:** Proposta do documento 200 (Q200-6): o ERP aplica (a), (b) e (e), usa a menor taxa no crédito do tomador e a maior na dedução do fornecedor, como cada artigo escreve, e grava a taxa, a série e o prazo em cada recebível; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) A taxa é a de fechamento do **dia útil anterior** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 290, § 4º, e 314, § 10). (c) No empate: **menor** taxa na cessão, no desconto e na *factoring*; **maior** na antecipação de cartão, também para o crédito de quem antecipa (art. 314, § 11). (e) Só há crédito do que passa da curva. Com tributo incluso no deságio, divide-se por 1 mais as alíquotas. **O ERP usa o dia da operação e a menor taxa nos dois casos: corrigir.** Falta a contagem dos dias (a).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C243 · Decreto 12.955, art. 291 · Proporção do débito que o fornecedor extinguiu: onde vale
 
@@ -3559,9 +3926,11 @@ Pergunta: (a) a proporção do art. 291 vale só para os arts. 288 a 290, como e
 
 **O que o ERP faz enquanto isso:** Proposta do documento 200 (Q200-7): a proporção vale só para as regras de empréstimo, título e desconto (Aplica_Proporcao_Extincao), é por pagamento, e a diferença entra no mês da informação; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N945):** (b) Na **antecipação de cartão, também depende**: aplicam-se «as mesmas regras previstas no art. 291» ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 314, § 11, I). O arrendamento segue sem menção. (c) O crédito nasce à medida que o débito é extinto (art. 291, I). (d) A proporção é a do débito extinto sobre o total registrado pelo fornecedor (parágrafo único, II). Se os créditos cabem no débito, entram na mesma medida da extinção (I). Aplicado na revisão 95 (documento 354).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C244 · Decreto 12.955, arts. 63 e 337 · Plano de saúde dos empregados e vales: acordo coletivo, proporção e fórmula
 
@@ -3575,9 +3944,11 @@ Pergunta: (a) o plano que cobre também sócios e administradores, ou dependente
 
 **O que o ERP faz enquanto isso:** Proposta do documento 200 (Q200-8 e Q200-9): o plano de saúde é calculado como o art. 337 escreve, só com acordo registrado; sócios e administradores ficam fora; os vales só registram o que o fornecedor informar; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) Fica fora: a regra é de empregados e dependentes ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 63, § 1º, VI, e 337). (c) Conta do fim da vigência do acordo (art. 63, § 5º). (d) Os dois lados da proporção são do mesmo período. (e) O crédito é igual ao débito pago pelo fornecedor.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C245 · Decreto 12.955, arts. 197, 284 e 480, e LC 214, arts. 271 e 233 · Crédito do tomador em 2026, cooperativa de crédito e moeda estrangeira
 
@@ -3591,9 +3962,11 @@ Pergunta: (a) o tomador tem crédito de CBS pelos serviços financeiros em 2026,
 
 **O que o ERP faz enquanto isso:** Proposta do documento 200 (Q200-10): as regras nascem com vigência a partir de 01/01/2027, a vedação de moeda estrangeira vale para as duas hipóteses de (c), e o ERP avisa; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (d) Sim: só perde o crédito quem é associado de cooperativa que fez a opção ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 284, I). As outras letras seguem abertas.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 10. Documento 201: efeito do crédito do tomador na ECD e na ECF, e a dedução da despesa na DeRE do tomador
 
@@ -3609,9 +3982,11 @@ Pergunta: (a) o crédito de CBS e de IBS do tomador é registrado como tributo a
 
 **O que o ERP faz enquanto isso:** Proposta do documento 201 (Q201-8): nenhum efeito é documentado na ECD e na ECF até a sua resposta; o crédito segue como Mov_Credito_Fiscal, sem lançamento automático novo; nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Imposto recuperável não entra no custo (Regulamento do IR, art. 301, § 3º). A orientação do CFC vai no mesmo sentido. **Falta:** contas e códigos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C247 · LC 214, art. 198, parágrafo único, e Decreto 12.955, art. 292 · Tomador em regime específico: como mostrar na DeRE que a despesa não foi deduzida da base
 
@@ -3625,9 +4000,11 @@ Pergunta: (a) tarifas, comissões e outras despesas pagas a fornecedor do regime
 
 **O que o ERP faz enquanto isso:** Proposta do documento 201 (Q201-8): o ERP verifica se o componente de dedução da despesa está ligado na DeRE do tomador e avisa, sem bloquear; o crédito sai zero quando a despesa foi deduzida; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O crédito vale se a despesa **não foi deduzida** da base ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 292, § 1º). Leitura minha: deduzida em parte, o crédito é da outra parte.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 11. Documento 202: regime automotivo, crédito presumido da CBS dos projetos habilitados
 
@@ -3643,9 +4020,11 @@ Pergunta: (a) o mês de fruição conta do início da fruição do benefício (d
 
 **O que o ERP faz enquanto isso:** Proposta do documento 202 (Q202-5): parâmetro por empresa \`credito_auto_contagem_mes_fruicao\`, padrão provisório "desde o início da fruição"; o usuário pode informar o mês na apuração; depois do 60º mês o crédito do mês é zero, com aviso. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) A tabela termina no 60º mês: depois, não há crédito ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 521). As outras letras seguem abertas.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C249 · LC 214, art. 311, § 1º, e Decreto 12.955, art. 521, § 1º, I · Crédito presumido automotivo: o IPI fica na base ou sai?
 
@@ -3658,6 +4037,8 @@ A LC 214 manda não incluir na base do crédito "os impostos e as contribuiçõe
 Pergunta: (a) o IPI destacado na venda sai da base do crédito, como "imposto incidente", ou fica, como o Decreto sugere? (b) para o projeto da Lei 9.826 a resposta é a mesma? (c) outras parcelas da nota (frete, seguro, outras despesas acessórias) entram na base?
 
 **O que o ERP faz enquanto isso:** Proposta do documento 202 (Q202-5): parâmetro por empresa \`credito_auto_ipi_fora_da_base\`, padrão provisório falso (o IPI fica na base, como o Decreto), com aviso quando o item tem IPI destacado; nada aplicado ao dicionário.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** O decreto tira seis tributos e **não cita o IPI** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 521, § 1º): ele fica na base. Frete e seguro não são citados.
 
 > **Resposta do contador (recebida em 16/11/2026):** "A) Fica como o decreto Sugere. B) sim, c) Do IPI não entram."
 >
@@ -3679,9 +4060,11 @@ Pergunta: (a) quais tributos entram nos débitos do mês: CBS, IRPJ, CSLL, IPI, 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 202 (Q202-5 e Q202-6): parâmetros por empresa \`credito_auto_tributos_debito_proprio\` (padrão provisório: todos os tributos federais que o ERP apura) e \`credito_auto_limite_acumula\` (padrão provisório falso), limite por habilitação; aviso quando o uso passa do limite; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Texto novo: (a) todos os impostos e contribuições federais do mês; (b) os três meses anteriores; (d) vale para a CBS e para os demais; (e) por estabelecimento. A fração usa **todos os produtos incentivados**, com peças e pneus, e não só veículos ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 523, §§ 2º e 3º). Falta (c).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C251 · LC 214, arts. 309 a 315 · Crédito presumido automotivo: tratamento contábil e efeito na ECD, na ECF e nas obrigações de compensação
 
@@ -3695,9 +4078,11 @@ Pergunta: (a) o crédito presumido da CBS é registrado como redução de tribut
 
 **O que o ERP faz enquanto isso:** Proposta do documento 202 (Q202-9): nenhum efeito é documentado na ECD, na ECF, na DCTFWeb e nas demais obrigações até a sua resposta; o crédito segue como Mov_Credito_Fiscal, sem lançamento contábil novo; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (c) A compensação com outros tributos segue as regras da **declaração de compensação** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 523, II). A contabilização segue aberta.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C252 · LC 214, art. 312, II e III, e Decreto 12.955, art. 522 · Crédito presumido automotivo (Lei 9.826): a alíquota de IPI de 31/12/2025 e as Notas Complementares
 
@@ -3711,9 +4096,11 @@ Pergunta: (a) a alíquota é por NCM de oito dígitos ou por posição de quatro
 
 **O que o ERP faz enquanto isso:** Proposta do documento 202 (Q202-4): o Motor lê a Tipi na data de referência; o produto do projeto pode trazer a alíquota informada, que vale no lugar e fica gravada com a origem; sem nenhuma das duas, o crédito da NCM é zero e há aviso; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A da Tipi de 31/12/2025, **com as Notas Complementares**, congelada nessa data ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 312, II; [Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 522). O ERP já faz assim. A lei fala em «cada posição», e não diz o que fazer quando os itens dela têm alíquotas diferentes.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C253 · Decreto 12.955, art. 518, § 2º, III · Crédito presumido automotivo: partes, peças, componentes e pneumáticos
 
@@ -3727,9 +4114,11 @@ Pergunta: (a) o crédito alcança esses produtos? (b) como se calcula: pelo perc
 
 **O que o ERP faz enquanto isso:** Proposta do documento 202 (Q202-11): a marca \`Abrange_Partes_Pecas_Pneumaticos\` na habilitação; os produtos entram na base pela lei do projeto, com aviso permanente até a sua resposta; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) Sim: peças de elétricos **e de veículos a combustão com biocombustível** ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 518, § 2º, III e IV). (c) Sim (art. 523, § 3º). Novo: quem produz as peças a combustão tem de começar as de elétricos até **01/01/2028** (§ 2º-A). Leitura minha: na Lei 9.826 a peça não tem crédito, porque a fórmula usa o IPI das posições 8702 a 8704.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C254 · Decreto 12.955, art. 523, §§ 2º e 3º · Crédito presumido automotivo: o que é "venda de veículos" na fração dos débitos próprios
 
@@ -3743,9 +4132,11 @@ Pergunta: (a) "veículos" são só as posições 8702 a 8704, ou todo o capítul
 
 **O que o ERP faz enquanto isso:** Proposta do documento 202 (Q202-6): numerador e denominador pelos itens de saída com a NCM das posições 8702 a 8704 (leitura minha), guardados como valores na linha do limite; nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Também **peças, conjuntos e pneus**. Exportação não está entre as exclusões (art. 523, §§ 2º e 3º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C255 · LC 214, art. 315, e Decreto 12.955, arts. 526 e 527 · Crédito presumido automotivo: devolução na hipótese de cancelamento
 
@@ -3759,9 +4150,11 @@ Pergunta: (a) o crédito já compensado e o ainda não usado têm o mesmo tratam
 
 **O que o ERP faz enquanto isso:** Proposta do documento 202 (Q202-8): o ERP guarda o valor apurado pelo MDIC, calcula F1, F2 e F3 só como conferência, não calcula os juros de mora e gera o título a pagar pelo valor informado; nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) A conta usa o total apurado, sem separar o usado do não usado. (b) Juros iguais aos dos tributos federais, desde o mês do fato. (c) O prazo inclui o tempo depois do benefício ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), arts. 526 e 527). Falta a conta contábil.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 12. Documento 204: tributação do veículo por combustível, potência e demais critérios (IS, IPI e art. 149 da LC 214)
 
@@ -3776,6 +4169,8 @@ O Anexo V da MP 1.399 traz a alíquota final com uma casa decimal nas aeronaves 
 Pergunta: (a) a alíquota final do veículo se arredonda, e em quantas casas? (b) o fator 1,21 multiplica a alíquota inicial arredondada ou exata? (c) na importação, o fator 1,17 (cumulativo, art. 8º, § 2º) entra antes ou depois do arredondamento?
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: parâmetro por empresa \`is_veiculo_arredondamento_casas\`, padrão provisório "sem arredondar" (duas contas guardadas na memória do item); o resultado do cálculo segue sem arredondamento até a resposta. Nada aplicado ao dicionário.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** O regulamento vai dizer ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 28, § 8º) e não saiu. Até lá, vale a resposta do contador (4 casas).
 
 > **Resposta do contador (recebida em 16/11/2026):** "A) as alíquotas arredonda com 4 casas, b) Exato, C) antes do arredondamento."
 >
@@ -3795,9 +4190,11 @@ Pergunta: (a) para o IS vale o item 5 (todos do Grupo A e todos do Grupo B)? (b)
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: um booleano \`Atende_Desempenho_Estrutural\` na ficha da versão, lido como "cumpre o item 5", com \`Documento_Comprovacao\`; sem desdobrar os 18 requisitos. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A lei repetiu o **item 2** ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), Anexos II e III, critério 4). Quem comprova não está dito.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C258 · MP 1.399/2026, Anexo II, critério 3, e Decreto 12.549/2025, Anexo II · Potência em kW: ficha, nota fiscal e norma de medição
 
@@ -3837,9 +4234,11 @@ Complemento de 10/11/2026 (documento 205, seção 4.4): li o Anexo XVII da LC 21
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: parâmetro \`is_veiculo_tabela_fora_da_lista\`, padrão "aplica a tabela da posição"; a linha de NCM aceita Ex_Descricao para o corte parcial. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) O Anexo II vale para **toda a posição 87.03**. (b) Caminhão é o de 3.500 kg ou mais; picape nunca é. Abaixo disso, paga pelo Anexo III ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 21, § 1º).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C260 · MP 1.399/2026, Anexo II, e Decreto 12.549/2025, Anexos III e IV · Veículo sem CAT/Renavam (importação, usado, versão nova)
 
@@ -3853,9 +4252,11 @@ Pergunta: (a) o veículo sem código CAT/Renavam fica sem os ajustes negativos (
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: parâmetro \`is_veiculo_item_sem_cat\`, padrão "critérios 2, 4 e 5 em não atende, propulsão e kW informados no item", com aviso. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (c) Leitura minha: **incide**, porque o importador é contribuinte na entrada do bem e não há exceção para usado ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 424, II). As outras letras seguem abertas.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C261 · LC 214/2025, art. 149, § 2º, I, e art. 153 · Táxi: combustível renovável, sistema reversível, híbrido e cilindrada
 
@@ -3868,6 +4269,8 @@ O táxi só tem alíquota zero de IBS e CBS se o automóvel for elétrico ou tiv
 Pergunta: (a) "combustível de origem renovável" é só etanol e biodiesel, ou inclui o flex? (b) "sistema reversível de combustão" é o motor flex-fuel? (c) qualquer híbrido (inclusive híbrido leve a gasolina ou diesel) vale, ou só o recarregável e o completo? (d) nos híbridos, a cilindrada de 2.000 cm³ é a do motor a combustão? (e) o GNV e o gás como adaptação entram?
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: a conferência \`Atende_Motorizacao_Taxi\` lê a propulsão da ficha (elétrico; etanol; flex-fuel; qualquer híbrido) e a cilindrada de até 2.000 cm³; sem outras regras; o usuário registra a decisão do responsável. Nada aplicado ao dicionário.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** A exigência que o contador citou **está na lei**: automóvel de passageiros «de fabricação nacional», de no mínimo 4 portas, e motorista com autorização, permissão ou concessão ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 149). Isso explica a exclusão de importado e utilitário. **O aviso vira regra.**
 
 > **Resposta do contador (recebida em 16/11/2026):** a) Etanol ou Flex. biodiesel não entra na regra para taxi. B) Pode ser Flex-fuel e/ou veículos adaptados para GNV. C) Qualquer hibrido que seja flex ou álcool. D) Sim limite de 2000 cm3 do motor a combustão, e) sim entram.
 >
@@ -3890,6 +4293,8 @@ Não encontrei no Projeto o ato que diga em que obrigação acessória o IS é a
 Pergunta: (a) qual a obrigação acessória e o código de receita do IS? (b) o fornecimento do dado de potência e propulsão faz parte da nota ou do cadastro do produto? (c) o IS entra na ECD e na ECF, e como?
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: o IS do item fica em \`Mov_Apuracao_Tributo_Item\` e na memória do veículo; sem obrigação acessória definida, os efeitos em ECD, ECF e DCTFWeb ficam sem documentação até a resposta. Nada aplicado ao dicionário.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** Apuração **mensal**, somando todos os estabelecimentos, com pagamento num só ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), arts. 430, 431 e 433). A Receita apresenta a **apuração assistida**: confirmar ou ajustar é confissão de dívida, e o silêncio vale como aceite ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 28). Prazo, vencimento e guia ficaram para o regulamento, que não achei.
 
 > **Resposta do contador (recebida em 16/11/2026):** A) não entendi a pergunta
 >
@@ -3919,9 +4324,11 @@ Complemento de 10/11/2026 (documento 205, seção 4.4): o Anexo XVII da LC 214 r
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: as hipóteses \`aliquota_zero_nota_complementar_tipi\` e \`reducao_50_nota_complementar_tipi\` existem na apuração, sem regra de decisão até a leitura das notas. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Fica **fora do imposto** se tiver características de uso operacional ou externas que a identifiquem ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 21, II, e § 2º). As Notas 87-3 e 88-3 não dão benefício de IS (art. 22 não as cita).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C264 · Lei 9.826/1999, arts. 1º a 4º, e Decreto 12.549/2025, NC (87-13), (87-14) e (87-15) · A alíquota Al do crédito presumido e o IPI dos veículos
 
@@ -3935,9 +4342,11 @@ Pergunta: (a) a \`Al\` é a da Tipi sem as Notas Complementares, ou com elas? (b
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: o documento 202 não muda; a \`Al\` segue a C252 com este complemento. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) Com as Notas Complementares. (b) A de 31/12/2025, mesmo com o IPI zerado em 2027. (c) Alíquota zero dá crédito zero, pela própria fórmula ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 312).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C265 · MP 1.399/2026, arts. 15 e 19, e Constituição, art. 62 · Conversão da MP e efeito sobre os cálculos
 
@@ -3951,9 +4360,11 @@ Pergunta: (a) se a MP perder a eficácia, como ficam o IS já apurado e recolhid
 
 **O que o ERP faz enquanto isso:** Proposta do documento 204: as 62 linhas de IS e as 10 de NCM nascem \`provisorio\`, com o fundamento da MP e vigência de fim aberto; o relatório marca o cálculo que usou linha provisória; o encerramento é uma versão nova das linhas. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** **Resolvida:** as regras da MP 1.399 estão na [Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), arts. 17 a 34. Valem de **02/02/2027** até a lei com as alíquotas de 2028 (arts. 31 e 40).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 # Parte 13. Documento 205: conferência das oito normas do automotivo (alíquota Al, condições dos Decretos 10.457 e 7.422, notas da Rota 2030)
 
@@ -3969,9 +4380,11 @@ Pergunta: (a) a tabela vigente em 31/12/2025 é a do Decreto 12.549 (com 6,30%) 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 205: o documento 202 não muda; a \`Al\` é a informada no produto da habilitação, e o ERP não deriva a \`Al\` da Tipi do Planalto. A carga provisória das posições 8702 a 8704 só sai depois da Q205-4. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A lei manda usar a tabela vigente na data, com as Notas ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 312, II). O Decreto 12.549 já produzia efeitos nesse dia: leitura minha, é a dele, e o resto vem da Tipi. Falta (c), as reduções do Rota 2030.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C267 · Decreto 7.422/2010 (arts. 4º, 6º e 7º), Decreto 10.457/2020 (arts. 2º e 3º) e Decreto 12.955/2026, art. 518, § 5º · As condições que valem hoje e o conflito com o art. 315 da LC 214
 
@@ -3985,9 +4398,11 @@ Pergunta: (a) a compensação do saldo de pesquisa entre anos vale para o crédi
 
 **O que o ERP faz enquanto isso:** Proposta do documento 205: o ERP registra a intimação e calcula a data-limite em 30 dias corridos (leitura minha); o saldo de pesquisa, a perda do direito e o máximo de fruição ficam sem campo até a resposta. A devolução do documento 202 segue a LC 214, art. 315. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** De 2027 em diante valem as penas da [LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), arts. 314 e 315, com devolução proporcional. Até 2026, as antigas (art. 316). Leitura minha. **Falta:** o ato que substitui os decretos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C268 · Decreto 9.557/2018 (Anexos III e IV), Decreto 12.549/2025 (art. 7º, parágrafo único) e Tipi · A numeração das Notas Complementares das reduções da Rota 2030
 
@@ -4001,9 +4416,11 @@ Pergunta: (a) qual é a nota complementar de cada redução da Rota 2030 em 31/1
 
 **O que o ERP faz enquanto isso:** Proposta do documento 205: nenhuma mudança; o \`Cad_Is_Veiculo_Ajuste\` guarda os valores dos ajustes e não os números das notas. A resposta orienta a \`Al\` por versão (C266). Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **Só importa até 31/10/2025.** O [Decreto 12.549](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12549.htm), art. 7º, revogou as notas 87-4 a 87-12. Até lá valeram as reduções do Decreto 9.557. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 # Parte 14. Documento 206: Programa Mover e Rota 2030 (ato de registro, habilitação, crédito financeiro, autopeças não produzidas)
 
@@ -4019,9 +4436,11 @@ Pergunta: (a) o importador sem vínculo direto com o fabricante, dispensado do a
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: o ERP calcula a multa e a registra em \`Mov_Mover_Importacao_Sem_Ato\` com aporte em \`Mov_Mover_Aporte\`; a dispensa do art. 4º entra como \`Situacao\` = \`ato_vigente_na_data\` só quando há ato; o tratamento tributário da multa fica sem regra até a resposta. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** A lei **dispensa** o ato (art. 4º). O [Decreto 12.435](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12435.htm), art. 7º, **cobra** 20% de quem não tem. É conflito entre os dois. **Falta:** jurídico. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C270 · Lei 14.902/2024, arts. 6º, 7º e 8º, e Decreto 12.435/2025, arts. 5º e 6º · Multa compensatória de eficiência energética e de desempenho estrutural
 
@@ -4035,9 +4454,11 @@ Pergunta: (a) a leitura "por centésimo" e "por grama" é cumulativa por faixa o
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: o ERP não recalcula as faixas; registra o valor que o MDIC apurou em \`Mov_Mover_Requisito_Ano\` e o aporte que o pagou. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** O teto de 20% é sobre a receita **dos veículos que não cumpriram**, somadas as multas. Paga-se investindo em pesquisa (art. 8º). **Falta:** se as faixas somam; se deduz. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C271 · Decreto 12.435/2025, art. 7º, I e § 3º · Base da multa de importação sem ato
 
@@ -4051,9 +4472,11 @@ Pergunta: (a) a base é (valor aduaneiro + tributos) × 1,20, e a multa é 20% d
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: \`Base_Multa\` = (valor aduaneiro + tributos informados) × (1 + margem); o usuário informa os tributos que entram. Leitura provisória (Q206-9). Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Base = (valor aduaneiro + tributos) × 1,20. A multa equivale a **24%** ([Decreto 12.435](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12435.htm), art. 7º). **Falta:** quais tributos entram. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C272 · Lei 14.902/2024, art. 16, § 4º · Dispêndio mínimo da empresa com mais de um segmento
 
@@ -4067,9 +4490,11 @@ Pergunta: (a) a empresa com dois segmentos tem uma habilitação por segmento, c
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: uma habilitação por segmento, com \`Segmento_Empresa\`; a receita base vem de \`Mov_Apuracao_Tributo_Item\`, por segmento do produto. Leitura provisória. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **Uma habilitação**, com o percentual proporcional à receita de cada segmento e **registro mensal** (Portaria 68, Anexo I). O compromisso usa só a receita automotiva. O limite do crédito usa a receita toda (art. 7º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C273 · Lei 14.902/2024, art. 14 e Decreto 9.557/2018, arts. 22 e 23 · O que conta como dispêndio de P&D no Mover
 
@@ -4083,9 +4508,11 @@ Pergunta: (a) as definições dos arts. 22 e 23 do Decreto 9.557 continuam valen
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: domínio aberto \`tipo_atividade_pd_mover\` com as definições do Rota como carga de partida; a classificação contábil do dispêndio fica por conta do usuário. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** A Portaria 192, art. 2º, define. **Ativo fixo é outro crédito** (Portaria 68, art. 20). Guardar as provas por **5 anos** (Portaria 192, art. 26). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C274 · Lei 14.902/2024, arts. 16 e 18 · Como o crédito financeiro soma os indicadores e desconta o mínimo
 
@@ -4099,9 +4526,11 @@ Pergunta: (a) os pontos somam ao 50% (por exemplo, 50% + 20 pontos = 70% dos dis
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: os pontos somam ao percentual, o limite de receita substitui o de 5%, e o mínimo sai dos primeiros dispêndios do ano. Leitura provisória (Q206-8). Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Os pontos **somam** aos 50%, e o limite de 7%, 13% ou 16% troca o de 5% ([Lei 14.902](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm), art. 18). Tecnologia avançada só vale para o gasto **dela** (Portaria 68, art. 30). A parte sem crédito sai **todo mês**, sobre a receita do segundo mês anterior (art. 20, § 2º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C275 · Lei 14.902/2024, arts. 26 a 28, e Decreto 9.557/2018, arts. 34 a 38 · Regime de autopeças não produzidas: multa de 30% ou 100%, e o decreto que vale
 
@@ -4115,9 +4544,11 @@ Pergunta: (a) a multa é de 30% (lei posterior) e o art. 38, § 3º, do Decreto 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: parâmetro \`autopecas_multa_sancionatoria\` = 30%; a contrapartida, a multa e a aplicação em três anos ficam em \`Mov_Autopecas_Contrapartida\` e \`Mov_Autopecas_Importacao_Item\`. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **30%**, pela lei mais nova (Lei 14.902, art. 28). Quem paga por conta própria até o segundo mês seguinte **não paga a multa**, só juros e mora. O [Decreto 9.557](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9557.htm) segue publicado, com o prazo de 3 anos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C276 · Decreto 9.557/2018, arts. 14 e 19 · Rota 2030: excedente da dedução e direitos adquiridos depois de 30/11/2023
 
@@ -4131,9 +4562,13 @@ Pergunta: (a) a empresa ainda pode usar o excedente de dedução acumulado até 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: \`Mov_Rota_2030_Deducao\` guarda o cálculo e o excedente, com os parâmetros do decreto; a linha da ECF fica à espera da resposta. Nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N939):** A [Solução de Consulta Cosit 194/2021](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122210) **não trata do Rota 2030**, como eu tinha indicado no documento 345. Ela trata da Lei do Bem em cooperativa. Procurei outra e não achei.
+
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** O direito adquirido fica, **sem prazo**, até 30% do imposto do período (Decreto 9.557, arts. 14 e 19). A lei antiga foi revogada. **Falta:** linha da ECF. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C277 · Lei 14.902/2024, arts. 15 a 17 · Crédito financeiro do Mover: tratamento contábil, tributário e de compensação
 
@@ -4147,9 +4582,13 @@ Pergunta: (a) o crédito reconhecido no resultado é receita tributável ou não
 
 **O que o ERP faz enquanto isso:** Proposta do documento 206: o crédito nasce em \`Mov_Credito_Fiscal\` com origem \`credito_financeiro_mover\` e a compensação segue \`Mov_Perdcomp\`; o tratamento contábil e tributário fica sem regra até a resposta. Nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N939):** A [Solução de Consulta Cosit 194/2021](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122210) **não trata do Mover**, como eu tinha indicado no documento 345. Procurei outra e não achei.
+
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Vai ao resultado operacional e paga tributo **da Receita** ([Lei 14.902](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm), art. 17). Leitura minha: serve para a CBS, e não para o IBS. **Falta:** se é tributado. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 15. Documento 209: autopeças por destinação (retenção da Lei 10.485, prova da destinação, CST, ST do Convênio 142, IPI e estoque de 2027)
 
@@ -4165,9 +4604,11 @@ Pergunta: (a) qual é o código de receita do DARF do PIS e da Cofins retidos ne
 
 **O que o ERP faz enquanto isso:** Proposta do documento 209: a linha de \`Cad_Retencao_Federal_Parametro\` (0,1% e 0,5%, natureza "05", vigência até 31/12/2026) \*\*só entra com o código de receita\*\*; o ERP calcula a retenção e grava em \`Mov_Titulo_Retencao\`, mas não gera a guia sem o código. Nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N939):** (a) Códigos **3770** (PIS) e **3746** (Cofins), lidos em [tabela de terceiro](https://buscadorncm.com.br/darf/3746), que cita o ADE Corat 72/2005. (b) Base: o valor das autopeças, **sem o IPI**; o frete não é citado ([IN RFB 2.121/2022](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/127905), art. 432, §§ 3º e 6º). (d) O fornecedor deduz do PIS e da Cofins a pagar, a partir do mês da retenção (§§ 10 e 11). A [Solução de Consulta Cosit 262/2023](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/134439) manda reter mesmo quando quem compra é filial sem indústria e a peça vai para revenda, e tira o Simples, o atacadista e o varejista, que entregam **declaração** (§ 4º). Falta a letra (a) sobre somar com a retenção da Lei 10.833.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C279 · Lei 10.485/2002, art. 3º, I, "b", e art. 4º, parágrafo único · Prova de que a peça foi destinada à fabricação
 
@@ -4205,9 +4646,11 @@ Pergunta: (a) para cada caso (fabricante vendendo para fabricação; fabricante 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 209: as regras R1 a R8 gravam só as alíquotas; o CST e a natureza da receita ficam \*\*sem valor\*\* até a resposta, e o ERP avisa nas notas de 2026 que o CST não foi sugerido. Nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N939):** (c) **Quem revende não toma crédito** ([IN RFB 2.121/2022](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/127905), art. 435). Leitura minha: a vedação é só da revenda, e o fabricante que usa a peça na produção segue a regra geral. (b) A revenda a 0% usa o CST 04, de monofásica, segundo [artigo de 2011](https://www.contabeis.com.br/artigos/618/tributacao-de-pis-e-cofins-para-comerciantes-atacadistas-e-varejistas-de-autopecas/). Falta a letra (a): a tabela 4.3.10 da Receita não abriu para mim.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C281 · Lei 10.485/2002, art. 3º, § 2º, II · Exceção para as pessoas jurídicas do art. 17, § 5º, da MP 2.189-49/2001
 
@@ -4221,6 +4664,8 @@ Pergunta: (a) quem são as pessoas jurídicas do art. 17, § 5º, da MP 2.189-49
 
 **O que o ERP faz enquanto isso:** Proposta do documento 209: R4 vale para todo atacadista e varejista, sem a exceção; se o contador responder que a exceção alcança as autopeças, entra um valor novo em \`tipo_perfil_autopecas\`. Nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N939):** (a) É a **empresa comercial atacadista, controlada por encomendante do exterior**, que recebe os veículos das posições 8701 a 8705 feitos aqui por encomenda ([MP 2.189-49](https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2189-49.htm), art. 17, §§ 4º e 5º). (b) A exceção está só no inciso II, que trata de **veículos e máquinas**. As autopeças estão no inciso I, sem exceção, e a [IN RFB 2.121/2022](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/127905), art. 434, repete isso. **Difere da resposta do contador** («vale para tudo»). (c) Para autopeças, não precisa de marcador.
+
 > **Resposta do contador (recebida em 16/11/2026):** a) Pessoas com CNPJ
 >
 > b) Vale para tudo
@@ -4229,7 +4674,7 @@ Pergunta: (a) quem são as pessoas jurídicas do art. 17, § 5º, da MP 2.189-49
 >
 > **Ainda aberto:** Quem são essas pessoas jurídicas (nome do regime ou da atividade) e se o marcador no perfil é necessário. "Vale para tudo" lido como: a ressalva alcança as autopeças do art. 3º e os veículos do art. 1º; **confirmar**.
 >
-> **Data:** 16/11/2026 · **Situação:** resposta recebida (contador, 16/11/2026), mas não resolve a pergunta; segue aberta
+> **Data:** 16/11/2026 · **Situação:** resposta recebida (contador, 16/11/2026), que não resolvia a pergunta; **respondida pela norma** em 23/12/2026, com divergência a confirmar
 
 ### C282 · Convênio ICMS 142/18, cláusula nona, I e III · "Não comercializa o mesmo bem": teste pelo estabelecimento ou pela operação
 
@@ -4243,9 +4688,11 @@ Pergunta: (a) o teste é do estabelecimento destinatário, de modo que a montado
 
 **O que o ERP faz enquanto isso:** Proposta do documento 209: o marcador \`Comercializa_Mesmo_Item\` fica \*\*no perfil do estabelecimento\*\* (leitura "pelo estabelecimento"), com padrão falso e aviso 8. Leitura provisória. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A regra olha **o estabelecimento**. O Distrito Federal aceita declaração do comprador ([Consulta 17/2022](https://www.contadores.cnt.br/legislacoes/solucao-de-consulta-cotri-no-17-de-30-08-2022.html)). **Falta:** quem usa e revende a mesma peça, por Estado. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C283 · Convênio ICMS 142/18 e Protocolo ICMS 41/2008 · Regra de ST das autopeças: destinação, MVA e inaplicabilidade nas UFs
 
@@ -4259,9 +4706,11 @@ Pergunta: (a) o Protocolo 41/2008 repete a inaplicabilidade da cláusula nona ou
 
 **O que o ERP faz enquanto isso:** Proposta do documento 209: nenhuma regra nova de ST na reposição; o ERP usa os mecanismos de ST que já existem e avisa (aviso 11) quando a UF não tem regra carregada. Pedido a Alberto (Q209-9): enviar o protocolo. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O protocolo tem regra própria: não se aplica à venda para a indústria (documento 378). **Falta:** os Estados que faltam. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C284 · Lei 9.826/1999, art. 5º, §§ 5º e 6º, e LC 214/2025, art. 454 · IPI: saída com imposto por destinação diversa, filial de reposição e Zona Franca em 2027
 
@@ -4275,9 +4724,11 @@ Pergunta: (a) a base do IPI na saída do § 5º é o valor de venda da peça, ou
 
 **O que o ERP faz enquanto isso:** Proposta do documento 209: R13 só gera o aviso 4 e a saída com imposto; sem cálculo de multa ou juros; a Zona Franca de 2027 fica \*\*fora\*\* (Q209-6). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Só a letra (d): nos produtos fabricados na Zona Franca, o IPI vai a zero se a alíquota for menor que 6,5%; acima disso, continua ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 454). As letras (a) a (c) são do IPI antigo e seguem abertas.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C285 · LC 214/2025, art. 381, II, "b", e Decreto 12.955, art. 605, II, "b" · Crédito presumido do estoque de 01/01/2027 para peças compradas na condição do inciso I
 
@@ -4291,9 +4742,11 @@ Pergunta: (a) o estoque de peças que o comprador adquiriu sob o inciso I (alíq
 
 **O que o ERP faz enquanto isso:** Proposta do documento 209: o ERP \*\*sugere\*\* o crédito para o estoque com rota \`estoque\` e NCM do regime, e o usuário confirma; leitura provisória (a peça comprada sob o inciso I fica fora). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A lista cita o art. 3º, **II**, da Lei 10.485, e não o inciso I ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 381, II, «b»): o ERP está de acordo. Novo: memória de cálculo **por item**, guardada por 5 anos ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 606, §§ 3º e 4º).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 16. Lista de autopeças não produzidas (Resolução Gecex 368/2022, ex-tarifários e vigência; documento 206, Q206-10)
 
@@ -4314,9 +4767,11 @@ Pergunta: (a) o ERP deve tratar a redução (284) e a isenção (285) como dois 
 
 **O que o ERP faz enquanto isso (proposta do documento 235):** um só tipo de lista (`autopecas_nao_produzidas`) com o regime vindo da habilitação; cada ex uma linha de `Cad_Lista_Legal_Item` com vigência própria; sem benefício depois do fim da vigência; aviso 90 dias antes. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Vale a Resolução Gecex 284/2021, mudada pelas [935](https://www.legisweb.com.br/legislacao/?id=497659), [974](https://efficienza.com.br/resolucao-gecex-no-974-de-6-de-outubro-de-2026/), [993](https://atlaspublico.com.br/noticias/gecex-altera-prazos-de-vigencia-de-ex-tarifarios-de-106323) e [1.009](https://atlaspublico.com.br/noticias/gecex-prorroga-ate-marco-e-junho-de-2027-ex-tarifarios-de-114359), de 22/12/2026. A última estendeu itens a 31/03 e 30/06/2027. O prazo máximo é de 2 anos. **Falta:** lista única: não achei. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 17. Plataformas digitais e marketplace (LC 214, arts. 22 e 23; documento 212, bloco B7)
 
@@ -4332,9 +4787,11 @@ Pergunta: (a) as duas partes do § 12 formam um pacote (quem opta emite e paga) 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212: \`Opcao_Plataforma\` tem três valores (\`nenhuma\`, \`emite_e_paga\` e \`substituta_tributaria\`) e trata o § 12 como pacote; a opção vale por fornecedor, com vigência. Se as partes forem independentes, entra um valor novo na enumeração. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Os dois itens vêm ligados por «e» ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 22, § 12): leitura minha, é um pacote, como o ERP faz. Novo: a plataforma que emite em até **30 dias** o documento que o fornecedor não emitiu, e paga, fica livre da multa (§ 14).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C288 · LC 214/2025, art. 22, § 1º, II, e § 11, e Decreto 12.955, art. 20, § 1º · O que prova que a plataforma controla cobrança, pagamento, termos e condições ou entrega
 
@@ -4348,9 +4805,11 @@ Pergunta: (a) o que comprova o controle de cada elemento? Exemplos: a plataforma
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212: o perfil fiscal da empresa guarda os quatro elementos como padrão (\`Controla_Cobranca\`, \`Controla_Pagamento\`, \`Controla_Termos_Condicoes\` e \`Controla_Entrega\`) e cada operação traz \`Controla_Elemento_Essencial\`, que o usuário muda por operação. O Motor avisa quando a empresa é plataforma sem nenhum elemento ou com atividade única excluída. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) O teste é **por operação** ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 22, § 11). (c) A exclusão é só de quem faz **somente** o serviço de pagamento (§ 2º, II). A prova não está definida.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C289 · LC 214/2025, art. 22, § 15, e art. 23, parágrafo único, e Decreto 12.955, art. 20, § 12, e art. 21 · Diferença de alíquota de referência: devolvida a quem, por qual meio e em que prazo
 
@@ -4364,9 +4823,11 @@ Pergunta: (a) no § 15, II, a diferença é devolvida a quem: ao fornecedor ou a
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212: a linha de tributo da operação guarda o devido, o pago, a diferença, \`Sentido_Diferenca\` (\`a_pagar\` ou \`a_devolver\`), \`Parte_Da_Diferenca\` (\`fornecedor\` ou \`adquirente_ou_importador\`) e, se o usuário quiser, o título da diferença. O ERP não calcula prazo nem faz a devolução. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (c) Só nos casos dos §§ 12 a 14 ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 22, § 15). (d) No câmbio, volta para o adquirente ou importador ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 21, II). Meio e prazo não estão escritos.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C290 · LC 214/2025, art. 22, caput, §§ 7º, 12 e 13, e Decreto 12.955, art. 20 · Quando mais de um fundamento de responsabilidade se aplica, qual prevalece
 
@@ -4380,9 +4841,11 @@ Pergunta: (a) qual fundamento prevalece e em que ordem? (b) a plataforma optante
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212, leitura minha: o Motor grava um só fundamento, o primeiro desta ordem: sem elemento essencial, fornecedor no exterior, informação não prestada, substituta tributária, opção de emitir e pagar, sem documento, operação não registrada; os outros vão em observação. A ordem é provisória. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) Sim: sem a informação, perde a proteção ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 22, § 7º, II). A ordem entre as hipóteses não está escrita.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C291 · LC 214/2025, art. 22, §§ 10 e 13, e Decreto 12.955, art. 20, §§ 8º e 10 · Fornecedor em regime favorecido: o que é apurar pelas regras do fornecedor na substituição
 
@@ -4396,9 +4859,11 @@ Pergunta: (a) para o fornecedor do Simples Nacional, o MEI ou o nanoempreendedor
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212: o ERP não calcula por regime favorecido. Grava \`Fornecedor_Contribuinte\` na operação (\`contribuinte_regime_favorecido\`) e avisa quando a plataforma é substituta de fornecedor nesse regime (aviso 13). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O débito segue as regras do próprio fornecedor, inclusive em regime favorecido ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 22, § 10, I). Como pagar dentro do Simples não está dito.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C292 · Decreto 12.955, arts. 59 (§ 2º), 115 (VII) e 116, e LC 214/2025, art. 22, §§ 12, I, e 13, I · Documento fiscal emitido pela plataforma em nome do fornecedor
 
@@ -4412,9 +4877,11 @@ Pergunta: (a) quem consta como emitente no leiaute: o fornecedor, com a platafor
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212: \`Mov_Documento_Fiscal\` não ganha campo; \`Papel\` fica \`emitido\` na filial da plataforma e \`ID_Participante_Emitente\` aponta o fornecedor em cujo nome o documento sai; várias linhas de operação apontam para o mesmo documento (consolidado). Quando o leiaute sair, a estrutura é revista. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A NFS-e de plataformas passa a ser obrigatória em **01/03/2027**, com o leiaute ainda não publicado ([cronograma da Receita](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma), lido por ferramenta).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C293 · LC 214/2025, art. 22, §§ 4º e 5º, e Decreto 12.955, art. 20, §§ 3º e 4º · Informações das operações que a plataforma presta ao Comitê Gestor e à RFB
 
@@ -4428,9 +4895,11 @@ Pergunta: (a) qual o leiaute, a periodicidade e o prazo, e a informação é por
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212: \`Situacao_Informacao_Operacao\` (\`nao_exigida\`, \`pendente\` ou \`prestada\`), com padrão \`nao_exigida\`; o ERP não gera arquivo nem transmite, só guarda o estado. O aviso 10 só passa a valer quando o ato fixar o prazo. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Identifica o fornecedor mesmo que não seja contribuinte ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 22, § 5º). A forma depende de ato conjunto ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 20, § 4º), que não achei.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C294 · LC 214/2025, art. 22, §§ 6º e 7º, e Decreto 12.955, art. 20, §§ 5º a 7º, e art. 33 · Split e exclusão de responsabilidade pela diferença enquanto o split não existe
 
@@ -4444,9 +4913,11 @@ Pergunta: (a) enquanto o split não estiver previsto para o meio de pagamento (P
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212: dois marcadores na operação (\`Split_Disponivel\` e \`Informacao_Split_Prestada\`), sem cálculo, compatíveis com o split adiado (D-N282 e D-N391); \`Responde_Por_Diferenca\` só fica falso quando os dois são verdadeiros e a informação do § 5º foi prestada. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) A proteção exige que o *split payment* seja possível no meio de pagamento usado ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 20, §§ 6º e 7º). Mas a plataforma só responde se cair numa hipótese do inciso II: se prestou a informação e há nota, não responde. (b) A primeira etapa é facultativa e só entre empresas (art. 33).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C295 · LC 214/2025, art. 22, § 3º, e art. 23, parágrafo único, e Decreto 12.955, art. 21 · Fornecedor no exterior dispensado de inscrição por operar só por plataforma inscrita
 
@@ -4460,9 +4931,11 @@ Pergunta: (a) como se prova o "exclusivamente" (declaração da plataforma, veri
 
 **O que o ERP faz enquanto isso:** Proposta do documento 212: a operação guarda só o marcador \`Recolhido_Pelo_Cambio\` e a diferença do adquirente ou importador; não há campo para a dispensa do § 3º. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) Leitura minha: vale o § 3º do art. 22 da [LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), porque o decreto não pode retirar a dispensa. (d) Nada além do que o ERP já guarda. A prova do «exclusivamente» não está definida.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 18. Documento 210: material, equipamento e gênero alimentício na base das retenções (INSS, IN RFB 2.110, e IR, CSLL, PIS e Cofins, IN RFB 1.234)
 
@@ -4478,9 +4951,11 @@ Pergunta: (a) quando o contrato de copeiragem prevê o gênero sem valor, vale o
 
 **O que o ERP faz enquanto isso:** Proposta do documento 210: a regra R6 trata o gênero alimentício como material do art. 116 (ou do art. 117, sem valor) e a copeiragem entra na hipótese ART117_IV (50%), leitura minha. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Vale o piso de **50%** ([IN RFB 2.110](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/126687), art. 117, IV). O alimento é tratado como material ([Cosit 220/2026](https://rotadajurisprudencia.com.br/wp-content/uploads/2026/11/SC-Cosit-ny-220-2026.pdf)). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C297 · IN RFB 2.110/2022, arts. 117 e 118, e SC Cosit 170/2026, itens 17.2, 18.2 e 18.3 · Piso global e combinação dos artigos na mesma nota
 
@@ -4494,9 +4969,11 @@ Pergunta: (a) a fórmula "maior entre dois valores" está correta e vale também
 
 **O que o ERP faz enquanto isso:** Proposta do documento 210: as regras R7 e R9 aplicam a fórmula como li e o rateio é proporcional ao bruto de cada tipo (leitura minha); a apuração guarda a base pelos valores, o piso e a base final. Nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** A letra (a) confere com o texto da [Solução de Consulta Cosit 170/2026](https://rotadajurisprudencia.com.br/wp-content/uploads/2026/09/SC-Cosit-ny-170-2026.pdf), itens 17.2 e 18.2: a base é o **maior** entre a soma das parcelas e 50% do valor bruto, sem somar os dois percentuais na mesma parcela.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C298 · IN RFB 2.110/2022, art. 116, §§ 1º e 2º · Prova do material e custo de aquisição
 
@@ -4510,9 +4987,11 @@ Pergunta: (a) que documentos valem (nota de compra, contrato de locação, recib
 
 **O que o ERP faz enquanto isso:** Proposta do documento 210: a linha da nota guarda \`Valor_Comprovado\`, a nota de compra e uma referência de texto, sem validar a prova; sem comprovação nada sai da base e o aviso 4 diz isso. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Nota de compra ou contrato de locação, no limite do **valor de compra** (IN 2.110, art. 116). **Falta:** material do estoque ou fabricado. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C299 · IN RFB 2.110/2022, art. 120 · Dedução de alimentação e de transporte da mão de obra
 
@@ -4526,9 +5005,11 @@ Pergunta: (a) a dedução incide **depois** do piso (base = máximo entre a base
 
 **O que o ERP faz enquanto isso:** Proposta do documento 210 (regra R13, provisória): a dedução é subtraída da base final dos arts. 116 a 119, com mínimo zero, e só quando a nota discrimina a parcela. Nada aplicado ao dicionário.
 
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** A [Solução de Consulta Cosit 245/2019](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/103517) confirma o que se deduz: alimentação em espécie ou cartão e vale-transporte, até em dinheiro, **se discriminados na nota**. Não diz como a dedução se combina com o piso.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C300 · SC Cosit 220/2026 e IN RFB 1.234/2012, art. 2º, § 7º, I · Material essencial, planilha integrante e verificação a cada pagamento
 
@@ -4542,9 +5023,11 @@ Pergunta: (a) a essencialidade é exigência da lei ou só da SC 220, e o que to
 
 **O que o ERP faz enquanto isso:** Proposta do documento 210: a essencialidade é marcação do usuário na linha do contrato (\`Eh_Essencial_Ao_Servico\`) e o enquadramento é verificado e gravado por pagamento (\`Enquadramento_Emprego_Materiais\`). Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O material precisa ser essencial ao serviço, segundo a Receita. A planilha vale se o contrato disser que faz parte dele. **Falta:** o aditivo. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C301 · IN RFB 1.234/2012, art. 2º, § 6º, e IN RFB 2.110/2022, arts. 116 e 117 · O que o prestador informa na nota e a responsabilidade dele
 
@@ -4558,9 +5041,11 @@ Pergunta: (a) o que o prestador deve informar na nota para o órgão reter o INS
 
 **O que o ERP faz enquanto isso:** Proposta do documento 210: o aviso 11 diz, antes da emissão, que a nota sem discriminação perde a base reduzida e a linha 6147; a base que o tomador informa fica em \`Base_Informada_Pelo_Tomador\`, só para conferência. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Sem separar na nota, a retenção é sobre **o total**. Material fora do contrato também (IN 2.110, art. 119). **Falta:** como devolver o excesso. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C302 · IN RFB 2.110/2022, arts. 116 a 120 · Alterações posteriores e contratos anteriores
 
@@ -4574,9 +5059,11 @@ Pergunta: (a) houve alteração dos arts. 116 a 120 ou dos percentuais depois de
 
 **O que o ERP faz enquanto isso:** Proposta do documento 210: a carga dos 10 pisos sai provisória (\`Situacao_Dado\` = provisório), com vigência inicial 01/11/2022. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Os artigos 115 a 120 **não mudaram** até hoje. **Falta:** contratos antes de 11/2022. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 19. Documento 207: alíquota de IPI de 31/12/2025 das posições 8702 a 8704 e as Notas Complementares (Lei 9.826)
 
@@ -4592,9 +5079,11 @@ Pergunta: (a) as NC (87-4) a (87-12) estão revogadas desde 01/11/2025, ou o par
 
 **O que o ERP faz enquanto isso:** Proposta do documento 207: as NC (87-4) a (87-12) estão revogadas em 31/12/2025 e não somam com a NC (87-13) e (87-14); a \`Al\` usa só as notas do decreto. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** As notas antigas acabaram em **01/11/2025** e **não somam** com as novas (Decreto 12.549, arts. 7º e 8º). O ERP já fazia assim. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C304 · Decreto 12.549/2025, Anexo I · "Ex" da Tipi que o decreto não cita
 
@@ -4624,9 +5113,11 @@ Pergunta: (a) a NC (87-2) prevalece sobre os critérios da NC (87-13)? (b) a NC 
 
 **O que o ERP faz enquanto isso:** Proposta do documento 207: a ordem do Motor é NC (87-15), NC (87-2), NC (87-3), NC (87-13) ou (87-14) e, por fim, a alíquota-base (a mais específica primeiro); a NC (87-3) exclui os critérios. Leitura minha, que o contador confirma. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Duas delas já são zero, então a ordem entre as duas não muda o imposto. **Falta:** a nota 87-3 (6,02%). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C306 · LC 214, art. 312, II · \`Al\` por ficha de veículo e crédito zero da versão sustentável (liga-se à C252)
 
@@ -4640,9 +5131,11 @@ Pergunta: (a) a \`Al\` do crédito é a da posição na Tipi (alíquota-base) ou
 
 **O que o ERP faz enquanto isso:** Proposta do documento 207: a \`Al\` é a do veículo, com as Notas Complementares, calculada pelo Motor e confirmada pelo usuário; o crédito do veículo de \`Al\` zero é zero. Leitura minha, que o contador confirma. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A lei inclui as Notas Complementares, que variam por veículo, mas diz «para cada posição na Tipi» ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 312, II e III). Leitura minha: a do veículo, como o ERP faz. Alíquota zero dá crédito zero.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C307 · Tipi, posições 87.02 a 87.04 · Alterações de 2025 além do Decreto 12.549
 
@@ -4674,9 +5167,11 @@ Pergunta: (a) a ST do protocolo vale hoje nas remessas para o DF? (b) desde que 
 
 **O que o ERP faz enquanto isso:** O DF fica para a carga, com a regra provisória e o aviso 10. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Está na lista de destino de hoje, então a ST vale. **Falta:** a data em que começou. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C309 · Protocolo ICMS 41/08, cláusula 2ª, § 6º · MVA original da legislação interna de AL, BA, MT, PR e PI
 
@@ -4692,9 +5187,11 @@ Pergunta: (a) qual a MVA original de cada UF para as peças do Anexo II, por CES
 
 **O que o ERP faz enquanto isso:** As linhas dessas UFs ficam, na carga, com \`Origem_Valor\` = \`legislacao_uf\`; sem percentual carregado, o Motor calcula o que a lei fecha e dá o aviso 3. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **MT:** 50,39%, na maior parte dos itens, se o comprador tem crédito outorgado ou é do Simples, e 65,29% nos demais. O atacadista de lá, credenciado, usa metade ([Portaria 195/2019](https://www.legisweb.com.br/legislacao/?id=386328); [Consulta 50/2024](https://www.legisweb.com.br/legislacao/?id=467881)). **PR:** 71,78%, ou 36,56% com fidelidade ([Consulta 25/2025](https://www.legisweb.com.br/legislacao/?id=481429)). **Falta:** AL, BA e PI. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C310 · Protocolo ICMS 41/08, Anexo Único (revogado em 01/02/2023) · História anterior
 
@@ -4724,9 +5221,11 @@ Pergunta: (a) quem comprova o uso automotivo e como (declaração do comprador, 
 
 **O que o ERP faz enquanto isso:** O ERP aplica a ST pela lista e avisa (aviso 9) quando o destinatário não tem perfil automotivo; não bloqueia. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **PR:** conta para que a peça **foi feita**, e quem diz é o fabricante. O ramo do comprador não importa ([Consulta 26/2026](https://www.legisweb.com.br/legislacao/?id=497074); [50/2023](https://www.legisweb.com.br/legislacao/?id=474710)). **AL:** basta passar por comércio de veículo ou de máquina agrícola ([Consulta 71/2026](https://www.legisweb.com.br/legislacao/?id=492774)). **Falta:** os outros Estados. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C312 · Protocolo ICMS 41/08, cláusulas 2ª e 3ª · Alíquota aplicada à base, definição da ALQ intra e FCP da ST
 
@@ -4740,9 +5239,11 @@ Pergunta: (a) em cada UF, qual definição de ALQ intra vale e qual a alíquota 
 
 **O que o ERP faz enquanto isso:** ALQ intra pela \`Definicao_Alq_Intra\` da regra da UF, lida em \`Cad_Aliquota\`; a tabela publicada pela UF é guardada junto com a alíquota interna que ela usou, e o Motor confere. Leitura minha, que o contador confirma. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Os dois protocolos têm **o mesmo texto**: alíquota interna, ou a carga efetiva, se for menor. O ERP tratava os dois como diferentes. Abate-se o ICMS da operação própria (cláusula 3ª). **Falta:** fundo de pobreza por Estado. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C313 · Protocolo ICMS 41/08, cláusula 1ª, § 4º, II, e cláusula 2ª, § 8º; RICMS-BA, art. 289, § 21 · Autorização do fisco de destino
 
@@ -4756,9 +5257,11 @@ Pergunta: (a) quais UFs exigem a autorização prévia? (b) qual o documento e o
 
 **O que o ERP faz enquanto isso:** O ERP guarda o documento (\`ID_Documento_Autorizacao_Fisco\`) e avisa quando falta (aviso 5); sem autorização, a regra R17 usa o perfil \`demais\`. Não valida. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Para **veículo**, sem autorização. Para **máquina agrícola ou rodoviária**, o Estado de destino **pode** exigir. A margem é de 36,56% com contrato e 71,78% sem (cláusulas 1ª, § 4º, e 2ª). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C314 · Protocolos ICMS 93/26, 32/24 e 85/25 · Data de efeitos e § 2º-A
 
@@ -4772,9 +5275,11 @@ Pergunta: (a) confirma 01/10/2026 como início do caput atual e da saída de SP?
 
 **O que o ERP faz enquanto isso:** SP sai em 30/09/2026 (fim da linha de vigência) e o § 2º-A não vira regra. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **01/10/2026.** O «01.10.24» do CONFAZ é erro de digitação: a cláusula 4ª do [Protocolo 93/2026](https://www.legisweb.com.br/legislacao/?id=501051) traz 2026. O § 2º-A valeu de 01/01 a 30/09/2026, para o CEST 01.015.00. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C315 · Protocolo ICMS 41/08, cláusula 1ª, § 2º, II · Remessa ao mesmo titular não varejista e outras hipóteses por UF
 
@@ -4788,9 +5293,11 @@ Pergunta: (a) em quais UFs a legislação dispõe diferente do protocolo? (b) ne
 
 **O que o ERP faz enquanto isso:** Cada hipótese vira uma linha da UF, com efeito \`afasta_st\` ou \`mantem_st\`; o aviso 4 lembra. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Não se aplica a indústria nem a filial que não seja varejista, salvo regra do Estado (cláusula 1ª, § 2º). **PR:** venda direta ao fabricante que usa a peça fica fora. **Falta:** que Estados mudam isso. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C316 · Protocolo ICMS 41/08, cláusulas 4ª e 5ª · Operação interna, prazo e código de receita por UF
 
@@ -4804,9 +5311,11 @@ Pergunta: (a) cada UF signatária adotou a ST interna de autopeças e com que MV
 
 **O que o ERP faz enquanto isso:** Prazo, guia e código de receita ficam por UF e por tipo de operação em \`Cad_Icms_St_Uf_Recolhimento\`, provisórios, com carga depois. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Dia **9** do mês seguinte. Na [GNRE](https://buscadorncm.com.br/gnre), **10004-8** por apuração e **10009-9** por operação. **Falta:** a operação interna por Estado. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C317 · Protocolos ICMS 97/10 e 129/10 · Segundo acordo de autopeças
 
@@ -4820,9 +5329,11 @@ Pergunta: (a) quais UFs estão em vigor hoje em cada um dos protocolos? (b) o qu
 
 **O que o ERP faz enquanto isso:** O acordo é uma linha por UF e por acordo em \`Cad_Icms_St_Acordo_Regra\`, com \`Prioridade_Aplicacao\`; o aviso 13 diz qual regra valeu. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Estão hoje AC, AL, AP, BA, MA, MT, PA, PB, PE, PI, PR, RJ, RR, SE e TO ([CONFAZ](https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt097_10)). A lista de peças é a do Convênio 142 desde 01/02/2023. Os Protocolos 94/26 e 96/26 só revogam o 22/08 e o 129/10. **Falta:** qual vale quando a peça está nos dois. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C318 · Portaria SRE 34/2026 · São Paulo depois de 01/10/2026
 
@@ -4836,9 +5347,11 @@ Pergunta: (a) a ST de autopeças continua em SP por outra portaria, com qual lis
 
 **O que o ERP faz enquanto isso:** SP fica sem regra carregada depois de 01/10/2026 e o aviso 8 manda conferir a regra própria. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** A [Portaria SRE 34/2026](https://www.legisweb.com.br/legislacao/?id=497430) revogou o anexo inteiro de autopeças. Também saíram pneus, tintas, ferramentas e material elétrico. O estoque de 30/09/2026 dá crédito em 12 parcelas ([Portaria CAT 28/2020](https://www.contabeis.com.br/legislacao/5555212/portaria-cat-28-2020/)). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C319 · RICMS-BA, art. 289 e Anexo 1 · Bahia
 
@@ -4870,9 +5383,11 @@ Pergunta: (a) a quais empresas o credenciamento se aplica e como o contribuinte 
 
 **O que o ERP faz enquanto isso:** AL entra como método \`aliquota_fixa_sobre_documento_entrada\` e o credenciamento como regime em \`Cad_Filial_Regime_Icms\`; o adicional de 5,39% vai em \`Observacao_Regra\` e gera o aviso 17. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Só atacado de peças de **moto** (CNAE 4541-2/02 como principal). Pede-se à Receita estadual ([Decreto 99.605](https://www.legisweb.com.br/legislacao/?id=466281)).. O adicional de 5,39% incide sobre a diferença do mês quando se vende mais de 20% a uma só empresa, menos de 75% a contribuintes, menos de 80% dos produtos do programa ou se transfere mais de 25% (art. 4º, §§ 4º e 6º). **Falta:** a margem geral: a página não abriu. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C321 · Decreto 3.637/2024 do Pará · Percentuais por alíquota interestadual (MVA ajustada)
 
@@ -4918,9 +5433,11 @@ Pergunta: (a) no AC, vale o valor publicado (53,90%) ou o da fórmula (57,95%)? 
 
 **O que o ERP faz enquanto isso:** Carrega o valor publicado e avisa a diferença com a fórmula; no MT, a fidelidade fica em `Cad_Icms_St_Uf_Nao_Aplicacao`. Tudo provisório, na carga. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Mato Grosso: 50,39%, na maior parte dos itens, se o comprador tem crédito outorgado ou é do Simples, e 65,29% nos demais ([Portaria 195/2019](https://www.legisweb.com.br/legislacao/?id=386328)). **Falta:** o valor do Acre. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 21. Documento 216: Imposto Seletivo de bebidas, fumígenos, minerais e prognósticos
 
@@ -4935,6 +5452,8 @@ O Anexo IV da MP põe "demais bebidas alcoólicas da posição 22.08" a 24% (19,
 Pergunta: (a) o álcool etílico do Ex 01 paga 24% de IS ou fica fora, como a Tipi sugere? (b) os mostos de uva pagam 8%? (c) a Receita pretende corrigir o Anexo IV?
 
 **O que o ERP faz enquanto isso:** Carrega o texto literal da MP (24% e 8%) com o aviso 16 (dado provisório) e a pergunta registrada. Nada aplicado ao dicionário.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** O anexo fala em «**bebidas alcoólicas**» das posições 22.04 e 22.08 ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), Anexo IV). Leitura minha: álcool que não é bebida e mosto não fermentado ficam fora, como disse o contador. Vale a sua decisão de manter o texto literal até você mudar.
 
 > **Resposta do contador (recebida em 16/11/2026):** a) álcool etílico mencionado se refere a produto de limpeza que não se encaixa como bebida, com isto não tem o IS.
 >
@@ -4959,6 +5478,8 @@ A Tipi tem NT em 2401.10.xx e 2401.30.00, 0%, 10% e 30% na 24.04 e 300% no cigar
 Pergunta: (a) fumo em folha e desperdícios, que a Tipi não tributa, pagam 37,5% de IS? (b) a 24.04 paga 37,5% em todos os códigos? (c) o cigarro sem tabaco tem específica? (d) os cigarros feitos à mão (2402.20.00 Ex 01) ficam em 37,5%?
 
 **O que o ERP faz enquanto isso:** Carrega o texto literal (37,5% em toda a posição) com o aviso 16. A decisão de seguir o literal é da Q216-5. Nada aplicado ao dicionário.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** **Diferente da resposta do contador:** até 31/12/2027, a alíquota por unidade é **zero** para todos os fumígenos, menos cigarros e cigarrilhas ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 22, II). O cigarro sem tabaco paga só os 37,5%.
 
 > **Resposta do contador (recebida em 16/11/2026):** A) se o Tipi não tributa não teria IS, pois pode ter outro destino que não seja fabricação de Tabaco;
 >
@@ -4986,9 +5507,11 @@ Pergunta: (a) qual é o preço de venda a varejo tabelado de cada produto (o pre
 
 **O que o ERP faz enquanto isso:** Usa a regra de `Cad_Is_Valor_Referencia_Regra` quando há preço tabelado na ficha; sem preço, usa o valor informado no item e avisa (aviso 6; Q216-6). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) A lei só diz «preço de venda tabelado no varejo». (c) Depois de 2027, vale a metodologia de ato do Poder Executivo ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 414, § 2º). O preço mínimo de cigarros continua ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 33).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C327 · LC 214, art. 436; MP 1.399, art. 3º, § 1º, II · Atualização das alíquotas específicas pelo IPCA
 
@@ -5002,9 +5525,11 @@ Pergunta: (a) qual é o índice (IPCA acumulado de que período) e a data-base d
 
 **O que o ERP faz enquanto isso:** Guarda a série do IPCA em `Cad_Serie_Cotacao` e cada valor atualizado como nova versão da linha da NCM (`Atualiza_Pelo_Ipca`); sem a regra, não atualiza e avisa (aviso 2). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A LC 214 manda atualizar uma vez por ano (art. 436), e a [Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm) **não trouxe a regra**. O R$ 3,50 é o vigente em 04/11/2026 (art. 19, § 1º, II).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C328 · LC 214, arts. 244 a 250; MP 1.399, art. 7º · Prognósticos e fantasy sport
 
@@ -5018,9 +5543,11 @@ Pergunta: (a) a exportação do art. 250 também afasta o IS (a CF diz que o IS 
 
 **O que o ERP faz enquanto isso:** Prevê `Prestado_A_Residente_Exterior` em `Mov_Prognostico_Receita_Periodo`, sem rotina (nenhum cliente opera hoje). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) Sim: o IS não incide em exportação ([Constituição](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), art. 153, § 6º, I). (b) Receita própria é a arrecadação menos os prêmios e as destinações da lei ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 245), também no *fantasy sport*. (c) Os 0,5% valem até a lei das alíquotas de 2028.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C329 · MP 1.399, art. 6º, IV, § 1º e Anexo VI; LC 214, art. 422, §§ 7º e 8º · Pequeno produtor de bebida alcoólica
 
@@ -5034,9 +5561,11 @@ Pergunta: (a) vale o volume de fornecimento ou de produção? (b) como somar par
 
 **O que o ERP faz enquanto isso:** Guarda o critério usado em `Mov_Is_Pequeno_Produtor_Volume.Criterio_Volume` e o aviso 11. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) Volume **fornecido** no ano anterior. (b) Soma todos os estabelecimentos e as partes relacionadas. (c) A cooperativa também precisa ficar abaixo de 250.000 litros de álcool e ter só pequenos produtores ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 22, IV, e § 1º). Falta (d).
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C330 · LC 214, art. 423 · Declaração do gás natural
 
@@ -5050,9 +5579,11 @@ Pergunta: (a) qual é a forma, o prazo e o conteúdo da declaração? (b) como s
 
 **O que o ERP faz enquanto isso:** Guarda a declaração, a destinação efetiva e o valor a recolher em `Mov_Is_Gas_Natural_Declaracao`; sem declaração, avisa (avisos 14 e 15). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (d) Multa de 0,33% ao dia, até 20%, e juros pela Selic ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), arts. 423, § 2º, e 29, § 2º). Até 31/12/2027 os minerais estão em zero, e a declaração não muda o imposto.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C331 · LC 214, art. 422, § 2º; MP 1.399, art. 6º, III, a, 3 e art. 15 · Bens minerais
 
@@ -5066,9 +5597,11 @@ Pergunta: (a) qual será a alíquota de 2028 e como se chega ao valor de referê
 
 **O que o ERP faz enquanto isso:** Carrega só a alíquota zero de 2027 e o teto de 0,25% (`Aliquota_Maxima_Percentual`); o valor de referência é o informado no item. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) **Paga mesmo o exportado**: na extração, o imposto é cobrado «independentemente da destinação» ([Constituição](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), art. 153, § 6º, VII). (c) Petróleo e gás seguem a mesma regra. Alíquota zero até 31/12/2027 ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 22, III); a de 2028 depende de lei.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C332 · LC 214, art. 434; MP 1.399, art. 8º · Importação
 
@@ -5082,9 +5615,11 @@ Pergunta: (a) a multiplicação 19,5 × 1,23 × 1,45 é feita sem arredondar int
 
 **O que o ERP faz enquanto isso:** Multiplica os três fatores e usa o arredondamento do parâmetro da empresa (C256); avisa no aviso 13. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) Fica suspenso nos regimes aduaneiros ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 434, § 4º). Na loja franca, vira zero com a venda ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 26). (c) Sim: nos fumígenos com a maior base, o fator é 1,00 (art. 24, § 4º, IV). (a) depende do regulamento.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C333 · MP 1.399, art. 3º, § 4º, V, b, e Anexo IV; LC 214, Anexo XVII · Bebidas açucaradas
 
@@ -5098,9 +5633,11 @@ Pergunta: (a) existe conceito legal de bebida açucarada além do código 2202.1
 
 **O que o ERP faz enquanto isso:** Calcula só pelo código 2202.10.00, com a alíquota do Anexo IV; o campo `Atributos_Complementares` da ficha espera atributo futuro (aviso 17). Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (a) Só o código 2202.10.00 ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), Anexo XVII). (b) A Nota 22-1 entra só nas estimativas da Receita ([Lei 15.588/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), art. 19, § 4º, V). (c) A lei vai fixar o escalonamento de 2029 a 2033.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C334 · LC 214, art. 409, § 2º · Embalagem primária
 
@@ -5114,9 +5651,11 @@ Pergunta: (a) qual é o tratamento do fornecimento a granel (barril, tanque, con
 
 **O que o ERP faz enquanto isso:** Marca `Embalagem_Primaria` na ficha e avisa (aviso 5), sem bloquear. Nada aplicado ao dicionário.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** O imposto só alcança bebida e fumígeno «acondicionados em embalagem primária», destinada ao consumidor final ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), art. 409, § 2º). Leitura minha: o granel entre indústrias não paga. Quem é o contribuinte no envase de terceiro não está dito.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 22. Documento 218: Bloco 1 de combustíveis e usina (livro de movimentação, bombas, bicos, leituras, produção da usina, cadeia de comercialização e distribuidor)
 
@@ -5132,9 +5671,11 @@ Pergunta: (a) o texto do Ajuste confere com isso? (b) quais UF exigem o 1300 a 1
 
 **O que o ERP faz enquanto isso:** Gera os registros para a filial com a habilitação `efd_combustivel_lmc_1300` ligada, em qualquer UF; nenhuma habilitação vem ligada por padrão. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** **Confirmado** no CONFAZ: desde 01/09/2025 ([Ajuste SINIEF 2/2009](https://www.confaz.fazenda.gov.br/legislacao/ajustes/2009/aj_002_09), com o 14/2025). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C336 · Resolução ANP 884/2022 (Diário Oficial de 08/09/2022); Portaria DNC 26/1992; Cartilha do Posto Revendedor (ANP, maio de 2026) · Norma da ANP sobre o LMC e limite de variação
 
@@ -5148,9 +5689,11 @@ Pergunta: (a) há alteração posterior da Resolução 884? (b) o limite de 0,6%
 
 **O que o ERP faz enquanto isso:** O limite é um campo do tanque (`Limite_Variacao_Percentual`) que o posto preenche; o ERP não traz 0,6% pronto. Com o campo preenchido, avisa (A22) sem bloquear. Não desenha o envio nem a guarda. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** A [Resolução ANP 884/2022](https://www.lex.com.br/resolucao-anp-no-884-de-5-de-setembro-de-2022/). O [perguntas e respostas da ANP](https://www.gov.br/anp/pt-br/acesso-a-informacao/perguntas-frequentes/agente-economico/livro-de-movimentacao-de-combustiveis) confirma. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C337 · Guia EFD-ICMS/IPI 3.2.4, registros 1300 e 1310, campos VAL_AJ_PERDA e VAL_AJ_GANHO · Fórmula da perda e do ganho
 
@@ -5164,9 +5707,11 @@ Pergunta: (a) a fórmula está certa? (b) a aferição, a evaporação ou a vari
 
 **O que o ERP faz enquanto isso:** Calcula assim, só como cálculo (aviso, nunca bloqueio), grava no fechamento do dia e soma sem compensar. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** É a diferença **do dia** entre o estoque medido e o do livro (ANP). O ERP já calcula assim. **Falta:** soma dos tanques no registro 1300. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C338 · Guia EFD-ICMS/IPI 3.2.4, registros 1300 e 1310, campo ESTQ_ABERT · Estoque do início do dia
 
@@ -5276,9 +5821,11 @@ Pergunta: (a) quais produtos entram no 1300 (gasolina comum, aditivada e premium
 
 **O que o ERP faz enquanto isso:** Entra o produto com código da ANP (menos o GNV); `IND_COMB` = `S` com linha de tanque no período; compara com as notas só como informação (A11), sem tolerância. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **GNV não entra**, porque não tem estoque. Diesel com biodiesel entra como mistura (ANP). **Falta:** os outros produtos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C345 · Guia EFD-ICMS/IPI 3.2.4, registros 1350 e 1360 · Bombas e lacres do período
 
@@ -5356,9 +5903,11 @@ Pergunta: (a) o 0,6% é sobre o estoque físico de abertura ou de fechamento? (b
 
 **O que o ERP faz enquanto isso:** Calcula por produto e por dia, o saldo líquido sobre o estoque físico de fechamento, só se o posto preencheu o limite; avisa (A22) quando passa do limite ou quando falta texto em `Observacao`. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Vale **por dia** e para **perda e sobra** (ANP). Por produto, pelo Anexo da 884. **Falta:** se a base é a abertura ou o fechamento. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C350 · Cartilha do Posto Revendedor (ANP, maio de 2026), item 3 e seção da amostra-testemunha; Lei 14.292/2022 · Quem pode fornecer combustível ao posto
 
@@ -5372,9 +5921,11 @@ Pergunta: (a) quais agentes podem vender gasolina, diesel e etanol ao posto? (b)
 
 **O que o ERP faz enquanto isso:** Avisa (A25) quando o emitente da nota de entrada de combustível não tem autorização vigente de distribuidor, comercializador de etanol, produtor de biocombustíveis ou TRR. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** Do **distribuidor**, tudo. Do produtor, do fornecedor de etanol e do **TRR**, **só etanol hidratado**. Importador não está na lista ([Resolução ANP 948/2023](https://www.lex.com.br/resolucao-anp-no-948-de-5-de-outubro-de-2023), art. 16). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C351 · Convênio ICMS 199/2022 (lido só em site não oficial); Guia EFD-ICMS/IPI 3.2.4 (C165 e 0206); Resolução ANP 729/2018 (citada pelo IBP) · Distribuidor: obrigações fiscais e da ANP
 
@@ -5388,9 +5939,11 @@ Pergunta: (a) quais obrigações o distribuidor tem, por UF e por produto: EFD (
 
 **O que o ERP faz enquanto isso:** Gera só o C165 e o 0206, por habilitação; nenhum registro novo para o distribuidor. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **No ICMS:** os anexos do programa SCANC e a indicação do imposto já cobrado na nota ([Convênio 199/2022](https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV199_22), para diesel, biodiesel e GLP; a gasolina e o etanol anidro estão no 15/2023). **Na ANP:** o I-Simp até o dia **15**, mesmo sem venda ([Resolução 950/2023](https://www.normasbrasil.com.br/norma/resolucao-950-2023_469715.html), art. 23). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C352 · Documento 218, seção 14.2 (leitura minha) · Grande consumidor
 
@@ -5404,9 +5957,11 @@ Pergunta: (a) o grande consumidor tem autorização ou registro na ANP, e de que
 
 **O que o ERP faz enquanto isso:** Trata como consumidor, sem autorização de combustível e sem 1300. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** É quem tem **15 m³ ou mais** de diesel B para uso próprio. O ponto de abastecimento com esse volume **precisa de autorização** da ANP ([Resolução 939/2023](https://www.normasbrasil.com.br/norma/resolucao-939-2023_458537.html), art. 3º). O livro continua sendo só do posto. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C353 · Documento 218, seção 14.3 · Cupom fiscal na venda de combustível
 
@@ -5420,9 +5975,11 @@ Pergunta: (a) quais UF ainda admitem cupom fiscal (ECF ou SAT) para a venda de c
 
 **O que o ERP faz enquanto isso:** Compara por bico quando todos os itens trazem o bico e, nos demais casos, por produto e por dia, contando o cupom pelos documentos ou pela Redução Z, nunca pelos dois (A11); sem tolerância. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** O SAT acabou em São Paulo em [31/12/2025](https://online.crcsp.org.br/portal/noticias/noticia.asp?c=10087) e no Ceará [também](https://ajuda.bling.com.br/hc/pt-br/articles/37492401935639-Descontinua%C3%A7%C3%A3o-de-CF-e-SAT-SP-e-MF-e-CE-Migra%C3%A7%C3%A3o-para-NFC-e). Só serve para nota antiga. **Falta:** o ECF nos outros Estados. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C354 · Cartilha do Posto Revendedor (ANP, maio de 2026), vedações · Venda do posto a outro revendedor
 
@@ -5436,9 +5993,11 @@ Pergunta: (a) a vedação tem exceções (devolução, venda a distribuidor, emp
 
 **O que o ERP faz enquanto isso:** Avisa (A24) quando o posto emite saída de combustível a participante com autorização vigente de posto revendedor, em qualquer CFOP. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** **Não, nem do mesmo dono.** A única exceção é a **sucessão**: quem compra o posto registra o estoque (Resolução 948, art. 23, § 1º). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C355 · Resolução ANP 884/2022, Anexo, item "e." entre 13.4 e 13.5 (Diário Oficial de 08/09/2022) · Transferência de produto entre tanques
 
@@ -5468,9 +6027,11 @@ Pergunta: (a) qual é o modelo dos termos e onde ele está? (b) quem assina e qu
 
 **O que o ERP faz enquanto isso:** Não desenha. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** O **representante legal** assina a abertura e o fechamento **de cada produto** (ANP). **Falta:** o modelo. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C357 · Solução de Consulta Cosit nº 223/2023 (DOU de 29/09/2023, edição 187, seção 1, p. 122); Resolução ANP 884/2022 · Perda de até 0,6% da gasolina como custo no lucro real
 
@@ -5484,9 +6045,11 @@ Pergunta: (a) vale para outros combustíveis (etanol, diesel)? (b) sobre qual ba
 
 **O que o ERP faz enquanto isso:** Nada automático: relatório do LMC com a perda dentro e fora do limite, por produto e por dia (Q218-18); sem lançamento e sem adição ao e-Lalur. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N983; documento 378):** A Receita aceitou o mesmo raciocínio para [carne](https://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-76-2021.htm) e [hortifrúti](https://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-150-2025.htm), **sem laudo**, desde que se prove. Leitura minha: etanol e diesel podem seguir, com prova própria. **Falta:** confirmar; perda acima de 0,6%. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 23. Documento 221: tabelas do Portal da NF-e (cClassTrib 620003 e indComb da tabela de CFOP)
 
@@ -5534,9 +6097,11 @@ Pergunta: a resposta vale só para as alíquotas do empregador (contribuição p
 
 **O que o ERP faz enquanto isso:** Leitura minha: a carga não leva valor fixo das alíquotas do empregador e mantém a tabela do Mafon como está, provisória até o contador validar. Nada aplicado.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Não. O percentual é da lei e é o mesmo para todos. O que muda por empresa é o RAT, o FAP e a CPRB (leitura minha). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C361 · Documento 226 · NT 13/2026 da EFD-Contribuições: código 7 da tabela de descrição do estoque de abertura
 
@@ -5550,9 +6115,11 @@ Pergunta: qual descrição é a certa para o código 7 (motocicletas ou máquina
 
 **O que o ERP faz enquanto isso:** Leitura minha: o domínio `descricao_estoque_abertura_cbs` (proposto no documento 226, Q226-1) entra provisório e o código 7 fica com as duas descrições até a resposta. Nada aplicado.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **As duas descrições servem.** O [art. 43](https://www.planalto.gov.br/ccivil_03/mpv/2158-35.htm) alcança as posições 8432 e 8711, e a Lei 10.485 só tirou parte das máquinas (leitura minha). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C362 · Documento 227 · NFS-e Via: o adquirente toma crédito de IBS e CBS do pedágio?
 
@@ -5566,9 +6133,11 @@ Pergunta: a empresa com frota que paga o pedágio toma crédito de IBS e CBS des
 
 **O que o ERP faz enquanto isso:** Leitura minha: guarda os valores do IBS e da CBS da nota e **não gera crédito** até o contador responder; a apropriação do custo por veículo não depende da resposta. O desenho do adquirente entrou na revisão 47 (documento 229: `Mov_Nfse_Via_Passagem` e a manifestação), sem regra de crédito.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** Leitura minha: **há crédito** pela regra geral, com a nota idônea, o imposto pago e o uso na atividade ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), arts. 47 e 57). Não achei vedação nem regra própria para o pedágio.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C363 · Documento 230 · NF-e denegada com a rejeição 307: efeito e regularização
 
@@ -5582,9 +6151,11 @@ Pergunta: se uma NF-e da Mlegate for denegada com a rejeição 307, (a) a nota d
 
 **O que o ERP faz enquanto isso:** Leitura minha: carrega o código 307 como denegação (natureza denegado, ação nenhuma), marca o documento como denegado, não escritura a nota e avisa o fiscal; não reemite sozinho. Nada aplicado: é proposta do documento 230 (Q230-4).
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** A denegação acabou em 01/08/2024. A irregularidade agora **rejeita** a nota ([Ajuste 43/2023](https://www.normasbrasil.com.br/norma/ajuste-43-2023_453056.html), leitura minha). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C364 · Resolução do Senado 13/2012, art. 1º, § 4º, I, e Resolução Gecex 553/2024 · Importado sem similar nacional: origem 6 ou 7 e alíquota interestadual de ICMS
 
@@ -5780,9 +6351,11 @@ Pergunta: (a) o vencimento do FGTS é mesmo o **dia 20 do mês seguinte**, com a
 
 > **Resposta de Alberto (01/12/2026), item (b):** «Sim a multa de 40% é sobre o que a empresa pagou, não necessariamente o saldo do FGTS, pois o colaborador pode ter usado parte do FGTS para pagar um imóvel, quando se fala multa de 40% é sobre o que a empresa depositou para cada colaborador. Se tiver pagamentos que não tiverem recolhimento por erro ou inadimplência da empresa, ainda este valor entra na conta e a empresa tem que regularizar o FGTS antes de demitir.» **Leitura minha:** a base é o que a empresa depositou ou devia depositar, não o saldo; o não recolhido entra; a empresa regulariza antes de demitir (documento 252, R21).
 >
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** **Dia 20** ([Lei 8.036](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm), art. 15, com a Lei 14.438/2022). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** item (a) aberta; item (b) respondido por Alberto (01/12/2026), o contador confirma
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C376 · Documento 259 (folha processada fora do ERP), R14, R18, R20 e R24 a R27 · Contabilização por verba: contas, lançamentos, chaves, dimensões, INSS, IRRF e FGTS
 
@@ -5814,9 +6387,11 @@ Pergunta: (a) **qual tabela ou registro da EFD-Contribuições usa o COD_MOD 03*
 
 **O que o ERP faz enquanto isso:** O 03 entra **provisório**, «informado por Alberto em 12/10/2026», como uma linha de `Cad_Modelo_Documento_Fiscal_Codigo` (campo de destino COD_MOD, tipo de modelo «nota de serviço», `Situacao_Dado` provisório); o 98 e o 99 ficam como o documento 44 os traz. Nada é bloqueado. Nada aplicado ao dicionário.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O modelo 03 é do **Bloco B da EFD ICMS/IPI, só no Distrito Federal** ([tabela 4.1.3](https://vriconsulting.com.br/guias/guiasIndex.php?idGuia=833)). **Falta:** os registros F500, F550 e 1900. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C381 · Documento 46 (P46-09), documento 32 · Blocos X, Y e W da ECF: quais o perfil da Mlegate e dos clientes exige
 
@@ -5846,9 +6421,11 @@ Pergunta: (a) **quais dos 32 eventos** a Mlegate e os clientes **têm de registr
 
 **O que o ERP faz enquanto isso:** guarda **só o catálogo** (`Cad_Dfe_Evento_Tipo`) e **não emite** nenhum dos eventos novos; mantém a regra da D-N622 (não emite os do Fisco; emite os de terceiros). Nada é bloqueado. **Nada aplicado ao dicionário** (revisão 74).
 
+**Pesquisa nas normas (23/12/2026, D-N937):** A multa por não confirmar a operação é de 1 UPF (R$ 200) por documento, mas só «na forma e nas condições previstas na legislação» ([LC 214](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm), arts. 341-C e 341-G, IX). Não achei norma que torne algum dos 32 eventos obrigatório.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 34. Documento 296: receita líquida e tributos sobre a venda no BI de ganho ou perda
 
@@ -5868,9 +6445,11 @@ Pergunta: (a) **o que se deduz da receita bruta** para chegar à receita líquid
 
 **O que o ERP faz enquanto isso:** o BI usa a definição acima e **marca o resultado como provisório**; o razão guarda cada parcela em linha própria, e **trocar a definição depois é incluir ou excluir tributos da soma**, sem apagar o passado. Nada é bloqueado. **A definição provisória está escrita no dicionário** (revisão 76, documento 297: R15 e seção 47.4 do anexo 47); a resposta do contador só muda esse texto e a carga, **sem campo novo**.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Saem da receita bruta a devolução, a venda cancelada, o desconto incondicional, o tributo sobre a venda e o ajuste a valor presente ([Decreto-Lei 1.598/1977](https://www.planalto.gov.br/ccivil_03/decreto-lei/del1598.htm), art. 12, § 1º). Não entra o tributo não cumulativo cobrado à parte do cliente (§ 4º): IPI, ICMS-ST e, na minha leitura, IBS e CBS. O crédito da compra reduz o custo, e não a receita (CPC 16, item 11). **Falta:** o Imposto Seletivo. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 # Parte 35. Documento 298: migração do sistema anterior (ano da virada e saldos de abertura)
 
@@ -5886,9 +6465,11 @@ Pergunta: (a) **ECD:** quando a empresa troca de sistema contábil **no meio do 
 
 **O que o ERP faz enquanto isso:** a regra M1 do documento 298 fixa o corte no **último dia de um mês** e recomenda o **fim do ano fiscal**; a migração de um caso real **no meio do ano** fica **sem aprovação** até esta resposta. Os saldos de abertura entram **com a origem «migração»**, identificáveis nos relatórios. **A estrutura está no dicionário** (revisão 77, documento 299: anexo 48, regras M1 a M12); a resposta do contador só muda a regra do corte e os saldos fiscais de abertura, **sem campo novo**.
 
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **Pode trocar de sistema no meio do ano.** A ECF junta os dois arquivos da ECD, se o saldo final de um for igual ao inicial do outro (Manual da ECF, seções 1.3 e 1.10). **Falta:** a memória dos créditos. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C385 · Documento 300 (Q300-7) · Custo de um projeto por entregável: imobilizado em andamento, custo diferido, serviço em elaboração e reflexos fiscais
 
@@ -5902,9 +6483,11 @@ Pergunta: (a) **Imobilizado em andamento:** para o entregável que vira bem pró
 
 **O que o ERP faz enquanto isso:** a **estrutura** (campos do entregável para o lote contábil, o ativo e o valor capitalizado) entra no dicionário na consolidação do documento 300, mas, **por leitura minha, a transferência mensal e a criação do ativo só são ligadas, por conta, depois da sua resposta**. Enquanto isso o custo do entregável é **apurado e mostrado** (PJ9), **sem lançamento automático** para o destino. As respostas mudam **contas, prazos e regras**, **sem campo novo**.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** (a) Entram material, serviço, mão de obra direta, frete, instalação e teste; não entram custo administrativo, desperdício anormal e lucro interno ([CPC 27](https://www.normasbrasil.com.br/norma/pronunciamento-27-2009_306251.html), itens 16 a 22). (b) A depreciação começa quando o bem fica disponível para uso (item 55). (c) O ativo diferido acabou em 2008 (Lei 6.404, art. 299-A). (d) A receita acompanha o avanço nos casos do CPC 47, item 35. **Falta:** o crédito de ICMS, PIS e Cofins. O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
 
 ### C386 · Documento 302 (Q302-11) · Gestão de caixa: datas de pagamento da folha, do 13º, das férias e da rescisão
 
@@ -5918,9 +6501,11 @@ Pergunta: (a) **Folha mensal:** o pagamento até o **quinto dia útil do mês se
 
 **O que o ERP faz enquanto isso:** a projeção usa os **valores iniciais** acima, todos como **parâmetro provisório**; a **provisão contábil** de férias e 13º **não entra** no caixa (é competência). A resposta muda **datas e critérios**, **sem campo novo**.
 
+**Pesquisa nas leis e nas normas contábeis (29/12/2026, D-N980; documento 376):** Salário: 5º dia útil, e **sábado conta** ([IN 2/2021](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/colegiados-do-trabalho/copy_of_INSTRUONORMATIVAN2DE8DENOVEMBRODE2021versoretificada.pdf), art. 14). Férias e abono: 2 dias antes. Rescisão: 10 dias ([CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm), arts. 145, 459 e 477). 13º: metade até novembro e o resto até 20/12 ([Lei 4.749](https://www.planalto.gov.br/ccivil_03/leis/l4749.htm)). O contador confirma se o caso é o mesmo.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
-> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
 
 ### C387 · Documento 302 (Q302-12) · Gestão de caixa: tributos sobre vendas, retenção do cliente, split payment e apuração prévia
 
@@ -5934,7 +6519,677 @@ Pergunta: (a) **Retenção por cliente privado:** em que casos o cliente privado
 
 **O que o ERP faz enquanto isso:** a projeção usa a **apuração prévia líquida de créditos** quando o motor fiscal puder rodá-la sobre a competência aberta, e o **último mês fechado** quando não puder; a entrada líquida usa os parâmetros `caixa_split_estimar` e `caixa_retencao_cliente_estimar`, ambos provisórios. A resposta muda **critérios e parâmetros**, **sem campo novo**.
 
+**Pesquisa nas normas (23/12/2026, D-N937):** (b) **Não há data.** A primeira etapa será facultativa e só entre empresas do regime regular ([Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 33). (c) Certo: o que saiu por *split payment* extingue o débito e não se paga de novo (arts. 26 e 27). As outras letras seguem abertas.
+
 > **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C388 · Documento 315 (Q315-4) · Preço de gôndola da NF-e e da NFC-e: a fórmula que a Receita espera
+
+**De onde vem:** Documento 315 (preço de gôndola), regras GD2, GD8 e GD9, e Q315-4. Levada para cá por Alberto em 11/12/2026 (aprovação do desenho do documento 315, D-N867, e D-N869); **ampliada em 11/12/2026 (D-N871)** com as fórmulas que Alberto trouxe.
+
+**Contexto e pergunta:**
+
+A NT 2026.010 (DANFE da NF-e) e o manual do DANFE da NFC-e (v6.1, proposta) mandam imprimir, no valor unitário e no total do item, o **preço anunciado ao adquirente, já com IBS, CBS e IS** (o «valor de gôndola»), ainda que difira do `vUnCom` e do `vProd` do XML, **até o leiaute ter campo próprio**. As notas técnicas dizem **o que o preço inclui**, mas **não dão a fórmula**. A NT 2026.008 diz que o IBS e a CBS são calculados **por fora** da própria base e o preço anunciado **já os inclui**. Alberto decidiu que o preço de venda da Mlegate **já vem com os tributos** (D-N866); **se** houver venda com preço fixado **sem** tributos, o ERP calcula.
+
+**A regra provisória do ERP** (vinda de texto de fonte secundária que Alberto colou; **não é a lei**): **ida** (preço fixado sem tributos): preço de gôndola = líquido × (1 + alíquotas de IBS, CBS e IS) ÷ (1 − alíquota do ICMS); **volta** (preço final conhecido): líquido = preço de gôndola × (1 − alíquota do ICMS) ÷ (1 + alíquotas de IBS, CBS e IS). Ela supõe que (i) o IBS, a CBS e o IS incidem **sobre o líquido**, sem o ICMS (LC 214, art. 12, § 2º, na leitura dos documentos do projeto), e (ii) o ICMS **por dentro** incide sobre o preço **com** IBS, CBS e IS (orientação da Receita Estadual do Paraná citada por uma das páginas; a APET diz que o ponto é **litigioso**).
+
+Perguntas: (a) **A ida e a volta acima** são as que a Receita espera para o preço de gôndola de um item? Se não, qual é a conta? (b) **Ordem das bases:** o ICMS **entra ou não** na base do IBS e da CBS, e o IBS, a CBS e o IS **entram ou não** na base do ICMS, **em 2026 e em 2027** (e do ISS, nos serviços)? A resposta vale para todos os Estados em que a Mlegate e os clientes operam, ou muda por UF? (c) **Arredondamento:** o ERP arredonda o **total do item** a 2 casas e põe a **diferença de centavos no último item** da nota (decisão de Alberto, D-N867); isso é aceito, ou o preço **unitário** de gôndola também tem de ser fechado a 2 casas? (d) **Pagamento:** com o `vNFTot` informado, a soma dos pagamentos e o troco se conferem com ele (rejeições 865, 866 e 869, NT 2025.002 v1.60), e não com o `vNF`: isso vale para a NFC-e desde já ou só depois da implementação de 26/04/2027? (e) **O que a NT chama de líquido:** a NT 2026.008 define `vProdLiq` e `vUnComLiq` **«sem qualquer tributo»**, mas a regra VB01-10 monta o `vItem` a partir do `vProd` **«que contém vIBS, vCBS e vIS»**, enquanto o texto do campo diz que o IBS e a CBS são calculados **por fora**. **O líquido exclui o ICMS, o ISS, o PIS e a Cofins também?** Qual é a leitura correta da VB01-10? (f) **Outros tributos por dentro:** em 2026, o **PIS e a Cofins** (e o **ISS**, nos serviços) também entram **por dentro** no preço e entram na conta? Como o **IS com alíquota específica** (valor por unidade, e não percentual) entra na ida e na volta?
+
+**O que o ERP faz enquanto isso:** por decisão de Alberto (D-N873), o preço de gôndola é **só demonstração ao consumidor final**: **sai só no DANFE** (e na tela, no recibo e na etiqueta) e **nunca vai a registro fiscal** (XML, SPED, EFD, ECD, apuração), **nem serve de base de tributo**. O que fica **provisório** é a **fórmula**, porque o consumidor lê o valor no DANFE. A regra fica no parâmetro `gondola_regra_formacao`; a resposta muda a **fórmula**, o **arredondamento** e o **texto** da descrição do líquido, **sem campo novo** e **sem efeito em apuração ou arquivo fiscal**.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C389 · Documento 316 (Q316-2) · NFC-e em contingência: guarda eletrônica do XML no lugar da segunda via, por termo no livro modelo 6
+
+**De onde vem:** Documento 316 (conferência da emissão da NFC-e), linha 36 do quadro e L2, e Q316-2. Levada para cá por Alberto em 11/12/2026 («Q316-1 a 4 seguir com a recomendação», D-N869).
+
+**Contexto e pergunta:**
+
+Na **contingência off-line** da NFC-e, o contribuinte imprime uma **segunda via do DANFE** («Via do Estabelecimento»), que fica à disposição do Fisco até a autorização. **Alternativamente**, pode **guardar o XML em meio eletrônico**, **desde que antes lavre termo** no livro **Registro de Utilização de Documentos Fiscais e Termos de Ocorrência (modelo 6)** ou formalize a **declaração de opção** que a UF estabelecer, **assumindo a responsabilidade pela guarda** (manual do DANFE NFC-e v6.1, item 3.1.8). A UF **pode dispensar** a segunda via. O dicionário guarda o XML, mas **não registra a opção da filial**.
+
+Pergunta: (a) **A Mlegate ou algum cliente vai usar** a guarda eletrônica no lugar da segunda via? (b) **Em quais UFs** da Mlegate e dos clientes a segunda via é **dispensada** ou a opção é **permitida**, e **como se formaliza** (termo no livro modelo 6, declaração, e onde)? (c) O termo vale **por estabelecimento** (filial) ou **por CNPJ-base**? (d) Pode ser **revogado**, e a partir de quando? (e) Há **prazo** de guarda do XML emitido em contingência diferente do geral?
+
+**O que o ERP faz enquanto isso:** o campo `Guarda_Eletronica_Contingencia` (proposto) fica **desligado** e o ERP **manda imprimir a segunda via**, que é o caminho que não depende de termo. A resposta muda **o valor do campo e o texto do termo**, **sem outro campo novo**.
+
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** **São Paulo aceita** guardar só o XML, sem pedir termo ([Resposta 34105/2026](https://rotadajurisprudencia.com.br/wp-content/uploads/2026/09/RC_34105_2026.pdf)). **Falta:** os outros Estados. O contador confirma se o caso é o mesmo.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C390 · Documento 334 (Q334-7) · Caixa com 12 e caixa com 24 do mesmo produto: como vão à EFD ICMS/IPI
+
+**De onde vem:** Documento 334, seção 2.5, e revisão 89 (documento 335). Levada para cá em 23/12/2026, com a aprovação de Alberto («Q334-1 a 7 seguir com a recomendacao e consolidar», D-N911).
+
+**Contexto e pergunta:**
+
+O ERP passou a tratar cada embalagem **vendida ou estocada separadamente** como um **produto próprio**, com código, código de barras e saldo próprios, ligado ao produto unitário. A embalagem que só aparece na **compra**, com o estoque guardado em unidades, continua sendo **conversão de unidade** (registro 0220), com uma unidade para cada quantidade (CX12, CX24).
+
+Leitura minha, que o contador confirma: o exemplo do registro 0221 é uma caixa com 12 latas, com código próprio, ligada ao código da lata. Li isso numa página de terceiros que resume o Guia Prático, porque o Guia oficial não abriu inteiro. Já a resposta 10.5.8.1 das Perguntas Frequentes da Receita (versão 7.9) diz que há **um só registro 0200 por produto**, com as unidades diferentes no 0220.
+
+Pergunta: (a) **Confirma um código de item por embalagem** vendida ou estocada, com o 0221? (b) A **abertura de uma caixa** (sai 1 caixa, entram 12 unidades) e a montagem vão ao Bloco K no **K220** (movimentação interna entre mercadorias) ou no **K210 e K215** (desmontagem)? (c) Em quais **UFs** da Mlegate e dos clientes o **0221** é obrigatório?
+
+**O que o ERP faz enquanto isso:** guarda o saldo por embalagem e registra a abertura como reclassificação de estoque, que hoje alimenta o K220. A resposta muda **só a geração do arquivo**, não o estoque.
+
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** Embalagem com estoque próprio tem código próprio e vai no 0221. Se é só outra unidade, 0220. **Falta:** abertura da caixa e Estados. O contador confirma se o caso é o mesmo.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C391 · Documento 336 (seção 2.1) · EC 141: empregado sem controle de jornada precisa do S-2206?
+
+**De onde vem:** Documento 336, versão 2. Registrada em 23/12/2026 (D-N913). **Prazo: antes de 15/01/2027.**
+
+**Contexto e pergunta:**
+
+As perguntas 5.9 e 5.10 do eSocial mandam enviar o S-2206 com a nova jornada até 15/01/2027. A única exceção escrita é a jornada de até 42 horas com código 2, 7 ou 9. O empregado sem controle de jornada (art. 62 da CLT: gerente, externo, teletrabalho por tarefa) não tem horário nem código de jornada informados.
+
+Pergunta: (a) esse empregado precisa do S-2206? (b) E o empregado do art. 8º da EC 141, que passa ao regime de jornada 3?
+
+**O que o ERP faz enquanto isso:** no caso (a), não abre a alteração e mostra a lista ao RH; no caso (b), abre.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** O empregado do art. 62 está **fora do capítulo da duração do trabalho** ([CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm)): leitura minha, não há jornada para alterar no S-2206. Falta o eSocial dizer.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C392 · Documento 339 (seção 10) · Licença-paternidade: nascimento em 2026 com a licença ainda em curso em 01/01/2027
+
+**De onde vem:** Documento 339, versão 2. Registrada em 23/12/2026 (D-N919). **Prazo: antes de 01/01/2027.**
+
+**Contexto e pergunta:**
+
+A Lei 15.371/2026 dá 10 dias «a partir de 1º de janeiro de 2027» e não traz regra de transição. Não diz se vale a data do nascimento ou a dos dias de licença.
+
+Pergunta: (a) o filho nascido no fim de dezembro de 2026, com a licença de 5 dias ainda correndo em 01/01/2027, dá direito a 5 ou a 10 dias? (b) Se forem 10, há salário-paternidade, com reembolso, e sobre quais dias?
+
+**O que o ERP faz enquanto isso:** mostra o caso ao RH e não decide.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** O período é contado **da data do nascimento** ([Lei 15.371/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm), art. 2º, § 1º), e a lei não traz transição. Leitura minha: nascido em 2026, 5 dias; a partir de 01/01/2027, 10.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C393 · Documento 339 (seção 10) · Licença-paternidade: o terço da criança com deficiência
+
+**De onde vem:** Documento 339, versão 2. Registrada em 23/12/2026 (D-N919).
+
+**Contexto e pergunta:**
+
+O art. 12 da Lei 15.371/2026 acresce um terço ao período de licença. Sobre 10 dias, dá 3,33. A lei não diz como arredondar.
+
+Pergunta: (a) como arredondar? (b) O terço incide também sobre os 15 dias da Empresa Cidadã?
+
+**O que o ERP faz enquanto isso:** arredonda para cima e calcula só sobre a licença da lei, sem os 15 dias (provisório).
+
+**Pesquisa nas leis e nas normas (29/12/2026, D-N986; documento 380):** O terço é sobre a licença **desta lei** ([Lei 15.371](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm), art. 12). Os 15 dias da Empresa Cidadã ficam fora. **Falta:** o arredondamento. O contador confirma se o caso é o mesmo.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C394 · Documento 339 (seção 10) · Efeitos de cada motivo de afastamento na folha
+
+**De onde vem:** Documento 339, versão 2. Registrada em 23/12/2026 (D-N919).
+
+**Contexto e pergunta:**
+
+O cadastro dos motivos de afastamento (Tabela 18 do eSocial) vai dizer, para cada um: quem paga, quantos dias a empresa paga, se o FGTS continua sem salário, o efeito nas férias (CLT, arts. 131 a 133) e se conta para o 13º. A carga será montada na consolidação do documento 339.
+
+Pergunta: a carga está certa, motivo por motivo?
+
+**O que o ERP faz enquanto isso:** usa a carga como provisória.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** ([CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm).) **Não contam como falta:** os casos do art. 473, a licença-maternidade, o acidente ou a doença com INSS e a falta sem desconto (art. 131). **Zeram as férias:** licença remunerada ou paralisação por mais de 30 dias e benefício do INSS por mais de 6 meses (art. 133). Em 2027 a paternidade e a perda gestacional entram na lista (Lei 15.371). FGTS e 13º seguem para o contador.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C395 · Documento 340 (seção 8) · O limite de 35% do consignado
+
+**De onde vem:** Documento 340, versão 2. Registrada em 23/12/2026 (D-N922).
+
+**Contexto e pergunta:**
+
+A Portaria limita a soma das parcelas a 35% da remuneração disponível e não separa o Crédito do Trabalhador do convênio antigo da empresa com um banco.
+
+Pergunta: o limite de 35% vale para a soma dos dois?
+
+**O que o ERP faz enquanto isso:** soma os dois no mesmo limite.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** Sim: «a soma dos descontos das parcelas» não passa de 35% ([Portaria MTE 435/2025](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/word-portaria-mte-no-435-de-20-de-marco-de-2025-compilada-em-26-06-2026.pdf), arts. 7º e 30, § 1º). Os convênios antigos estão sendo trazidos para a mesma plataforma (art. 49-B). Exceção: fundos de pensão e órgãos públicos que não aderiram (art. 46-A).
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
+
+### C396 · Documento 340 (seção 8) · Férias indenizadas na base da garantia, na rescisão
+
+**De onde vem:** Documento 340, versão 2. Registrada em 23/12/2026 (D-N922).
+
+**Contexto e pergunta:**
+
+As férias indenizadas e o terço entram na base da garantia pela Portaria (art. 30, § 5º). O manual do eSocial não diz com que natureza.
+
+Pergunta: a base inclui as naturezas 6004, 6006 e 6007, com o terço dentro delas?
+
+**O que o ERP faz enquanto isso:** inclui as três.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** Sim: a base soma as naturezas **6003, 6004, 6006 e 6007** e o terço ([Manual do Empregador, versão 2.1](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/credito-do-trabalhador/empregador/manual-operacional-do-empregador), item 5.7.3).
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
+
+### C397 · Documento 340 (seção 8) · Vários contratos com garantia na mesma rescisão
+
+**De onde vem:** Documento 340, versão 2. Registrada em 23/12/2026 (D-N922).
+
+**Contexto e pergunta:**
+
+Nem a Portaria nem o manual dizem o que fazer quando a soma das garantias passa de 35% da remuneração disponível.
+
+Pergunta: qual é a ordem ou o rateio entre os contratos?
+
+**O que o ERP faz enquanto isso:** desconta do contrato mais antigo para o mais novo, até o limite.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** A ordem é pela data de início, do **mais antigo para o mais novo** ([Portaria MTE 435/2025](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/word-portaria-mte-no-435-de-20-de-marco-de-2025-compilada-em-26-06-2026.pdf), art. 49-C), como o ERP faz. Ela está escrita para as parcelas; para a garantia na rescisão, não há regra própria.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C398 · Documento 342 (seção 8) · Férias: redução da Lei 15.270/2025 e desconto simplificado
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+A redução da Lei 15.270/2025 e o desconto simplificado valem no imposto das férias? Quatro sites aplicam a redução e avisam que é interpretação, porque a lei não cita férias.
+
+**O que o ERP faz enquanto isso:** aplica a redução e o desconto simplificado nas férias.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** Desconto simplificado: **vale nas férias**, pela [IN RFB 1.500/2014](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57670), art. 29, § 5º. Redução: a [Lei 15.270/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm) e os arts. 65 e 65-A da mesma IN não citam férias, mas o art. 22 manda aplicar a tabela de redução a todo rendimento do trabalho assalariado que usa a tabela mensal, e as férias usam. O ERP já faz as duas coisas.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C399 · Documento 342 (seção 8) · 13º: desconto simplificado
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+O desconto simplificado vale? Os sites se contradizem. A redução, sim, pelo que citam (art. 3º-A, § 3º, da Lei 9.250/1995).
+
+**O que o ERP faz enquanto isso:** aplica a redução e não aplica o desconto simplificado no 13º.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** **O desconto simplificado vale no 13º**, pela [IN RFB 1.500/2014](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57670), art. 13, § 8º, desde a IN 2.141/2023. A redução também (art. 65-A, § 3º). **O ERP estava errado** ao não aplicar o simplificado: correção proposta no documento 345.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
+
+### C400 · Documento 342 (seção 8) · Um terço da venda de férias (abono pecuniário)
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+Tem imposto? Dois sites dizem que sim, pela Solução de Consulta 209/2021, que não li; dois dizem que é isento.
+
+**O que o ERP faz enquanto isso:** calcula imposto sobre o terço do abono.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** **Tem imposto.** Alberto: a [Solução de Consulta Cosit 209/2021](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122414) afasta o imposto do abono, mas diz que o terço sobre ele, pago no curso do contrato, é tributado. Conferido no site da Receita. A [IN RFB 936/2009](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/15897) confirma o abono sem imposto. O terço fica fora do INSS ([Solução de Consulta Disit 1.013/2015](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62858)).
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida por Alberto (23/12/2026); o contador confirma
+
+### C401 · Documento 342 (seção 8) · Férias pagas no mês anterior: provisão do INSS no eSocial
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+O INSS do recibo vai como provisão (natureza 9205, dedução 43 do imposto) e volta no mês seguinte com a mesma natureza. Está certo?
+
+**O que o ERP faz enquanto isso:** usa a natureza 9205 nos dois meses.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** O exemplo do MOS (S-1200, item 29, e S-1210, item 4) lança a provisão nas férias com o código 43 do imposto e a desconta no mês do gozo, e aceita outra forma se os totais forem iguais. O manual não diz a natureza 9205.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pelo manual
+
+### C402 · Documento 342 (seção 8) · Códigos de imposto das verbas
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+79 no salário-família; 74 no aviso indenizado, nas férias da rescisão, na multa por atraso e no art. 479; 11 no adiantamento de salário e no seu desconto. Estão certos?
+
+**O que o ERP faz enquanto isso:** usa esses códigos.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** Isentos pela [IN RFB 1.500/2014](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57670): salário-família (art. 5º, VII); aviso e indenização da rescisão, no limite da lei (art. 7º, III); férias da rescisão, simples, proporcionais e em dobro, com o terço (art. 62, VII, VIII, X e XI). Os códigos 79 e 74 seguem isso. Falta confirmar a multa por atraso e o código 11 do adiantamento.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C403 · Documento 342 (seção 8) · Média de horas do horista de jornada variável
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+A média de horas usa o período aquisitivo nas férias (é a lei). No 13º uso o ano e no aviso, os últimos 12 meses. Está certo?
+
+**O que o ERP faz enquanto isso:** usa o período aquisitivo nas férias, o ano no 13º e os últimos 12 meses no aviso.
+
+**Pesquisa nas normas (23/12/2026, D-N937):** **Férias:** média do período aquisitivo, com o salário da concessão ([CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm), art. 142, § 1º); comissão, os 12 meses antes da concessão (§ 3º). **13º:** soma dos valores do ano, dividida por 11 em dezembro e revista por 12 até 10 de janeiro ([Decreto 10.854/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/d10854.htm), art. 77). **Aviso:** as horas extras habituais entram (art. 487, § 5º); os 12 meses estão escritos só para tarefa (§ 3º).
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C404 · Documento 342 (seção 8) · O que entra na base do INSS e do FGTS
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+O prêmio fica fora do INSS e do FGTS; a insalubridade usa o salário mínimo; o aviso descontado não reduz a base do INSS nem a do FGTS; o salário-família olha a remuneração do mês inteiro. Confirma?
+
+**O que o ERP faz enquanto isso:** calcula assim.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** **Prêmio:** fora do INSS só se for liberalidade, por desempenho acima do esperado e comprovado; prêmio que vem de contrato ou convenção entra ([Solução de Consulta Cosit 10/2026](https://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-10-2026.htm) e [91/2026](https://fenacon.org.br/wp-content/uploads/2026/06/SC-Cosit-no-91-2026.pdf)). **Salário-família e prêmio** estão na lista de exclusões da [Lei 8.212/1991, art. 28](https://www.planalto.gov.br/ccivil_03/leis/L8212compilado.htm), § 9º, que vale também para o FGTS ([Lei 8.036/1990, art. 15, § 6º](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm)). **Insalubridade** entra na base ([Solução de Consulta Disit 5.004/2022](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122979)). **Aviso indenizado** não entra, mas o 13º sobre ele entra ([Solução de Consulta Disit 1.004/2019](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/99246)). Não achei solução sobre o aviso descontado nem sobre a remuneração que o salário-família olha.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C405 · Documento 342 (seção 8) · Contas da provisão de férias e 13º
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+O débito dos pagamentos vai na conta de provisão, e a primeira parcela do 13º fica em adiantamento até dezembro. Confirma? Reversão volta na mesma conta de despesa ou em outra?
+
+**O que o ERP faz enquanto isso:** débito dos pagamentos na provisão, primeira parcela em adiantamento e reversão na mesma conta de despesa.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** Varia de empresa para empresa. O contador escolhe se a primeira parcela do 13º, inclusive a paga nas férias, **baixa direto da provisão ou fica em adiantamento**, e em que conta volta a reversão. Desenho no documento 345.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida por Alberto (23/12/2026)
+
+### C406 · Documento 342 (seção 8) · Dobra das férias fora do prazo
+
+**De onde vem:** Documento 342, versão 9. Registrada em 23/12/2026 (D-N930).
+
+**Contexto e pergunta:**
+
+Coloquei sem INSS e sem FGTS, mas com imposto de renda. Está certo?
+
+**O que o ERP faz enquanto isso:** sem INSS e sem FGTS, com imposto de renda.
+
+**Pesquisa nas soluções de consulta e nas normas (23/12/2026, D-N933):** **INSS e FGTS: não**, pela [Lei 8.212/1991, art. 28](https://www.planalto.gov.br/ccivil_03/leis/L8212compilado.htm), § 9º, «d», pela [Solução de Consulta Disit 1.013/2015](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62858) e pela [Lei 8.036/1990, art. 15, § 6º](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm). **Imposto: sim** durante o contrato ([IN RFB 1.500/2014](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57670), art. 29); na rescisão, não (art. 62, X). O ERP já faz assim.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida pela norma
+
+### C407 · Documento 344 (seção 8) · Pagamento a quem já saiu: eSocial ou EFD-Reinf
+
+**De onde vem:** Documento 344, versão 2. Registrada em 23/12/2026 (D-N934).
+
+**Contexto e pergunta:**
+
+A [Solução de Consulta Cosit 167/2025](https://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-167-2025.htm) diz que os pagamentos feitos a ex-funcionários depois do fim do vínculo vão à EFD-Reinf, e não ao eSocial. O manual do eSocial de 2026 manda enviar lucros, diferença de convenção e quarentena pelo eSocial, mesmo depois da saída.
+
+Pergunta: nesses três casos, vale o manual?
+
+**O que o ERP faz enquanto isso:** segue o manual nos três casos e manda o resto pela EFD-Reinf.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C408 · Documento 349 (Q349-4) · Dirbi: plano de saúde no prejuízo fiscal e valor do gasto
+
+**De onde vem:** Documento 349, versão 2. Registrada em 23/12/2026 (D-N942).
+
+**Contexto e pergunta:**
+
+A partir de 2027, o plano de saúde dos empregados entra na Dirbi. O valor é o imposto sem a despesa menos o imposto com ela ([regra da Receita](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/beneficios-fiscais/beneficios-fiscais)). Procurei solução de consulta sobre os dois pontos abaixo e não achei.
+
+(a) No prejuízo fiscal não há imposto a pagar. O plano de saúde fica fora da Dirbi, ou se informa o aumento do prejuízo a compensar?
+
+(b) A despesa que se tira da conta é o gasto total da empresa com o plano, ou só o que sobra depois da parte descontada do empregado?
+
+**O que o ERP faz enquanto isso:** (a) não informa; (b) usa o valor sem a parte do empregado, porque é o que fica como despesa da empresa (leitura minha).
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C409 · Documento 356 (seção 6) · Dedução do adicional de insalubridade da gestante no 13º e nas férias
+
+**De onde vem:** Documento 356, versão 2. Registrada em 28/12/2026 (D-N950).
+
+**Contexto e pergunta:**
+
+A gestante ou lactante afastada do risco continua recebendo o adicional, e a empresa desconta esse valor do INSS que recolhe ([CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm), art. 394-A, § 2º). A parte do adicional que entra no 13º e nas férias também pode ser descontada?
+
+**Pesquisa nas soluções de consulta e nas normas (28/12/2026, D-N933):** as que achei, [Cosit 287/2019](https://www.legistrab.com.br/800-solucao-de-consulta-cosit-287-de-2019-atividade-insalubre-mulher-gestante-licenca-maternidade/) e [Disit 4.017/2021](https://netcpa.com.br/noticias/rfb-publica-solucao-de-consulta-sobre-a-compensacao-do-salario-maternidade-de-gestante-ou-lactante-afastada-em-face-de-atividades-insalubres/9306), tratam só do salário-maternidade. O manual do eSocial (S-1010, 10.1) aceita na verba do adicional o código 12, que é o do 13º. Leitura minha: isso aponta que o 13º entra. Sobre férias, não achei nada.
+
+**O que o ERP faz enquanto isso:** deduz só o adicional pago no mês.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C410 · Documento 358 (seção 5) · Redução da Lei 15.270 nos rendimentos de anos anteriores (RRA)
+
+**De onde vem:** Documento 358, versão 2, Q358-4. Registrada em 28/12/2026 (D-N954).
+
+**Contexto e pergunta:**
+
+Valores pagos agora, mas de anos anteriores, têm imposto próprio: a tabela do mês multiplicada pela quantidade de meses. Desde dezembro de 2025, a [IN RFB 1.500/2014](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57670), art. 37, manda observar também a redução do Anexo X, a da Lei 15.270/2025. A redução se aplica a esses valores? Se sim, pela média mensal, multiplicada pelos meses?
+
+| **50.000,00 de 10 meses** | **Imposto** |
+|---|---|
+| Sem a redução | 4.662,79 |
+| Com a redução, pela média mensal | 0,00 |
+
+**Pesquisa nas soluções de consulta e nas normas (28/12/2026, D-N933):** não achei solução de consulta. A norma manda observar a tabela, mas não diz como combiná-la com os meses. Dois sites, [Sijur](https://www.sijur.com.br/ferramentas/calculadora-ir-rra/) e [Anexo 3](https://anexo3contabilidade.com.br/calculadora-rra-rendimentos-recebidos-acumuladamente.html), dizem que o simulador da Receita não aplica a redução. Um [escritório](https://www.barbieriadvogados.com/rendimentos-recebidos-acumuladamente-rra-como-declarar-corretamente-no-imposto-de-renda/) entende que se aplica. O simulador não foi testado por mim.
+
+**O que o ERP faz enquanto isso:** mostra os dois valores e não fecha a folha de anos anteriores sem a escolha do contador (regra SV17). É a exceção à regra de que nenhuma pergunta bloqueia: a diferença é grande, e quem paga responde pelo imposto não retido.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C411 · Documento 359 (seção 4) · Parcela isenta dos 65 anos na complementação paga por empresa pública
+
+**De onde vem:** Documento 359, versão 2, Q359-3. Registrada em 28/12/2026 (D-N956).
+
+**Contexto e pergunta:**
+
+Algumas empresas públicas pagam, elas mesmas, a complementação da aposentadoria do INSS. A parcela isenta de 1.903,98 a partir dos 65 anos vale para esse pagamento?
+
+**Pesquisa nas normas (28/12/2026, D-N933):** a [IN RFB 1.500/2014](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57670), art. 6º, I, dá a isenção ao que é pago pela previdência oficial, por pessoa jurídica de direito público interno ou por entidade de previdência complementar. A empresa pública é de direito privado, e não está na lista. Não procurei solução de consulta específica.
+
+**O que o ERP faz enquanto isso:** não aplica a parcela isenta nesse pagamento.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C412 · Documento 382 (seção 2) · Janeiro e fevereiro de 2027 na CBS e no IBS
+
+**De onde vem:** Documento 382, Q382-11. Registrada em 29/12/2026 (D-N990).
+
+**Contexto e pergunta:**
+
+O Ato Conjunto 15/2026 fixa prazos de pagamento desde janeiro de 2027. A cobrança passou para 01/03/2027. Existe estimativa ou pagamento de janeiro e fevereiro?
+
+**Pesquisa nas normas (29/12/2026, D-N933):** não. Para a [Barbieri Advogados](https://www.barbieriadvogados.com/prazo-cbs-ibs-2027-ato-conjunto-15/), a primeira apuração com pagamento é a de março, e o ato fala em janeiro porque foi escrito antes do adiamento. A [Assertif](https://assertif.com.br/cbs-ibs-janeiro-fevereiro-2027-comunicado-receita-cgibs/) e a [Escola Superior de Contabilidade](https://escolasuperioresn.com.br/obrigacoes-acessorias-2027-calendario) dizem o mesmo. São sites especializados, e não a norma. O ato não foi corrigido.
+
+**O que o ERP faz enquanto isso:** em janeiro e fevereiro, a CBS e o IBS vão na nota como teste, sem título.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** respondida em parte pela norma
+
+### C413 · Documento 382 (seção 2) · Estimativa da CBS e do IBS maior que o saldo
+
+**De onde vem:** Documento 382, regra AC1. Registrada em 29/12/2026 (D-N991).
+
+**Contexto e pergunta:**
+
+De março a outubro de 2027 a empresa paga uma estimativa e depois o acerto. Se a estimativa paga for maior que o saldo do mês, o que se faz com a sobra?
+
+**Pesquisa nas normas (29/12/2026, D-N933):** o [Decreto 12.955](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), art. 27, § 1º, devolve em três dias úteis a parte que também foi paga por split payment ou pelo comprador. Do resto ele não trata. O art. 38 só permite restituir o pagamento a maior se a venda não deu crédito ao cliente. O Ato Conjunto 15/2026 não fala da sobra.
+
+**O que o ERP faz enquanto isso:** guarda o valor em `Valor_Estimado_A_Maior`, avisa e não compensa sozinho.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C414 · Documento 384 (seção 6) · Estéril que vira ativo, no imposto de renda
+
+**De onde vem:** Documento 384, regra VL22. Registrada em 29/12/2026 (D-N994).
+
+**Contexto e pergunta:**
+
+Na contabilidade, o custo de retirar mais estéril do que o previsto vira ativo e se gasta com a produção da área (ICPC 18). No lucro real, a empresa segue essa conta ou deduz o gasto no mês?
+
+**Pesquisa nas normas (29/12/2026, D-N933):** não achei lei nem solução de consulta que cite o estéril. O Regulamento do IR ([Decreto 9.580](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm), art. 336) trata a exaustão do custo de compra ou de prospecção, e o art. 358 deixa deduzir a prospecção e a cubagem. A [Lei 12.973](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12973.htm), art. 58, só neutraliza norma contábil **posterior** a ela, e a ICPC 18 é de 2013 (data vista numa lista de normas da CVM, sem abrir o ato). A IN RFB 1.753/2017, na [cópia lida](https://www.normasbrasil.com.br/norma/instrucao-normativa-1753-2017_352008.html), não tem anexo sobre a ICPC 18. **Leitura minha:** o imposto segue a contabilidade.
+
+**O que o ERP faz enquanto isso:** o estéril ativado é deduzido conforme a exaustão da área, sem ajuste no Lalur.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C415 · Documento 386 (seção 7) · Livro próprio da ferrovia que fica dentro de outra empresa
+
+**De onde vem:** Documento 386, Q386-7, regras ET25 a ET27. Registrada em 29/12/2026 (D-N997).
+
+**Contexto e pergunta:**
+
+O manual da ANTT proíbe o uso de vários planos de contas. Uma empresa como a Vale tem o seu plano e opera ferrovias. Um livro próprio da ferrovia, gravado lançamento por lançamento no plano da ANTT, atende ao manual?
+
+**Pesquisa nas normas (29/12/2026, D-N933):** o [manual de contabilidade](https://www.gov.br/antt/pt-br/assuntos/ferrovias/manuais-das-ferrovias/arquivos/manual-de-contabilidade-3a-edicao-revisao-02.pdf) da ANTT (3ª edição, revisão 02) proíbe registro a partir de outro plano e «o uso de múltiplos Planos de Contas» (item 5.3.1), e balancete por migração de saldos (item 5.3.2). O [manual de fiscalização](https://www.gov.br/antt/pt-br/assuntos/ferrovias/manuais-das-ferrovias/arquivos/manual_de_fiscalizacao_13__edicao.pdf) (13ª edição, junho de 2026, página 159) cobra da Vale balancetes e demonstrações da ferrovia como os de uma empresa constituída, com base no Anexo 8 do 3º Termo Aditivo, que não li. **Leitura minha:** a ferrovia é tratada como uma empresa à parte, e o livro dela, com um plano só, atende. Nenhum dos dois textos diz isso com todas as letras.
+
+**O que o ERP faz enquanto isso:** mantém o livro próprio, sem converter conta nem saldo, e guarda a origem de cada registro. Recomenda confirmar com a agência por escrito.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C416 · Documento 390 (seção 5) · Uso de depósitos judiciais depois da Emenda 136
+
+**De onde vem:** Documento 390, Q390-8, regra CG27. Registrada em 29/12/2026 (D-N1004).
+
+**Contexto e pergunta:**
+
+O art. 101 do ADCT deixa o Estado e o município usar parte dos depósitos judiciais para pagar precatórios em atraso. A Emenda Constitucional 136/2025, art. 7º, acabou com o prazo desse regime. O ente ainda pode usar os depósitos pelo art. 101? Só quem tem precatório em atraso?
+
+**Pesquisa nas normas (29/12/2026, D-N933):** o [ADCT, art. 101, § 2º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), continua com os limites de 75% e de 30%. A Emenda 136 diz que o **prazo** do art. 101 deixa de valer e não fala dos depósitos. A IPC 15 do Tesouro é de agosto de 2025, antes da emenda. **Não achei** norma nem manual posterior que responda. A LC 151/2015 (até 70%, com o ente parte no processo) não depende disso.
+
+**O que o ERP faz enquanto isso:** pela LC 151, funciona. Pelo art. 101, só grava com a confirmação do contador.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C417 · Documento 393 (seção 5) · Receita da incorporadora: pelo avanço da obra ou na chave
+
+**De onde vem:** Documento 393, Q393-1, D-N1007. Registrada em 29/12/2026 (D-N1008).
+
+**Contexto e pergunta:**
+
+A incorporadora de capital fechado reconhece a receita pelo avanço do custo, como manda a CVM, ou só na entrega da chave? A escolha vale para todos os empreendimentos.
+
+**Pesquisa nas normas (29/12/2026, D-N933):** o [Ofício CVM 02/2018](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/legislacao/oficios-circulares/snc-sep/anexos/oc-snc-sep-0218.pdf) manda usar o avanço do custo e é dirigido às empresas registradas na CVM. O [Ibracon, CT 01/2019](https://ibracon.com.br/wp-content/uploads/2023/05/19-CT01.pdf), item 18, diz que qualquer outra empresa do setor também pode usar, e aí cumpre **todas** as normas da CVM. **Não achei** revogação do Ofício e **não confirmei** se ele continua valendo.
+
+**O que o ERP faz enquanto isso:** `Metodo_Incorporacao` fica em `avanco_custo`, por empresa e com vigência. O contador pode trocar antes do primeiro fechamento.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C418 · Documento 393 (seção 5) · Receita da loteadora
+
+**De onde vem:** Documento 393, Q393-1, D-N1007. Registrada em 29/12/2026 (D-N1008).
+
+**Contexto e pergunta:**
+
+A loteadora que ainda faz ruas, água e luz reconhece a receita pelo avanço dessas obras ou na entrega do lote? O terreno entra na conta do avanço? **Só importa quando houver cliente loteador.**
+
+**Pesquisa nas normas (29/12/2026, D-N933):** a [OCPC 01](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/OCPC_01_R1_Consolidado.pdf) não fala de loteamento. O CPC 47 manda olhar quando o cliente passa a controlar o bem. Achei só artigos de profissionais, que usam o avanço da obra e não dizem se o terreno entra. **Não achei** norma específica.
+
+**O que o ERP faz enquanto isso:** `Metodo_Loteamento` não tem padrão. Quem vende lote não fecha o mês sem a escolha.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C419 · Documento 393 (seção 5) · Percentual da garantia de cinco anos
+
+**De onde vem:** Documento 393, Q393-1, D-N1007. Registrada em 29/12/2026 (D-N1008).
+
+**Contexto e pergunta:**
+
+Qual percentual do custo a incorporadora provisiona para os consertos depois da entrega?
+
+**Pesquisa nas normas (29/12/2026, D-N933):** a [OCPC 01](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/OCPC_01_R1_Consolidado.pdf), itens 24 e 25, manda estimar com dados técnicos e com o histórico de gastos da empresa, só das unidades vendidas e na proporção do avanço. **Não achei** percentual fixo em norma.
+
+**O que o ERP faz enquanto isso:** o percentual da política nasce zero, e o ERP avisa no fechamento que falta definir.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C420 · Documento 395 (seção 13) · Contas do contrato público e da conta vinculada
+
+**De onde vem:** Documento 395, D-N1009. Registrada em 29/12/2026 (D-N1016). **Só importa quando houver órgão público como cliente.**
+
+**Contexto e pergunta:**
+
+1. No controle do contrato (7.1.2.3.1 e 8.1.2.3.1), os lançamentos abaixo estão certos? Assinatura: débito em 7.1.2.3.1 e crédito em 8.1.2.3.1, a executar. Liquidação: de «a executar» para «executado».
+2. Em que conta fica a conta vinculada da terceirização, que guarda férias, 13º e rescisão dos empregados?
+
+**Pesquisa nas normas (29/12/2026, D-N933):** a **garantia e a caução já têm resposta**. O [manual contábil do MPU, item 02.08](https://www.mpu.mp.br/legislacao/contabilidade/mpu-contabil/02-00-2013-registros-contabeis/0208-garantias-de-contratos-publicacao.pdf), de 31/03/2026, dá o débito e o crédito do seguro, da fiança e da caução em dinheiro, e o ERP segue esse par. Para o contrato, a [UFRJ, 2022](https://planejamento.ufrj.br/wp-content/uploads/2022/03/Registro.pdf) dá as contas por tipo e diz que a baixa acontece na liquidação, sem mostrar débito e crédito. A Portaria STN 1.952/2025 (art. 1º, parágrafo único) só deixa o ente detalhar **abaixo** do último nível do plano nacional, e por isso o último nível vem do plano de cada ente. **Não achei** a conta vinculada em nenhuma dessas fontes.
+
+**O que o ERP faz enquanto isso:** os roteiros entram provisórios. A conta vinculada fica controlada em `Mov_Conta_Vinculada_Contrato`, sem lançamento próprio.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C421 · Documento 405 · Valor bruto ou líquido na EFD-ICMS/IPI, por Estado
+
+**De onde vem:** Documento 405, seção 2.1 (D-N1028)
+
+**Contexto e pergunta:** O FAQ 7.8 da Receita (itens 19.2 e 19.3) mandava escriturar o valor bruto: VL_DOC igual ao vNF, e VL_MERC e VL_ITEM iguais ao vProd. O FAQ 7.9, de 24/11/2026, **retirou** os dois itens e manda a dúvida ao Estado do contribuinte.
+
+1. No Estado de cada cliente, a regra do valor bruto continua valendo em 2027?
+2. Quando houver CBS, IBS ou Imposto Seletivo na nota, algum Estado pede que o VL_DOC os inclua?
+
+*Leitura minha, que o contador confirma:* continua o bruto. O vProd não traz CBS, IBS nem IS, e o total com os novos tributos (vNFTot) não vai para a EFD-ICMS/IPI.
+
+**O que o ERP faz enquanto isso:** usa o bruto em todos os Estados, como antes.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C422 · Documento 411 (Q411-2) · Ociosidade da fábrica no imposto de renda
+
+**De onde vem:** Documento 411, Q411-2, D-N1038. Registrada em 30/12/2026 (D-N1046).
+
+**Contexto e pergunta:** O CPC 16, item 13, manda levar para o resultado do mês o custo fixo da capacidade que ficou parada **acima** da sobra normal. No ERP, a empresa escolhe por parâmetro: despesa ou custo.
+
+1. Quando a ociosidade vai para despesa, ela é aceita no lucro real no próprio mês, ou o fisco pode exigir que fique no estoque até a venda?
+2. Se a empresa escolhe deixar no custo do produto, há ajuste a fazer no Lalur?
+
+**Pesquisa nas normas (30/12/2026, D-N933):** procurei solução de consulta sobre ociosidade e **não achei**. A [Solução de Consulta Cosit 31/2026](https://www.dsa.com.br/_2019/wp-content/uploads/2026/03/SC-Cosit-no-31-2026.pdf) trata de outro assunto (IPI prescrito), mas lembra o princípio: o lucro real parte do lucro contábil, e só se adiciona a despesa que a lei manda.
+
+*Leitura minha, que o contador confirma:* a despesa é aceita no mês, porque não achei regra que mande adicioná-la.
+
+**O que o ERP faz enquanto isso:** segue o parâmetro, mostra sempre o valor da ociosidade e não faz ajuste no Lalur.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C423 · Documento 416 (Q416-6) · Crédito de quem reaproveita produto vencido
+
+**De onde vem:** Documento 416, seção 6, D-N1044. Registrada em 30/12/2026 (D-N1046). **O ICMS é por Estado.**
+
+**Contexto e pergunta:** Uma tinta vencida é usada como insumo de outro produto, que sai tributado. Ela não foi destruída.
+
+1. O crédito do ICMS da compra precisa ser estornado quando o lote vence, ou só se ele for descartado?
+2. A mesma resposta vale para a CBS e o IBS, a partir de 2027?
+
+**Pesquisa nas normas (30/12/2026, D-N933):** em São Paulo, a [Resposta à Consulta 3.355/2014](https://www.normasbrasil.com.br/norma/resposta-a-consulta-3355-2014-sp_331698.html) cita a perda da validade como motivo de estorno, num caso de produto que ia ser **destruído**. O [Portal CPA](https://netcpa.com.br/colunas/icms-mercadoria-com-prazo-de-validade-vencido-procedimentos/7451), que reproduz a Resposta à Consulta 15.623/2017, manda a nota de baixa 5.927 e diz que o vencido que volta a ser vendido é mercadoria de novo. Na CBS e no IBS, o estorno é para o bem que perece ou se deteriora (LC 214/2025, art. 47, § 6º, lido em artigo). **Não achei** resposta para o vencido que vira insumo.
+
+*Leitura minha, que o contador confirma:* não se estorna, porque não houve perda: a tinta virou insumo de uma saída tributada.
+
+**O que o ERP faz enquanto isso:** estorna só no descarte. No reaproveitamento, mantém o crédito e guarda de que lote o insumo veio, para corrigir se a resposta for outra.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C424 · Documento 420 · CBS e IBS na peça e no produto trocados em garantia
+
+**De onde vem:** Documento 420, seção 4, D-N1055. Registrada em 30/12/2026 (D-N1057).
+
+**Contexto e pergunta:** O cliente recebe de graça a peça ou o produto novo, no lugar do defeituoso.
+
+1. Essa saída paga CBS e IBS?
+2. O crédito da peça usada é mantido?
+3. O produto trocado segue a regra da devolução da venda original?
+
+**Pesquisa nas normas (30/12/2026, D-N933):** procurei «garantia» na LC 214/2025 e no Decreto 12.955/2026 e **não achei** regra própria. Os textos abriram **cortados**: não li tudo. O que achei: a saída de graça só paga pelo valor de mercado nos casos que a lei lista (art. 5º), como uso pessoal de sócio e empregado. A devolução usa a base e a alíquota da venda original (arts. 12, § 7º, e 17). Fontes: [LC 214](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) e [Decreto 12.955](https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-publicacaooriginal-179077-pe.html).
+
+*Leitura minha, que o contador confirma:* não paga, porque o conserto já estava no preço da venda; o crédito fica; e a troca do produto inteiro é devolução mais nova saída.
+
+**O que o ERP faz enquanto isso:** não tem regra própria: a nota sai com a classificação de CBS e IBS que a pessoa escolher, ligada à ordem de serviço.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C425 · Documento 420 · Crédito de PIS e Cofins sobre peças usadas em garantia
+
+**De onde vem:** Documento 420, seção 9, D-N1055. Registrada em 30/12/2026 (D-N1057). Vale para as notas **até o fim** do PIS e da Cofins e para o que ainda dá para pedir de volta.
+
+**Contexto e pergunta:** A empresa do lucro real compra peças e usa no conserto grátis de produtos que vendeu. Essas peças dão crédito como insumo?
+
+**Pesquisa nas normas (30/12/2026, D-N933):** **não achei** solução de consulta sobre peça de garantia. As que achei tratam de manutenção de máquinas e veículos da própria empresa, como a [Cosit 32/2022](https://www.ibet.com.br/wp-content/uploads/2022/08/SC_Cosit_n_32-2022.pdf). Um [artigo de advogados](https://www.conjur.com.br/2022-ago-21/zaha-ribeiro-creditos-gastos-garantias//?print=1) diz que o Parecer Normativo Cosit 5/2018 nega, e defende o crédito, porque a garantia é exigida por lei. **Não li o parecer.**
+
+*Leitura minha, que o contador confirma:* o caminho seguro é não tomar o crédito.
+
+**O que o ERP faz enquanto isso:** não tem regra própria para tomar esse crédito. O custo de cada peça fica na ordem de serviço, e dá para levantar o valor depois.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+>
+> **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
+
+### C426 · Documento 423 · Transferência entre filiais na média de venda da FCI
+
+**De onde vem:** Documento 423, Q423-3, D-N1058. Registrada em 31/12/2026 (D-N1061).
+
+**Contexto e pergunta:** O conteúdo de importação é a parte importada dividida pelo valor da venda para outro Estado, pela média do período. A transferência entre filiais de Estados diferentes sai pelo custo, abaixo do preço.
+
+1. Ela fica **fora** dessa média?
+2. Se a filial só transfere e nunca vende para outro Estado, qual valor se usa?
+
+**Pesquisa nas normas (31/12/2026, D-N933):** o [Convênio ICMS 38/13](https://www.normasbrasil.com.br/norma/convenio-38-2013_254622.html), que li inteiro em site de terceiro, fala do valor total da **saída interestadual**, sem ICMS e sem IPI, e não cita a transferência. Li também quatro respostas de consulta e decisões de São Paulo e Minas Gerais; nenhuma trata disso.
+
+*Leitura minha, que o contador confirma:* fica fora, porque a transferência não é venda e, pelo custo, aumentaria o conteúdo sem motivo. Para quem só transfere, vale o preço de venda corrente.
+
+**O que o ERP faz enquanto isso:** deixa a transferência fora da média. O arquivo da conta guarda cada nota usada, e dá para refazer.
+
+> **Resposta do contador:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 >
 > **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_ · **Situação:** aberta
 

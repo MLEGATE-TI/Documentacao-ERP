@@ -6,6 +6,34 @@
 pedido de venda com histórico de status por item, reserva de estoque,
 nota fiscal de saída e devolução de cliente*
 
+*Revisão 44 --- consolidação da revisão 120 do dicionário (documento 427; D-N1065 e D-N1066): sem entidade nova. A reserva do estoque aceita o que chegou para quem pediu.*
+
+*Revisão 43 --- consolidação da revisão 118 do dicionário (documento 423; D-N1058, D-N1060 e D-N1061): sem entidade nova. O item da nota aponta para a ficha de conteúdo de importação.*
+
+*Revisão 42 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): **1 entidade nova**, `Mov_Nota_Fiscal_Saida_Parcela`: a cobrança sai da nota, e não do pedido. Número no pedido e na cotação de venda.*
+
+*Revisão 41 --- consolidação da revisão 116 do dicionário (documento 418; D-N1053 e D-N1054): sem entidade nova. A entrega programada ganha a hora agendada e a senha.*
+
+*Revisão 40 --- consolidação da revisão 115 do dicionário (documentos 410 a 416; D-N1035 a D-N1051): **15 entidades novas**: consignação, devolução de safra e devolução parcial, temporada e previsão de venda, programa de fornecimento, concessionária e recall. Regras CG1 a CG18.*
+
+*Revisão 39 --- consolidação da revisão 113 do dicionário (documento 405; D-N1027 e D-N1028): nenhum campo novo. Texto: a orientação do FAQ da EFD sobre o valor bruto (item 19.2) foi retirada pela Receita em 24/11/2026.*
+
+*Revisão 38 --- consolidação da revisão 111 do dicionário (documentos 395 e 396; D-N1009 a D-N1016): **7 entidades novas**, da empresa que vende ao governo, e um campo na cotação. Regras **LV1 a LV12** (seção 22). Nasce desligado.*
+
+*Revisão 37 --- consolidação da revisão 102 do dicionário (documento 373; D-N976 a D-N978): **4 entidades novas**, da licença de marca e da certificação de produto, e o destino do impresso no item do pedido e da nota. Regras **DC1 a DC5**. A lista está na seção 21.*
+
+*Revisão 36 --- consolidação da revisão 94 do dicionário (documento 351; D-N943 e D-N944): **5 campos novos** na nota emitida (`Tipo_Contranota_Produtor`, `Numero_Dpi`, `Data_Perda`, `ID_Movimento_Item_Perda` e `Declaracao_Pagamento_Fornecedor`); `Indicador_Bem_Movel_Usado` passa de sim ou não a uma lista de três valores. As regras NF1 a NF10 estão no arquivo 10, anexo 70.*
+
+*Revisão 35 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Nenhuma entidade nem campo novo. A lista completa está no anexo, seção 20.*
+
+*Revisão 34 --- consolidação da revisão 87 do dicionário (documento 330; D-N899 a D-N901): **nenhuma entidade nem campo novo**. Entram as **regras PE5, PE6 e PE7** da cobrança de loja (anexo, seção 19): **Vendas define a validade** (venda online usa sempre o padrão) e a **nova tentativa de cartão**.*
+
+*Revisão 33 --- consolidação da revisão 84 do dicionário (documento 324; D-N888 a D-N890): **nenhuma entidade nem campo novo**. Entra a **regra PC1** da nota de saída (anexo, seção 18): o XML e o PDF da nota de saída **aparecem no Portal do Cliente** por decisão **deste módulo**, e o portal só filtra pelo cliente logado.*
+
+*Revisão 32 --- consolidação da revisão 83 do dicionário (documento 322; D-N885 a D-N887): **nenhuma entidade nem campo novo**. Entra a **regra PE1** da Venda (anexo, seção 17): a cobrança de loja só nasce de pedido confirmado ou título, e o meio de pagamento da NF-e sai da cobrança paga. O **motor de pagamento de loja** (arquivo 09, seção 17) fica só com o que é do canal.*
+
+*Revisão 31 --- consolidação da revisão 81 do dicionário (documentos 315 e 316; D-N865 a D-N873: preço de gôndola e consumidor da NFC-e): **1 entidade nova** (anexo, seção 16: `Mov_Nota_Fiscal_Saida_Consumidor`, 11 campos) e **4 campos novos**: `Mov_Nota_Fiscal_Saida_Item` (`Valor_Unitario_Gondola`, `Valor_Total_Gondola` e `Origem_Valor_Gondola`) e `Mov_Nota_Fiscal_Saida` (`Valor_Total_Final_Nf`, o `vNFTot`). **O preço de gôndola é só demonstração ao consumidor e nunca vai a registro fiscal** (GD10). Ajuste de texto em `Valor_Unitario_Liquido` e `Valor_Total_Liquido`: «líquido» é **sem tributo algum** (NT 2026.008). O envio do documento por e-mail é o motor do arquivo 01 (anexo 52).*
+
 *Revisão 30 --- consolidação da revisão 57 do dicionário (documento 251, versão 5 (D-N640, D-N661 e D-N662: estoque proativo, com a fila de produção, aprovado por Alberto)): 1 entidades existentes alteradas; `Mov_Estoque_Reserva` passa a cobrir também o empenho de produção: 5 campos novos, `ID_Entrega_Programada` opcional e o status `expirada` (documento 251).*
 
 *Revisão 29 --- consolidação da revisão 54 do dicionário (documento 243 (D-N624 a D-N626: valor aproximado dos tributos, Lei 12.741)): 1 entidades existentes alteradas; Mov_Nota_Fiscal_Saida_Item com Valor_Tributos_Aproximados e Percentual_Tributos_Aproximados (Q243-1 a Q243-3).*
@@ -247,12 +275,19 @@ cadastrado ou a um prospect ainda em pré-cadastro.
 *Vigência: não --- é o registro de um evento (a cotação); Status é o
 próprio ciclo de vida, não uma nova vigência.*
 
+*Único: (ID_Filial, Numero).*
+
   ----------------------------------- -------------------------- -----------------------------------------------------
   **Campo**                           **Tipo lógico**            **Descrição / regra**
 
   **ID_Cotacao**                      *identificador*            ---
 
   **ID_Filial**                       *referência (Cad_Filial)*  A filial vendedora.
+
+  **Numero**                          *código (20)*              Revisão 117 (documento 421): o número que a pessoa
+                                                                 vê, sem buraco e por filial. Sai de `Cad_Numerador`.
+                                                                 O identificador do banco é um só para todas as
+                                                                 empresas e não serve para isso (NR1).
 
   **Tipo_Solicitante**                *enumeração {participante, Diz qual cadastro ID_Solicitante referencia --- mesmo
                                       pre_cadastro}*             padrão de referência genérica já usado em
@@ -265,6 +300,10 @@ próprio ciclo de vida, não uma nova vigência.*
                                       conforme Tipo_Solicitante  
                                       (Cad_Participante ou       
                                       Cad_Pre_Cadastro)*         
+
+  **ID_Licitacao_Venda**              *referência                Revisão 111 (documento 395): a licitação vencida que
+                                      (Mov_Licitacao_Venda),     virou cotação e pedido.
+                                      opcional*
 
   **ID_Participante_Vendedor**        *referência                Passou a ser opcional nesta revisão (4) --- vazio
                                       (Cad_Participante,         significa que a cotação está na fila única de
@@ -339,6 +378,8 @@ sugerido.
 sobrescrevem o próprio registro, sem histórico de renegociação nesta v1
 (mesmo tratamento dado a Mov_Pedido_Parcela em Compras).*
 
+*Único: (ID_Cotacao, Numero_Parcela).*
+
   ------------------------------ ---------------------- --------------------------------------------
   **Campo**                      **Tipo lógico**        **Descrição / regra**
 
@@ -382,19 +423,21 @@ tabela sugerido pelo Motor de Regras e o valor efetivamente proposto.
 
   **Quantidade**                    *número*                 ---
 
-  **Valor_Unitario_Tabela**         *número*                 Sugerido pelo Motor de Regras a partir
+  **Valor_Unitario_Tabela**         *número (21,10)*         Sugerido pelo Motor de Regras a partir
                                                              da tabela de preço (seção 3) --- ponto
                                                              de partida, não obrigatório de ser
-                                                             seguido à risca.
+                                                             seguido à risca. Revisão 88 (F10): 10
+                                                             decimais, como na NF-e.
 
-  **Valor_Unitario_Proposto**       *número*                 O valor efetivamente oferecido ao
+  **Valor_Unitario_Proposto**       *número (21,10)*         O valor efetivamente oferecido ao
                                                              solicitante --- pode ser igual, menor
                                                              (desconto) ou, em tese, maior que o de
                                                              tabela. É este valor, não o de tabela,
                                                              que vira
                                                              Mov_Pedido_Venda_Item.Valor_Unitario
                                                              quando a cotação é aceita (fidelidade ao
-                                                             valor acordado).
+                                                             valor acordado). Revisão 88 (F10): 10
+                                                             decimais, como na NF-e.
 
   **Percentual_Desconto**           *número, opcional*       Derivado de Valor_Unitario_Tabela e
                                                              Valor_Unitario_Proposto --- não é a
@@ -497,118 +540,20 @@ programadas de um item deve fechar na Quantidade total do item
 alterações antes da aceitação sobrescrevem o próprio registro, sem
 histórico da mudança nesta v1.*
 
-  ----------------------------------------------- ------------------------------ ----------------------------------------
-  **Campo**                                       **Tipo lógico**                **Descrição / regra**
-
-  **ID_Entrega_Programada**                       *identificador*                ---
-
-  **ID_Item_Cotacao**                             *referência                    ---
-                                                  (Mov_Cotacao_Venda_Item)*      
-
-  **Quantidade_Programada**                       *número*                       A fração da Quantidade total do item
-                                                                                 coberta por esta entrega.
-
-  **Data_Entrega_Programada**                     *data*                         A data estimada, informada por quem
-                                                                                 cotou --- não calculada a partir de
-                                                                                 capacidade de Produção (módulo ainda não
-                                                                                 especificado; ver Notas).
-
-  **Modalidade_Entrega**                          *enumeração {retirada_cliente, Adicionado nesta revisão, pedido por
-                                                  entrega_endereco_cliente,      Alberto: como a mercadoria chega ao
-                                                  entrega_porto,                 destino --- o cliente retira, ou a
-                                                  entrega_centro_distribuicao,   Mlegate entrega na porta do cliente, no
-                                                  outro}*                        porto, ou num centro de distribuição.
-
-  **ID_Endereco_Entrega**                         *referência                    Preenchido quando Modalidade_Entrega
-                                                  (Cad_Participante_Endereco,    exige um endereço de destino
-                                                  Fase 0, opcional)*             (entrega_endereco_cliente,
-                                                                                 entrega_porto,
-                                                                                 entrega_centro_distribuicao) ---
-                                                                                 Tipo_Endereco=entrega, valor já previsto
-                                                                                 no enum do Fase 0. Vazio quando
-                                                                                 Modalidade_Entrega=retirada_cliente.
-
-  **ID_Local_Estoque**                            *referência                    Adicionado nesta revisão, pedido por
-                                                  (Cad_Local_Estoque, Fase 1 --- Alberto: \"o vendedor pode escolher a
-                                                  Estoque, opcional)*            filial local onde sairá o produto para
-                                                                                 fazer a reserva do estoque\" ---
-                                                                                 alimenta diretamente a
-                                                                                 Mov_Estoque_Reserva desta entrega (seção
-                                                                                 6), em vez de o sistema assumir sempre o
-                                                                                 local principal da filial (comportamento
-                                                                                 da Revisão 1).
-
-  **Local_Entrega_Descricao**                     *texto, opcional*              Complemento livre, quando o endereço
-                                                                                 cadastrado não for suficiente para
-                                                                                 descrever o destino (ex.: doca
-                                                                                 específica no porto).
-
-  **ID_Participante_Transportadora_Referencia**   *referência (Cad_Participante, Renomeado e redefinido nesta revisão (3)
-                                                  opcional)*                     --- Alberto corrigiu uma confusão de
-                                                                                 papéis: \"o vendedor pode até sugerir
-                                                                                 Cad_Produto_Servico_Transportadora,
-                                                                                 alguém fará a contratação do
-                                                                                 transportador, mas quem faz a definição
-                                                                                 é a expedição \[\...\] a área de
-                                                                                 compras/expedição quem vai definir a
-                                                                                 transportadora\". Este campo deixa de
-                                                                                 ser a transportadora que vai de fato
-                                                                                 executar o envio --- passa a ser só uma
-                                                                                 referência de custo, sugerida a partir
-                                                                                 de Cad_Produto_Servico_Transportadora
-                                                                                 (Fase 0), usada para estimar o valor de
-                                                                                 frete no momento da venda (ver
-                                                                                 Valor_Frete_Negociado, abaixo). A
-                                                                                 transportadora real, contratada pela
-                                                                                 Expedição, pode ser outra --- Alberto:
-                                                                                 \"no momento da venda o vendedor pode
-                                                                                 até cotar \[\...\] cobrar do cliente uma
-                                                                                 entrega, por exemplo via correio, mas no
-                                                                                 final foi enviado pelo DHL\". Quem
-                                                                                 executa de fato é dado de uma futura
-                                                                                 entidade de Expedição (ver Notas, seção
-                                                                                 12), fora do escopo deste módulo.
-
-  **Modalidade_Cobranca_Frete**                   *enumeração {sem_cobranca,     Adicionado nesta revisão (3), pedido por
-                                                  valor_fixo,                    Alberto: \"o frete pode ser cobrado do
-                                                  a_apurar_no_envio}*            cliente ou não, depende da negociação da
-                                                                                 venda\" --- sem_cobranca quando o frete
-                                                                                 não é repassado ao cliente (embutido no
-                                                                                 preço, ou por conta da Mlegate);
-                                                                                 valor_fixo quando um valor foi negociado
-                                                                                 e deve ser mantido
-                                                                                 (Valor_Frete_Negociado, abaixo);
-                                                                                 a_apurar_no_envio quando a negociação
-                                                                                 prevê que o valor de frete cobrado será
-                                                                                 o efetivamente apurado no envio, ficando
-                                                                                 variável até lá (Alberto: \"posso ter a
-                                                                                 opção, na negociação de vendas, que o
-                                                                                 frete será apurado no envio, com isto o
-                                                                                 valor do frete fica variável\").
-
-  **Valor_Frete_Negociado**                       *número, opcional*             Adicionado nesta revisão (3), preenchido
-                                                                                 só quando
-                                                                                 Modalidade_Cobranca_Frete=valor_fixo. É
-                                                                                 o valor NEGOCIADO com o cliente --- uma
-                                                                                 vez fechado, é mantido, nunca
-                                                                                 recalculado a partir do custo real pago
-                                                                                 à transportadora (mesmo princípio de
-                                                                                 fidelidade ao valor real usado em todo
-                                                                                 este dicionário desde Compras): Alberto
-                                                                                 foi explícito --- \"o valor do frete
-                                                                                 negociado na venda tem que ser mantido;
-                                                                                 o que pode mudar é o que vou pagar,
-                                                                                 posso ganhar ou perder no frete\". O
-                                                                                 custo efetivamente pago à transportadora
-                                                                                 é um conceito totalmente separado, de
-                                                                                 uma futura Expedição/Contas a Pagar,
-                                                                                 fora do escopo deste módulo. Quando a
-                                                                                 modalidade é a_apurar_no_envio, não há
-                                                                                 valor negociado aqui --- o valor real só
-                                                                                 se define depois (ver
-                                                                                 Mov_Nota_Fiscal_Saida.Valor_Frete, seção
-                                                                                 7, e seção 9).
-  ----------------------------------------------- ------------------------------ ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Entrega_Programada** | *identificador* | --- |
+| **ID_Item_Cotacao** | *referência (Mov_Cotacao_Venda_Item)* | --- |
+| **Quantidade_Programada** | *número* | A fração da Quantidade total do item coberta por esta entrega. |
+| **Data_Entrega_Programada** | *data* | A data estimada, informada por quem cotou --- não calculada a partir de capacidade de Produção (módulo ainda não especificado; ver Notas). |
+| **Dias_Transporte** | *número, opcional* | Revisão 115 (documento 410): dias corridos entre a saída e a chegada ao cliente. Entra na data sugerida (AG6). |
+| **Modalidade_Entrega** | *enumeração {retirada_cliente, entrega_endereco_cliente, entrega_porto, entrega_centro_distribuicao, outro}* | Adicionado nesta revisão, pedido por Alberto: como a mercadoria chega ao destino --- o cliente retira, ou a Mlegate entrega na porta do cliente, no porto, ou num centro de distribuição. |
+| **ID_Endereco_Entrega** | *referência (Cad_Participante_Endereco, Fase 0, opcional)* | Preenchido quando Modalidade_Entrega exige um endereço de destino (entrega_endereco_cliente, entrega_porto, entrega_centro_distribuicao) --- Tipo_Endereco=entrega, valor já previsto no enum do Fase 0. Vazio quando Modalidade_Entrega=retirada_cliente. |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque, Fase 1 --- Estoque, opcional)* | Adicionado nesta revisão, pedido por Alberto: \"o vendedor pode escolher a filial local onde sairá o produto para fazer a reserva do estoque\" --- alimenta diretamente a Mov_Estoque_Reserva desta entrega (seção 6), em vez de o sistema assumir sempre o local principal da filial (comportamento da Revisão 1). |
+| **Local_Entrega_Descricao** | *texto, opcional* | Complemento livre, quando o endereço cadastrado não for suficiente para descrever o destino (ex.: doca específica no porto). |
+| **ID_Participante_Transportadora_Referencia** | *referência (Cad_Participante, opcional)* | Renomeado e redefinido nesta revisão (3) --- Alberto corrigiu uma confusão de papéis: \"o vendedor pode até sugerir Cad_Produto_Servico_Transportadora, alguém fará a contratação do transportador, mas quem faz a definição é a expedição \[\...\] a área de compras/expedição quem vai definir a transportadora\". Este campo deixa de ser a transportadora que vai de fato executar o envio --- passa a ser só uma referência de custo, sugerida a partir de Cad_Produto_Servico_Transportadora (Fase 0), usada para estimar o valor de frete no momento da venda (ver Valor_Frete_Negociado, abaixo). A transportadora real, contratada pela Expedição, pode ser outra --- Alberto: \"no momento da venda o vendedor pode até cotar \[\...\] cobrar do cliente uma entrega, por exemplo via correio, mas no final foi enviado pelo DHL\". Quem executa de fato é dado de uma futura entidade de Expedição (ver Notas, seção 12), fora do escopo deste módulo. |
+| **Modalidade_Cobranca_Frete** | *enumeração {sem_cobranca, valor_fixo, a_apurar_no_envio}* | Adicionado nesta revisão (3), pedido por Alberto: \"o frete pode ser cobrado do cliente ou não, depende da negociação da venda\" --- sem_cobranca quando o frete não é repassado ao cliente (embutido no preço, ou por conta da Mlegate); valor_fixo quando um valor foi negociado e deve ser mantido (Valor_Frete_Negociado, abaixo); a_apurar_no_envio quando a negociação prevê que o valor de frete cobrado será o efetivamente apurado no envio, ficando variável até lá (Alberto: \"posso ter a opção, na negociação de vendas, que o frete será apurado no envio, com isto o valor do frete fica variável\"). |
+| **Valor_Frete_Negociado** | *número, opcional* | Adicionado nesta revisão (3), preenchido só quando Modalidade_Cobranca_Frete=valor_fixo. É o valor NEGOCIADO com o cliente --- uma vez fechado, é mantido, nunca recalculado a partir do custo real pago à transportadora (mesmo princípio de fidelidade ao valor real usado em todo este dicionário desde Compras): Alberto foi explícito --- \"o valor do frete negociado na venda tem que ser mantido; o que pode mudar é o que vou pagar, posso ganhar ou perder no frete\". O custo efetivamente pago à transportadora é um conceito totalmente separado, de uma futura Expedição/Contas a Pagar, fora do escopo deste módulo. Quando a modalidade é a_apurar_no_envio, não há valor negociado aqui --- o valor real só se define depois (ver Mov_Nota_Fiscal_Saida.Valor_Frete, seção 7, e seção 9). |
 
 3\. Tabela de Preço, Comissão e Royalty --- o mesmo Motor de Regras
 
@@ -832,36 +777,20 @@ que a cotação de origem é aceita.
 *Vigência: não --- é o registro de um evento; Status cobre só a exceção
 de cancelamento total, não o ciclo normal.*
 
-  ----------------------------- ---------------------- ---------------------------------------------------
-  **Campo**                     **Tipo lógico**        **Descrição / regra**
+*Único: (ID_Filial, Numero).*
 
-  **ID_Pedido**                 *identificador*        ---
-
-  **ID_Cotacao**                *referência            Obrigatório --- não existe pedido de venda sem
-                                (Mov_Cotacao_Venda)*   cotação aceita de origem, diferente de Compras
-                                                       (onde o pedido podia nascer sem cotação).
-
-  **ID_Filial**                 *referência            Herdada da cotação.
-                                (Cad_Filial)*          
-
-  **ID_Participante_Cliente**   *referência            Sempre um Participante já efetivado neste ponto ---
-                                (Cad_Participante)*    a conversão de pré-cadastro (quando
-                                                       Mov_Cotacao_Venda.Tipo_Solicitante=pre_cadastro),
-                                                       se necessária, já aconteceu no instante da
-                                                       aceitação, antes do pedido nascer.
-
-  **Data_Pedido**               *data*                 ---
-
-  **Data_Hora_Confirmacao**     *data/hora*            O próprio momento da aceitação da cotação --- é o
-                                                       nascimento do pedido, não um evento posterior.
-
-  **Status**                    *enumeração            Cobre só o cancelamento do pedido INTEIRO (ex.:
-                                {confirmado,           cliente desiste antes de qualquer faturamento) ---
-                                cancelado}*            o ciclo normal (separação, faturamento
-                                                       parcial/total, entrega) é rastreado por item, não
-                                                       aqui (ver Mov_Pedido_Venda_Item_Status_Historico,
-                                                       abaixo).
-  ----------------------------- ---------------------- ---------------------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pedido** | *identificador* | --- |
+| **Data_Limite_Devolucao** | *data, opcional* | Revisão 115 (documento 414): até quando o cliente pode devolver o que não vendeu, na venda comum. Vazio: sem esse direito. Preenchida, o ERP estima a devolução (CG7). |
+| **ID_Consignacao_Acordo** | *referência (Cad_Consignacao_Acordo), opcional* | Revisão 115 (documento 414): o pedido é de consignação: a nota sai como remessa, e não como venda. |
+| **ID_Cotacao** | *referência (Mov_Cotacao_Venda)* | Obrigatório --- não existe pedido de venda sem cotação aceita de origem, diferente de Compras (onde o pedido podia nascer sem cotação). |
+| **ID_Filial** | *referência (Cad_Filial)* | Herdada da cotação. |
+| **Numero** | *código (20)* | Revisão 117 (documento 421): o número que a pessoa vê, sem buraco e por filial. Sai de `Cad_Numerador`. O identificador do banco é um só para todas as empresas e não serve para isso (NR1). |
+| **ID_Participante_Cliente** | *referência (Cad_Participante)* | Sempre um Participante já efetivado neste ponto --- a conversão de pré-cadastro (quando Mov_Cotacao_Venda.Tipo_Solicitante=pre_cadastro), se necessária, já aconteceu no instante da aceitação, antes do pedido nascer. |
+| **Data_Pedido** | *data* | --- |
+| **Data_Hora_Confirmacao** | *data/hora* | O próprio momento da aceitação da cotação --- é o nascimento do pedido, não um evento posterior. |
+| **Status** | *enumeração {confirmado, cancelado}* | Cobre só o cancelamento do pedido INTEIRO (ex.: cliente desiste antes de qualquer faturamento) --- o ciclo normal (separação, faturamento parcial/total, entrega) é rastreado por item, não aqui (ver Mov_Pedido_Venda_Item_Status_Historico, abaixo). |
 
 *Comportamento de aplicação --- exceção ao fechamento do bloco
 \"vendas\" (seção 7): confirmada por Alberto, esta é a única exceção
@@ -888,8 +817,9 @@ instante do nascimento.
 | **ID_Pedido** | *referência (Mov_Pedido_Venda)* | --- |
 | **ID_Item_Cotacao** | *referência (Mov_Cotacao_Venda_Item)* | Sempre preenchido --- a linha de cotação que originou este item. |
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Modelo_Pacote** | *referência (Cad_Produto_Modelo_Pacote), opcional* | Revisão 115 (documento 413): quando o cliente comprou a grade fechada. O pedido abre um item por produto. |
 | **Quantidade** | *número* | --- |
-| **Valor_Unitario** | *número* | Copiado de Mov_Cotacao_Venda_Item.Valor_Unitario_Proposto no nascimento --- não editável depois, mesmo princípio de fidelidade ao valor já acordado com o cliente. |
+| **Valor_Unitario** | *número (21,10)* | Copiado de Mov_Cotacao_Venda_Item.Valor_Unitario_Proposto no nascimento --- não editável depois, mesmo princípio de fidelidade ao valor já acordado com o cliente. Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Valor_Total** | *número* | Campo próprio, não recalculado a partir de Quantidade × Valor_Unitario --- mesmo princípio de fidelidade ao valor real já usado em Compras (seção 6 daquele documento), que antecipava explicitamente valer também aqui. |
 | **Percentual_Royalty_Estimado** | *número, opcional* | Copiado de Mov_Cotacao_Venda_Item.Percentual_Royalty_Estimado no nascimento --- mesma fidelidade ao valor já acordado, usado para calcular a provisão contábil de royalty (seção 9). |
 | **ID_Natureza_Operacao_Cambial_Royalty** | *referência (Cad_Natureza_Operacao_Cambial), opcional* | Revisão 28 (documento 127, seção 6, Q127-5; documento 152): a natureza da operação cambial do royalty de venda, resolvida pelo Motor de Regras (Tipo_Resultado = id_natureza_operacao_cambial, na mesma regra de licenciamento) na hora em que o item guarda Percentual_Royalty_Estimado. O título royalty_venda nasce com esta natureza herdada em Mov_Titulo.ID_Natureza_Operacao_Cambial: o financeiro não digita de novo e só troca com o motivo. O royalty do exterior sem venda (avulso) não passa por aqui. |
@@ -900,6 +830,7 @@ instante do nascimento.
 | **ID_Destinacao_Autopeca** | *referência (Cad_Classe_Sistema, domínio = destinacao_autopeca_venda), opcional* | Revisão 40 (documento 209, seção 5.3; D-N548: Q209-1 a Q209-11): Para que o comprador vai usar a peça (7 valores, Anexo B). |
 | **Origem_Destinacao_Autopeca** | *enumeração {perfil_do_comprador, declaracao_do_item, informado_pelo_usuario}, opcional* | Revisão 40 (documento 209, seção 5.3; D-N548: Q209-1 a Q209-11): De onde veio o valor; só a declaração do item prova a destinação. |
 | **ID_Documento_Declaracao** | *referência (Cad_Documento), opcional* | Revisão 40 (documento 209, seção 5.3; D-N548: Q209-1 a Q209-11): A declaração do comprador para aquele item ou pedido. |
+| **Destino_Impresso** | *enumeração {venda_ou_industria, uso_do_cliente}, opcional* | Revisão 102 (documento 373): só no impresso feito por encomenda. venda_ou_industria paga ICMS; uso_do_cliente paga ISS (LC 116, item 13.05). O vendedor informa (Q371-6). |
 
 *Revisão 28 --- campos novos: ID_Natureza_Operacao_Cambial_Royalty.*
 
@@ -947,54 +878,23 @@ adiar uma data), sempre uma edição direta, sem histórico da mudança
 nesta v1, mesmo tratamento dado a outros campos livremente editáveis em
 Compras.*
 
-  ----------------------------------------------- ------------------------------ ----------------------------------------
-  **Campo**                                       **Tipo lógico**                **Descrição / regra**
-
-  **ID_Entrega_Programada**                       *identificador*                ---
-
-  **ID_Item**                                     *referência                    ---
-                                                  (Mov_Pedido_Venda_Item)*       
-
-  **Quantidade_Programada**                       *número*                       Copiada da entrega programada da
-                                                                                 cotação.
-
-  **Data_Entrega_Programada**                     *data*                         Copiada da entrega programada da cotação
-                                                                                 --- editável depois (ex.: adiar uma data
-                                                                                 já confirmada com o cliente).
-
-  **Modalidade_Entrega**                          *enumeração {retirada_cliente, Copiada da entrega programada da
-                                                  entrega_endereco_cliente,      cotação.
-                                                  entrega_porto,                 
-                                                  entrega_centro_distribuicao,   
-                                                  outro}*                        
-
-  **ID_Endereco_Entrega**                         *referência                    Copiado da entrega programada da
-                                                  (Cad_Participante_Endereco,    cotação.
-                                                  Fase 0, opcional)*             
-
-  **ID_Local_Estoque**                            *referência                    Copiado da entrega programada da cotação
-                                                  (Cad_Local_Estoque, Fase 1 --- --- alimenta a Mov_Estoque_Reserva desta
-                                                  Estoque, opcional)*            entrega (seção 6).
-
-  **Local_Entrega_Descricao**                     *texto, opcional*              Copiado da entrega programada da
-                                                                                 cotação.
-
-  **ID_Participante_Transportadora_Referencia**   *referência (Cad_Participante, Copiado da entrega programada da cotação
-                                                  opcional)*                     --- apenas a referência de custo usada
-                                                                                 na estimativa da venda (ver seção 2); a
-                                                                                 transportadora real fica a cargo da
-                                                                                 futura Expedição (seção 9 e Notas).
-
-  **Modalidade_Cobranca_Frete**                   *enumeração {sem_cobranca,     Copiado da entrega programada da
-                                                  valor_fixo,                    cotação.
-                                                  a_apurar_no_envio}*            
-
-  **Valor_Frete_Negociado**                       *número, opcional*             Copiado da entrega programada da cotação
-                                                                                 --- mantido tal como negociado
-                                                                                 (fidelidade ao valor real, seção 2),
-                                                                                 independentemente do que a Mlegate venha
-                                                                                 a pagar de fato à transportadora.
-  ----------------------------------------------- ------------------------------ ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Entrega_Programada** | *identificador* | --- |
+| **ID_Item** | *referência (Mov_Pedido_Venda_Item)* | --- |
+| **Quantidade_Programada** | *número* | Copiada da entrega programada da cotação. |
+| **Data_Entrega_Programada** | *data* | Copiada da entrega programada da cotação --- editável depois (ex.: adiar uma data já confirmada com o cliente). |
+| **Dias_Transporte** | *número, opcional* | Revisão 115 (documento 410): dias corridos entre a saída e a chegada ao cliente. Entra na data sugerida (AG6). |
+| **Dias_Antecipacao_Aceitos** | *número, opcional* | Revisão 115 (documento 415, versão 5): quantos dias antes o cliente aceita receber. Vazio: precisa consultar (PE8). |
+| **Data_Hora_Agendada** | *data/hora, opcional* | Revisão 116 (documento 418): a hora marcada com o cliente que exige agendamento (HR4). |
+| **Senha_Agendamento** | *texto (60), opcional* | Revisão 116 (documento 418): o número ou a senha que o cliente deu. |
+| **Modalidade_Entrega** | *enumeração {retirada_cliente, entrega_endereco_cliente, entrega_porto, entrega_centro_distribuicao, outro}* | Copiada da entrega programada da cotação. |
+| **ID_Endereco_Entrega** | *referência (Cad_Participante_Endereco, Fase 0, opcional)* | Copiado da entrega programada da cotação. |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque, Fase 1 --- Estoque, opcional)* | Copiado da entrega programada da cotação --- alimenta a Mov_Estoque_Reserva desta entrega (seção 6). |
+| **Local_Entrega_Descricao** | *texto, opcional* | Copiado da entrega programada da cotação. |
+| **ID_Participante_Transportadora_Referencia** | *referência (Cad_Participante, opcional)* | Copiado da entrega programada da cotação --- apenas a referência de custo usada na estimativa da venda (ver seção 2); a transportadora real fica a cargo da futura Expedição (seção 9 e Notas). |
+| **Modalidade_Cobranca_Frete** | *enumeração {sem_cobranca, valor_fixo, a_apurar_no_envio}* | Copiado da entrega programada da cotação. |
+| **Valor_Frete_Negociado** | *número, opcional* | Copiado da entrega programada da cotação --- mantido tal como negociado (fidelidade ao valor real, seção 2), independentemente do que a Mlegate venha a pagar de fato à transportadora. |
 
 Mov_Pedido_Venda_Parcela
 
@@ -1004,6 +904,8 @@ o parcelamento real deste pedido, editável enquanto não liquidado
 dado a Mov_Pedido_Parcela em Compras.
 
 *Vigência: não.*
+
+*Único: (ID_Pedido, Numero_Parcela).*
 
   --------------------- --------------------- ----------------------------------------
   **Campo**             **Tipo lógico**       **Descrição / regra**
@@ -1035,34 +937,13 @@ separado sincronizado à parte.
 nova, nunca atualizada), mesma filosofia de saldo derivado já usada no
 restante do dicionário, aqui aplicada a status.*
 
-  ------------------ ------------------------------------- ----------------------------------------
-  **Campo**          **Tipo lógico**                       **Descrição / regra**
-
-  **ID_Historico**   *identificador*                       ---
-
-  **ID_Item**        *referência (Mov_Pedido_Venda_Item)*  ---
-
-  **Status**         *enumeração {confirmado,              O primeiro registro de todo item é
-                     aguardando_producao_personalizacao,   sempre confirmado, gerado junto com o
-                     em_separacao, faturado_parcial,       nascimento do pedido.
-                     faturado_total, entregue,             aguardando_producao_personalizacao,
-                     devolvido_parcial, devolvido_total,   adicionado nesta revisão a pedido de
-                     cancelado}*                           Alberto (\"pode depender de uma produção
-                                                           de produto que ainda não está pronto, ou
-                                                           personalização necessária\"), sinaliza
-                                                           que a saída programada (acima) não pode
-                                                           ser cumprida ainda --- sem modelar o
-                                                           processo de produção em si, que continua
-                                                           dependendo do módulo de Produção (Fase
-                                                           3). faturado_parcial/faturado_total são
-                                                           gerados pela nota fiscal de saída (seção
-                                                           7); devolvido_parcial/devolvido_total
-                                                           pela devolução de cliente (seção 8).
-
-  **Data_Hora**      *data/hora*                           ---
-
-  **Observacao**     *texto, opcional*                     ---
-  ------------------ ------------------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Historico** | *identificador* | --- |
+| **ID_Item** | *referência (Mov_Pedido_Venda_Item)* | --- |
+| **Status** | *enumeração {confirmado, aguardando_producao_personalizacao, em_separacao, faturado_parcial, faturado_total, entregue, devolvido_parcial, devolvido_total, cancelado, em_consignacao}* | O primeiro registro de todo item é sempre confirmado, gerado junto com o nascimento do pedido. aguardando_producao_personalizacao, adicionado nesta revisão a pedido de Alberto (\"pode depender de uma produção de produto que ainda não está pronto, ou personalização necessária\"), sinaliza que a saída programada (acima) não pode ser cumprida ainda --- sem modelar o processo de produção em si, que continua dependendo do módulo de Produção (Fase 3). faturado_parcial/faturado_total são gerados pela nota fiscal de saída (seção 7); devolvido_parcial/devolvido_total pela devolução de cliente (seção 8). Revisão 115 (documento 415): a mercadoria saiu e ainda não foi vendida pela loja. |
+| **Data_Hora** | *data/hora* | --- |
+| **Observacao** | *texto, opcional* | --- |
 
 *Faturamento/entrega em múltiplas notas: como o Documento Analítico
 prevê que \"o pedido pode ser entregue e faturado em múltiplas notas
@@ -1118,7 +999,11 @@ própria data, quantidade e local, e cada uma reserva separadamente.
 | **Data_Hora_Reserva** | *data/hora* | --- |
 | **Status** | *enumeração {ativa, baixada, cancelada, expirada}* | \"baixada\" quando a saída física real for lançada para esta entrega (Mov_Estoque_Movimento, Origem_Tipo=pedido_venda, seção 7) --- a partir daí a quantidade já está refletida no saldo real, e a reserva para de contar no cálculo de Disponível, pelo próprio Status, sem precisar apagar o registro. \"cancelada\" quando o pedido, o item ou a entrega programada específica é cancelada antes de faturar. Revisão 57 (documento 251; D-N640, D-N661 e D-N662): novo valor `expirada`, gravado quando a reserva de venda é encerrada por vencimento (Data_Expiracao; R12). A reserva de produção é baixada pelo movimento de "envio para a produção" e encerrada, com motivo, se a OP ou o item for cancelado ou se a OP sair da fila. |
 | **ID_Item_Ordem_Producao** | *referência (Mov_Ordem_Producao_Item), opcional* | Revisão 57 (documento 251; D-N640, D-N661 e D-N662): A origem "produção" (empenho): o item de componente da OP que foi empenhado quando a OP entrou na fila de produção. **Exatamente uma** das duas origens preenchida: esta ou ID_Entrega_Programada (R3, regra de validação, não chave condicional). A data de necessidade é o início planejado da fase do item (ID_Fase_OP); sem início planejado, vale a data de entrada na fila. |
+| **ID_Ordem_Servico_Item** | *referência (Mov_Ordem_Servico_Item), opcional* | Revisão 117 (documento 420): a peça separada para um conserto. Só uma das origens é preenchida (GA13). |
+| **ID_Requisicao_Compra_Item** | *referência (Mov_Requisicao_Compra_Item), opcional* | Revisão 120 (documento 427): o que chegou para quem pediu fica guardado para ele. Só uma das origens é preenchida (RQ12). |
+| **ID_Transferencia_Item** | *referência (Mov_Transferencia_Filial_Item), opcional* | Revisão 117 (documento 421): a mercadoria separada para outra filial (TF1). |
 | **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | Revisão 57 (documento 251; D-N640, D-N661 e D-N662): O lote reservado, quando a regra de saída do produto exige (FEFO ou FIFO, Cad_Estoque_Politica_Reposicao.Regra_Saida_Lote). A saída física deve usar o mesmo lote ou justificar a troca. |
+| **ID_Decisao_Vencido** | *referência (Mov_Lote_Vencido_Decisao), opcional* | Revisão 115 (documento 416): preenchido quando a ordem reserva um lote vencido autorizado. Só na origem produção (VC4). |
 | **Data_Expiracao** | *data/hora, opcional* | Revisão 57 (documento 251; D-N640, D-N661 e D-N662): Quando a reserva deixa de valer sem decisão: a de venda herda o prazo da proposta e gera aviso ao vendedor, que renova ou encerra (Status = expirada, R12); a de OP não tem prazo. |
 | **Data_Hora_Encerramento** | *data/hora, opcional* | Revisão 57 (documento 251; D-N640, D-N661 e D-N662): Quando a reserva saiu de "ativa" (baixa, cancelamento ou vencimento). |
 | **Motivo_Encerramento** | *texto, opcional* | Revisão 57 (documento 251; D-N640, D-N661 e D-N662): Texto livre, por exemplo "OP cancelada", "cliente desistiu" ou "vencida". |
@@ -1164,6 +1049,8 @@ O cabeçalho da nota fiscal de saída.
 
 *Vigência: não.*
 
+*Único: (ID_Filial, ID_Modelo_Documento, Serie, Subserie, Numero, ID_Equipamento_Fiscal, ID_Reducao_Z) quando ID_Documento_Fiscal vazio.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Nota** | *identificador* | --- |
@@ -1192,13 +1079,15 @@ O cabeçalho da nota fiscal de saída.
 | **Nome_Consumidor** | *texto, opcional* | Novo na revisão 3 (documento 33). Nome do consumidor na NFC-e sem cadastro de participante. |
 | **ID_Expedicao** | *referência (Mov_Expedicao_Saida, opcional)* | Novo na revisão 3 (documento 33). Expedição de origem da nota, quando houver. |
 | **Data_Previsao_Entrega** | *data, opcional* | Novo na revisão 3 (documento 34). ide/dPrevEntrega: data de previsão de entrega ou disponibilização do bem (RTC); o evento 112150 a atualiza. |
-| **ID_Tipo_Nota_Debito** | *referência (Cad_Classe_Sistema, domínio = tipo_nota_debito), opcional* | Novo na revisão 3 (documento 34). ide/tpNFDebito: tipo da nota de débito (finalidade 6), 8 tipos na NF-e; na NFS-e valem só 01 a 06. |
+| **ID_Tipo_Nota_Debito** | *referência (Cad_Classe_Sistema, domínio = tipo_nota_debito), opcional* | Novo na revisão 3 (documento 34). ide/tpNFDebito: tipo da nota de débito (finalidade 6), 9 tipos na NF-e (revisão 94: entra o 09, recusa parcial na entrega; o ERP não emite o 03 nem o 08, bloqueados); na NFS-e valem só 01 a 06. |
 | **ID_Tipo_Nota_Credito** | *referência (Cad_Classe_Sistema, domínio = tipo_nota_credito), opcional* | Novo na revisão 3 (documento 34). ide/tpNFCredito: tipo da nota de crédito (finalidade 5), 6 tipos na NF-e; na NFS-e valem só 01 e 05. |
+| **Tipo_Contranota_Produtor** | *enumeração {fixacao, simples, complementacao, sem_nota_do_produtor, nota_posterior_do_produtor}, opcional* | Revisão 94 (documento 351): gContranotaPR/cIndOpCN, 1 a 5: só na nota de entrada emitida pela empresa para o produtor rural. Nos três primeiros, a nota do produtor é referenciada. |
 | **Escriturada_Como_Entrada** | *booleano, opcional* | Revisão 30 (documento 168, seção 3.2, G2, Q168-1; D-N460 e D-N461): Verdadeiro na nota de crédito de redução de emissão própria: a EFD a registra na entrada. |
 | **Indicador_Intermediador** | *enumeração {sem_intermediador, plataforma_terceiros}, opcional* | Novo na revisão 3 (documento 34). ide/indIntermed: operação sem intermediador (site ou plataforma própria) ou em site ou plataforma de terceiros (marketplace, delivery). |
 | **ID_Participante_Intermediador** | *referência (Cad_Participante, opcional)* | Novo na revisão 3 (documento 34). infIntermed/CNPJ: intermediador da transação; obrigatório quando Indicador_Intermediador = plataforma_terceiros. |
 | **Identificador_Cadastro_Intermediador** | *código (até 60), opcional* | Novo na revisão 3 (documento 34). infIntermed/idCadIntTran: identificador do vendedor cadastrado no intermediador. |
 | **ID_Participante_Transportadora** | *referência (Cad_Participante, opcional)* | Novo na revisão 3 (documento 34). transp/transporta: transportadora (CNPJ ou CPF, nome, IE, endereço) como participante. |
+| **ID_Participante_Concessionaria_Entrega** | *referência (Cad_Participante), opcional* | Revisão 115 (documento 412): no faturamento direto, a concessionária que entrega o veículo. A parte da substituição é do Estado dela (Convênio ICMS 51/00, cláusulas primeira e segunda). |
 | **Informacoes_Complementares** | *texto, opcional* | Novo na revisão 3 (documento 34). infAdic/infCpl: informações complementares de interesse do contribuinte (até 5000 posições). |
 | **Informacoes_Fisco** | *texto, opcional* | Novo na revisão 3 (documento 34). infAdic/infAdFisco: informações adicionais de interesse do Fisco (até 2000 posições). |
 | **Numero_Nota_Empenho** | *código (até 22), opcional* | Novo na revisão 3 (documento 34). compra/xNEmp: nota de empenho de compras públicas (NT 2011/004). |
@@ -1234,6 +1123,7 @@ O cabeçalho da nota fiscal de saída.
 | **ID_Participante_Agencia** | *referência (Cad_Participante), opcional* | Revisão 32 (documento 175, seção 5.3; D-N480; Q175-1 a Q175-9 pela recomendação): COD_PART do D400: a agência, filial ou posto do resumo de movimento diário (modelo 18). A nota só tinha o cliente. |
 | **ID_Nota_Rmd** | *referência (Mov_Nota_Fiscal_Saida), opcional* | Revisão 32 (documento 175, seção 5.3; D-N480; Q175-1 a Q175-9 pela recomendação): O RMD (modelo 18) que reúne o bilhete (D410). O bilhete do D400 não pode repetir no D300. |
 | **Indicador_Emitente_Exclusivo_Ibs_Cbs** | *booleano, opcional* | Revisão 50 (documento 234; D-N604): Q231-2 (a), NT 2026.007 v1.11: cópia, na emissão, de `Cad_Filial_Perfil_Fiscal.Contribuinte_Exclusivo_Ibs_Cbs` (a nota guarda o que valeu na emissão, como em `ID_Destinacao_Autopeca`): verdadeiro quando a NF-e saiu sem emit/IE. Decide a rota (SVRS), o destino dos eventos da nota (1P10-40) e as regras N01-10, UB12-11 e I08-191. Só no modelo 55; vazio vale falso. |
+| **Valor_Total_Final_Nf** | *número, opcional* | Revisão 81 (documento 315; D-N867: Q315-3): o **`vNFTot`** (W60 da NT 2025.002 v1.60), o **total final cobrado**, com os novos tributos e igual à soma dos `vItem`. Facultativo hoje e obrigatório depois (a regra de obrigatoriedade é parâmetro com vigência). Quando preenchido, a soma dos pagamentos e o troco se conferem com ele, e não com `Valor_Total` (GD8). **Não é o preço de gôndola** e **vai ao XML** (GD10). |
 
 *Revisão 3 --- campos novos (documento 33): ID_Documento_Fiscal, Tipo_Operacao, Documento_Consumidor, Nome_Consumidor, ID_Expedicao; campos novos (documento 34): Data_Previsao_Entrega, ID_Tipo_Nota_Debito, ID_Tipo_Nota_Credito, Indicador_Intermediador, ID_Participante_Intermediador, Identificador_Cadastro_Intermediador, ID_Participante_Transportadora, Informacoes_Complementares, Informacoes_Fisco, Numero_Nota_Empenho, Numero_Pedido_Compra, Numero_Contrato, ID_Estado_Saida_Pais, Local_Exportacao, Local_Despacho, ID_Indicador_Operacao, Safra_Cana, Competencia_Cana, Quantidade_Total_Mes_Cana, Quantidade_Total_Anterior_Cana, Quantidade_Total_Geral_Cana, Valor_Fornecimentos_Cana, Valor_Total_Deducoes_Cana, Valor_Liquido_Fornecimentos_Cana; campos novos (documento 35): Indicador_Destinatario; campos novos (documento 44): ID_Entidade_Ligada, Valor_Abatimento_Nao_Tributado, Subserie, ID_Equipamento_Fiscal; campos alterados (documento 33): ID_Participante_Cliente; campos alterados (documento ?): Chave_Acesso; campos alterados (documento 43): ID_Modelo_Documento; campos alterados (documento 41): Finalidade, Protocolo_Autorizacao.*
 
@@ -1246,6 +1136,8 @@ O cabeçalho da nota fiscal de saída.
 *Revisão 46 --- campos alterados: Chave_Acesso.*
 
 *Revisão 50 --- campos novos: Indicador_Emitente_Exclusivo_Ibs_Cbs.*
+
+*Revisão 81 --- campos novos: Valor_Total_Final_Nf.*
 
 *Comportamento de aplicação (não é um campo novo de dados): pelo mesmo
 motor transversal da Fase 0 (seção 10), nenhuma Mov_Nota_Fiscal_Saida
@@ -1266,6 +1158,8 @@ Uma linha da nota fiscal de saída.
 
 *Vigência: não.*
 
+*Único: (ID_Nota, Numero_Item).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Item** | *identificador* | --- |
@@ -1274,13 +1168,14 @@ Uma linha da nota fiscal de saída.
 | **ID_Ordem_Servico_Item** | *referência (Mov_Ordem_Servico_Item, Fase 1 --- Produção, opcional)* | Adicionado nesta revisão (7), pedido pela especificação do módulo Fase 1 Produção: preenchido quando a linha fatura material/mão de obra aplicado numa ordem de serviço técnica sobre máquina própria já vendida (fora de garantia, ou dentro dela com mau uso identificado) --- Produção decide o QUE é faturável (Mov_Ordem_Servico_Item.Faturavel), este campo só amarra a linha faturada à nota que a cobrou. Mutuamente exclusivo, na prática, com ID_Item_Pedido e com a venda avulsa: uma linha de nota nasce de um pedido de venda, de uma ordem de serviço, ou avulsa --- nunca mais de uma origem ao mesmo tempo, mesma disciplina de referência única já aplicada às demais origens deste item. |
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
 | **Quantidade** | *número* | Pode ser menor que a Quantidade total do item do pedido --- é isso que permite faturamento parcial. |
-| **Valor_Unitario** | *número* | --- |
+| **Valor_Unitario** | *número (21,10)* | Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Valor_Total** | *número* | O valor do item tal como está na nota --- não recalculado a partir de Quantidade × Valor_Unitario. |
 | **ID_CFOP_Saida** | *referência (Cad_CFOP, opcional)* | Alterado na revisão 3 (documento 41). Sugerido pelo Motor de Regras (critério = produto/cliente/destinação), sempre confirmável/alterável. Opcional porque, na NFCom, o item 'sem CST' (indSemCST) não leva CFOP: obrigatório se há CST, proibido se não há (G105a e G105b). |
 | **ID_Cst** | *referência (Cad_Cst, Fase 2 --- Contabilidade & Fiscal)* | Renomeado/redirecionado nesta revisão (6) --- antes ID_CST_IBS_CBS, apontando para o domínio cst_ibs_cbs (aposentado, Fase 0 revisão 23). Decidido pelo Motor de Regras no momento do lançamento, considerando cliente e produto como critério. |
 | **ID_Cclasstrib** | *referência (Cad_Cclasstrib, Fase 2 --- Contabilidade & Fiscal, opcional)* | Renomeado/redirecionado nesta revisão (6) --- antes ID_ClassTrib, apontando para a extinta Cad_ClassTrib (Fase 0). Idem, decidido pelo Motor de Regras; só preenchido quando ID_Cst for de CBS/IBS. |
 | **Numero_Processo_Suframa** | *código (até 20), opcional* | Adicionado nesta revisão (6), pedido pela consolidação da Fase 2 Contabilidade & Fiscal (seção 9): a partir de agosto de 2026, a NF-e passa a exigir o número do processo Suframa por item quando a venda tem como destino a Zona Franca de Manaus/Área de Livre Comércio. |
-| **ID_Classificacao_NCM** | *referência (Cad_Classificacao_Mercadoria, opcional)* | Renomeado na revisão 42 (antes ID_NCM, para o extinto Cad_NCM) --- código analítico da nomenclatura NCM. Adicionado nesta revisão, pedido por Alberto: o NCM tal como declarado na nota emitida, congelado no momento da emissão --- não deriva de Cad_Produto_Servico_Dados_Produto.ID_NCM (que tem vigência própria), porque uma correção posterior do cadastro não pode alterar retroativamente o que já foi emitido. Mesmo princípio de snapshot já usado na nota de entrada de Compras (revisão 6). |
+| **Numero_Dpi** | *código (15), opcional* | Revisão 94 (documento 351): nDPI: o número do Demonstrativo de Produto Internado, na saída de mercadoria da Zona Franca para o resto do país. Exige o grupo do Imposto de Importação. |
+| **ID_Classificacao_NCM** | *referência (Cad_Classificacao_Mercadoria, opcional)* | Renomeado na revisão 42 (antes ID_NCM, para o extinto Cad_NCM) --- código analítico da nomenclatura NCM. Adicionado nesta revisão, pedido por Alberto: o NCM tal como declarado na nota emitida, congelado no momento da emissão --- não deriva de Cad_Produto_Servico_Dados_Produto.ID_Classificacao_NCM (que tem vigência própria), porque uma correção posterior do cadastro não pode alterar retroativamente o que já foi emitido. Mesmo princípio de snapshot já usado na nota de entrada de Compras (revisão 6). |
 | **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida, opcional)* | Idem, congelado no momento da emissão. |
 | **ID_NBS** | *referência (Cad_NBS, opcional)* | Preenchido quando o item é serviço --- mesma lógica de snapshot do NCM, aplicada ao NBS. |
 | **ID_Atividade_Presuncao** | *referência (Cad_Classe_Sistema, domínio = atividade_presuncao), opcional* | Revisão 28 (documento 127, seção 5.3, Q127-3; documento 152): a atividade de presunção do item (8%, 16%, 32% e assim por diante, pela tabela Cad_Percentual_Presuncao), para o lucro presumido, em caixa ou competência. Preenchido com a sugestão do mapa (Cad_Atividade_Presuncao_Mapa) e confirmado ou trocado pelo usuário ou pelo contador; o valor fica no item, como cópia na emissão (como o NCM e o NBS). Ordem das fontes: a última atividade confirmada para o mesmo produto ou serviço; a linha do mapa mais específica vigente na data da emissão; vazio. Item sem atividade aparece como pendência na apuração do presumido, sem bloquear a emissão. Vale também para o item da NFS-e de aluguel. |
@@ -1311,12 +1206,13 @@ Uma linha da nota fiscal de saída.
 | **ID_Imovel** | *referência (Cad_Imovel, opcional)* | Novo na revisão 3 (documento 33). O imóvel objeto do item na NFS-e de aluguel e de venda de imóvel. |
 | **ID_Unidade_Tributavel** | *referência (Cad_Unidade_Medida, opcional)* | Novo na revisão 3 (documento 34). det/prod/uTrib: unidade tributável, que pode diferir da comercial (NCM com unidade de medida própria). |
 | **Quantidade_Tributavel** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/qTrib: quantidade tributável (0 a 4 decimais). |
-| **Valor_Unitario_Tributavel** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/vUnTrib: valor unitário de tributação (até 10 decimais). |
+| **Valor_Unitario_Tributavel** | *número (21,10), opcional* | Novo na revisão 3 (documento 34). det/prod/vUnTrib: valor unitário de tributação (até 10 decimais). Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Gtin_Tributavel** | *código (até 14), opcional* | Novo na revisão 3 (documento 34). det/prod/cEANTrib: GTIN da unidade tributável, diferente de Gtin (cEAN); a NT 2021.003 valida os dois contra o Cadastro Centralizado (grupo V a partir de 01/09/2027). |
-| **Indicador_Bem_Movel_Usado** | *booleano, opcional* | Novo na revisão 3 (documento 34). det/prod/indBemMovelUsado: fornecimento de bem móvel usado (RTC). |
+| **Indicador_Bem_Movel_Usado** | *enumeração {bem_movel_usado, venda_bem_capital, revenda_bem_capital}, opcional* | Novo na revisão 3 (documento 34). det/prod/indBemMovelUsado: fornecimento de bem móvel usado (RTC). Revisão 94 (documento 351): deixa de ser sim ou não. bem_movel_usado (1): comprado de pessoa física ou de MEI (LC 214, art. 171); venda_bem_capital (2): venda do imobilizado usado (art. 406); revenda_bem_capital (3): revenda de máquina, veículo ou equipamento usado (art. 407). O antigo verdadeiro vira bem_movel_usado. |
 | **Numero_Pedido_Cliente** | *código (até 15), opcional* | Novo na revisão 3 (documento 34). det/prod/xPed: pedido de compra do cliente, para controle do B2B. |
 | **Item_Pedido_Cliente** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/nItemPed: número do item do pedido de compra do cliente. |
 | **Numero_Fci** | *código (até 36), opcional* | Novo na revisão 3 (documento 34). det/prod/nFCI: número de controle da Ficha de Conteúdo de Importação. |
+| **ID_Fci** | *referência (Mov_Fci), opcional* | Revisão 118 (documento 423): a nossa ficha. Vazio na revenda, em que o número vem do lote ou da nota de compra (FI11). |
 | **Indicador_Doacao** | *booleano, opcional* | Novo na revisão 3 (documento 34). det/imposto/IBSCBS/indDoacao: a operação do item é de doação (decidido pelo tpDoacao do cClassTrib). |
 | **Tipo_Onerosidade** | *enumeração {oneroso, nao_oneroso, equiparado, valor_inferior_mercado}, opcional* | Revisão 19 (D-N285 a D-N290): Decidido pelo Motor a partir da regra e da vinculação do participante (D-N285). Revisão 30 (documento 156, seção 3.4, Q156-2): valor_inferior_mercado é o item com valor, mas abaixo do valor de mercado, para participante com regra equiparado_art5 ou parte relacionada; o Motor compara Valor_Praticado (em Mov_Nota_Fiscal_Saida_Item_Equiparada) com o valor de mercado apurado. |
 | **Opcao_Doacao_Cbs** | *enumeração {tributar, anular_creditos}, opcional* | Revisão 19 (D-N285 a D-N290): Na doação, a opção do art. 6º, § 2º. Sem opção a doação fica pendente e **não emite** (nada assumido). Não se aplica às operações do art. 5º, I, III e IV, nem ao FAR (§ 3º). |
@@ -1325,9 +1221,12 @@ Uma linha da nota fiscal de saída.
 | **Data_Hora_Confirmacao** | *data/hora, opcional* | Revisão 19 (D-N285 a D-N290): Quando respondeu. |
 | **Informacoes_Adicionais_Item** | *texto, opcional* | Novo na revisão 3 (documento 34). det/infAdProd: informações adicionais do produto (até 500 posições). |
 | **Percentual_Devolvido** | *número, opcional* | Novo na revisão 3 (documento 34). det/impostoDevol/pDevol: percentual da mercadoria devolvida. |
+| **Data_Perda** | *data, opcional* | Revisão 94 (documento 351): gEstornoCred/dPerda: o dia do perecimento, da perda, do roubo ou do furto. Obrigatória na nota de débito 07; não pode ser antes de 01/01/2027 nem no futuro. |
+| **ID_Movimento_Item_Perda** | *referência (Mov_Estoque_Movimento_Item), opcional* | Revisão 94 (documento 351): a perda do estoque que deu origem a este item da nota de débito 07. Cada perda gera um item só. |
+| **Declaracao_Pagamento_Fornecedor** | *booleano, opcional* | Revisão 94 (documento 351): xDecPag: a empresa declara que já pagou tudo ao fornecedor. Só no crédito presumido que exige a declaração. O texto é o oficial, e não se digita. |
 | **Valor_Ipi_Devolvido** | *número, opcional* | Novo na revisão 3 (documento 34). det/impostoDevol/IPI/vIPIDevol: valor do IPI devolvido. |
-| **Valor_Unitario_Liquido** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/vUnComLiq (NT 2026.008): valor unitário líquido, sem IBS, CBS e Imposto Seletivo. Produção em 03/11/2026. Revisão 32 (documento 176, seção 6; Q176-10): não vai para a EFD-ICMS/IPI: o arquivo usa o valor bruto (vUnCom), FAQ 19.2. |
-| **Valor_Total_Liquido** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/vProdLiq (NT 2026.008): valor total líquido do item; o total da nota (vProdLiqTot) é derivado. Revisão 32 (documento 176, seção 6; Q176-10): não vai para a EFD-ICMS/IPI: o arquivo usa o valor bruto (vProd), FAQ 19.2. |
+| **Valor_Unitario_Liquido** | *número (21,10), opcional* | Novo na revisão 3 (documento 34). det/prod/vUnComLiq (NT 2026.008): valor unitário líquido, **sem tributo algum** (revisão 81, documento 315, GD9: a NT 2026.008 diz «sem qualquer tributo», o que inclui ICMS, ISS, PIS e Cofins, e não só IBS, CBS e Imposto Seletivo); é a base da fórmula do preço de gôndola (GD2). Produção em 03/11/2026. Revisão 32 (documento 176, seção 6; Q176-10): não vai para a EFD-ICMS/IPI: o arquivo usa o valor bruto (vUnCom), FAQ 7.8, item 19.2 (retirado na 7.9; vale até o contador confirmar por Estado, C421). Revisão 88 (F10): 10 decimais, como na NF-e. |
+| **Valor_Total_Liquido** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/vProdLiq (NT 2026.008): valor total líquido do item; o total da nota (vProdLiqTot) é derivado. Revisão 32 (documento 176, seção 6; Q176-10): não vai para a EFD-ICMS/IPI: o arquivo usa o valor bruto (vProd), FAQ 7.8, item 19.2 (retirado na 7.9; vale até o contador confirmar por Estado, C421). Revisão 81 (documento 315, GD9): **sem tributo algum**, como o valor unitário líquido (NT 2026.008: «sem qualquer tributo»). |
 | **ID_Indicador_Operacao** | *referência (Cad_Indicador_Operacao, opcional)* | Alterado na revisão 3 (documento 41). cIndOp (P-19 do doc 34): passa a apontar para o catálogo Cad_Indicador_Operacao, no lugar do domínio indicador_operacao_nfse de Cad_Classe_Sistema. O critério de local (ID_Criterio_Local_Operacao) deixa de ser digitado e é derivado do código. |
 | **Codigo_Tipo_Credito_Presumido_Zfm** | *código (1), opcional* | Novo na revisão 3 (documento 34). det/prod/tpCredPresIBSZFM: classificação para subapuração do IBS na ZFM (0 a 4, NT 2025.002). |
 | **Numero_Recopi** | *código (20), opcional* | Novo na revisão 3 (documento 34). det/prod/nRECOPI: número do RECOPI (papel imprensa) (D-N12). |
@@ -1398,10 +1297,14 @@ Uma linha da nota fiscal de saída.
 | **ID_Destinacao_Autopeca** | *referência (Cad_Classe_Sistema, domínio = destinacao_autopeca_venda), opcional* | Revisão 40 (documento 209, seção 5.3; D-N548: Q209-1 a Q209-11): Copiado do pedido; a nota guarda o que valeu na emissão. |
 | **Origem_Destinacao_Autopeca** | *enumeração {perfil_do_comprador, declaracao_do_item, informado_pelo_usuario}, opcional* | Revisão 40 (documento 209, seção 5.3; D-N548: Q209-1 a Q209-11): Idem. |
 | **ID_Documento_Declaracao** | *referência (Cad_Documento), opcional* | Revisão 40 (documento 209, seção 5.3; D-N548: Q209-1 a Q209-11): Idem. Revisão 46 (documento 224; D-N590: C279): a destinação de uma peça pode ser mista no mesmo pedido e se registra por item, com a declaração de cada um. |
+| **Destino_Impresso** | *enumeração {venda_ou_industria, uso_do_cliente}, opcional* | Revisão 102 (documento 373): copiado do pedido; a nota guarda o que valeu na emissão. |
 | **Codigo_Barras_Comercial** | *código (até 30), opcional* | Revisão 47 (documento 227; D-N595): Q227-4: cBarra (I03a, NT 2020.005 v1.20): código de barras da unidade comercial que **não é GTIN**, de 3 a 30 caracteres, sem validação de dígito. `Gtin` guarda só o GTIN. A regra que combina `cBarra` com o GTIN não foi conferida. |
 | **Codigo_Barras_Tributavel** | *código (até 30), opcional* | Revisão 47 (documento 227; D-N595): Q227-4: cBarraTrib (I12a, NT 2020.005 v1.20): código de barras da unidade tributável que não é GTIN, de 3 a 30 caracteres, sem validação de dígito. `Gtin_Tributavel` guarda só o GTIN. |
 | **Valor_Tributos_Aproximados** | *número, opcional* | Revisão 54 (documento 243; D-N624 a D-N626): Q243-1 (D-N624): valor aproximado dos tributos do item (Lei 12.741; `vTotTrib` de `det/imposto` na NF-e e na NFC-e), **como foi declarado na emissão**. É declaratório: a SEFAZ não o valida contra os tributos destacados, e ele vem da tabela `Cad_Percentual_Tributos_Aproximados` (que vale para produto, pela NCM, e para serviço, pela NBS do item), não das linhas de tributo da nota. O total da nota (`ICMSTot/vTotTrib`) é derivado: soma dos itens. O nome da fonte vai em `Informacoes_Complementares`, onde a lei manda dizer. |
 | **Percentual_Tributos_Aproximados** | *número, opcional* | Revisão 54 (documento 243; D-N624 a D-N626): Q243-2 e Q243-3 (D-N625 e D-N626): o percentual da tabela `Cad_Percentual_Tributos_Aproximados` que foi usado na emissão (NCM ou NBS do item e filial emissora, na data da emissão). Fica como cópia no item: explica o `Valor_Tributos_Aproximados` mesmo depois de a linha da tabela mudar de vigência. |
+| **Valor_Unitario_Gondola** | *número (21,10), opcional* | Revisão 81 (documento 315; D-N865 a D-N873): o **preço de gôndola**, o preço unitário **anunciado ao adquirente, com IBS, CBS e IS incluídos** (NT 2026.010 v1.10, 4.8, e manual do DANFE da NFC-e v6.1). **Valor do ERP, congelado na emissão, que nunca vai ao XML nem a registro fiscal**: existe só para o DANFE, a tela, o recibo e a etiqueta mostrarem ao consumidor o preço que ele realmente vai pagar, **até o leiaute ter campo próprio** (GD1, GD6 e GD10). Informado (o preço de venda já vem com tributos) ou calculado pela fórmula do parâmetro `gondola_regra_formacao` (GD2). Revisão 88 (F10): 10 decimais, como na NF-e. |
+| **Valor_Total_Gondola** | *número, opcional* | Revisão 81 (documento 315, GD3): `Quantidade` × `Valor_Unitario_Gondola`, **antes dos descontos e acréscimos** destacados no item (NT 2026.010, 4.9), **arredondado a 2 casas no total do item**; a diferença de centavos vai para o último item da nota, com aviso (Q315-2; D-N867). Mesma natureza do unitário: **só demonstração** (GD10). |
+| **Origem_Valor_Gondola** | *enumeração {informado, calculado}, opcional* | Revisão 81 (documento 315, GD2): se o preço **veio já com os tributos** (do pedido ou da tabela; o líquido sai da fórmula reversa) ou foi **calculado** pelo ERP a partir do líquido (a fórmula de ida). |
 
 *Revisão 3 --- campos novos (documento 33): ID_Imovel; campos novos (documento 34): ID_Unidade_Tributavel, Quantidade_Tributavel, Valor_Unitario_Tributavel, Gtin_Tributavel, Indicador_Bem_Movel_Usado, Numero_Pedido_Cliente, Item_Pedido_Cliente, Numero_Fci, Indicador_Doacao, Informacoes_Adicionais_Item, Percentual_Devolvido, Valor_Ipi_Devolvido, Valor_Unitario_Liquido, Valor_Total_Liquido, Codigo_Tipo_Credito_Presumido_Zfm, Numero_Recopi, Veiculo_Tipo_Operacao, Veiculo_Chassi, Veiculo_Codigo_Cor, Veiculo_Descricao_Cor, Veiculo_Potencia_Cv, Veiculo_Cilindrada_Cc, Veiculo_Peso_Liquido, Veiculo_Peso_Bruto, Veiculo_Numero_Serie, Veiculo_Codigo_Combustivel, Veiculo_Numero_Motor, Veiculo_Capacidade_Tracao, Veiculo_Distancia_Eixos, Veiculo_Ano_Modelo, Veiculo_Ano_Fabricacao, Veiculo_Tipo_Pintura, Veiculo_Codigo_Tipo, Veiculo_Codigo_Especie, Veiculo_Vin_Remarcado, Veiculo_Condicao, Veiculo_Codigo_Marca_Modelo, Veiculo_Codigo_Cor_Denatran, Veiculo_Lotacao, Veiculo_Restricao, Medicamento_Registro_Anvisa, Medicamento_Motivo_Isencao, Medicamento_Preco_Maximo_Consumidor, Arma_Tipo, Arma_Numero_Serie, Arma_Numero_Cano, Arma_Descricao, Combustivel_Codigo_Anp, Combustivel_Descricao_Anp, Combustivel_Percentual_Glp, Combustivel_Percentual_Gas_Natural_Nacional, Combustivel_Percentual_Gas_Natural_Importado, Combustivel_Valor_Partida, Combustivel_Codigo_Codif, Combustivel_Quantidade_Temperatura_Ambiente, ID_Estado_Consumo_Combustivel, Combustivel_Cide_Base, Combustivel_Cide_Aliquota, Combustivel_Cide_Valor, Combustivel_Numero_Bico, Combustivel_Numero_Bomba, Combustivel_Numero_Tanque, Combustivel_Encerrante_Inicial, Combustivel_Encerrante_Final, Combustivel_Percentual_Biodiesel, Combustivel_Indicador_Importado, ID_Estado_Origem_Combustivel, Combustivel_Percentual_Origem; campos novos (documento 41): ID_Indicador_Operacao; campos novos (documento 44): Natureza_Operacao, ID_Conta_Contabil, ID_Tipo_Receita_Comunicacao, ID_Classificacao_Item_Utilidade; campos alterados (documento 41): ID_CFOP_Saida.*
 
@@ -1426,6 +1329,8 @@ Uma linha da nota fiscal de saída.
 *Revisão 47 --- campos novos: Codigo_Barras_Comercial, Codigo_Barras_Tributavel.*
 
 *Revisão 54 --- campos novos: Valor_Tributos_Aproximados, Percentual_Tributos_Aproximados.*
+
+*Revisão 81 --- campos novos: Valor_Unitario_Gondola, Valor_Total_Gondola, Origem_Valor_Gondola; campos alterados (só texto): Valor_Unitario_Liquido, Valor_Total_Liquido.*
 
 *Comportamento de aplicação (não é um campo novo de dados): emitir a
 nota (Status=emitida) gera, para cada linha COM ID_Item_Pedido
@@ -1495,6 +1400,8 @@ O cabeçalho de uma devolução de cliente.
 
 *Vigência: não.*
 
+*Único: (Chave_Acesso_Devolucao) quando preenchido.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Devolucao** | *identificador* | --- |
@@ -1502,9 +1409,14 @@ O cabeçalho de uma devolução de cliente.
 | **Data_Devolucao** | *data* | --- |
 | **ID_Motivo** | *referência (Cad_Classe_Sistema, domínio motivo_devolucao)* | Adicionado nesta revisão, pedido por Alberto: \"o motivo de devolução tem que ser normatizado, preciso ter um cadastro para isto\" --- o motivo deixou de ser texto livre, mesmo cadastro genérico de domínio já usado em outros pontos do Fase 0, e o mesmo domínio agora também usado por Mov_Devolucao_Compra (revisão 6). |
 | **Motivo_Complemento** | *texto, opcional* | Adicionado nesta revisão: \"tem que ter um campo digitável para complemento dos motivos da devolução\" --- complemento livre, para detalhar o caso específico além do motivo normatizado. |
+| **Forma_Acerto** | *enumeração {abate_parcelas, credito, dinheiro, troca}, opcional* | Revisão 115 (documento 414): como a loja recebe de volta. Na venda a prazo, o padrão é abater as parcelas em aberto, da última para a primeira (CG11). |
+| **ID_Credito** | *referência (Mov_Credito), opcional* | Revisão 115 (documento 414): o crédito do cliente que a devolução gerou. As parcelas são baixadas por ele, em `Mov_Credito_Aplicacao`. |
+| **ID_Pedido_Venda_Troca** | *referência (Mov_Pedido_Venda), opcional* | Revisão 115 (documento 415): na troca, o pedido que manda o outro produto. É ele que reserva e entra na expedição. |
 | **Numero_Nota_Devolucao** | *código (até 15), opcional* | O documento fiscal que acompanha a mercadoria devolvida --- fora do escopo deste dicionário além desta referência. Desmembrado na revisão 10. |
 | **Serie_Nota_Devolucao** | *código (até 3), opcional* | --- |
 | **Chave_Acesso_Devolucao** | *código (44), opcional* | Adicionado nesta revisão: a nota de devolução é ela mesma uma NFe própria, também precisa da chave de acesso. |
+| **ID_Nota_Fiscal_Entrada** | *referência (Mov_Nota_Fiscal_Entrada), opcional* | Revisão 117 (documento 421): a nota do cliente, quando ele emite. |
+| **ID_Nota_Fiscal_Propria** | *referência (Mov_Nota_Fiscal_Saida), opcional* | Revisão 117 (documento 421): a nossa nota de entrada, quando ele não emite. |
 | **ID_Cbs_Ajuste_Operacao** | *referência (Mov_Cbs_Ajuste_Operacao), opcional* | Revisão 31 (documento 157, seção 4.6, Q157-2; D-N466 e D-N469): A devolução física liga ao ajuste fiscal. O documento de devolução pode vir do cliente (nota de entrada) ou ser emitido por nós; quem emite está em Mov_Cbs_Ajuste_Operacao.Papel_Emitente_Documento. |
 
 *Revisão 31 --- campos novos: ID_Cbs_Ajuste_Operacao.*
@@ -1522,6 +1434,8 @@ nota.
 | **ID_Devolucao** | *referência (Mov_Devolucao_Venda)* | --- |
 | **ID_Nota_Item** | *referência (Mov_Nota_Fiscal_Saida_Item)* | Revisão 50 (documento 234; D-N604: Q231-2 (b) e (c)): ao emitir a NF-e de devolução (finNFe = 4), o Motor grava neste item o `DFeReferenciado` do item emitido (`Mov_Nota_Fiscal_Saida_Item_Referencia`) com a chave da nota original e o `nItem` do item original, ou, na devolução de uma única nota, a referência do cabeçalho (`Mov_Nota_Fiscal_Saida_Referenciada`). As regras 3BA02-50, 54, 58, 64 e 68 (rejeições 545, 546, 566, 567 e 581) comparam o total da devolução com o das notas referenciadas no cabeçalho, com tolerância de R$ 1,00. |
 | **Quantidade_Devolvida** | *número* | Pode ser menor que a Quantidade do item na nota original --- devolução parcial. |
+| **Condicao_Retorno** | *enumeração {primeira, segunda, sem_venda}, opcional* | Revisão 115 (documento 414): em que estado voltou. Decide se vai para a próxima safra, para liquidação ou para descarte. |
+| **ID_Movimento_Estoque_Item** | *referência (Mov_Estoque_Movimento_Item), opcional* | Revisão 115 (documento 414): a entrada no estoque, pelo custo da saída. |
 | **Valor_Devolvido** | *número* | O valor tal como emitido na nota fiscal de devolução --- nunca recalculado a partir de Quantidade_Devolvida (mesmo princípio de fidelidade à nota, seção 7). |
 
 *Revisão 50 --- campos alterados: ID_Nota_Item.*
@@ -2148,3 +2062,797 @@ Revisão 45 (documento 222; D-N588: Q221-12): A origem do combustível do item d
 | **Indicador_Importado** | *booleano --- identidade* | indImport: falso = nacional, verdadeiro = importado. |
 | **ID_Estado_Origem** | *referência (Cad_Estado) --- identidade* | cUFOrig: a UF de origem do produtor ou do importador. |
 | **Percentual_Origem** | *número* | pOrig: o percentual originário da UF. A soma dos registros do item é 100% (no GLP e no GLGN, 100% para o nacional e 100% para o importado, em separado; NT 2023.01, perguntas 6 e 16); o ERP avisa quando não fecha. |
+
+16\. Anexo --- Documentos 315 e 316: preço de gôndola e consumidor da NFC-e (revisão 81)
+
+Revisão 81 do dicionário (consolidação de 11/12/2026, «consolidar» de Alberto, depois das D-N865 a D-N873): o **preço de gôndola** da NF-e e da NFC-e (documento 315, versão 7) e a **entidade do consumidor sem cadastro** (documento 316, versão 3). **1 entidade nova e 4 campos novos** (3 no item da nota de saída e 1 no cabeçalho); 2 parâmetros estão no arquivo 01, anexo 53. **O preço de gôndola é um processo de transição** (D-N872): vale até o leiaute ter os campos específicos de valor final, e **nunca é registro fiscal** (D-N873). As **fórmulas** da GD2 são **provisórias até a C388** (documento 188) e vêm de fontes secundárias, não da lei.
+
+16.1. Regras do preço de gôndola (GD1 a GD10)
+
+| **Nº** | **Regra** |
+|---|---|
+| GD1 | **O que é.** O preço de gôndola é o preço unitário **anunciado ou pactuado com o adquirente, com IBS, CBS e IS incluídos**. Vale para **NFC-e e NF-e**; no varejo o preço de gôndola é o preço do produto na prateleira ou na tela. |
+| GD2 | **Como se obtém (guardar e calcular; v5).** (a) Se o preço de venda **foi fixado já com os tributos** (a tabela ou o pedido diz que inclui IBS, CBS e IS), o ERP **guarda** o preço como veio (`Origem_Valor_Gondola` = informado) e o **líquido** sai pela **fórmula reversa**: `Valor_Unitario_Liquido` = preço de gôndola × (1 − alíquota do ICMS ou ISS) ÷ (1 + alíquotas de IBS, CBS e IS) (**na versão 3 eu tinha dito «por subtração»; a subtração não separa o ICMS por dentro**). (b) Se o preço foi fixado **sem** os tributos, o ERP **calcula** a **ida**: `Valor_Unitario_Gondola` = `Valor_Unitario_Liquido` × (1 + alíquotas de IBS, CBS e IS) ÷ (1 − alíquota do ICMS ou ISS) (`Origem_Valor_Gondola` = calculado). **As fórmulas são as do texto que você colou (seção 2.1), valem como regra provisória e ficam no parâmetro `gondola_regra_formacao`**: o valor `icms_por_dentro` é essa ida e volta; o valor `tributos_novos_por_fora` é a fórmula da versão 4 (`líquido + (IBS + CBS + IS) ÷ quantidade`, sem ICMS por dentro), que **só serve** se o contador disser que o líquido da NT já traz o ICMS. **Item sem ICMS nem ISS** (alíquota zero) usa o denominador 1. **Alíquota específica do IS** (por unidade, e não percentual) e **PIS e Cofins de 2026** (também por dentro no preço) **não estão no texto colado**: ficam para a C388. |
+| GD3 | **Total do item.** `Valor_Total_Gondola` = `Quantidade` × `Valor_Unitario_Gondola`, antes dos descontos e acréscimos destacados no item (NT 4.9). O desconto, o frete, o seguro e as outras despesas **comerciais** seguem as colunas próprias do DANFE (NT 4.10). |
+| GD4 | **Total da nota.** O «valor total da nota» comercial é o **preço final cobrado do adquirente**, sem somar de novo os tributos (NT 4.11 e 4.12). Se o `vNFTot` foi informado, **os dois coincidem**; a diferença gera **aviso** (não bloqueia a emissão: o DANFE não altera o XML). Quando o `vNFTot` for obrigatório, a diferença passa a **bloquear** (parâmetro com vigência). |
+| GD5 | **DANFE da NFC-e.** Valor unitário e valor total do item impressos **vêm do preço de gôndola**; o bloco «tributos meramente informativos» traz os **totais de IBS, CBS e IS do XML**, **sem estimativa e sem valor fictício**, depois do «Valor a Pagar» e das formas de pagamento; a exibição por item é facultativa. No DANFE **resumido** só vão os totais. |
+| GD6 | **Quando valer (parâmetro).** Um parâmetro com vigência, `danfe_imprime_valor_gondola`, liga a regra **enquanto** o leiaute não tiver campo próprio dos valores finais; quando a NT ou o MOC mudarem, a vigência fecha e o preço final passa a vir do campo oficial. **A data não é código.** **Transitório (v6, D-N872):** o preço de gôndola é um **processo de transição**: os três campos do item (`Valor_Unitario_Gondola`, `Valor_Total_Gondola`, `Origem_Valor_Gondola`) e o parâmetro `gondola_regra_formacao` valem **até aparecerem os campos específicos na nota**; quando a vigência fechar, o DANFE passa a imprimir o valor oficial do XML e as notas já emitidas **mantêm** o preço de gôndola que tinham (leitura minha: o histórico não se apaga). |
+| GD7 | **O XML não muda.** `vUnCom`, `vProd`, `vFrete`, `vSeg`, `vDesc`, `vOutro` e `vNF` ficam como o cálculo fiscal os produziu; o preço de gôndola **não substitui** nenhum deles. |
+| GD8 | **Pagamento e troco (NFC-e e NF-e).** Se `Valor_Total_Final_Nf` (`vNFTot`) está preenchido, a **soma dos pagamentos** (`Mov_Nota_Fiscal_Saida_Pagamento.Valor_Pagamento`) **não pode ser menor** que ele (rejeição 865), **exige troco** se for maior (866) e o **troco** se confere com a diferença (869) (NT 2025.002 v1.60, YA03-10, YA03-20 e YA09-10; para o modelo 55 a YA03-10 é «implementação futura», e **para o 65 o texto não diz «futura»**: leitura minha). **Aviso** até a vigência da obrigação, **bloqueio** depois (parâmetro com vigência, como a GD4). Com o arredondamento da Q315-2, o `vNFTot` é a **soma dos totais dos itens** (`vItem`), que é o que a W60-10 pede. |
+| GD9 | **O que é «líquido» (v5).** A NT 2026.008 define `vProdLiq` e `vUnComLiq` **«sem qualquer tributo»** (e «sem a inclusão de tributos»), e o `vProd` como o valor com os tributos **desconsiderados IBS, CBS e IS**. O dicionário descreve `Valor_Unitario_Liquido` e `Valor_Total_Liquido` como **«sem IBS, CBS e IS»**, **mais estreito** que o texto da NT: a diferença é o **ICMS, o ISS, o PIS e a Cofins**. **Proposta de ajuste de texto, sem campo:** a descrição dos dois campos passa a dizer «sem tributo algum (NT 2026.008)». É a base da fórmula da GD2. **Releio a NT na carga**; e a NT tem uma **tensão interna** (a regra VB01-10 escreve o `vItem` a partir do `vProd` «que contém vIBS, vCBS e vIS», e o texto do campo diz que o IBS e a CBS são calculados **por fora**), que vai ao contador (C388, item e). |
+| GD10 | **Só demonstração, nunca registro fiscal (v7, D-N873).** O preço de gôndola (`Valor_Unitario_Gondola`, `Valor_Total_Gondola` e `Origem_Valor_Gondola`) existe **só para mostrar ao consumidor final o preço que ele realmente vai pagar**. Ele **não entra** em XML, SPED, EFD, ECD, escrituração, livro nem apuração, **não serve de base** de nenhum tributo e **não alimenta** nenhum cálculo fiscal: o cálculo fiscal parte do que o motor tributário produziu (`vUnCom`, `vProd`, IBS, CBS, IS e os demais). Os campos ficam no item da nota de saída **como valor do ERP**, fora de qualquer exportação fiscal; as rotinas de geração de arquivo **ignoram** esses campos (leitura minha: a carga e a auditoria conferem que nenhuma exportação os lê). Aparece **só** onde o consumidor lê: DANFE, tela, recibo e etiqueta. **Não confundir** com o `Valor_Total_Final_Nf` (`vNFTot`, W60), que **é** campo oficial do XML e **não** é o preço de gôndola. |
+
+16.2. Entidade nova
+
+Mov_Nota_Fiscal_Saida_Consumidor
+
+Seção 16.2. **O que o consumidor sem cadastro informou na venda**: e-mail, telefone e endereço de entrega. **Uma linha por nota, só quando a nota não tem `ID_Participante_Cliente`**; o consumidor cadastrado usa o participante e o endereço de entrega dele (NC10). O endereço é **estruturado**, como o do XML (E06 a E16 e E19 do Anexo I). País não entra: a NFC-e é **sempre operação interna** (`idDest = 1`; rejeição 707). O e-mail serve de **destinatário** do motor de e-mail (arquivo 01, anexo 52) com origem `informado_na_venda`.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Fiscal_Saida_Consumidor** | *identificador* | --- |
+| **ID_Nota** | *referência (Mov_Nota_Fiscal_Saida) --- identidade* | A nota a que os dados pertencem; **uma linha por nota**. |
+| **Email** | *texto (254), opcional* | O e-mail do consumidor: destino do envio; vai ao XML (`email`, E19) **só se couber em 60 posições** (NC11). |
+| **Telefone** | *código (14), opcional* | DDD e número (`fone`). |
+| **Cep** | *código (8), opcional* | `CEP`. |
+| **Logradouro** | *texto, opcional* | `xLgr`. |
+| **Numero** | *texto, opcional* | `nro` (aceita «S/N»). |
+| **Complemento** | *texto, opcional* | `xCpl`. |
+| **Bairro** | *texto, opcional* | `xBairro`. |
+| **ID_Municipio** | *referência (Cad_Municipio), opcional* | `cMun`, `xMun` e `UF` saem do município. |
+| **Origem_Dados** | *enumeração {informado_no_balcao, informado_no_pedido_de_entrega}, opcional* | De onde vieram os dados. |
+
+*Revisão 81 --- entidade nova: Mov_Nota_Fiscal_Saida_Consumidor.*
+
+16.3. Regras do consumidor da NFC-e (NC10 a NC15)
+
+| **Nº** | **Regra** |
+|---|---|
+| NC10 | **Entrega a domicílio** (`indPres = 4`) exige `Documento_Consumidor`, `Nome_Consumidor` e o **endereço completo** (CEP, logradouro, número, bairro e município) **antes de emitir**; o consumidor **cadastrado** usa o endereço de entrega do participante e **não tem** linha em E1 |
+| NC11 | O **e-mail** vai ao XML **só se couber em 60 posições**; senão fica em E1 e vale para o envio |
+| NC12 | **Em contingência**, a NFC-e **ainda não tem XML autorizado**: o **pedido de envio com XML só nasce depois da autorização** (ME11 do 317); o DANFE «pendente de autorização» pode ir antes, se o consumidor pedir |
+| NC13 | Se o consumidor **pede o e-mail** no balcão, a `Base_Envio` é `pedido_do_titular` e o envio sai **logo após a autorização**, sem esperar rotina |
+| NC14 | O e-mail informado na venda **serve ao envio pedido**; **outra finalidade** (aviso comercial, régua) **exige consentimento** (`Mov_Lgpd_Consentimento`; no 317, `Base_Envio = consentimento` e, nesta versão, a comunicação comercial **fica fora do motor**: Q317-3). **Leitura minha**: confirmar com o jurídico (Fase 8) |
+| NC15 | Falha de envio **não cancela nem altera** a nota: a mensagem de e-mail fica `falhou`, com nova tentativa até o teto (ME7), e o **DANFE impresso** continua disponível |
+
+16.4. Campos novos em entidades que existem
+
+| **Entidade** | **Campo** | **O que é** |
+|---|---|---|
+| `Mov_Nota_Fiscal_Saida_Item` | `Valor_Unitario_Gondola` | O preço de gôndola unitário, com IBS, CBS e IS (só demonstração) |
+| `Mov_Nota_Fiscal_Saida_Item` | `Valor_Total_Gondola` | Quantidade × preço de gôndola, arredondado no total do item (só demonstração) |
+| `Mov_Nota_Fiscal_Saida_Item` | `Origem_Valor_Gondola` | `informado` ou `calculado` |
+| `Mov_Nota_Fiscal_Saida` | `Valor_Total_Final_Nf` | O `vNFTot` (W60), o total final cobrado; **vai ao XML** |
+
+*Revisão 81 --- entidade nova: Mov_Nota_Fiscal_Saida_Consumidor; campos novos: `Mov_Nota_Fiscal_Saida_Item` (+Valor_Unitario_Gondola, Valor_Total_Gondola, Origem_Valor_Gondola) e `Mov_Nota_Fiscal_Saida` (+Valor_Total_Final_Nf).* **Não entraram nesta revisão:** as **regras NC1 a NC9** da NFC-e em contingência, do DANFE e da inutilização (documento 316, seção 4), que ficam para o **desenho do motor da NFC-e** (documento 246, motor nº 17, emissão de DF-e); a **fórmula definitiva** do preço de gôndola (C388); o PIS, a Cofins de 2026 e a alíquota específica do IS na fórmula; e a **carga** das datas da W60 (arquivo 01, anexo 53).
+
+17\. Anexo --- Documento 322: a regra da Venda para a cobrança de loja (revisão 83)
+
+Revisão 83 do dicionário (consolidação de 18/12/2026, depois das D-N885 e D-N886). **Nenhuma entidade e nenhum campo novo.** As regras PE1 a PE4 saem do desenho do motor de pagamento de loja (nº 63, documento 288, seção 4.4, regras PL1 a PL18). **Ficam no motor** PL1, PL3, PL9, PL11, PL12 e PL13 e a parte de canal da PL4, PL6, PL7 e PL18 (aviso, consulta, expiração, o que o provedor aceita no estorno, leitura do extrato).
+
+17.1. Regra (PE1)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **PE1** | Venda e Contas a Receber | A cobrança de loja **só nasce de pedido confirmado ou título**; valor, pagador e origem vêm do pedido; o **meio de pagamento da NF-e** sai da cobrança paga | PL2, PL10 |
+
+**Não achei** esta regra escrita neste módulo antes da revisão: estava na PL2 e na PL10 do documento 288. O **meio de pagamento da NF-e** vindo da cobrança paga continua **a conferir** nos documentos 232 e 241 (Q288-10; leitura minha). **Risco que o desenho assume:** o motor **não barra mais** cobrança sem pedido confirmado; **se a Venda esquecer a regra, a cobrança sai**.
+
+*Revisão 83 --- regra nova PE1 (sem entidade e sem campo).*
+
+18\. Anexo --- Documento 324: a regra da Venda para o que o cliente vê no portal (revisão 84)
+
+Revisão 84 do dicionário (consolidação de 18/12/2026, depois das D-N888 e D-N889). **Nenhuma entidade e nenhum campo novo.** O documento 324 leu o **Open Finance**, a **Celcoin como agregador** (R114) e o **Portal do Cliente** pelo princípio da D-N878 (**a regra fica no emissor e nunca no mensageiro**). **Celcoin e Open Finance:** nada sai do canal (os nove itens da R114 são do canal; a devolução já está na BE5 e o saldo da conta BaaS, na CX10). **Portal:** duas regras de emissor estavam escritas **dentro do portal** (PC1 e PC2).
+
+18.1. Regra (PC1)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **PC1** | Dono de cada documento (CRM & Vendas, Gestão de Contratos; o portal para o anexo do chamado) | **Quais documentos o cliente vê é decisão do módulo dono**, escrita na própria seção dele (hoje: XML e PDF da nota de saída, o contrato vigente e o anexo do próprio chamado). **O que não estiver escrito não aparece.** Documento de classe com `ID_Categoria_Sensivel` **nunca** aparece. O portal só **filtra pelo cliente logado**, sem lista própria | Seção 6 do arquivo 13, `Cad_Documento_Classe` |
+
+**Aparece no portal, por decisão deste módulo:** o **XML e o PDF da nota fiscal de saída** do cliente (`Entidade_Relacionada_Tipo` = `Mov_Nota_Fiscal_Saida`). **Ainda a escrever, decisão de CRM & Vendas:** se o cliente vê o XML de uma nota **cancelada ou denegada**. **Não achei** esta regra escrita neste módulo antes da revisão: estava na seção 6 do arquivo 13. **Risco que o desenho assume:** o portal **não barra mais** por conta própria; **se este módulo escrever errado o que aparece, o cliente vê**.
+
+*Revisão 84 --- regra nova PC1 (sem entidade e sem campo).*
+
+19\. Anexo --- Documento 330: as regras da Venda para a cobrança de loja (revisão 87)
+
+Revisão 87 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N899 a D-N901; documento 330). **Nenhuma entidade e nenhum campo novo neste arquivo.**
+
+19.1. Regras (PE5, PE6 e PE7)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **PE5** | Venda, Contas a Receber e Tesouraria | **Cobrança de teste de ativação** do canal (a Carteira do PicPay, que não tem sandbox): nasce **por ato da Tesouraria** (`Origem_Tipo = outro`), com **valor mínimo**, **sem pedido e sem título**, como **exceção escrita à PE1**; o estorno dela não tem baixa a reverter, e a taxa que o provedor cobrar é despesa avulsa da Tesouraria. **Cobrança de canal em `sandbox` ou `homologacao` nunca baixa título, nunca lança taxa nem comissão e nunca alimenta o meio de pagamento da nota** | PL13, PE1 |
+| **PE6** | Venda | **Vendas define a validade da cobrança.** Na venda **com vendedor**, ele pode informar a validade ou o vencimento (`Data_Expiracao`); sem informar, vale o padrão. Na venda **online** vale **sempre o padrão** do canal (`Expiracao_Minutos`), sem intervenção. **Cada produto é um canal e tem o seu padrão** (o boleto não usa os 10 minutos do Pix). O plug-in **recusa** o que passar do limite do provedor | PL6; D-N900 |
+| **PE7** | Venda | **A Venda decide a nova tentativa de cartão**: até o teto do parâmetro `pgto_loja_cartao_tentativas_max` por cobrança, e só se o provedor permitir (PL12); esgotado o teto, ou sem permissão, **oferece outro meio** (nova cobrança). Na venda online o ERP aplica a regra sozinho | PL12 |
+
+**Risco que o desenho assume:** o motor **não barra** o que o dono deve barrar; **se o módulo esquecer a regra, a cobrança ou o lançamento sai**.
+
+*Revisão 87 --- regras novas PE5, PE6 e PE7 (sem entidade e sem campo).*
+
+
+20\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+20.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Nota_Fiscal_Saida` | único: (ID_Filial, ID_Modelo_Documento, Serie, Subserie, Numero, ID_Equipamento_Fiscal, ID_Reducao_Z) quando ID_Documento_Fiscal vazio |
+| `Mov_Cotacao_Venda_Item.Valor_Unitario_Tabela`, `Mov_Cotacao_Venda_Item.Valor_Unitario_Proposto`, `Mov_Pedido_Venda_Item.Valor_Unitario`, `Mov_Nota_Fiscal_Saida_Item.Valor_Unitario`, `Mov_Nota_Fiscal_Saida_Item.Valor_Unitario_Tributavel`, `Mov_Nota_Fiscal_Saida_Item.Valor_Unitario_Liquido`, `Mov_Nota_Fiscal_Saida_Item.Valor_Unitario_Gondola` | tamanho **21,10** (F10) |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).
+
+21\. Anexo --- Documento 373: licença de marca e certificação de produto (revisão 102)
+
+Cad_Licenca_Marca
+
+O contrato que autoriza usar uma marca ou um personagem nos produtos.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Licenca_Marca** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato), opcional* | --- |
+| **ID_Participante_Licenciante** | *referência (Cad_Participante)* | --- |
+| **Descricao** | *texto (200)* | --- |
+| **ID_Moeda** | *referência (Cad_Moeda)* | --- |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data* | --- |
+| **Data_Fim_Venda_Estoque** | *data, opcional* | Último dia para vender o que sobrou depois do fim da licença. |
+| **Valor_Minimo_Garantido** | *número* | O royalty que se paga mesmo sem vender. Zero quando não há. |
+| **Valor_Adiantado** | *número* | --- |
+| **Aviso_Dias** | *número* | Com quantos dias o ERP avisa antes do fim. |
+| **Status** | *enumeração {em_negociacao, vigente, encerrada}* | --- |
+
+Cad_Licenca_Marca_Produto
+
+Que produtos cada licença cobre.
+
+*Vigência: não.*
+
+*Único: (ID_Licenca_Marca, ID_Produto_Servico).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Licenca_Produto** | *identificador* | --- |
+| **ID_Licenca_Marca** | *referência (Cad_Licenca_Marca)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Percentual_Royalty** | *número, opcional* | Vazio usa o do Motor de Regras. |
+| **Data_Aprovacao_Arte** | *data, opcional* | Quando o dono da marca aprovou o produto. |
+
+Mov_Licenca_Marca_Apuracao
+
+A prestação de contas do royalty num período.
+
+*Vigência: não.*
+
+*Único: (ID_Licenca_Marca, Periodo_Inicio, Periodo_Fim).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Licenca_Apuracao** | *identificador* | --- |
+| **ID_Licenca_Marca** | *referência (Cad_Licenca_Marca)* | --- |
+| **Periodo_Inicio** | *data* | --- |
+| **Periodo_Fim** | *data* | --- |
+| **Valor_Vendas** | *número* | --- |
+| **Valor_Royalty** | *número* | --- |
+| **Valor_Abatido_Minimo** | *número* | Royalty que consumiu o mínimo já pago. |
+| **Saldo_Minimo** | *número* | O que falta consumir. |
+| **Perda_Prevista_Minimo** | *número* | O mínimo que as vendas previstas até o fim não alcançam. |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | --- |
+
+Cad_Produto_Certificacao
+
+O certificado e o registro que o produto precisa ter para ser vendido, como o do Inmetro.
+
+*Vigência: sim.*
+
+*Único: (ID_Produto_Servico, Orgao, Numero_Registro, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Produto_Certificacao** | *identificador* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Orgao** | *código (30)* | Inmetro, Anvisa, Anatel e outros. |
+| **Numero_Registro** | *código (60)* | --- |
+| **Numero_Certificado** | *código (60), opcional* | --- |
+| **Modelo_Certificacao** | *código (20), opcional* | No Inmetro, 5 é o da fábrica e 1b é o do lote. |
+| **Data_Proxima_Manutencao** | *data, opcional* | --- |
+| **Exige_Na_Importacao** | *booleano* | Licença de importação depende do órgão. |
+| **Impede_Venda** | *booleano* | Verdadeiro trava a venda sem registro válido. |
+| **Situacao** | *enumeração {em_andamento, valido, suspenso, vencido}* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+21.1. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **DC1** | Impresso por encomenda: o destino informado escolhe ICMS ou ISS. Sem destino, o pedido não fecha |
+| **DC2** | Produto que exige registro não é vendido nem importado sem registro válido |
+| **DC3** | O ERP avisa antes de vencer a licença, o certificado e a manutenção dele |
+| **DC4** | Fim da licença: bloqueia produção e compra. A venda segue até o prazo do estoque |
+| **DC5** | Mínimo garantido que as vendas não vão alcançar vira perda prevista. Exemplo: mínimo de 200 mil e royalty de 150 mil dão **50 mil** |
+
+22\. Venda para o governo (documento 395)
+
+Para qualquer empresa que vende a órgão público. Não depende do arquivo 22.
+
+22.1. Tabelas
+
+Cad_Documento_Habilitacao
+
+A pasta de certidões e atestados da empresa, com validade.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Tipo, Numero_Documento).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Documento_Habilitacao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Tipo** | *enumeração {contrato_social, cnpj, inscricao_estadual, inscricao_municipal, certidao_federal, certidao_estadual, certidao_municipal, certidao_fgts, certidao_trabalhista, certidao_falencia, balanco, atestado_tecnico, registro_conselho, sicaf, licenca, procuracao, declaracao, outro}* | Lei 14.133, arts. 66 a 69. |
+| **Numero_Documento** | *código (60)* | --- |
+| **Data_Emissao** | *data* | --- |
+| **Data_Validade** | *data, opcional* | --- |
+| **Quantidade_Atestada** | *número, opcional* | No atestado técnico. O edital pode pedir até 50% do que vai comprar (art. 67, § 2º). |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Mov_Licitacao_Venda
+
+Cada licitação que a empresa estuda ou disputa.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Numero_Interno).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Licitacao_Venda** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Numero_Interno** | *número* | --- |
+| **ID_Participante_Orgao** | *referência (Cad_Participante)* | --- |
+| **Numero_Edital** | *código (50)* | --- |
+| **Numero_Controle_Pncp** | *código (40), opcional* | Traz os dados do edital pela consulta pública. |
+| **ID_Modalidade** | *referência (Cad_Classe_Sistema, domínio = modalidade_contratacao_pncp), opcional* | --- |
+| **Objeto** | *texto (5120)* | --- |
+| **Plataforma** | *texto (100), opcional* | --- |
+| **Data_Hora_Limite_Proposta** | *data/hora* | --- |
+| **Data_Limite_Impugnacao** | *data* | Três dias úteis antes da abertura. |
+| **Registro_Precos** | *booleano* | --- |
+| **Exclusiva_Pequena_Empresa** | *booleano* | --- |
+| **ID_Vendedor** | *referência (Cad_Participante), opcional* | --- |
+| **Situacao** | *enumeração {em_estudo, desistiu, proposta_enviada, em_disputa, vencida, vencida_em_parte, na_reserva, chamada_remanescente, perdida, cancelada}* | --- |
+| **Motivo_Perda** | *enumeração {preco, habilitacao, especificacao, prazo, outro}, opcional* | --- |
+| **Valor_Garantia_Proposta** | *número, opcional* | Até 1% do estimado (art. 58). |
+| **Data_Devolucao_Garantia** | *data, opcional* | Dez dias úteis do contrato. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Mov_Licitacao_Venda_Item
+
+Cada item, com o preço mínimo que a empresa aceita.
+
+*Vigência: não.*
+
+*Único: (ID_Licitacao_Venda, Numero_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Licitacao_Venda_Item** | *identificador* | --- |
+| **ID_Licitacao_Venda** | *referência (Mov_Licitacao_Venda)* | --- |
+| **Numero_Item** | *número* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Quantidade** | *número* | --- |
+| **Quantidade_Ofertada** | *número, opcional* | --- |
+| **Quantidade_Ganha** | *número, opcional* | --- |
+| **Aceita_Reserva** | *booleano* | Aceita fornecer pelo preço do primeiro, se ele falhar. |
+| **Preco_Estimado_Orgao** | *número (21,10), opcional* | --- |
+| **Custo_Previsto** | *número (21,10)* | Com impostos, frete e entrega. |
+| **Preco_Minimo** | *número (21,10)* | Abaixo dele, só com aprovação. |
+| **Preco_Proposta** | *número (21,10), opcional* | --- |
+| **Preco_Final** | *número (21,10), opcional* | --- |
+| **Colocacao** | *número, opcional* | --- |
+| **Preco_Vencedor** | *número (21,10), opcional* | --- |
+| **ID_Participante_Vencedor** | *referência (Cad_Participante), opcional* | O concorrente que ganhou. |
+
+Mov_Licitacao_Venda_Documento
+
+O que a empresa mandou em cada licitação, na versão exata.
+
+*Vigência: não.*
+
+*Único: (ID_Licitacao_Venda, Numero_Linha).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Licitacao_Venda_Documento** | *identificador* | --- |
+| **ID_Licitacao_Venda** | *referência (Mov_Licitacao_Venda)* | --- |
+| **Numero_Linha** | *número* | --- |
+| **ID_Documento_Habilitacao** | *referência (Cad_Documento_Habilitacao), opcional* | Vazio na proposta e nas declarações. |
+| **Descricao** | *texto (200)* | --- |
+| **Data_Hora_Envio** | *data/hora* | --- |
+| **Hash_Sha256** | *código (64), opcional* | --- |
+| **Protocolo** | *código (60), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Cad_Ata_Venda
+
+A ata que a empresa assinou: preço preso por um ano.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Participante_Orgao, Numero_Ata).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ata_Venda** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Participante_Orgao** | *referência (Cad_Participante)* | O gerenciador. |
+| **Numero_Ata** | *código (50)* | --- |
+| **ID_Licitacao_Venda** | *referência (Mov_Licitacao_Venda), opcional* | --- |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data* | --- |
+| **Aceita_Adesao** | *booleano* | --- |
+| **Situacao** | *enumeração {vigente, encerrada, cancelada}* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Cad_Ata_Venda_Item
+
+O preço e o saldo de cada item.
+
+*Vigência: não.*
+
+*Único: (ID_Ata_Venda, Numero_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ata_Venda_Item** | *identificador* | --- |
+| **ID_Ata_Venda** | *referência (Cad_Ata_Venda)* | --- |
+| **Numero_Item** | *número* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Preco** | *número (21,10)* | --- |
+| **Quantidade_Registrada** | *número* | --- |
+| **Quantidade_Pedida** | *número* | --- |
+| **Quantidade_Adesao_Aceita** | *número* | --- |
+
+Mov_Ata_Venda_Empenho
+
+Cada nota de empenho recebida contra a ata ou a licitação.
+
+*Vigência: não.*
+
+*Único: (ID_Participante_Orgao, Numero_Empenho).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ata_Venda_Empenho** | *identificador* | --- |
+| **ID_Participante_Orgao** | *referência (Cad_Participante)* | O órgão que comprou, participante ou não. |
+| **Numero_Empenho** | *código (22)* | Vai na nota fiscal (`Numero_Nota_Empenho`). |
+| **ID_Ata_Venda_Item** | *referência (Cad_Ata_Venda_Item), opcional* | --- |
+| **ID_Licitacao_Venda_Item** | *referência (Mov_Licitacao_Venda_Item), opcional* | --- |
+| **Por_Adesao** | *booleano* | --- |
+| **Data_Empenho** | *data* | --- |
+| **Quantidade** | *número* | --- |
+| **Valor** | *número* | --- |
+| **Data_Limite_Entrega** | *data, opcional* | --- |
+| **ID_Pedido_Venda** | *referência (Mov_Pedido_Venda), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+22.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **LV1** | Liga-se por empresa, em `modulo_fiscal_opcional` (`venda_governo`), e nasce **desligada** |
+| **LV2** | O ERP avisa 30 dias antes de vencer cada certidão, e mostra em cada licitação o que falta ou vence antes da disputa |
+| **LV3** | Lance abaixo do preço mínimo pede aprovação. O ERP não dá lance sozinho |
+| **LV4** | Pequena empresa: o ERP soma os contratos com o governo assinados no ano. Passou do teto dela, perde os benefícios, e o ERP não deixa marcar a declaração (Lei 14.133, art. 4º, § 2º). Contrato de mais de um ano conta pelo valor anual |
+| **LV5** | Licitação vencida gera a cotação aceita e o pedido. Na ata, cada empenho gera um pedido, até o saldo |
+| **LV6** | Entrega só com empenho. A nota leva o número dele e as regras de compra governamental do IBS e da CBS |
+| **LV7** | Adesão: a empresa escolhe se aceita, até 50% por órgão e o dobro no total |
+| **LV8** | Órgão atrasou mais de dois meses, contados da nota: o ERP avisa que a empresa pode suspender ou extinguir o contrato (art. 137, § 2º, IV) |
+| **LV9** | Pedido de reequilíbrio só durante o contrato e antes da prorrogação (art. 131). O ERP avisa quando o custo sobe, e um ano depois do orçamento estimado, no reajuste |
+| **LV10** | Multa, impedimento ou inidoneidade recebida fica registrada e aparece antes de qualquer proposta nova |
+| **LV11** | A empresa guarda a cópia exata do que enviou e o protocolo, ganhando ou perdendo |
+| **LV12** | Empresa na reserva ou chamada como próxima colocada: o ERP mostra o prazo de resposta e compara o preço pedido com o preço mínimo dela antes de aceitar |
+
+23\. Anexo --- Documento 411: temporada, previsão de venda e opcionais (revisão 115)
+
+
+Cad_Temporada
+
+O ciclo de venda do produto de safra: volta às aulas, Natal, Páscoa.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Temporada** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | ex.: volta_aulas_2028. |
+| **Descricao** | *texto (150)* | --- |
+| **Data_Inicio_Producao** | *data* | --- |
+| **Data_Fim_Producao** | *data* | --- |
+| **Data_Inicio_Entrega** | *data* | --- |
+| **Data_Fim_Entrega** | *data* | Depois dela, o que sobrou é sobra de safra. |
+| **ID_Exercicio** | *referência (Cad_Exercicio_Orcamentario), opcional* | O exercício do orçamento, que já aceita safra. |
+| **Status** | *enumeração {planejada, em_curso, encerrada}* | --- |
+
+Cad_Temporada_Produto
+
+O que é vendido em cada temporada e o destino da sobra.
+
+*Vigência: não.*
+
+*Único: (ID_Temporada, ID_Produto_Servico).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Temporada_Produto** | *identificador* | --- |
+| **ID_Temporada** | *referência (Cad_Temporada)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Destino_Sobra** | *enumeração {proxima_temporada, liquidacao, destruicao}* | Muda a perda estimada: a capa com o ano impresso não vai para a próxima temporada. |
+| **Preco_Liquidacao_Estimado** | *número, opcional* | O preço que se espera depois da temporada. Entra no valor realizável (CPC 16). |
+
+Mov_Previsao_Venda
+
+Quanto se espera vender, por mês. Uma versão nova não apaga a anterior.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, ID_Produto_Servico, Competencia, Versao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Previsao_Venda** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Temporada** | *referência (Cad_Temporada), opcional* | --- |
+| **Competencia** | *competência* | --- |
+| **Versao** | *número* | --- |
+| **Quantidade** | *número* | --- |
+| **Origem** | *enumeração {historico, comercial, contrato}* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario), opcional* | --- |
+
+Mov_Pedido_Venda_Item_Opcional
+
+Os opcionais que o cliente escolheu.
+
+*Vigência: não.*
+
+*Único: (ID_Item, ID_Estrutura_Opcional).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pedido_Item_Opcional** | *identificador* | --- |
+| **ID_Item** | *referência (Mov_Pedido_Venda_Item)* | --- |
+| **ID_Estrutura_Opcional** | *referência (Cad_Estrutura_Producao_Opcional)* | --- |
+
+Mov_Recall
+
+O chamamento de clientes por defeito, com os dados que a Portaria MJSP 618/2019 pede.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Recall** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Data_Hora_Inicio_Investigacao** | *data/hora, opcional* | A Senacon é avisada em 24 horas (art. 2º). |
+| **Data_Decisao** | *data, opcional* | A comunicação sai em dois dias úteis (art. 3º). |
+| **Data_Hora_Comunicacao** | *data/hora, opcional* | --- |
+| **Defeito** | *texto (2000)* | --- |
+| **Risco** | *texto (2000)* | --- |
+| **Medida** | *texto (2000)* | --- |
+| **Quantidade_Afetada** | *número, opcional* | Inclui o que está em estoque (art. 3º, § 1º, V). |
+| **Status** | *enumeração {investigacao, aberto, encerrado, arquivado}* | --- |
+
+Mov_Recall_Item
+
+Cada unidade ou lote chamado, e o que foi feito.
+
+*Vigência: não.*
+
+*Único: (ID_Recall, ID_Producao_Unidade, ID_Lote, ID_Nota_Fiscal_Saida_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Recall_Item** | *identificador* | --- |
+| **ID_Recall** | *referência (Mov_Recall)* | --- |
+| **ID_Producao_Unidade** | *referência (Mov_Producao_Unidade), opcional* | Produto com número de série. |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | Produto com lote. |
+| **ID_Nota_Fiscal_Saida_Item** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | Vazio: ainda está em estoque. |
+| **Uf** | *código (2), opcional* | O relatório é por Estado (arts. 3º e 8º). |
+| **Quantidade** | *número* | --- |
+| **Situacao** | *enumeração {em_estoque, chamado, atendido, nao_localizado}* | --- |
+| **Data_Atendimento** | *data, opcional* | --- |
+
+24\. Anexo --- Documento 412: programa de fornecimento e rede de concessionárias (revisão 115)
+
+
+Mov_Programa_Fornecimento
+
+O programa de entregas trocado por arquivo. Serve aos dois lados: a montadora manda, a autopeça recebe.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Sentido, ID_Participante, Codigo_Item, Codigo_Programa).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Fornecimento** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Sentido** | *enumeração {enviado, recebido}* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | A outra parte. |
+| **Codigo_Programa** | *código (9)* | --- |
+| **Data_Programa** | *data* | --- |
+| **Codigo_Programa_Anterior** | *código (9), opcional* | --- |
+| **Codigo_Item** | *código (30)* | O código do cliente. Acha o produto em `Cad_Produto_Codigo_Parceiro`. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | Vazio: código desconhecido, e o ERP avisa. |
+| **Numero_Pedido** | *código (12)* | --- |
+| **ID_Pedido_Item** | *referência (Mov_Pedido_Item), opcional* | No programa enviado. |
+| **ID_Pedido_Venda_Item** | *referência (Mov_Pedido_Venda_Item), opcional* | No programa recebido. |
+| **Tipo_Fornecimento** | *enumeração {producao, reposicao, triangular, exportacao, amostra, ferramental, outro}* | --- |
+| **Numero_Ultima_Nota** | *código (9), opcional* | A última que o cliente contou. |
+| **Data_Ultima_Nota** | *data, opcional* | --- |
+| **Quantidade_Acumulada_Entregue** | *número, opcional* | Na conta do cliente. A diferença para a nossa é carga em trânsito ou erro (ED3). |
+| **Quantidade_Acumulada_Necessaria** | *número, opcional* | --- |
+| **Competencia_Libera_Producao** | *competência, opcional* | Até este mês o cliente paga o que já foi produzido. |
+| **Competencia_Libera_Material** | *competência, opcional* | Até este mês o cliente paga a matéria-prima comprada. |
+| **Data_Hora_Arquivo** | *data/hora* | Arquivos do mesmo dia são lidos nesta ordem. |
+| **Status** | *enumeração {recebido, vigente, substituido, recusado}* | --- |
+
+Mov_Programa_Fornecimento_Entrega
+
+Cada entrega pedida no programa.
+
+*Vigência: não.*
+
+*Único: (ID_Programa_Fornecimento, Data_Entrega, Hora_Entrega).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Entrega** | *identificador* | --- |
+| **ID_Programa_Fornecimento** | *referência (Mov_Programa_Fornecimento)* | --- |
+| **Data_Entrega** | *data* | --- |
+| **Hora_Entrega** | *número, opcional* | De 0 a 23. |
+| **Quantidade** | *número* | --- |
+| **Situacao** | *enumeração {congelada, compra_material, planejada, sem_programacao, cancelada}* | `congelada` é a única que não muda mais. |
+
+Cad_Concessionaria
+
+A concessionária e as regras da concessão (Lei 6.729/1979). A convenção da marca pode mudar os percentuais.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Participante, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Concessionaria** | *identificador* | --- |
+| **ID_Concessionaria_Versao** | *identificador da versão* | Revisão 115 (documento 416): chave primária da versão (tabela física Cad_Concessionaria_Versao). ID_Concessionaria é a identidade, e é ela que as outras tabelas apontam. Sem isto, mudar uma data deixava os registros antigos presos à versão velha. |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A montadora. |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato), opcional* | Prazo indeterminado, ou no mínimo cinco anos (art. 21). |
+| **Area_Demarcada** | *texto (1000), opcional* | --- |
+| **Percentual_Estoque_Maximo** | *número* | Até 65% da quota do mês em veículos, 30% em caminhões (art. 10). |
+| **Percentual_Entre_Concessionarias** | *número* | Até 15% da quota em caminhões e 10% nos demais (art. 12). |
+| **Percentual_Fidelidade_Pecas** | *número, opcional* | O índice de compra de peças da marca (art. 8º). |
+| **Percentual_Venda_Direta** | *número, opcional* | O que a concessionária recebe quando a montadora vende direto (art. 15). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Concessionaria_Quota
+
+A quota do ano, por produto (art. 7º).
+
+*Vigência: não.*
+
+*Único: (ID_Concessionaria, ID_Produto_Servico, Ano, Revisao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Concessionaria_Quota** | *identificador* | --- |
+| **ID_Concessionaria** | *referência (Cad_Concessionaria)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Ano** | *número* | --- |
+| **Revisao** | *número* | --- |
+| **Quantidade_Anual** | *número* | --- |
+| **Motivo** | *texto (300), opcional* | --- |
+
+25\. Anexo --- Documento 414: consignação e devolução de safra (revisão 115)
+
+
+Cad_Consignacao_Acordo
+
+O combinado de consignação com cada cliente ou fornecedor.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consignacao_Acordo** | *identificador* | --- |
+| **ID_Consignacao_Acordo_Versao** | *identificador da versão* | Revisão 115 (documento 416): chave primária da versão (tabela física Cad_Consignacao_Acordo_Versao). ID_Consignacao_Acordo é a identidade, e é ela que as outras tabelas apontam. Sem isto, mudar uma data deixava os registros antigos presos à versão velha. |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Papel** | *enumeração {consignante, consignatario}* | `consignante`: a mercadoria é nossa e está na loja do cliente. `consignatario`: é do fornecedor e está conosco. |
+| **ID_Participante** | *referência (Cad_Participante)* | A outra parte. |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato), opcional* | --- |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque)* | O local que mostra o saldo na mão da outra parte. |
+| **ID_Temporada** | *referência (Cad_Temporada), opcional* | --- |
+| **Dias_Entre_Acertos** | *número* | De quanto em quanto tempo a loja informa o que vendeu. |
+| **Data_Limite_Devolucao** | *data, opcional* | O último dia para devolver o que sobrou. |
+| **Status** | *enumeração {ativo, encerrado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Consignacao_Remessa
+
+Cada item mandado ou recebido em consignação. O saldo não é gravado: é a remessa menos os acertos.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consignacao_Remessa** | *identificador* | --- |
+| **ID_Consignacao_Acordo** | *referência (Cad_Consignacao_Acordo)* | --- |
+| **ID_Nota_Fiscal_Saida_Item** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | A nossa nota de remessa. |
+| **ID_Nota_Fiscal_Entrada_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | A nota do fornecedor, quando somos o consignatário. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | --- |
+| **Data_Remessa** | *data* | --- |
+| **ID_Consignacao_Prazo** | *referência (Cad_Consignacao_Prazo), opcional* | Revisão 115 (documento 414, versão 3): o prazo que valia na saída. Vazio: ninguém cadastrou, e o ERP avisa (CG15). |
+| **Data_Limite_Legal** | *data, opcional* | Revisão 115 (documento 414, versão 3): a data de saída da nota mais o prazo do parâmetro. Fica gravada: mudar o parâmetro depois não muda a remessa antiga. Vazio: sem prazo (CG15). |
+| **Data_Pedido_Prorrogacao** | *data, opcional* | Revisão 115 (documento 414, versão 3): quando o pedido foi protocolado. Em Minas Gerais, tem de ser antes de vencer (CG16). |
+| **Numero_Protocolo_Prorrogacao** | *texto (60), opcional* | Revisão 115 (documento 414, versão 3): --- |
+| **Data_Limite_Prorrogada** | *data, opcional* | Revisão 115 (documento 414, versão 3): só depois que o fisco aceitou (CG16). |
+| **Quantidade** | *número* | --- |
+| **Valor_Unitario** | *número (21,10)* | --- |
+| **Custo_Unitario** | *número, opcional* | O custo na saída. Vai para o custo da venda só no acerto. |
+| **Valor_Icms** | *número, opcional* | O ICMS da remessa. Fica no ativo até a venda (CG4). |
+
+Mov_Consignacao_Acerto
+
+A prestação de contas da loja.
+
+*Vigência: não.*
+
+*Único: (ID_Consignacao_Acordo, Numero_Acerto).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consignacao_Acerto** | *identificador* | --- |
+| **ID_Consignacao_Acordo** | *referência (Cad_Consignacao_Acordo)* | --- |
+| **Numero_Acerto** | *número* | --- |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data* | --- |
+| **Data_Informe** | *data* | Quando a loja informou. |
+| **Origem** | *enumeração {loja, contagem, portal}* | --- |
+| **Status** | *enumeração {rascunho, conferido, faturado, cancelado}* | --- |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | --- |
+
+Mov_Consignacao_Acerto_Item
+
+O que aconteceu com cada remessa: vendeu, voltou, perdeu ou mudou de preço.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consignacao_Acerto_Item** | *identificador* | --- |
+| **ID_Consignacao_Acerto** | *referência (Mov_Consignacao_Acerto)* | --- |
+| **ID_Consignacao_Remessa** | *referência (Mov_Consignacao_Remessa)* | --- |
+| **Tipo** | *enumeração {venda, devolucao, perda, reajuste}* | --- |
+| **Data_Ocorrencia** | *data* | Na venda, o dia em que a loja vendeu. É a data da receita (CG2). |
+| **Quantidade** | *número* | No reajuste, a quantidade que mudou de preço. |
+| **Valor_Unitario** | *número (21,10)* | Na venda, o preço que cobramos da loja. |
+| **ID_Nota_Fiscal_Saida_Item** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | O faturamento, ou a nota complementar do reajuste. |
+| **ID_Nota_Fiscal_Entrada_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | A devolução da loja: a real, ou a simbólica da venda. |
+| **ID_Movimento_Estoque_Item** | *referência (Mov_Estoque_Movimento_Item), opcional* | --- |
+| **Condicao_Retorno** | *enumeração {primeira, segunda, sem_venda}, opcional* | Só na devolução: em que estado voltou. |
+| **ID_Lote** | *referência (Mov_Lote_Lancamento), opcional* | O lançamento. |
+
+Mov_Devolucao_Estimada
+
+Na venda comum com direito de devolver, o que se espera que volte (CPC 47, itens B20 a B27).
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Competencia, ID_Temporada, ID_Produto_Servico).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Devolucao_Estimada** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Competencia** | *competência* | --- |
+| **ID_Temporada** | *referência (Cad_Temporada), opcional* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Quantidade_Vendida** | *número* | Com direito de devolução ainda aberto. |
+| **Quantidade_Ja_Devolvida** | *número* | A que já voltou, em quantas devoluções parciais forem. |
+| **Quantidade_Esperada** | *número* | A que ainda se espera de volta. |
+| **Origem** | *enumeração {historico, comercial}* | De onde veio a estimativa. |
+| **Valor_Restituicao** | *número* | Passivo: o que se espera devolver em dinheiro. Diminui a receita. |
+| **Custo_Recuperar** | *número* | O que custa trazer de volta. |
+| **Valor_Ativo_Recuperar** | *número* | Ativo: o custo dos produtos que voltam, menos o custo para trazer. |
+| **ID_Lote** | *referência (Mov_Lote_Lancamento), opcional* | --- |
+
+25.1. Regras CG1 a CG18
+
+| **Nº** | **Regra** |
+|---|---|
+| **CG1** | **Remessa.** A nota sai com ICMS e sem receita. O estoque continua nosso e muda para o local do cliente |
+| **CG2** | **Venda.** A receita, o custo, o PIS, a Cofins, a CBS e o IBS nascem quando a loja vende, e não na remessa |
+| **CG3** | **Três notas na venda:** a da loja para o consumidor; a devolução simbólica da loja para nós, sem ICMS; e o nosso faturamento para a loja, sem ICMS |
+| **CG4** | O ICMS pago na remessa fica no ativo e vira dedução da receita junto com a venda. Na devolução, sai contra o crédito |
+| **CG5** | **Devolução.** A loja devolve com nota e com o ICMS da remessa, e nós tomamos o crédito. A peça volta pelo custo dela, na condição em que chegou |
+| **CG6** | O saldo é por remessa. Venda e devolução baixam a remessa mais antiga, salvo quando a loja diz qual é. Saldo negativo não passa |
+| **CG7** | **Venda comum com direito de devolver.** A receita é só do que não se espera de volta. O resto é passivo, e o produto que volta é ativo. A conta é refeita todo mês até o prazo acabar |
+| **CG8** | No fim da temporada, o saldo que não voltou nem foi vendido é cobrado da loja ou contado de novo. O ERP não decide sozinho |
+| **CG9** | **No imposto.** A receita bruta continua cheia. A diferença vai para a conta de ajuste da receita bruta. No lucro real, o passivo do mês é adição e o ativo é exclusão, os dois na Parte B, e invertem quando a devolução acontece (IN RFB 1.753/2017, Anexo IV, incluído pela IN 1.771/2017) |
+| **CG10** | **Devolução parcial.** A loja pode devolver aos poucos, em várias notas. A soma não passa da quantidade vendida de cada item. O valor, o custo e cada imposto são proporcionais, e a última devolução leva o resto dos centavos |
+| **CG11** | **Dinheiro.** A devolução vira crédito do cliente. Primeiro abate as parcelas em aberto, da última para a primeira. O que sobrar fica como crédito, ou volta em dinheiro. A troca não gera crédito |
+| **CG12** | A comissão e o royalty da parte devolvida são estornados na mesma proporção |
+| **CG13** | Cada devolução consome a estimada. Voltou mais do que se esperava: a diferença diminui a receita do mês. Acabou o prazo e voltou menos: o que sobrou do passivo vira receita |
+| **CG14** | Devolução depois do prazo não é recusada pelo ERP. Ele avisa, e alguém autoriza |
+| **CG15** | **O prazo é parâmetro** (`Cad_Consignacao_Prazo`), contado da saída da nota. Cada empresa põe o seu, geral ou por Estado. Vale o primeiro que existir: da empresa naquele Estado; da empresa para todos; do Estado. O Estado é o do consignante. Minas Gerais vem com 180 dias, da lei, e São Paulo vem sem prazo. Se a empresa puser mais dias do que o Estado, o ERP avisa. Sem nenhuma linha, ele avisa que falta o prazo |
+| **CG16** | **Prorrogação.** O prazo só muda quando o fisco aceita. O pedido e o protocolo ficam na remessa. Pedido depois do vencimento não vale onde a lei exige antes |
+| **CG17** | **O que vence primeiro manda:** o prazo da lei, o do contrato ou a validade do lote que está na loja. O monitor mostra os dias que faltam, por remessa, e qual dos três apertou |
+| **CG18** | **O que fazer.** Antes de vencer, o ERP propõe: cobrar a venda, buscar (`Mov_Expedicao_Coleta`, que entra no painel da expedição) ou pedir prorrogação. O que está para voltar aparece ao lado na sugestão de compra, e só conta como estoque depois de chegar e ser avaliado |
+
+26\. Anexo --- Documento 421: parcelas da nota (revisão 117)
+
+
+Mov_Nota_Fiscal_Saida_Parcela
+
+As duplicatas da nota. O título a receber nasce delas, e não mais da parcela do pedido.
+
+*Vigência: não.*
+
+*Único: (ID_Nota, Numero_Parcela).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Parcela** | *identificador* | --- |
+| **ID_Nota** | *referência (Mov_Nota_Fiscal_Saida)* | --- |
+| **Numero_Parcela** | *código (3)* | nDup: 001, 002, 003. |
+| **Data_Vencimento** | *data* | dVenc. Nunca antes da emissão. |
+| **Valor** | *número* | vDup. |
+| **Valor_Do_Pedido** | *número* | A parte que consome a parcela do pedido. |
+| **Valor_Alem_Do_Pedido** | *número* | IPI, ICMS-ST e frete que o pedido não tinha. |
+| **ID_Pedido_Venda_Parcela** | *referência (Mov_Pedido_Venda_Parcela), opcional* | --- |
+
+26.1. Regras PN1 a PN6 e NR1 a NR3
+
+| **Nº** | **Regra** |
+|---|---|
+| **PN1** | **O título nasce da parcela da nota.** Antes, copiava a parcela inteira do pedido: pedido faturado em duas notas cobrava duas vezes |
+| **PN2** | Cada nota leva a sua parte de cada parcela, em centavos exatos. A última nota fecha a conta. Por parâmetro, as primeiras parcelas podem ser preenchidas antes |
+| **PN3** | IPI, ICMS-ST e frete que não estavam no pedido entram na primeira parcela, ou em todas, por parâmetro |
+| **PN4** | Parcela que já venceu quando a nota sai: vence no dia da emissão, ou ganha o mesmo prazo do pedido, por parâmetro. Duas no mesmo dia viram uma |
+| **PN5** | A soma das parcelas é o valor líquido da nota. A NF-e recusa se não for |
+| **PN6** | Nota adiantada continua com a data do pedido (PE9) |
+| **NR1** | Pedido, cotação, ordem, embarque, inventário, contrato e chamado têm número próprio, por filial ou empresa |
+| **NR2** | Número usado não volta, mesmo cancelado |
+| **NR3** | Na migração, o número antigo é mantido |

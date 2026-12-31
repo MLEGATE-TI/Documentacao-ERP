@@ -7,6 +7,16 @@
 societário e distribuição de lucros, beneficiário final, LGPD, regras de
 uso de equipamentos, certificados digitais e procurações.*
 
+*Revisão 18 --- consolidação da revisão 112 do dicionário (documentos 398 a 403; D-N1017 a D-N1026): **4 entidades novas** da LGPD (pedido de autoridade, suboperador, compartilhamento e eliminação) e campos novos no tratamento, no incidente e no parâmetro. Regras **PP1 a PP7** (anexo, seção 25).*
+
+*Revisão 17 --- consolidação da revisão 89 do dicionário (documento 334; D-N909 a D-N911): **12 entidades com vigência ganham chave e trava de período**. A lista está no anexo, seção 24.*
+
+*Revisão 16 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Campo novo: `Mov_Lgpd_Solicitacao_Titular.ID_Empresa`. A lista completa está no anexo, seção 23.*
+
+*Revisão 15 --- consolidação da revisão 85 do dicionário (documento 326; D-N892 a D-N894: Q326-4 e Q326-5): **1 entidade nova** (anexo, seção 22: `Mov_Assinatura_Restricao_Procuracao`, 13 campos). Regra **AS1**: o módulo que trata o retorno (eSocial, DCTFWeb, nota fiscal) **avisa o assinador** de que um evento não está habilitado para uma procuração; o assinador **registra** o aviso e **recusa antes de assinar** o próximo pedido para a mesma procuração e o mesmo perfil ou alvo, até o usuário corrigir a procuração. O assinador **continua sem tratar o retorno e sem decidir o conteúdo**. Regra (11) do assinador; texto novo em `Cad_Certificado_Digital_Uso.ID_Procuracao`.*
+
+*Revisão 14 --- consolidação da revisão 81 do dicionário (documentos 317 e 318; D-N878 a D-N880): **nenhuma entidade nem campo novo** (`Mov_Lgpd_Consentimento.Meio_Coleta` **já tem** `email`). Entram duas **regras do módulo de privacidade** (anexo, seção 21): **FE3** (o emissor confere o consentimento antes de pedir o envio) e **FE6** (este módulo reconhece a palavra de saída, revoga o consentimento e pede a confirmação ao motor de mensagens). Os dois motores deixam de conferir consentimento: a regra é do emissor.*
+
 *Revisão 13 --- consolidação da revisão 73 do dicionário (documento 291 e D-N789: Q-MO01-2): `Cad_Certificado_Digital_Uso` ganha `ID_Empresa_Representada`, `ID_Procuracao` e `Papel` (um A1 de procurador, como o da Mlegate, pode transmitir ou assinar por vários clientes, com a procuração conferida pelo assinador); regra (10) do assinador; a regra (4) passa a refletir a Q-MO01-1; nenhuma entidade nova. O parâmetro `certificado_terceiro_aceito` e a carga estão na Fase 0, seção 46.*
 
 *Revisão 12 --- consolidação da revisão 72 do dicionário (documentos 287 e 288 e D-N776, D-N777, D-N785): `Mov_Lgpd_Consentimento.Meio_Coleta` ganha `whatsapp` e `contrato`; `Cad_Lgpd_Tratamento.Nome` e `Cad_Politica_Uso_Equipamento.Nome` passam a `texto (200)`; carga de uma linha provisória «comunicação por WhatsApp» em `Cad_Lgpd_Tratamento` (Fase 0, seção 45).*
@@ -146,6 +156,8 @@ Quem é parte no processo, além da própria empresa.
 
 *Vigência: sim --- a parte entra e sai do processo.*
 
+*Único: (ID_Processo, ID_Participante, ID_Papel_Processual, Vigencia_Inicio).*
+
   ------------------------- ---------------------- ----------------------------------------
   **Campo**                 **Tipo lógico**        **Descrição / regra**
 
@@ -184,6 +196,8 @@ Cad_Processo_Advogado
 Advogado ou escritório que atua no processo.
 
 *Vigência: sim --- troca de patrono.*
+
+*Único: (ID_Processo, ID_Participante, Vigencia_Inicio).*
 
   ---------------------------- ----------------------- ----------------------------------------
   **Campo**                    **Tipo lógico**         **Descrição / regra**
@@ -254,6 +268,8 @@ a cada movimentação.
 naquele juízo. Regra de integridade: no mesmo processo, um único juízo
 por data, sem buracos entre a distribuição e o encerramento.*
 
+*Único: (ID_Processo, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Juizo** | *identificador* | --- |
@@ -315,6 +331,8 @@ sobrepõe).
 
 *Vigência: sim --- o prognóstico e o valor estimado mudam ao longo do
 processo; o histórico responde à auditoria.*
+
+*Único: (ID_Processo, Vigencia_Inicio).*
 
   ------------------------------- --------------------------- ----------------------------------------
   **Campo**                       **Tipo lógico**             **Descrição / regra**
@@ -508,6 +526,8 @@ ou contribuição. A vigência é a da eficácia da decisão.
 revogação encerra a vigência. O envio ao eSocial e à Reinf fica em
 Mov_Esocial_Evento e no evento da Reinf.*
 
+*Único: (ID_Processo, ID_Indicativo_Suspensao, Codigo_Suspensao, ID_Imposto, Abrangencia, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Processo_Suspensao** | *identificador* | --- |
@@ -677,6 +697,8 @@ de Cad_Participante; o registro no conselho profissional fica aqui.
 *Vigência: sim --- a substituição do perito ou do assistente é uma nova
 versão, com o motivo.*
 
+*Único: (ID_Pericia, ID_Participante, Papel, Vigencia_Inicio).*
+
   -------------------------------------- -------------------------------------- ----------------------------------------
   **Campo**                              **Tipo lógico**                        **Descrição / regra**
 
@@ -831,6 +853,8 @@ Capital social da empresa, com histórico.
 *Vigência: sim --- cada aumento ou redução é uma nova versão, com o ato
 que a motivou.*
 
+*Único: (ID_Empresa, Vigencia_Inicio).*
+
   ----------------------------- ----------------------- ----------------------------------------
   **Campo**                     **Tipo lógico**         **Descrição / regra**
 
@@ -887,6 +911,8 @@ vigência.
 
 *Vigência: sim --- a legislação mudou em 2025 e pode mudar de novo; a
 distribuição usa a versão vigente na data do pagamento.*
+
+*Único: (Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1026,6 +1052,8 @@ Pessoa física que controla a empresa, direta ou indiretamente.
 
 *Vigência: sim.*
 
+*Único: (ID_Empresa, ID_Participante, Tipo_Controle, ID_Socio_Intermediario, Vigencia_Inicio).*
+
   ---------------------------- ---------------------------- ----------------------------------------
   **Campo**                    **Tipo lógico**              **Descrição / regra**
 
@@ -1080,38 +1108,22 @@ Prazos legais que o sistema controla. Uma linha por vigência.
 
 *Vigência: sim.*
 
-  -------------------------------------------- --------------------------- ----------------------------------------
-  **Campo**                                    **Tipo lógico**             **Descrição / regra**
+*Único: (Vigencia_Inicio).*
 
-  **ID_Lgpd_Parametro**                        *identificador*             ---
-
-  **Prazo_Resposta_Titular_Dias**              *número*                    Carga inicial: 15 dias para a declaração
-                                                                           completa (art. 19, II). Provisório.
-
-  **Prazo_Comunicacao_Incidente_Dias_Uteis**   *número*                    Carga inicial: 3 dias úteis a partir da
-                                                                           ciência (Resolução CD/ANPD 15/2024).
-                                                                           Provisório.
-
-  **Situacao_Dado**                            *enumeração {provisorio,    Fase 0, seção 9 (validação de dados
-                                               validado}*                  legais provisórios). A carga inicial
-                                                                           entra como provisória e só passa a
-                                                                           validada com a aprovação de RH e
-                                                                           contador.
-
-  **ID_Instancia_Aprovacao**                   *referência                 Validação pela régua de aprovação (Fase
-                                               (Mov_Aprovacao_Instancia,   0, seção 9).
-                                               opcional)*                  
-
-  **Vigencia_Inicio**                          *data*                      Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**                             *data*                      Último dia em que esta versão vale
-                                                                           (inclusive). Sempre preenchida:
-                                                                           31/12/9999 quando o fim é indefinido
-                                                                           (versão vigente) --- convenção da Fase
-                                                                           0, seção 2.
-
-  **Motivo_Vigencia**                          *texto, opcional*           Por que esta versão foi criada.
-  -------------------------------------------- --------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lgpd_Parametro** | *identificador* | --- |
+| **Prazo_Resposta_Titular_Dias** | *número* | Carga inicial: 15 dias para a declaração completa (art. 19, II). Provisório. |
+| **Prazo_Comunicacao_Incidente_Dias_Uteis** | *número* | Carga inicial: 3 dias úteis a partir da ciência (Resolução CD/ANPD 15/2024). Provisório. |
+| **Prazo_Autoridade_Europeia_Horas** | *inteiro, opcional* | Revisão 112 (documento 400): 72 horas, só para o tratamento alcançado pelo regulamento europeu (art. 33). Vazio: não se aplica. |
+| **Anos_Guarda_Incidente** | *inteiro* | Revisão 112 (documento 399): cinco anos do registro, mesmo do incidente não comunicado (art. 10). |
+| **Dobra_Prazo_Pequeno_Porte** | *booleano* | Revisão 112 (documento 399): os prazos contam em dobro para agente de pequeno porte (arts. 6º, § 8º, e 9º, § 6º). |
+| **Prazo_Complemento_Dias_Uteis** | *inteiro* | Revisão 112 (documento 399): 20 dias úteis para completar a comunicação à ANPD (Resolução CD/ANPD 15/2024, art. 6º, § 3º). |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | Fase 0, seção 9 (validação de dados legais provisórios). A carga inicial entra como provisória e só passa a validada com a aprovação de RH e contador. |
+| **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia, opcional)* | Validação pela régua de aprovação (Fase 0, seção 9). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 Cad_Lgpd_Tratamento
 
@@ -1120,68 +1132,34 @@ e com qual base legal.
 
 *Vigência: sim --- a finalidade e a base legal mudam por decisão.*
 
-  ------------------------------------ -------------------------- ----------------------------------------
-  **Campo**                            **Tipo lógico**            **Descrição / regra**
-
-  **ID_Tratamento**                    *identificador*            ---
-
-  **ID_Tratamento_Versao**             *identificador da versão*  Chave primária da versão (tabela física
-                                                                  Cad_Lgpd_Tratamento_Versao).
-                                                                  ID_Tratamento é a identidade, única e
-                                                                  referenciada pelas outras tabelas; cada
-                                                                  versão guarda a sua janela de vigência
-                                                                  --- Fase 0, seção 2.
-
-  **ID_Empresa**                       *referência (Cad_Empresa)  ---
-                                       --- identidade*            
-
-  **Nome**                             *texto (200) ---           Ex.: "Folha de pagamento", "Banco de
-                                       identidade*                talentos".
-
-  **Finalidade**                       *texto*                    ---
-
-  **ID_Base_Legal**                    *referência                Arts. 7 e 11.
-                                       (Cad_Classe_Sistema,       
-                                       domínio =                  
-                                       base_legal_lgpd)*          
-
-  **ID_Categoria_Titular**             *referência                colaborador, candidato, cliente,
-                                       (Cad_Classe_Sistema,       fornecedor, socio, visitante,
-                                       domínio =                  dependente.
-                                       categoria_titular_lgpd)*   
-
-  **Trata_Dado_Sensivel**              *booleano*                 Verdadeiro liga o tratamento aos campos
-                                                                  de Cad_Dado_Sensivel.
-
-  **Compartilhado_Com**                *texto, opcional*          Órgãos e terceiros que recebem os dados.
-
-  **Transferencia_Internacional**      *booleano*                 Art. 33.
-
-  **ID_Documento_Classe**              *referência                A classe de documento cuja guarda
-                                       (Cad_Documento_Classe,     sustenta o tratamento.
-                                       opcional)*                 
-
-  **Prazo_Retencao_Meses**             *número, opcional*         ---
-
-  **Exige_Relatorio_Impacto**          *booleano*                 ---
-
-  **ID_Documento_Relatorio_Impacto**   *referência                ---
-                                       (Cad_Documento, opcional)* 
-
-  **ID_Participante_Responsavel**      *referência                Área ou pessoa dona do tratamento.
-                                       (Cad_Participante,         
-                                       opcional)*                 
-
-  **Vigencia_Inicio**                  *data*                     Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**                     *data*                     Último dia em que esta versão vale
-                                                                  (inclusive). Sempre preenchida:
-                                                                  31/12/9999 quando o fim é indefinido
-                                                                  (versão vigente) --- convenção da Fase
-                                                                  0, seção 2.
-
-  **Motivo_Vigencia**                  *texto, opcional*          Por que esta versão foi criada.
-  ------------------------------------ -------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Tratamento** | *identificador* | --- |
+| **ID_Tratamento_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Lgpd_Tratamento_Versao). ID_Tratamento é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | --- |
+| **Nome** | *texto (200) --- identidade* | Ex.: "Folha de pagamento", "Banco de talentos". |
+| **Finalidade** | *texto* | --- |
+| **Categorias_Dado** | *texto (1000), opcional* | Revisão 112 (documento 400): que tipos de dado entram. Pede também o regulamento europeu, art. 30. |
+| **Medidas_Seguranca** | *texto (1000), opcional* | Revisão 112 (documento 400): resumo da proteção. Idem. |
+| **ID_Base_Legal** | *referência (Cad_Classe_Sistema, domínio = base_legal_lgpd)* | Arts. 7 e 11. |
+| **ID_Categoria_Titular** | *referência (Cad_Classe_Sistema, domínio = categoria_titular_lgpd)* | colaborador, candidato, cliente, fornecedor, socio, visitante, dependente. |
+| **Trata_Dado_Sensivel** | *booleano* | Verdadeiro liga o tratamento aos campos de Cad_Dado_Sensivel. |
+| **Decisao_Automatizada** | *booleano* | Revisão 112 (documento 401): o sistema decide sozinho sobre a pessoa (LGPD, art. 20). Ex.: limite de crédito. |
+| **Criterio_Decisao** | *texto (1000), opcional* | Revisão 112 (documento 401): o critério, em português simples. Obrigatório quando a decisão é automática. |
+| **Compartilhado_Com** | *texto, opcional* | Órgãos e terceiros que recebem os dados. |
+| **Transferencia_Internacional** | *booleano* | Art. 33. |
+| **Mecanismo_Transferencia** | *enumeração {pais_reconhecido, clausulas_padrao, clausulas_especificas, normas_do_grupo, hipotese_da_lei}, opcional* | Revisão 112 (documento 400): obrigatório quando há transferência (Resolução CD/ANPD 19/2024, art. 9º). |
+| **ID_Documento_Clausulas** | *referência (Cad_Documento), opcional* | Revisão 112 (documento 400): as cláusulas-padrão assinadas, sem mudar o texto (art. 16). |
+| **ID_Documento_Classe** | *referência (Cad_Documento_Classe, opcional)* | A classe de documento cuja guarda sustenta o tratamento. |
+| **Prazo_Retencao_Meses** | *número, opcional* | --- |
+| **Exige_Relatorio_Impacto** | *booleano* | --- |
+| **ID_Documento_Relatorio_Impacto** | *referência (Cad_Documento, opcional)* | --- |
+| **ID_Participante_Responsavel** | *referência (Cad_Participante, opcional)* | Área ou pessoa dona do tratamento. |
+| **ID_Participante_Controlador** | *referência (Cad_Participante), opcional* | Revisão 112 (documento 400): preenchido quando a empresa trata o dado **por conta de outra** (operadora). Vazio: ela mesma decide. |
+| **ID_Participante_Controlador_Conjunto** | *referência (Cad_Participante), opcional* | Revisão 112 (documento 401): quando duas empresas decidem juntas sobre o dado. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 Mov_Lgpd_Consentimento
 
@@ -1242,6 +1220,10 @@ Pedido de um titular (art. 18) e o atendimento.
 
   **ID_Solicitacao**              *identificador*              ---
 
+  **ID_Empresa**                  *referência (Cad_Empresa)*   Revisão 88 (documento 332; D-N907:
+                                                               Q332-6): a empresa a que o titular fez o
+                                                               pedido (o controlador).
+
   **ID_Participante**             *referência                  Titular.
                                   (Cad_Participante)*          
 
@@ -1287,49 +1269,37 @@ titulares (art. 48).
 
 *Vigência: não.*
 
-  ----------------------------------- ---------------------- ----------------------------------------
-  **Campo**                           **Tipo lógico**        **Descrição / regra**
-
-  **ID_Incidente**                    *identificador*        ---
-
-  **ID_Empresa**                      *referência            ---
-                                      (Cad_Empresa)*         
-
-  **Data_Ocorrencia**                 *data/hora, opcional*  ---
-
-  **Data_Ciencia**                    *data/hora*            Contagem do prazo de comunicação.
-
-  **Descricao**                       *texto*                ---
-
-  **Afeta_Dado_Sensivel**             *booleano*             ---
-
-  **Quantidade_Titulares_Afetados**   *número, opcional*     ---
-
-  **Risco_Relevante**                 *booleano*             Risco ou dano relevante aos titulares:
-                                                             exige comunicação.
-
-  **Data_Limite_Comunicacao**         *data*                 Calculada e armazenada: ciência mais o
-                                                             prazo, em dias úteis.
-
-  **Data_Comunicacao_Anpd**           *data/hora, opcional*  ---
-
-  **Numero_Protocolo_Anpd**           *código (30),          ---
-                                      opcional*              
-
-  **Data_Comunicacao_Titulares**      *data/hora, opcional*  ---
-
-  **Medidas_Adotadas**                *texto, opcional*      ---
-
-  **ID_Participante_Encarregado**     *referência            ---
-                                      (Cad_Participante,     
-                                      opcional)*             
-
-  **Situacao**                        *enumeração            ---
-                                      {em_analise,           
-                                      comunicado,            
-                                      sem_risco_relevante,   
-                                      encerrado}*            
-  ----------------------------------- ---------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Incidente** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Data_Ocorrencia** | *data/hora, opcional* | --- |
+| **Data_Ciencia** | *data/hora* | Contagem do prazo de comunicação. |
+| **Descricao** | *texto* | --- |
+| **Natureza_Dados** | *texto (1000)* | Revisão 112 (documento 399): que dados e de que tipo (art. 6º, § 2º, I). |
+| **Causa_Principal** | *texto (1000), opcional* | Revisão 112 (documento 399): a causa, quando se sabe. |
+| **Afeta_Crianca_Ou_Idoso** | *booleano* | Revisão 112 (documento 399): um dos critérios de risco (art. 5º). |
+| **Afeta_Dado_Financeiro** | *booleano* | Revisão 112 (documento 399): idem. |
+| **Afeta_Dado_Acesso** | *booleano* | Revisão 112 (documento 399): idem: senha, código, chave. |
+| **Total_Titulares_Tratados** | *número, opcional* | Revisão 112 (documento 399): quantas pessoas há na atividade afetada, e não só as atingidas. |
+| **Avaliacao_Risco** | *texto* | Revisão 112 (documento 399): o que pode acontecer com as pessoas. |
+| **Medidas_Antes** | *texto, opcional* | Revisão 112 (documento 399): a proteção que já havia. Dado cifrado pesa a favor (LGPD, art. 48, § 3º). |
+| **Motivo_Demora** | *texto (1000), opcional* | Revisão 112 (documento 399): obrigatório fora do prazo. |
+| **Motivo_Nao_Comunicar** | *texto (1000), opcional* | Revisão 112 (documento 399): obrigatório quando não comunica. |
+| **ID_Participante_Operador** | *referência (Cad_Participante), opcional* | Revisão 112 (documento 399): o fornecedor em que o incidente aconteceu, se foi nele. |
+| **Afeta_Dado_Sensivel** | *booleano* | --- |
+| **Quantidade_Titulares_Afetados** | *número, opcional* | --- |
+| **Risco_Relevante** | *booleano* | Risco ou dano relevante aos titulares: exige comunicação. |
+| **Data_Limite_Comunicacao** | *data* | Calculada e armazenada: ciência mais o prazo, em dias úteis. |
+| **Data_Limite_Complemento** | *data, opcional* | Revisão 112 (documento 399): vinte dias úteis da comunicação. |
+| **Data_Complemento** | *data/hora, opcional* | Revisão 112 (documento 399): quando foi. |
+| **Data_Comunicacao_Anpd** | *data/hora, opcional* | --- |
+| **Numero_Protocolo_Anpd** | *código (30), opcional* | --- |
+| **Data_Comunicacao_Titulares** | *data/hora, opcional* | --- |
+| **Medidas_Adotadas** | *texto, opcional* | --- |
+| **ID_Participante_Encarregado** | *referência (Cad_Participante, opcional)* | --- |
+| **Situacao** | *enumeração {em_analise, comunicado, sem_risco_relevante, encerrado}* | --- |
+| **Data_Fim_Guarda** | *data* | Revisão 112 (documento 399): o registro não se apaga antes. |
 
 Encarregado (art. 41; Resolução CD/ANPD 18/2024):
 Cad_Empresa_Responsavel.Tipo_Papel ganha encarregado_dados. A identidade
@@ -1461,6 +1431,8 @@ Cad_Politica_Uso_Equipamento_Regra
 Uma regra da política, estruturada.
 
 *Vigência: sim --- a regra muda com a política.*
+
+*Único: (ID_Politica_Uso, ID_Tipo_Equipamento, ID_Tipo_Regra, Vigencia_Inicio).*
 
   ------------------------- --------------------------------- ----------------------------------------
   **Campo**                 **Tipo lógico**                   **Descrição / regra**
@@ -1679,13 +1651,15 @@ certificado vigente pelo uso e pela empresa representada (revisão 73).
 
 *Vigência: sim.*
 
+*Único: (ID_Certificado, ID_Uso_Certificado, ID_Empresa_Representada, Papel, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Certificado_Uso** | *identificador* | --- |
 | **ID_Certificado** | *referência (Cad_Certificado_Digital)* | --- |
 | **ID_Uso_Certificado** | *referência (Cad_Classe_Sistema, domínio = uso_certificado_digital)* | nfe, nfse, sped, esocial, reinf, dctfweb, ecac, integracao_bancaria, assinatura_contrato, outro. |
 | **ID_Empresa_Representada** | *referência (Cad_Empresa)* | Revisão 73 (documento 291, Q-MO01-2; D-N789): a empresa **em nome da qual** o certificado transmite ou assina nesta linha. Quando o titular do certificado é a própria empresa, é a empresa do certificado; quando é um procurador (por exemplo, um A1 da Mlegate valendo para vários clientes), é o cliente. |
-| **ID_Procuracao** | *referência (Cad_Procuracao), opcional* | Revisão 73 (D-N789): a procuração que autoriza o titular a agir pela empresa representada. **Obrigatória quando o CNPJ do titular do certificado (`Cad_Certificado_Digital.Cnpj_Titular`) não é o da empresa representada.** O assinador **confere** que a procuração está vigente na data, não foi revogada e cobre o uso (no eSocial, o perfil, por `Cad_Procuracao_Perfil_Esocial`). O ERP não consulta a procuração na Receita nem na SEFAZ: quem informa é o usuário. |
+| **ID_Procuracao** | *referência (Cad_Procuracao), opcional* | Revisão 73 (D-N789): a procuração que autoriza o titular a agir pela empresa representada. **Obrigatória quando o CNPJ do titular do certificado (`Cad_Certificado_Digital.Cnpj_Titular`) não é o da empresa representada.** O assinador **confere** que a procuração está vigente na data, não foi revogada e cobre o uso (no eSocial, o perfil, por `Cad_Procuracao_Perfil_Esocial`). O ERP não consulta a procuração na Receita nem na SEFAZ: quem informa é o usuário. **Revisão 85 (documento 326; D-N893 e D-N894):** o assinador confere só **certificado vigente** e **procuração ativa**; se o **retorno** da autoridade disser que o evento não está habilitado para a procuração (eSocial: erro 411 e MS0154), o módulo **avisa o assinador**, que registra a restrição em `Mov_Assinatura_Restricao_Procuracao` e recusa o próximo pedido até o usuário corrigir a procuração (**AS1**, anexo 22). |
 | **Papel** | *enumeração {transmissao, assinatura, transmissao_e_assinatura}* | Revisão 73 (D-N789): o papel do certificado nesta linha. **A transmissão (TLS mútuo) e a assinatura do conteúdo são dois papéis**: o certificado de um procurador pode ser aceito num e não no outro, conforme o parâmetro `certificado_terceiro_aceito` (Fase 0, seção 46). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
@@ -2155,7 +2129,7 @@ Revisão 68 (documento 276, seção 6.2; documento 277, seção 4.3; D-N754): **
 
 *Revisão 68 --- entidade nova: Mov_Assinatura.*
 
-**Regras do assinador (documento 276, seção 6.2; documento 277, seção 4.3).** (1) Sem perfil vigente para o alvo na data, o assinador **recusa e avisa**. (2) O assinador **não decide o conteúdo, só assina**; a validação do conteúdo continua no módulo (esquema e regras). (3) A chave privada e a senha ficam **cifradas** no cofre (`Cad_Cofre_Segredo`, revisão 70): o assinador as decifra **só em memória**, e cada uso gera o evento `usar_segredo` sem o valor. (4) **Certificado A3** (token ou cartão) não deixa a chave sair do dispositivo: assinar exige agente local ou HSM; o desenho do agente fica para quando houver um caso real (Q-MO01-1, D-N789: o **A1 é o padrão** de tudo o que roda sozinho; com só A3, a transmissão usa um A1 de procurador ou da empresa e o agente local fica só para a assinatura). (5) O provedor de assinatura e autorização do CT-e (PAA) continua só guardado (`Cnpj_Provedor_Paa`); o ERP não o implementa. (6) A assinatura de contrato (`Forma_Assinatura`) **não passa por aqui**. (7) **Pré-validação do eSocial (ocorrência, não bloqueio):** certificado vigente, não revogado, série A, ICP-Brasil; CNPJ base do e-CNPJ igual ao do declarante **ou** procuração vigente com o perfil do grupo do evento; uso para assinatura habilitado no certificado. (8) **O ERP nunca guarda a chave de certificado de terceiro** (MOS 8.2.1.1.2): só a do próprio declarante, ou o certificado do procurador dentro do cofre dele. (9) **Revisão 70 (D-N771): certificado vencido, revogado ou substituído é recusado em todo uso** (parâmetro `certificado_bloquear_vencido`), não só no eSocial. (10) **Revisão 73 (D-N789): certificado de procurador.** Quando o `Cnpj_Titular` do certificado não é o da empresa representada da linha de uso, o assinador exige `ID_Procuracao` **vigente na data, não revogada e que cubra o uso**, e consulta o parâmetro `certificado_terceiro_aceito` do uso: se o papel pedido (transmissão ou assinatura) não é aceito para certificado de terceiro, **recusa e registra a ocorrência** em `Mov_Assinatura.Resultado`; sem linha vigente do parâmetro, a validação falha com ocorrência (D-N752). A assinatura da NF-e com certificado de procurador **não está confirmada** (a carga a trata como não aceita até a conferência no MOC).
+**Regras do assinador (documento 276, seção 6.2; documento 277, seção 4.3).** (1) Sem perfil vigente para o alvo na data, o assinador **recusa e avisa**. (2) O assinador **não decide o conteúdo, só assina**; a validação do conteúdo continua no módulo (esquema e regras). (3) A chave privada e a senha ficam **cifradas** no cofre (`Cad_Cofre_Segredo`, revisão 70): o assinador as decifra **só em memória**, e cada uso gera o evento `usar_segredo` sem o valor. (4) **Certificado A3** (token ou cartão) não deixa a chave sair do dispositivo: assinar exige agente local ou HSM; o desenho do agente fica para quando houver um caso real (Q-MO01-1, D-N789: o **A1 é o padrão** de tudo o que roda sozinho; com só A3, a transmissão usa um A1 de procurador ou da empresa e o agente local fica só para a assinatura). (5) O provedor de assinatura e autorização do CT-e (PAA) continua só guardado (`Cnpj_Provedor_Paa`); o ERP não o implementa. (6) A assinatura de contrato (`Forma_Assinatura`) **não passa por aqui**. (7) **Pré-validação do eSocial (ocorrência, não bloqueio):** certificado vigente, não revogado, série A, ICP-Brasil; CNPJ base do e-CNPJ igual ao do declarante **ou** procuração vigente com o perfil do grupo do evento; uso para assinatura habilitado no certificado. (8) **O ERP nunca guarda a chave de certificado de terceiro** (MOS 8.2.1.1.2): só a do próprio declarante, ou o certificado do procurador dentro do cofre dele. (9) **Revisão 70 (D-N771): certificado vencido, revogado ou substituído é recusado em todo uso** (parâmetro `certificado_bloquear_vencido`), não só no eSocial. (10) **Revisão 73 (D-N789): certificado de procurador.** Quando o `Cnpj_Titular` do certificado não é o da empresa representada da linha de uso, o assinador exige `ID_Procuracao` **vigente na data, não revogada e que cubra o uso**, e consulta o parâmetro `certificado_terceiro_aceito` do uso: se o papel pedido (transmissão ou assinatura) não é aceito para certificado de terceiro, **recusa e registra a ocorrência** em `Mov_Assinatura.Resultado`; sem linha vigente do parâmetro, a validação falha com ocorrência (D-N752). A assinatura da NF-e com certificado de procurador **não está confirmada** (a carga a trata como não aceita até a conferência no MOC). (11) **Revisão 85 (documento 326; D-N893 e D-N894: Q326-4 e Q326-5): a conferência do perfil da procuração (item 7) é do que o usuário informou; quem manda é o retorno da autoridade.** O assinador **não trata retorno**: cada módulo trata o seu (mensagens e tratamento diferentes) e, quando o evento não está habilitado para a procuração, **avisa o assinador**, que registra a restrição (`Mov_Assinatura_Restricao_Procuracao`) e **recusa antes de assinar** o próximo pedido para a mesma procuração e o mesmo perfil ou alvo, com o motivo e a data do aviso. A restrição passa a `resolvida` **quando o usuário altera a procuração** (os perfis ou a troca da procuração), e o envio recomeça (**AS1**, anexo 22).
 
 20.2. Procuração do eSocial por perfil (documento 277, seção 4.3)
 
@@ -2164,6 +2138,8 @@ Cad_Procuracao_Perfil_Esocial
 Revisão 68 (documento 277, seção 4.3, item 4; D-N756 e D-N761): **o que a procuração cobre no eSocial.** A procuração (`Cad_Procuracao`, `Forma` = `eletronica_ecac`) liga o outorgante e o outorgado; esta entidade filha diz **quais dos perfis 1 a 9** ela concede. **Só vale procuração outorgada na Receita**; o ERP **não consulta a procuração na RFB**: quem informa é o usuário, e o eSocial decide (erro 411). A conferência do assinador: o titular do certificado que vai assinar é o declarante ou o outorgado de uma procuração vigente, `eletronica_ecac`, com o perfil do grupo do evento. **Sem vigência própria: vale a da procuração.**
 
 *Vigência: não (vale a da procuração).*
+
+*Único: (ID_Procuracao, ID_Perfil_Procuracao).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -2252,3 +2228,193 @@ Revisão 68 (documento 277, seção 4.3, item 4; D-N756 e D-N761): **o que a pro
 Certificado aceito pelo eSocial: ICP-Brasil, **série A** (não aceita série S), A1 ou A3, X.509 v3, e-CPF ou e-CNPJ, chave de 2048 bits. Isto é conferência do assinador, não campo do perfil.
 
 *Revisão 68 --- carga: 6 domínios novos (Cad_Classe_Sistema: 5 de assinatura e perfil_procuracao_esocial), 1 perfil de assinatura do eSocial por XML e 1 de transporte, com 3 linhas de alvo.*
+
+21\. Anexo --- Documentos 317 e 318: consentimento e palavra de saída nos motores de mensagem (revisão 81)
+
+Revisão 81 do dicionário (consolidação de 11/12/2026, depois das D-N878 a D-N880). **Nenhuma entidade e nenhum campo novo.** O motor de WhatsApp (arquivo 01, seção 45) **deixou de conferir consentimento e de reconhecer a palavra de saída**, e o motor de e-mail (anexo 52) **nasce sem conferir**: o consentimento e a saída da lista são **regras do emissor e deste módulo**.
+
+21.1. Regras
+
+| **Nº** | **Emissor** | **Regra** |
+|---|---|---|
+| **FE3** | Qualquer emissor | Quando a base do envio é **consentimento**, **confere** o `Mov_Lgpd_Consentimento` vigente **antes** de pedir o envio, e passa o `ID_Consentimento` |
+| **FE6** | Módulo de privacidade (Fase 8) | **Reconhece a palavra de saída** nas mensagens recebidas, revoga o consentimento e pede a confirmação ao motor (documento 318, MS2) |
+
+**Vai ao jurídico (a responder):** a **base legal de cada caso** de e-mail (`Base_Envio`: pedido do titular, obrigação legal, execução do contrato, consentimento) e o limite entre «pedido do titular» e aviso comercial; a **linha de tratamento** do e-mail em `Cad_Lgpd_Tratamento` (carga); e o parâmetro `email_retencao_texto_dias` (dono Jurídico, valor inicial 90). **Risco que o desenho assume:** sem trava no motor, **se o emissor errar, a mensagem sai** (documento 318, seção 8).
+
+*Revisão 81 --- regras novas FE3 e FE6 (sem entidade e sem campo).*
+
+22\. Anexo --- Documento 326: o aviso do módulo ao assinador sobre a procuração (revisão 85)
+
+Revisão 85 do dicionário (consolidação de 18/12/2026, «consolidar» de Alberto, depois das D-N893 e D-N894). **1 entidade nova** (13 campos, 7 chaves estrangeiras). O assinador **continua sem tratar o retorno e sem decidir o conteúdo**: só guarda o que o módulo lhe disse e usa para recusar.
+
+22.1. Regra (AS1)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **AS1** | Cada módulo que transmite (eSocial, DCTFWeb, nota fiscal) e o assinador | O módulo que trata o retorno **avisa o assinador** quando a autoridade recusa por a procuração não habilitar o evento (eSocial: erro 411 e MS0154). O assinador **registra** a restrição `ativa` para a procuração e o perfil ou alvo; no **próximo pedido** para os mesmos, **recusa antes de assinar** e diz o motivo e a data do aviso. A restrição vira `resolvida` **quando o usuário altera a procuração** (perfis ou troca), e o envio recomeça; se a autoridade recusar de novo, nasce outra restrição | Q326-4 e Q326-5; D-N893 e D-N894 |
+
+22.2. Entidade
+
+Mov_Assinatura_Restricao_Procuracao
+
+Revisão 85 (documento 326; D-N893 e D-N894: Q326-4 e Q326-5, opção A): **o aviso de um módulo ao assinador de que um evento não está habilitado para uma procuração.** O assinador confere só certificado vigente e procuração ativa; o **retorno** da autoridade é que diz se a procuração cobre aquele evento (o ERP não a consulta na Receita), e **cada módulo trata o seu retorno**. Quando o retorno diz que não, o módulo avisa o assinador, que guarda este registro e **recusa antes de assinar** o próximo pedido para a mesma procuração e o mesmo perfil ou alvo, até o usuário corrigir a procuração. Vale para **qualquer módulo** (eSocial, DCTFWeb, nota fiscal).
+
+*Vigência: não (registro de controle; a situação muda de `ativa` para `resolvida`).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Assinatura_Restricao_Procuracao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa em nome de quem se tentou assinar. |
+| **ID_Procuracao** | *referência (Cad_Procuracao)* | A procuração que o retorno da autoridade disse não habilitar o evento. |
+| **ID_Perfil_Procuracao** | *referência (Cad_Classe_Sistema, domínio = perfil_procuracao_esocial), opcional* | O perfil (grupo de eventos) não habilitado, quando o módulo é o eSocial. Vazio nos módulos sem perfil. |
+| **ID_Alvo_Assinatura** | *referência (Cad_Classe_Sistema, domínio = alvo_assinatura), opcional* | O alvo assinado, para os módulos em que a procuração não tem perfil (por exemplo, DCTFWeb ou nota fiscal). |
+| **ID_Uso_Certificado** | *referência (Cad_Classe_Sistema, domínio = uso_certificado_digital)* | O uso do certificado (esocial, reinf, dctfweb, nfe e os demais) do módulo que avisou. |
+| **ID_Assinatura_Origem** | *referência (Mov_Assinatura), opcional* | A assinatura da tentativa que a autoridade recusou. |
+| **Codigo_Retorno** | *código (até 20), opcional* | O código devolvido pela autoridade, como veio (por exemplo, 411 ou MS0154 no eSocial). |
+| **Mensagem_Retorno** | *texto, opcional* | O texto do retorno, como o módulo o tratou. |
+| **Data_Hora_Aviso** | *data e hora* | Quando o módulo avisou o assinador. |
+| **Situacao** | *enumeração {ativa, resolvida}* | ativa: o assinador recusa o próximo pedido para a mesma procuração e o mesmo perfil ou alvo. resolvida: o usuário alterou a procuração e o envio recomeçou. |
+| **Data_Hora_Resolucao** | *data e hora, opcional* | Quando a restrição foi resolvida. |
+| **ID_Usuario_Resolucao** | *referência (Cad_Usuario), opcional* | Quem alterou a procuração e resolveu a restrição. |
+
+*Revisão 85 --- entidade nova: Mov_Assinatura_Restricao_Procuracao.*
+
+**Leitura minha:** que a restrição seja resolvida **automaticamente** na alteração da procuração (e não por confirmação à parte) é a recomendação da Q326-5; se a autoridade recusar de novo, nasce outra. **Risco que o desenho assume:** se um módulo **esquecer de avisar** o assinador, o próximo envio vai à autoridade e volta recusado; o custo é só a tentativa.
+
+
+23\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+23.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Lgpd_Solicitacao_Titular.ID_Empresa` | **campo novo** |
+| `Cad_Procuracao_Perfil_Esocial` | único: (ID_Procuracao, ID_Perfil_Procuracao) |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).
+
+
+24\. Anexo --- Documento 334: chave das entidades com vigência (revisão 89)
+
+Revisão 89 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N909 a D-N911; documento 334).
+
+24.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Processo_Parte` | único: (ID_Processo, ID_Participante, ID_Papel_Processual, Vigencia_Inicio) |
+| `Cad_Processo_Advogado` | único: (ID_Processo, ID_Participante, Vigencia_Inicio) |
+| `Mov_Processo_Prognostico` | único: (ID_Processo, Vigencia_Inicio) |
+| `Mov_Processo_Pericia_Profissional` | único: (ID_Pericia, ID_Participante, Papel, Vigencia_Inicio) |
+| `Cad_Empresa_Capital_Social` | único: (ID_Empresa, Vigencia_Inicio) |
+| `Cad_Empresa_Beneficiario_Final` | único: (ID_Empresa, ID_Participante, Tipo_Controle, ID_Socio_Intermediario, Vigencia_Inicio) |
+| `Cad_Lgpd_Parametro` | único: (Vigencia_Inicio) |
+| `Cad_Politica_Uso_Equipamento_Regra` | único: (ID_Politica_Uso, ID_Tipo_Equipamento, ID_Tipo_Regra, Vigencia_Inicio) |
+| `Mov_Processo_Juizo` | único: (ID_Processo, Vigencia_Inicio) |
+| `Mov_Processo_Suspensao` | único: (ID_Processo, ID_Indicativo_Suspensao, Codigo_Suspensao, ID_Imposto, Abrangencia, Vigencia_Inicio) |
+| `Cad_Distribuicao_Lucro_Parametro` | único: (Vigencia_Inicio) |
+| `Cad_Certificado_Digital_Uso` | único: (ID_Certificado, ID_Uso_Certificado, ID_Empresa_Representada, Papel, Vigencia_Inicio) |
+
+A convenção da linha «Único» com período está no arquivo 01, seção 2.2; as regras EB1 a EB6, no anexo 61 dele.
+
+25\. Anexo --- Documentos 399 a 401: LGPD, transferência para outro país e a ISO/IEC 27701 (revisão 112)
+
+
+Mov_Lgpd_Pedido_Autoridade
+
+Pedido de autoridade, daqui ou de fora, para ver dado pessoal. As cláusulas da ANPD mandam registrar (Resolução 19/2024, Anexo II, cláusula 19).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Numero_Pedido).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pedido_Autoridade** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Numero_Pedido** | *código (60)* | --- |
+| **Data_Recebimento** | *data/hora* | --- |
+| **ID_Pais** | *referência (Cad_Pais)* | --- |
+| **Solicitante** | *texto (300)* | --- |
+| **Finalidade** | *texto (1000)* | --- |
+| **Tipo_Dados** | *texto (1000)* | --- |
+| **Proibe_Avisar** | *booleano* | verdadeiro quando a lei do país proíbe avisar o cliente ou o titular. |
+| **Data_Aviso_Controlador** | *data/hora, opcional* | --- |
+| **Data_Aviso_Titular** | *data/hora, opcional* | --- |
+| **Medidas_Legais** | *texto, opcional* | o que se fez para contestar. |
+| **Resultado** | *enumeração {em_analise, contestado, atendido, atendido_em_parte, recusado}* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+
+Cad_Lgpd_Suboperador
+
+Quem mais trata o dado do cliente por conta da Mlegate: hospedagem, chaves, e-mail, WhatsApp. O cliente recebe a lista.
+
+*Vigência: sim.*
+
+*Único: (ID_Participante, Servico, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lgpd_Suboperador** | *identificador* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **Servico** | *texto (150)* | --- |
+| **Tipo_Dados** | *texto (500)* | --- |
+| **ID_Pais** | *referência (Cad_Pais)* | onde o dado fica. |
+| **Data_Aviso_Clientes** | *data, opcional* | antes de começar. |
+| **Data_Limite_Objecao** | *data, opcional* | até quando o cliente pode se opor. |
+| **ID_Documento_Contrato** | *referência (Cad_Documento), opcional* | com os mesmos deveres que a Mlegate tem. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Lgpd_Compartilhamento
+
+Cada entrega de dado pessoal a um terceiro fora da rotina legal: a quem, o quê, quando e por quê. A entrega ao governo fica na trilha de transmissão (Fase 0, seção 43).
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lgpd_Compartilhamento** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Tratamento** | *referência (Cad_Lgpd_Tratamento), opcional* | --- |
+| **Data_Hora** | *data/hora* | --- |
+| **Destinatario** | *texto (300)* | --- |
+| **ID_Pais** | *referência (Cad_Pais)* | --- |
+| **Tipo_Dados** | *texto (1000)* | --- |
+| **Quantidade_Titulares** | *número, opcional* | --- |
+| **Motivo** | *texto (1000)* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Mov_Lgpd_Eliminacao
+
+O que já foi apagado ou anonimizado. Depois de restaurar uma cópia antiga, o ERP apaga de novo o que está aqui (CS9). Não guarda o dado apagado.
+
+*Vigência: não.*
+
+*Único: (Entidade, ID_Registro, Data_Hora).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lgpd_Eliminacao** | *identificador* | --- |
+| **ID_Solicitacao** | *referência (Mov_Lgpd_Solicitacao_Titular), opcional* | vazio quando foi pelo prazo. |
+| **Entidade** | *texto (200)* | --- |
+| **ID_Registro** | *texto (60)* | só o número do registro. |
+| **Campos** | *texto (1000), opcional* | quais, quando não foi o registro inteiro. |
+| **Forma** | *enumeração {apagado, anonimizado}* | --- |
+| **Data_Hora** | *data/hora* | --- |
+
+| **Nº** | **Regra** |
+|---|---|
+| **PP1** | Para o cliente, a Mlegate é **operadora**: só trata o dado como o contrato manda. Para os seus empregados e usuários, é **controladora**. Cada papel tem os seus controles na ISO/IEC 27701 |
+| **PP2** | O dado do cliente não serve a propaganda, estatística da Mlegate nem treino de inteligência artificial, salvo ordem escrita dele |
+| **PP3** | Se uma ordem do cliente parece contrariar a LGPD, a Mlegate avisa por escrito antes de cumprir |
+| **PP4** | Contratou ou trocou fornecedor que trata o dado: a lista muda, e o cliente é avisado **trinta dias antes**, com direito de se opor (prazo meu, para o contrato) |
+| **PP5** | Arquivo temporário e exportação ficam numa pasta cifrada e somem em 24 horas (prazo meu) |
+| **PP6** | Fim do contrato: o cliente recebe os seus dados e a cópia, e a Mlegate apaga tudo em noventa dias, com declaração. O que a lei manda guardar é dever do cliente, que recebeu os dados |
+| **PP7** | Decisão automática sobre pessoa tem critério escrito, e alguém revê quando a pessoa pede (LGPD, art. 20) |

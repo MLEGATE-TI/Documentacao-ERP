@@ -7,6 +7,58 @@ retenções na fonte, provisão para devedores duvidosos, variação cambial
 e obrigações acessórias --- sobre o plano de contas e o lançamento
 contábil já definidos na Fase 0*
 
+*Revisão 104 --- consolidação da revisão 119 do dicionário (documento 425; D-N1062 e D-N1064): sem entidade nova. A cobrança do fornecedor aceita também a não conformidade.*
+
+*Revisão 103 --- consolidação da revisão 118 do dicionário (documento 423; D-N1058, D-N1060 e D-N1061): **6 entidades novas**: a conta do conteúdo de importação, a memória dela e o arquivo da FCI. Regras FI1 a FI20.*
+
+*Revisão 102 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): **5 entidades novas**: a provisão e o reembolso da garantia, a apropriação por mês e a receita em trânsito. Únicos declarados onde faltavam.*
+
+*Revisão 101 --- consolidação da revisão 116 do dicionário (documento 418; D-N1053 e D-N1054): sem entidade nova. O veículo ganha comprimento, largura, altura e eixos.*
+
+*Revisão 100 --- consolidação da revisão 115 do dicionário (documentos 410 a 416; D-N1035 a D-N1051): **3 entidades novas** (anexos, seções 81 a 83): o percentual do faturamento direto de veículo, e o prazo por Estado da industrialização, e o parâmetro do prazo da consignação.*
+
+*Revisão 99 --- consolidação da revisão 114 do dicionário (documentos 407 e 408; D-N1029 a D-N1034): **12 entidades novas** (anexo, seção 80): a ligação da ECF com a ECD, o ajuste de saldo com justificativa, o livro caixa do presumido, as demonstrações e as notas explicativas. Regras LE1 a LE17 e DN1 a DN11. Sai `Referencia_Nota_Explicativa`: o número da nota passa a vir da nota de cada período.*
+
+*Revisão 98 --- consolidação da revisão 113 do dicionário (documento 405; D-N1027 e D-N1028): **sai a entidade** do catálogo `AJ_BENEF_INCENTIVO`, que é a **tabela 5.3** e passa a `Cad_Icms_Codigo_Ajuste`. Família de transmissão sem entidade, resultado `sem_resultado`, regra da NFGás no C500 e a retirada dos itens 19.2 e 19.3 do FAQ.*
+
+*Revisão 97 --- consolidação da revisão 111 do dicionário (documentos 395 e 396; D-N1009 a D-N1016): nenhuma entidade nem campo novo. O cadastro de leiautes passa a servir aos tribunais de contas: códigos maiores, bloco opcional e três tipos de dado.*
+
+*Revisão 96 --- consolidação da revisão 110 do dicionário (documento 393; D-N1006 a D-N1008): nenhuma entidade nem campo novo. `Cad_Diferenca_Temporaria.Origem` ganha `receita_imobiliaria` e `obra_publica`.*
+
+*Revisão 95 --- consolidação da revisão 108 do dicionário (documento 386; D-N996 e D-N997): **20 entidades novas** (pós-emprego, ações a empregados, segmentos, partes relacionadas, lucro por ação e livro da ANTT), 3 campos no vínculo do participante e as regras **ET1 a ET31**. **Corrige** a VL16: concessão fora da ICPC 01 fica no imobilizado. A lista está no anexo, seção 79.*
+
+*Revisão 94 --- consolidação da revisão 107 do dicionário (documento 384; D-N993 e D-N994): **16 entidades novas** (dívida a valor presente, derivativos e hedge, intangível desenvolvido, concessão, mina, CFEM e juros da obra), quatro origens novas no imposto diferido e as regras **VL1 a VL30**. A lista está no anexo, seção 78.*
+
+*Revisão 93 --- consolidação da revisão 106 do dicionário (documento 382; D-N989 a D-N991): **4 entidades novas** (recolhimento da CBS e do IBS, créditos por obra e consignação no exterior), 9 campos novos e as regras **AC1 a AC29**, dos atos conjuntos da Receita e do Comitê Gestor. A RG1 fica suspensa de março a outubro de 2027. A lista está no anexo, seção 77.*
+
+*Revisão 92 --- consolidação da revisão 105 do dicionário (documento 380; D-N986 a D-N988): nenhuma entidade nova, **8 campos novos** (aluguel abaixo do mercado e bônus da CSLL) e as regras **TC1 a TC10**. A lista está no anexo, seção 76.*
+
+*Revisão 91 --- consolidação da revisão 104 do dicionário (documento 378; D-N983 a D-N985): **6 entidades novas** (pedido do Mover por trimestre e receita por segmento; mudança de regime da ST e o adicional por condição), 9 campos novos, o perfil de quem compra na margem da ST e as regras **MV1 a MV6**, **SX1 a SX7**, **FB1**, **FB2** e **EC1 a EC3**. A lista está no anexo, seção 75.*
+
+*Revisão 90 --- consolidação da revisão 103 do dicionário (documentos 375 e 376; D-N979 a D-N982): 2 campos novos em `Cad_Arrendamento_Contabil`, do aluguel público abaixo do mercado, e a data do fim da Zona Franca (05/10/2073).*
+
+*Revisão 89 --- consolidação da revisão 102 do dicionário (documento 373; D-N976 a D-N978): **11 entidades novas**, do arrendamento na contabilidade, da perda esperada e do imposto diferido. Regras **AR1 a AR6**, **PE1 a PE5** e **DI1 a DI5**. A lista está na seção 74.*
+
+*Revisão 88 --- consolidação da revisão 101 do dicionário (documentos 369 e 370; D-N969 a D-N974): **8 entidades novas** (compensação federal, norma contábil da empresa, medidas de desempenho, prazos do Simples e serviços intelectuais) e campos novos nos demonstrativos, na presunção e na compensação. **A virada da reforma passa para 01/03/2027.** Regras **VM1 a VM14**, **CP1 a CP9**, **SH1 a SH3** e **SI1 a SI4**. A lista está nas seções 72 e 73.*
+
+*Revisão 87 --- consolidação da revisão 98 do dicionário (documento 363; D-N960 a D-N962): **nenhuma entidade nem campo novo**. `Cad_Estrutura_Demonstrativo` ganha os valores dos demonstrativos do setor público (arquivo 22, seção 11).*
+
+*Revisão 86 --- consolidação da revisão 95 do dicionário (documento 353; D-N945 e D-N946): Decreto 13.194/2026 e Resolução CGIBS 23/2026. **1 entidade nova** (`Mov_Empreendimento_Redutor_Recalculo`) e **15 campos novos**. Regras **RG1 a RG11**. A lista está no anexo, seção 71.*
+
+*Revisão 85 --- consolidação da revisão 94 do dicionário (documento 351; D-N943 e D-N944): NT 2025.002 v1.61 e NT 2026.011. **2 entidades novas** (`Mov_Nota_Fiscal_Item_Identificacao` e `Mov_Dfe_Evento_Item_Tributo`) e **7 campos novos** (referência do item e bem usado). Regras **NF1 a NF10**. A lista está no anexo, seção 70.*
+
+*Revisão 84 --- consolidação da revisão 93 do dicionário (documentos 345, 347, 348 e 349; D-N934 a D-N942): **7 entidades novas**: a **Dirbi** (seis) e `Cad_Participante_Condicao_Retencao`. Entram a CBS de 2027, o redutor da compra pública e o IBS dos combustíveis; mudam os créditos financeiros, a SAF, o hotel, o plano de saúde, a compra do Simples, o aluguel de pessoa física e a retenção de autopeças e de clubes. O Imposto Seletivo passa a citar a Lei 15.588/2026. Regras **DB1 a DB13**, **IB1 a IB11**, **IS1** e **RT1 a RT5**. As listas estão nos anexos, seções 68 e 69.*
+
+*Revisão 83 --- consolidação da revisão 89 do dicionário (documento 334; D-N909 a D-N911): **33 entidades com vigência ganham chave e trava de período; campos novos: `Cad_Cclasstrib_Documento.ID_Cclasstrib_Documento`, `Cad_Plano_Referencial.Codigo_Plano`**. A lista está no anexo, seção 67.*
+
+*Revisão 82 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Nenhuma entidade nem campo novo. A lista completa está no anexo, seção 66.*
+
+*Revisão 81 --- consolidação da revisão 86 do dicionário (documento 328; D-N897): **nenhuma entidade nem campo novo**. Entra **MG1** em `Mov_Credito_Fiscal.Origem`: o saldo de origem `migracao` entra **pelo caminho do cadastro manual**, com as mesmas validações (Fase 0, anexo 58).*
+
+*Revisão 80 --- consolidação da revisão 85 do dicionário (documento 326; D-N891 a D-N894): **nenhuma entidade nem campo novo** neste arquivo e **1 valor de enumeração novo** (`validada` em `Mov_Simples_Declaracao_Anual.Status`). Entram as regras **FO3** (a Reinf só entra em lote por ato do Fiscal: `pendente` passa a significar «liberado»), **FO4** (o motor só chama serviço que declara com a obrigação liberada por uma pessoa pela régua de aprovação) e **FO5** (o relatório de conferência e o de digitação são montados pelo módulo dono), no anexo, seção 65; texto novo no `Status` de `Mov_Reinf_Evento`, `Mov_Simples_Apuracao`, `Mov_Simples_Declaracao_Anual`, `Mov_Mit_Apuracao` e `Mov_Dctfweb_Declaracao`, e na `Situacao` e no `ID_Documento_Envio` de `Mov_Integra_Contador_Chamada`.*
+
+*Revisão 79 --- consolidação da revisão 83 do dicionário (documento 322; D-N885 a D-N887): **nenhuma entidade nem campo novo**. Entra a **regra FO1** (anexo, seção 64): o motor de transmissão **só transmite arquivo `fechada`**; `reprovado` pelo validador **nunca** vai; `aprovado_com_avisos` **só com o aceite de uma pessoa**, pela régua de aprovação. Texto novo no teto de tentativas (`transmissao_tentativas_max`, arquivo 01, anexo 55).*
+
 *Revisão 78 --- consolidação da revisão 77 do dicionário (documento 298 e D-N828: Q298-1 a Q298-6): um valor de enumeração novo, `migracao`, em `Mov_Credito_Fiscal.Origem` (o saldo de crédito fiscal trazido do sistema anterior; Fase 0, anexo 48). Nenhuma entidade nova.*
 
 *Revisão 77 --- consolidação da revisão 72 do dicionário (documento 287 e D-N776: Q287-1): 5 campos de texto em chave única passam a `texto (200)` (`Cad_Parametro_Efeito_Obrigacao.Quando_Valor`, `Cad_Lmc_Bomba.Numero_Serie`, `Cad_Conta_Consolidada_Mapa.Codigo_Conta_Empresa`, `Cad_Transmissao_Familia.Nome` e `Cad_Transmissao_Resultado_Mapa.Valor_Local`; os outros 8 estão na Fase 0 e na Fase 8); nenhuma entidade nova (Fase 0, seção 45.4).*
@@ -441,9 +493,9 @@ O que não entra: a alíquota (continua em Cad_Aliquota, com UF, município e a 
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Calendario** | *identificador* | --- |
 | **ID_Calendario_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Calendario_Transicao_Versao). ID_Calendario é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
-| **ID_Parametro** | *referência (Cad_Classe_Sistema, domínio = parametro_transicao)* | Qual parâmetro a linha traz, escolhido de um domínio fechado (nunca texto livre). Parte da identidade, com Ano. |
+| **ID_Parametro** | *referência (Cad_Classe_Sistema, domínio = parametro_transicao) --- identidade* | Qual parâmetro a linha traz, escolhido de um domínio fechado (nunca texto livre). Parte da identidade, com Ano. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Tipo_Valor** | *enumeração {percentual, fator, pontos_percentuais, data, booleano, fase, numero}* | Decide qual dos campos de valor está preenchido; o ERP exige que só o campo desse tipo tenha valor (mesmo padrão "exatamente um entre estes" de Mov_Empreendimento_Deducao). O mesmo tipo em todas as linhas do mesmo parâmetro. Revisão 31 (documento 157, seção 7.5): numero, para os prazos em dias (prazo_ressarcimento_transicao_2026 e prazo_suprimento_intimacao_2026, 60 dias cada). |
-| **Ano** | *número, opcional* | Ano-calendário da série anual. Vazio nas datas únicas. Parte da identidade, com ID_Parametro: não há duas linhas vigentes para o mesmo parâmetro e ano. |
+| **Ano** | *número, opcional --- identidade* | Ano-calendário da série anual. Vazio nas datas únicas. Parte da identidade, com ID_Parametro: não há duas linhas vigentes para o mesmo parâmetro e ano. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Valor_Numerico** | *número, opcional* | Preenchido quando Tipo_Valor é percentual, fator ou pontos_percentuais. |
 | **Data_Valor** | *data, opcional* | Preenchido quando Tipo_Valor é data. |
 | **Eh_Valor_Verdadeiro** | *booleano, opcional* | Preenchido quando Tipo_Valor é booleano. |
@@ -466,20 +518,21 @@ Carga inicial: séries anuais (39 linhas). Todos os valores já constavam do dic
 | Parâmetro | Tipo | Anos e valores | Origem |
 |---|---|---|---|
 | fase_transicao | fase | 2026 teste; 2027 e 2028 transicao_federal; 2029 a 2032 transicao_estadual_municipal; 2033 pleno | antigo cronograma geral, campo Fase |
-| cobranca_efetiva | booleano | 2026 falso; 2027 a 2033 verdadeiro | antigo cronograma geral, campo Cobranca_Efetiva |
+| cobranca_efetiva | booleano | 2026 falso; 2027 a 2033 verdadeiro (em 2027, só a partir de inicio_cobranca_cbs e inicio_cobranca_ibs: 01/03/2027; revisão 101) | antigo cronograma geral, campo Cobranca_Efetiva |
 | percentual_icms_iss_vigente | percentual | 2027 100; 2028 100; 2029 90; 2030 80; 2031 70; 2032 60; 2033 0 | antigo cronograma geral |
 | percentual_credito_zfm | percentual | 2026 a 2028 100; 2029 90; 2030 80; 2031 70; 2032 60; 2033 100 (2026 parâmetro, Q72-2) | antigo cronograma da ZFM, art. 474 (revisão 34, documento 158, seção 5.5: o fator de 2029 a 2032 vale só para os créditos dos arts. 447, 449 e 465 da LC 214; os valores da série não mudam) |
-| redutor_compras_governamentais | percentual | 2027 a 2033; de 2034 em diante vale o de 2033 (LC 214, art. 472, II); sem linhas até a resolução do Senado (Q158-2) | revisão 34, documento 158, seção 3.6: percentual do redutor da compra governamental (LC 214, art. 472; Decreto 12.955, arts. 442, 443 e 601) |
+| redutor_compras_governamentais | percentual | 2027 a 2033; de 2034 em diante vale o de 2033 (LC 214, art. 472, II); 2027 **39,7** (Resolução do Senado 61/2026; revisão 93, documento 347); os outros anos esperam a resolução | revisão 34, documento 158, seção 3.6: percentual do redutor da compra governamental (LC 214, art. 472; Decreto 12.955, arts. 442, 443 e 601) |
 | fator_deducao_imobiliaria | fator | 2027 e 2028 1; 2029 0,9; 2030 0,8; 2031 0,7; 2032 0,6 | antigo fator da dedução imobiliária, art. 488, § 3º |
+| fator_bem_usado_ibs | fator | pelo ano da **compra**: 2028 1 (e os anteriores); 2029 0,9; 2030 0,8; 2031 0,7; 2032 0,6 | revisão 94, documento 351: LC 214, art. 406, § 4º |
 | reducao_cbs_transicao | pontos_percentuais | 2027 e 2028 0,1 | LC 214, art. 347; Decreto 12.955/2026, art. 585 (revisão 31, documento 157: o código era reducao_cbs_art_585 e prendia a regra à numeração do Decreto; a fórmula é (P menos t) vezes (1 menos r), leitura minha, Q157-C11) |
-| percentual_cbs_vigente e percentual_ibs_vigente | percentual | sem linhas; parâmetros ajustados ao longo do tempo (Q72-3) | substituem o antigo percentual único de IBS e CBS, que misturava dois tributos |
+| percentual_cbs_vigente e percentual_ibs_vigente | percentual | sem linhas; a CBS de 2027 e o IBS estão em Cad_Aliquota (anexo 69), para o valor ficar num lugar só | substituem o antigo percentual único de IBS e CBS, que misturava dois tributos |
 
-Carga inicial: datas únicas (sem ano; 18 linhas: cinco novas na revisão 12 e uma na revisão 15).
+Carga inicial: datas únicas (sem ano; 22 linhas: cinco novas na revisão 12, uma na revisão 15 e quatro na revisão 101). **As datas provisórias da virada mudam só por versão nova da linha.**
 
 | Parâmetro | Data | Situação | Hoje em |
 |---|---|---|---|
-| extincao_pis_cofins | 31/12/2026 | valor corrente; parâmetro (Alberto, 19/10/2026; se o governo prorrogar, versão nova da linha) | Cad_Regra_Utilizacao_Credito_Transicao.ID_Calendario_Extincao_Contribuicoes |
-| corte_regra_contribuicoes | 31/12/2026 | validado (art. 616 e art. 408 da LC 214) | Cad_Regra_Transicao_Contribuicoes.ID_Calendario_Corte |
+| extincao_pis_cofins | 28/02/2027 | provisório até o plenário do STF votar: acordo homologado em 21/12/2026 e comunicado da Receita e do Comitê Gestor de 24/12/2026 (revisão 101, documento 369); era 31/12/2026 | Cad_Regra_Utilizacao_Credito_Transicao.ID_Calendario_Extincao_Contribuicoes |
+| corte_regra_contribuicoes | 28/02/2027 | provisório, idem; a lei diz 31/12/2026 (art. 616 do Regulamento da CBS e art. 408 da LC 214) | Cad_Regra_Transicao_Contribuicoes.ID_Calendario_Corte |
 | inventario_estoque_cbs | 31/12/2026 | validado (art. 608, § 1º) | Cad_Regra_Utilizacao_Credito_Transicao.ID_Calendario_Inventario |
 | base_estoque_cbs | 01/01/2027 | validado (arts. 605 e 606) | Cad_Regra_Utilizacao_Credito_Transicao.ID_Calendario_Base_Estoque |
 | limite_apropriacao_estoque_cbs | 30/06/2027 | validado | Cad_Regra_Utilizacao_Credito_Transicao.ID_Calendario_Limite_Apropriacao |
@@ -492,14 +545,18 @@ Carga inicial: datas únicas (sem ano; 18 linhas: cinco novas na revisão 12 e u
 | limite_registro_locacao_nao_residencial | 31/12/2025 | validado (art. 487) | consultado pelo motor; descrição de Cad_Locacao_Opcao.Data_Registro_Cartorio |
 | inicio_cbs | 01/01/2026 | provisório (primeiro dia com alíquota no ERP: as alíquotas de teste de 2026 estão em Cad_Aliquota; a cobrança efetiva por ano fica em cobranca_efetiva; revisão 15, D-N231, Q74-2) | consultado pelo motor; nenhuma entidade aponta |
 | inicio_ibs | 01/01/2026 | provisório (idem; o aumento gradual do IBS segue no percentual por ano) | consultado pelo motor; nenhuma entidade aponta |
-| inicio_is | 01/01/2027 | provisório (LC 214/2025; as alíquotas dependem de lei ordinária, e sem alíquota o motor grava pendência de alíquota; revisão 15, D-N232, Q74-4) | consultado pelo motor; nenhuma entidade aponta |
+| inicio_is | 01/03/2027 | provisório (revisão 101, documento 369: era 01/01/2027; LC 214/2025; as alíquotas dependem de lei ordinária, e sem alíquota o motor grava pendência de alíquota; revisão 15, D-N232, Q74-4) | consultado pelo motor; nenhuma entidade aponta |
 | extincao_icms | 31/12/2032 | provisório (percentual_icms_iss_vigente zero em 2033; último dia, inclusive, Q74-1) | consultado pelo motor; nenhuma entidade aponta |
 | extincao_iss | 31/12/2032 | provisório (idem) | consultado pelo motor; nenhuma entidade aponta |
 | limite_assinatura_contrato_locacao | 16/01/2025 | validado (art. 463, § 1º, I, a, do Regulamento da CBS, conferido no texto do decreto) | consultado pelo motor; descrição de Cad_Locacao_Opcao.Data_Assinatura_Contrato |
+| inicio_cobranca_cbs | 01/03/2027 | provisório até o plenário do STF votar (revisão 101, documento 369) | consultado pelo motor; vale mais que a série anual cobranca_efetiva (VM1) |
+| inicio_cobranca_ibs | 01/03/2027 | provisório até o plenário do STF votar (revisão 101, documento 369) | idem |
+| fim_ipi_geral | 28/02/2027 | provisório até o plenário do STF votar (revisão 101, documento 369) | consultado pelo motor; depois dela o IPI só fica nos produtos ligados à Zona Franca |
+| fim_iof_seguros | 28/02/2027 | provisório até o plenário do STF votar (revisão 101, documento 369) | consultado pelo motor |
 
 corte_regra_contribuicoes e extincao_pis_cofins têm hoje o mesmo valor, mas são parâmetros distintos para poderem divergir se uma prorrogação separar os dois (Q61-12 respondida em 19/10/2026).
 
-Sem linha na carga: extincao_ipi. A fonte lida não traz data de extinção do IPI, que segue existindo, com alíquota zero a partir de 01/01/2027 para a maior parte dos produtos e proteção da Zona Franca de Manaus; a alíquota zero do IPI fica em Cad_Aliquota por NCM, com vigência, e o ERP trata o IPI como sem limite de data até o contador informar o contrário (revisão 15, D-N232, Q74-4). O início da CBS e do IBS é o primeiro dia com alíquota no ERP (01/01/2026, de teste), não o da cobrança efetiva, que vem de cobranca_efetiva por ano (D-N231, Q74-2): com 01/01/2027 o motor trataria as alíquotas de teste de 2026 como fora da janela do tributo. Convenção das datas de tributo (revisão 12, D-N203): início é o primeiro dia e extinção é o último dia, inclusive (Q74-1); PIS e Cofins seguem em um só parâmetro, extincao_pis_cofins, e um valor novo no domínio os separa se uma prorrogação exigir (Q74-5). Data_Inicio_Opcao de Cad_Regra_Imobiliaria não tem valor fixo no dicionário e fica sem parâmetro na carga.
+Sem linha na carga: extincao_ipi. A fonte lida não traz data de extinção do IPI, que segue existindo, com alíquota zero a partir de 01/03/2027 (revisão 101, documento 369; era 01/01/2027) para a maior parte dos produtos e proteção da Zona Franca de Manaus; a alíquota zero do IPI fica em Cad_Aliquota por NCM, com vigência, e o ERP trata o IPI como sem limite de data até o contador informar o contrário (revisão 15, D-N232, Q74-4). O início da CBS e do IBS é o primeiro dia com alíquota no ERP (01/01/2026, de teste), não o da cobrança efetiva, que vem de cobranca_efetiva por ano (D-N231, Q74-2): com 01/01/2027 o motor trataria as alíquotas de teste de 2026 como fora da janela do tributo. Convenção das datas de tributo (revisão 12, D-N203): início é o primeiro dia e extinção é o último dia, inclusive (Q74-1); PIS e Cofins seguem em um só parâmetro, extincao_pis_cofins, e um valor novo no domínio os separa se uma prorrogação exigir (Q74-5). Data_Inicio_Opcao de Cad_Regra_Imobiliaria não tem valor fixo no dicionário e fica sem parâmetro na carga.
 
 Convivência: a regra com linha configurável aponta por chave estrangeira; quem só calcula no motor consulta pelo parâmetro e pela data. Os movimentos guardam cópia congelada (Mov_Estoque_Abertura_Cbs.Data_Base e Data_Inventario, Mov_Empreendimento_Deducao.Fator_Aplicado). A Cad_Calendario_Transicao precisa estar carregada antes das regras que apontam para ela; no DDL isso é só a ordem de criação das tabelas.
 
@@ -566,7 +623,7 @@ de \"nunca editar um evento\" já usado em todo o dicionário.*
 | **Valor_St_Retido** | *número, opcional* | Adicionado nesta revisão (2) --- o valor do imposto retido por substituição tributária nesta operação. |
 | **Gera_Credito** | *booleano* | Se este valor é elegível a virar crédito de quem compra (seção 4) --- falso por padrão para Imposto Seletivo (seção 5), para tributos sobre rendimento financeiro (seção 12) e para a parcela específica por unidade de combustíveis (vedação legal de crédito na distribuição/revenda); verdadeiro por padrão para CBS/IBS ad valorem numa nota de entrada, respeitando a não-cumulatividade plena. |
 | **Credito_Vedado_Adquirente** | *booleano, opcional* | Adicionado nesta revisão (9), a pedido de Alberto, pelo regime específico de hotelaria (seção 7): DIFERENTE de Gera_Credito, que decide se a operação, do lado de quem apura, produz um crédito escriturável --- este campo controla se esse crédito, ainda que gerado, pode ser REPASSADO/aproveitado pelo ADQUIRENTE. Revisão 27 (documento 148, Q148-1 a Q148-3): a vedação vale para QUALQUER adquirente dos serviços de hotelaria (LC 214, art. 283) e dos itens de alimentação e bebida do regime de bares e restaurantes (art. 276); a hospedagem de funcionário paga por pessoa jurídica é só um exemplo, não o limite. O usuário não digita: o Motor de Regras preenche pelo enquadramento do item (verdadeiro nos itens de hotelaria, parque e alimentação e bebida desse regime; falso nos que ficam no regime geral, como frigobar industrializado, bebida alcoólica e refeição por contrato). Na compra de fornecedor com Tipo_Regime_Especifico = sociedade_anonima_futebol, o campo também fica verdadeiro, salvo na aquisição de direitos desportivos (arts. 427; Natureza_Aquisicao_Saf); verdadeiro aciona a tag de \"crédito vedado/indisponível para o adquirente\" no XML do documento fiscal de saída. Falso/vazio no caso comum, em que o crédito gerado segue disponível para quem compra. |
-| **Natureza_Aquisicao_Saf** | *enumeração {direito_desportivo, luvas, outra}, opcional* | Revisão 27 (documento 147, Q147-5, e documento 149, R16): preenchido só na empresa com Sujeita_Tef_Saf e só em item de nota de entrada. Com a marca, Gera_Credito só vale quando o valor é direito_desportivo (a aquisição de direitos desportivos de atleta com documento fiscal, art. 426 do Decreto 12.955); qualquer outro valor, ou vazio, grava Gera_Credito falso (luvas pagas ao atleta não geram crédito). Sem documento fiscal, Gera_Credito é falso e o ERP avisa, mesmo que o usuário escolha direito_desportivo. No ERP do comprador da SAF, a exceção da vedação de crédito é a mesma natureza (art. 427). |
+| **Natureza_Aquisicao_Saf** | *enumeração {direito_desportivo, luvas, outra}, opcional* | Revisão 27 (documento 147, Q147-5, e documento 149, R16): preenchido só na empresa com Sujeita_Tef_Saf e só em item de nota de entrada. Com a marca, Gera_Credito só vale quando o valor é direito_desportivo (a aquisição de direitos desportivos de atleta com documento fiscal, art. 426 do Decreto 12.955); qualquer outro valor, ou vazio, grava Gera_Credito falso (luvas pagas ao atleta não geram crédito). Sem documento fiscal, Gera_Credito é falso e o ERP avisa, mesmo que o usuário escolha direito_desportivo. No ERP do comprador da SAF, a exceção da vedação de crédito é a mesma natureza (art. 427). Revisão 93 (documento 347): o crédito vale também para o **IBS**, pela alíquota da operação (LC 214, art. 293, § 5º; Resolução CGIBS 6, art. 426). |
 | **Observacao** | *texto, opcional* | --- |
 | **ID_Estado_Destino** | *referência (Cad_Estado, opcional)* | Adicionado na revisão 15 (Bloco 2). UF de destino do DIFAL e do FCP de destino. |
 | **ID_Estado_Devedor** | *referência (Cad_Estado, opcional)* | Novo na revisão 3 (documento 42). UF devedora do ICMS (ICMSOutraUF): a apuração estadual é por UF e o grupo do CT-e não traz a UF; gravada na emissão (UF de início da prestação). |
@@ -698,7 +755,7 @@ livre.*
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Credito** | *identificador* | --- |
 | **ID_Imposto** | *referência (Cad_Imposto, Fase 0)* | Adicionado nesta revisão, a pedido de Alberto --- decide se este crédito é de icms, pis, cofins, cbs ou ibs, todos com o mesmo ciclo de vida abaixo. Revisão 13: aponta para Cad_Imposto, o catálogo único de tributos da Fase 0 --- antes apontava para o domínio tipo_tributo de Cad_Classe_Sistema, aposentado (eram dois catálogos do mesmo dado). |
-| **Origem** | *enumeração {apuracao_automatica, cadastro_manual, evento_dfe, subvencao_investimento, estoque_abertura, transicao_cbs, ajuste_operacao, restabelecimento, transferencia_icms_recebida, presumido_zfm_alc, servico_financeiro_tomador, beneficio_empregado, presumido_automotivo, credito_financeiro_mover, migracao}* | Alterado na revisão 3 (documento 44). Decide quais campos são preenchidos: ID_Apuracao_Origem/ID_Baixa_Origem (apuracao_automatica), Descricao_Origem/Data_Registro (cadastro_manual) ou a origem em Mov_Subvencao_Investimento_Periodo (subvencao_investimento, doc 46). Os campos novos do doc 44 são acrescentados pelo agente 44. Revisão 7 (documento 61, D-N156): transicao_cbs é o crédito presumido de CBS da transição (devolução, cota do ativo imobilizado e estoque de abertura da CBS); ID_Natureza_Saldo diz qual. Revisão 31 (documento 157, seção 4.6): ajuste_operacao é o crédito que o fornecedor apropria no ajuste; restabelecimento é o crédito de volta com a data original. Revisão 32 (documento 175, seção 4.2): transferencia_icms_recebida é o crédito de ICMS recebido em transferência (CRED_RECEB do 1200). Revisão 34 (documento 158, seção 5.5; D-N478): presumido_zfm_alc é o crédito presumido de CBS e de IBS da Zona Franca de Manaus e das áreas de livre comércio (`Mov_Credito_Presumido_Zfm.ID_Credito`). Revisão 38 (documento 200, seção 5.3, Q200-7 e Q200-8; D-N533 e D-N534): servico_financeiro_tomador é o crédito de CBS de quem compra o serviço financeiro de fornecedor em regime específico (empréstimo, título de dívida, desconto, arrendamento, tarifa); beneficio_empregado é o crédito do plano de saúde dos empregados. O crédito usa o mesmo ciclo de estados; a memória de cálculo está em Mov_Credito_Servico_Regime_Especifico e Mov_Rh_Beneficio_Credito_Cbs. Revisão 39 (documento 202, seção 5.3, Q202-4; D-N541): presumido_automotivo é o crédito presumido de CBS do regime automotivo (LC 214, arts. 309 a 315; Decreto 12.955, arts. 518 a 527). Usa o mesmo ciclo de estados; não tem prazo de utilização na lei, então Data_Limite_Utilizacao fica vazia; a memória de cálculo está em Mov_Credito_Automotivo_Apuracao. O crédito não pode ser ressarcido nem transferido a outro estabelecimento (art. 523, § 1º). Revisão 40 (documento 206, seção 5.6, Q206-4; D-N548): credito_financeiro_mover é o crédito de CSLL do Programa Mover (Lei 14.902, art. 17), no mesmo ciclo de estados dos demais; a compensação ou o ressarcimento passa por Mov_Perdcomp; não tem prazo de utilização na lei, então Data_Limite_Utilizacao fica vazia. **Revisão 78 (documento 298; D-N828):** migracao é o **saldo de crédito** (PIS e Cofins, ICMS, CIAP) trazido do sistema anterior na data de corte, com o valor e a data; o que cada saldo significa na norma é matéria do contador (C384 do documento 188). |
+| **Origem** | *enumeração {apuracao_automatica, cadastro_manual, evento_dfe, subvencao_investimento, estoque_abertura, transicao_cbs, ajuste_operacao, restabelecimento, transferencia_icms_recebida, presumido_zfm_alc, servico_financeiro_tomador, beneficio_empregado, presumido_automotivo, credito_financeiro_mover, migracao, ibs_combustivel_deduzido}* | Alterado na revisão 3 (documento 44). Decide quais campos são preenchidos: ID_Apuracao_Origem/ID_Baixa_Origem (apuracao_automatica), Descricao_Origem/Data_Registro (cadastro_manual) ou a origem em Mov_Subvencao_Investimento_Periodo (subvencao_investimento, doc 46). Os campos novos do doc 44 são acrescentados pelo agente 44. Revisão 7 (documento 61, D-N156): transicao_cbs é o crédito presumido de CBS da transição (devolução, cota do ativo imobilizado e estoque de abertura da CBS); ID_Natureza_Saldo diz qual. Revisão 31 (documento 157, seção 4.6): ajuste_operacao é o crédito que o fornecedor apropria no ajuste; restabelecimento é o crédito de volta com a data original. Revisão 32 (documento 175, seção 4.2): transferencia_icms_recebida é o crédito de ICMS recebido em transferência (CRED_RECEB do 1200). Revisão 34 (documento 158, seção 5.5; D-N478): presumido_zfm_alc é o crédito presumido de CBS e de IBS da Zona Franca de Manaus e das áreas de livre comércio (`Mov_Credito_Presumido_Zfm.ID_Credito`). Revisão 38 (documento 200, seção 5.3, Q200-7 e Q200-8; D-N533 e D-N534): servico_financeiro_tomador é o crédito de CBS de quem compra o serviço financeiro de fornecedor em regime específico (empréstimo, título de dívida, desconto, arrendamento, tarifa); beneficio_empregado é o crédito do plano de saúde dos empregados. O crédito usa o mesmo ciclo de estados; a memória de cálculo está em Mov_Credito_Servico_Regime_Especifico e Mov_Rh_Beneficio_Credito_Cbs. Revisão 39 (documento 202, seção 5.3, Q202-4; D-N541): presumido_automotivo é o crédito presumido de CBS do regime automotivo (LC 214, arts. 309 a 315; Decreto 12.955, arts. 518 a 527). Usa o mesmo ciclo de estados; não tem prazo de utilização na lei, então Data_Limite_Utilizacao fica vazia; a memória de cálculo está em Mov_Credito_Automotivo_Apuracao. O crédito não pode ser ressarcido nem transferido a outro estabelecimento (art. 523, § 1º). Revisão 40 (documento 206, seção 5.6, Q206-4; D-N548): credito_financeiro_mover é o crédito de CSLL do Programa Mover (Lei 14.902, art. 17), no mesmo ciclo de estados dos demais; a compensação ou o ressarcimento passa por Mov_Perdcomp; não tem prazo de utilização na lei, então Data_Limite_Utilizacao fica vazia. **Revisão 78 (documento 298; D-N828):** migracao é o **saldo de crédito** (PIS e Cofins, ICMS, CIAP) trazido do sistema anterior na data de corte, com o valor e a data; o que cada saldo significa na norma é matéria do contador (C384 do documento 188). Revisão 86 (documento 328; D-N897: MG1): o saldo de origem `migracao` entra **pelo caminho do cadastro manual** (`cadastro_manual`), com as **mesmas validações**; a recusa vira `erro` do item da migração. O que cada saldo **significa** na norma continua sendo matéria do contador (C384). Revisão 93 (documento 347): ibs_combustivel_deduzido: o IBS de 0,1% dos combustíveis em 2027 e 2028, que o contribuinte deduz da CBS (LC 214, art. 347, § 2º). |
 | **ID_Apuracao_Origem** | *referência (Mov_Apuracao_Tributo_Item, seção 3, opcional)* | Preenchido só quando Origem=apuracao_automatica --- a linha de apuração de uma nota de entrada com Gera_Credito=verdadeiro que deu origem a este crédito. |
 | **ID_Baixa_Origem** | *referência (Mov_Titulo_Baixa, Contas a Pagar/Receber, opcional)* | Preenchido só quando Origem=apuracao_automatica --- o crédito nasce vinculado ao efetivo RECEBIMENTO/liquidação financeira dos valores, não à simples emissão da nota fiscal de entrada. É esta baixa que dispara Status=escriturado automaticamente, sem depender de a operação ter passado por split payment (seção 10). |
 | **Descricao_Origem** | *texto, opcional* | Adicionado nesta revisão (3) --- preenchido só quando Origem=cadastro_manual: a justificativa do crédito (saldo credor de ICMS/PIS-COFINS remanescente da transição para o IBS/CBS, decisão administrativa/judicial, entre outros). |
@@ -1030,20 +1087,23 @@ documento.
 *Vigência: sim --- a lista de documentos de uma classificação pode mudar
 por nota técnica.*
 
+*Único: (ID_Cclasstrib, ID_Tipo_Documento_Fiscal, Vigencia_Inicio).*
+
   ------------------------------ ------------------------ ----------------------------------------
   **Campo**                      **Tipo lógico**          **Descrição / regra**
 
-  **ID_Cclasstrib**              *referência              ---
-                                 (Cad_Cclasstrib) ---     
-                                 chave primária           
-                                 (composta)*              
+  **ID_Cclasstrib_Documento**    *identificador*          Revisão 89 (documento 334; D-N911:
+                                                          Q334-1): chave primária própria. Antes a
+                                                          chave era só a pessoa ou o par, e o
+                                                          banco recusava a segunda versão.
+
+  **ID_Cclasstrib**              *referência              A classificação tributária.
+                                 (Cad_Cclasstrib)*
 
   **ID_Tipo_Documento_Fiscal**   *referência              ---
-                                 (Cad_Classe_Sistema,     
-                                 Fase 0, domínio =        
-                                 tipo_documento_fiscal)   
-                                 --- chave primária       
-                                 (composta)*              
+                                 (Cad_Classe_Sistema,
+                                 Fase 0, domínio =
+                                 tipo_documento_fiscal)*
 
   **Vigencia_Inicio**            *data*                   Primeiro dia em que esta versão vale.
 
@@ -1071,6 +1131,8 @@ anexo da NFS-e --- o próprio anexo é descrito como trabalho em
 desenvolvimento, por isso a estrutura é só de consulta e sugestão.
 
 *Vigência: sim --- a Receita ainda revisa a tabela.*
+
+*Único: (ID_Servico_Tributacao, ID_NBS, ID_Cclasstrib, ID_Indicador_Operacao, ID_Atividade_Simples, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1158,8 +1220,8 @@ continua sinalizado, mas cada um com sua PRÓPRIA mecânica: combustíveis
 já ganharam campo estrutural na revisão 2 (seção 3); serviços
 financeiros e planos de saúde ganharam mecânica própria via DeRE
 (revisão 8, seção 7); hotelaria/turismo detalhado nesta revisão (9),
-logo abaixo; imobiliário permanece FORA DO ESCOPO, gancho explícito, e
-só entra se Alberto confirmar que a Mlegate ou algum de seus clientes
+logo abaixo; imobiliário ficou de fora aqui e foi feito depois (revisões 12 e 110; arquivo 23); na época,
+só entraria se Alberto confirmar que a Mlegate ou algum de seus clientes
 atua nesse setor.*
 
 Simples Nacional --- detalhado nesta revisão (4), a pedido de Alberto
@@ -1182,9 +1244,10 @@ Cad_Participante_Regime_Ibs_Cbs
 A opção de um participante optante do Simples Nacional entre o regime
 unificado (padrão) e o híbrido (apuração de IBS/CBS fora do DAS) ---
 vigência própria porque a pesquisa confirmou que a opção é SEMESTRAL,
-por CNPJ, não uma escolha única e permanente: janela de 1-30/set/2026
-vale para o 1º semestre de 2027; nova janela em 1-31/mar/2027 vale para
-o 2º semestre de 2027, e assim sucessivamente. SUBSTITUI o campo
+por CNPJ, não uma escolha única e permanente. Revisão 101 (documento
+370): os prazos ficam em Cad_Simples_Janela_Opcao; o do 1º semestre de
+2027 foi de 01/09 a 30/10/2026, e o do 2º vai de 01/03 a 31/03/2027.
+SUBSTITUI o campo
 Opcao_Regime_Regular_Ibs_Cbs (booleano simples) que a Fase 0 revisão 23
 havia adicionado a Cad_Participante --- aquele campo não é suficiente
 para capturar semestre de vigência, cancelamento e trava de retorno (ver
@@ -1195,6 +1258,8 @@ próximo \"consolidar\".
 estiver no regime híbrido; ausência de linha para um semestre implica
 regime unificado naquele período.*
 
+*Único: (ID_Participante, Vigencia_Inicio) quando Data_Cancelamento vazio.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Regime** | *identificador* | --- |
@@ -1204,7 +1269,7 @@ regime unificado naquele período.*
 | **Data_Opcao** | *data* | Quando a opção foi exercida, dentro da janela do semestre-calendário anterior ao de vigência (ex.: opção em set/2026 para vigência no 1º semestre de 2027). |
 | **Data_Cancelamento** | *data, opcional* | Preenchida se o participante cancelar a opção híbrida antes do prazo-limite do semestre (irrevogável depois disso, segundo a pesquisa). |
 | **Bloqueado_Retorno_Ate** | *data, opcional* | Preenchida quando o participante, no regime híbrido, toma crédito de bem de capital --- pesquisa encontrou trava de 2 anos sem poder retornar ao regime unificado a partir desse evento. Revisão 9 (documento 67, D-N176): também recebe o último dia do ano seguinte ao do ressarcimento de CBS, pelo art. 41, § 5º do Regulamento da CBS (Motivo_Bloqueio_Retorno). |
-| **Motivo_Bloqueio_Retorno** | *enumeração {credito_bem_capital, ressarcimento_art_41_par_5}, opcional* | Novo na revisão 9 (documento 67, D-N176). Motivo do bloqueio de Bloqueado_Retorno_Ate: crédito de bem de capital no regime híbrido, ou ressarcimento de CBS recebido no ano-calendário corrente ou no anterior, que impede o optante do Simples de sair do regime regular (art. 41, § 5º do Regulamento da CBS). |
+| **Motivo_Bloqueio_Retorno** | *enumeração {credito_bem_capital, ressarcimento_art_41_par_5}, opcional* | Novo na revisão 9 (documento 67, D-N176). Motivo do bloqueio de Bloqueado_Retorno_Ate: crédito de bem de capital no regime híbrido, ou ressarcimento de CBS recebido no ano-calendário corrente ou no anterior, que impede o optante do Simples de sair do regime regular (art. 41, § 5º do Regulamento da CBS). Revisão 95 (documento 353): basta o ressarcimento de **um** dos dois tributos, CBS ou IBS, e vale também para quem ainda vai optar pelo Simples. |
 | **Tipo_Evento** | *enumeração {opcao, renuncia, inclusao_administrativa, inclusao_judicial}* | Novo na revisão 3 (documento 35). Evento do histórico da solicitação no portal. |
 | **Origem** | *enumeração {contribuinte, oficio}* | Novo na revisão 3 (documento 35). Quem originou o evento: o contribuinte ou a administração de ofício. |
 | **Data_Fato_Motivador** | *data, opcional* | Novo na revisão 3 (documento 35). Data do fato motivador, nas inclusões por processo administrativo ou judicial. |
@@ -1225,7 +1290,9 @@ LIMITADO ao valor de IBS/CBS efetivamente embutido no DAS do fornecedor
 a alíquota cheia do regime regular; o Motor de Regras consulta
 Cad_Participante_Regime_Ibs_Cbs do FORNECEDOR (não do comprador) no
 período da operação para decidir se aplica essa alíquota reduzida ou a
-cheia. No regime HÍBRIDO essa limitação desaparece --- o fornecedor gera
+cheia. Revisão 93 (documento 347): o crédito é o da **alíquota que o
+fornecedor informa na nota** (LC 214, art. 47, § 9º, II; LC 123, art. 23,
+§§ 1º-A e 2º); sem ela, o ERP não calcula e avisa. No regime HÍBRIDO essa limitação desaparece --- o fornecedor gera
 crédito integral, como qualquer participante do regime regular. Sem
 estrutura nova: é regra de negócio sobre Aliquota_Efetiva, já um
 resultado do Motor de Regras, não um campo digitado.*
@@ -1266,6 +1333,8 @@ vez.
 
 *Vigência: sim --- reenviado (nova linha) quando o(s) regime(s) do
 participante muda(m).*
+
+*Único: (ID_Participante, Tipo_Regime_Especifico, Vigencia_Inicio); (ID_Participante, Vigencia_Inicio) quando Papel igual a principal.*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1343,6 +1412,8 @@ desmembramento de vigência já usado no resto do dicionário (ex.:
 Cad_Participante_Inscricao separado de Cad_Participante).
 
 *Vigência: sim --- o próprio par Vigencia_Inicio/Vigencia_Fim.*
+
+*Único: (ID_Conta_Contabil, Vigencia_Inicio).*
 
   ----------------------- ---------------------- ----------------------------------------
   **Campo**               **Tipo lógico**        **Descrição / regra**
@@ -1427,6 +1498,8 @@ Cad_Calendario_Transicao, parâmetro percentual_credito_zfm).
 
 *Vigência: sim --- o redutor pode ser atualizado por lei; a linha
 anterior encerra vigência, nunca é sobrescrita.*
+
+*Único: (Tipo_Regime_Especifico, ID_Cod_Trib, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1516,7 +1589,9 @@ funcionário paga por pessoa jurídica é só um exemplo, não o limite
 precisa carregar essa tag; o Motor de Regras preenche o campo pelo
 enquadramento do item. O pacote fechado (revisão 27) vale para o que a
 diária inclui: estacionamento, lavanderia e limpeza adicional (Decreto
-12.955, art. 409) e a alimentação incluída no preço, que não é item da
+12.955, art. 409). Cobrados à parte, a lavanderia e o estacionamento vão
+ao regime geral (revisão 93, documento 347; leitura minha da LC 214, art.
+278, e o cadastro do item continua mandando). Entra também a alimentação incluída no preço, que não é item da
 nota e não tem rateio (o consumo é custo da diária, movimento de
 estoque consumo_servico). A alimentação e a bebida cobradas à parte
 saem do pacote e seguem o regime de bares e restaurantes em item
@@ -1807,7 +1882,7 @@ simultaneamente.
 | **ID_Retencao** | *identificador* | --- |
 | **ID_Baixa** | *referência (Mov_Titulo_Baixa, Contas a Pagar/Receber)* | Ampliado nesta revisão (2) --- antes só cobria baixa de título a pagar; agora referencia a baixa de qualquer Tipo (pagar ou receber). Revisão 23 (D-N358, documento 114, Q114-4, respondida por Alberto em 26/10/2026): o título a pagar com retenção na fonte é retido **também na baixa de tipo encontro**, como em qualquer pagamento (a baixa de encontro é uma Mov_Titulo_Baixa). De onde sai o valor retido, já que não há dinheiro na baixa (Valor_Financeiro é zero), e se a compensação é fato gerador da retenção são pontos do **contador**, ainda sem resposta (documento 38, seção 2.2); o ERP não calcula nem decide isso por conta própria. |
 | **ID_Participante** | *referência (Cad_Participante, Fase 0)* | Adicionado nesta revisão, a pedido de Alberto: o controle de retenção tem que ser sempre por participante --- independente de o tributo retido ser IBS/CBS ou IR/CSLL (mesmo domínio ID_Tipo_Retencao, mesmo tratamento). Gravado direto aqui, e não só derivável via ID_Baixa → Mov_Titulo → participante, para permitir consulta agregada de retenção por participante e por tipo, num único filtro --- necessária tanto para acompanhar o crédito compensável (Considerada_Antecipacao) quanto para bater com as obrigações acessórias organizadas por participante (DIRF, Reinf --- seção 16). |
-| **Tipo** | *enumeração {retido_por_mlegate, retido_pelo_cliente}* | Adicionado nesta revisão (2): \"retido_por_mlegate\" é a retenção que a própria Mlegate aplica ao pagar um fornecedor (Mov_Titulo_Baixa.Tipo=pagar) --- a Mlegate é quem recolhe essa obrigação ao fisco. \"retido_pelo_cliente\" é a retenção que o cliente aplica ao pagar a Mlegate (Mov_Titulo_Baixa.Tipo=receber) --- a Mlegate recebe o valor líquido, e quem recolhe é o cliente (órgão público/sociedade de economia mista), conforme IN RFB 1.234/2012. |
+| **Tipo** | *enumeração {retido_por_mlegate, retido_pelo_cliente}* | Adicionado nesta revisão (2): \"retido_por_mlegate\" é a retenção que a própria Mlegate aplica ao pagar um fornecedor (Mov_Titulo.Tipo=pagar) --- a Mlegate é quem recolhe essa obrigação ao fisco. \"retido_pelo_cliente\" é a retenção que o cliente aplica ao pagar a Mlegate (Mov_Titulo.Tipo=receber) --- a Mlegate recebe o valor líquido, e quem recolhe é o cliente (órgão público/sociedade de economia mista), conforme IN RFB 1.234/2012. |
 | **ID_Tipo_Retencao** | *referência (Cad_Classe_Sistema, domínio = tipo_retencao_pagamento)* | Mesmo domínio aberto (Fase 0) para os dois sentidos e para qualquer tributo: {irrf, inss, iss_retido, pis_cofins_csll_retido, ibs_retido, cbs_retido, outro} --- confirmado por Alberto que o controle (via ID_Participante, acima) precisa ser uniforme entre eles, sem tratamento especial por tributo. \"ibs_retido\"/\"cbs_retido\" incluídos por precaução --- a reforma prevê hipóteses de retenção na fonte de IBS/CBS, ainda em regulamentação. |
 | **Valor_Retido** | *número* | --- |
 | **Considerada_Antecipacao** | *booleano* | Adicionado nesta revisão (2): verdadeiro quando Tipo=retido_pelo_cliente --- conforme a IN 1.234/2012, é antecipação do tributo devido pela Mlegate, compensável no período; falso/não aplicável quando Tipo=retido_por_mlegate, já que ali a Mlegate é quem recolhe a obrigação de terceiro, não uma antecipação própria. |
@@ -1921,7 +1996,9 @@ Cad_Banda_Aging (Tesouraria, seção 7) permanece cadastro único e
 genérico por empresa/usuário, como já estava desenhado --- não é gancho
 pendente, é decisão final: a mesma banda de aging vale para qualquer
 tipo de nota fiscal/produto/serviço. O lançamento de PECLD em si
-(Origem_Tipo=provisao_devedor_duvidoso, já descrito acima) segue
+(Origem_Tipo=provisao_devedor_duvidoso, já descrito acima; na revisão
+102 vale para a empresa sem método em Cad_Perda_Esperada_Regra, Q371-1)
+segue
 disparado pelo saldo cheio do título, qualquer que seja a banda que o
 classificou como duvidoso.*
 
@@ -2001,9 +2078,12 @@ toda vez que a RFB publica uma nova edição da tabela oficial.
 
 *Vigência: sim --- revisão 19 (D-N338, Q91-5): o plano inteiro tem janela de vigência própria; uma nova edição de leiaute vira um novo Cad_Plano_Referencial, populado do zero (novo upload), nunca uma edição do anterior, e a vigência anterior termina um dia antes do início da nova (D-N328); a vigência de cada conta dentro do plano vive em Cad_Plano_Referencial_Conta, abaixo.*
 
+*Único: (Codigo_Plano, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Plano_Referencial** | *identificador* | --- |
+| **Codigo_Plano** | *código (20)* | Revisão 89 (documento 334; D-N911: Q334-3): o código estável do plano, o mesmo de uma edição para a outra: a primeira aba da planilha oficial que o traz (L100A, L100B, P150B). São 18 planos no leiaute 12, e sem este campo nada distinguia, por exemplo, os 8 da RFB. |
 | **Orgao_Regulador** | *enumeração {rfb, bacen, susep, previc, tse, outro}* | Domínio aberto --- RFB (empresas em geral), BACEN/COSIF (instituições financeiras), SUSEP (seguradoras/entidades abertas de previdência), PREVIC (entidades FECHADAS de previdência complementar), TSE (partidos políticos). Revisão 18 (D-N327): o segmento saiu do plano, porque o mesmo plano serve a segmentos e formas de tributação diferentes (o plano 02 serve às financeiras no lucro real e no presumido e à associação de poupança e empréstimo; o 03, às seguradoras e à previdência aberta sem fins lucrativos; o 05, às financeiras no lucro real e no presumido). O segmento de cada plano está nas abas de Cad_Ecf_Tabela_Dinamica que apontam para ele; sem plano duplicado. Revisão 19 (D-N338, Q91-5, Alberto, 21/10/2026): o plano tem vigência própria (uma para o plano inteiro) e as contas dentro do plano têm outra (Cad_Plano_Referencial_Conta); a validade do plano continua ligada à versão do leiaute da aba, mas o plano guarda a sua janela. |
 | **Leiaute_Sped** | *texto* | Ex.: \"Leiaute 12\" --- identifica a qual leiaute do SPED ECD esta edição da tabela corresponde; a RFB publica uma edição por leiaute, não por ano-calendário. |
 | **Descricao** | *texto, opcional* | --- |
@@ -2042,7 +2122,7 @@ código, mesmo padrão já usado para código externo oficial
 | **Nivel** | *número* | Revisão 17 (D-N321): o nível da conta na hierarquia do plano, como publicado. |
 | **Orientacoes** | *texto, opcional* | Revisão 17 (D-N321): o texto de orientação publicado para a conta. |
 | **Vigencia_Inicio** | *data* | Quando este código passou a existir na tabela oficial. |
-| **Vigencia_Fim** | *data* | Preenchida quando a RFB descontinua ou substitui este código numa edição posterior --- é o ponto que Alberto pediu para confirmar no manual; sem isso, o mapeamento de uma conta (abaixo) poderia continuar apontando para um código já extinto, o mesmo erro que o PVA rejeita na transmissão real da ECD. Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Vigencia_Fim** | *data* | Recebe a data real quando a RFB descontinua ou substitui este código numa edição posterior --- é o ponto que Alberto pediu para confirmar no manual; sem isso, o mapeamento de uma conta (abaixo) poderia continuar apontando para um código já extinto, o mesmo erro que o PVA rejeita na transmissão real da ECD. Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 *Revisão 17 --- campos novos: Tipo_Conta, Nivel, Orientacoes.*
@@ -2062,6 +2142,8 @@ interno).
 
 *Vigência: sim --- Vigencia_Inicio/Vigencia_Fim próprios do mapeamento,
 independentes da vigência do código referencial (acima).*
+
+*Único: (ID_Conta_Contabil, ID_Empresa, ID_Valor_Centro_Custo, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -2115,12 +2197,25 @@ para o outro.*
   **Tipo_Demonstrativo**                  *enumeração              Domínio aberto --- cobre também
                                           {balanco_patrimonial,    demonstrações que a Mlegate queira
                                           dre, dmpl, dfc, dva,     montar além das quatro mais comuns.
-                                          outro}*                  
+                                          outro,                   Revisão 98 (documento 363): os do setor
+                                          balanco_orcamentario,    público.
+                                          balanco_financeiro, dvp,
+                                          relatorio_fiscal}*
 
   **Finalidade**                          *enumeração              \"fiscal_sped\" é a estrutura usada para
-                                          {fiscal_sped,            gerar I052/Bloco J; \"gerencial\" é de
-                                          gerencial}*              uso interno, sem obrigação de bater com
-                                                                   o leiaute oficial.
+                                          {fiscal_sped, gerencial, gerar I052/Bloco J; \"gerencial\" é de
+                                          setor_publico}*          uso interno, sem obrigação de bater com
+                                                                   o leiaute oficial. Revisão 98 (documento
+                                                                   363): setor_publico: o modelo oficial do
+                                                                   MCASP, do MDF ou da DCA.
+
+  **Conjunto_Norma**                      *enumeração              Revisão 101 (documento 370): a que norma
+                                          {cpc_completo,           contábil este modelo atende. Vazio no
+                                          cpc_52_reduzido,         gerencial.
+                                          pme_1000, pequena_1001,
+                                          micro_1002, cosif,
+                                          setor_publico, outro},
+                                          opcional*
 
   **Escopo**                              *enumeração {empresa,    Decide se esta estrutura é de uma
                                           grupo_societario}*       empresa individual ou do grupo
@@ -2159,6 +2254,8 @@ Cad_Estrutura_Demonstrativo vigente, não editando linhas de uma
 estrutura já em uso; a vigência vive no cabeçalho, acima, não linha a
 linha.*
 
+*Único: (ID_Estrutura_Demonstrativo, Codigo).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Linha** | *identificador* | --- |
@@ -2170,9 +2267,12 @@ linha.*
 | **Ordem** | *número* | Ordem de exibição dentro do mesmo nível/pai --- equivalente a NU_ORDEM (DRE) e à ordem implícita do Balanço/DMPL. |
 | **Tipo_Linha** | *enumeração {totalizador, detalhe}* | \"totalizador\" soma as linhas-filhas (equivalente a IND_COD_AGL=T); \"detalhe\" é uma linha lançável, que recebe mapeamento de conta contábil, abaixo (equivalente a IND_COD_AGL=D). |
 | **Sinal** | *enumeração {soma, subtrai}* | Como esta linha entra no totalizador do nível acima --- ex.: \"Deduções da Receita\" tem Sinal=subtrai dentro do totalizador \"Receita Líquida\". |
-| **Referencia_Nota_Explicativa** | *código (até 12), opcional* | Revisão 34 (documento 183, seção 4.1; D-N495): Revisão 34 (documento 183, seção 4.1): `NOTA_EXP_REF` do J100, J150 e J210. |
+| **Categoria_Resultado** | *enumeração {operacional, investimento, financiamento, tributos_lucro, descontinuadas}, opcional* | Revisão 101 (documento 370): a categoria da DRE (CPC 51, item 47). Obrigatória na DRE de quem usa o CPC completo a partir de 2027. |
+| **Subtotal_Oficial** | *enumeração {lucro_bruto, lucro_operacional, lucro_antes_depreciacao_perdas, lucro_antes_financiamento_tributos, lucro_antes_tributos, lucro_operacoes_continuadas, lucro_liquido}, opcional* | Revisão 101 (documento 370): marca o subtotal da norma (CPC 51, itens 69 e 118). Só em linha totalizadora. |
 
 *Revisão 34 --- campos novos: Referencia_Nota_Explicativa.*
+
+*Revisão 114 (documento 408): saiu Referencia_Nota_Explicativa. O número da nota muda a cada ano; ele passa a vir de `Mov_Nota_Explicativa_Referencia`, que gera o NOTA_EXP_REF do J100, do J150 e do J210.*
 
 Cad_Estrutura_Demonstrativo_Linha_Conta
 
@@ -2511,6 +2611,8 @@ Mov_Lancamento_Consolidacao, abaixo.
 conta pode deixar de ser intercompany (ex.: a contraparte sai do grupo)
 sem deixar de existir no plano de contas.*
 
+*Único: (ID_Conta_Contabil, ID_Empresa, Vigencia_Inicio).*
+
   ---------------------------- ---------------------- ----------------------------------------
   **Campo**                    **Tipo lógico**        **Descrição / regra**
 
@@ -2638,6 +2740,8 @@ com sua própria janela de vigência.
 *Vigência: sim --- o próprio par Vigencia_Inicio/Vigencia_Fim é a
 vigência deste cadastro.*
 
+*Único: (Codigo, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Obrigacao** | *identificador* | --- |
@@ -2720,9 +2824,10 @@ mudar com data.*
 | **ID_Segmento_Plano_Referencial** | *referência (Cad_Classe_Sistema, domínio = segmento_plano_referencial)* | Revisão 18 (D-N327 e D-N330): o segmento da empresa para escolher o plano referencial da ECF (D-N327). Obrigatório para toda empresa, inclusive a que não entrega a ECF (Simples Nacional, MEI), com o padrão PJ em geral na criação da empresa para o cadastro não travar (D-N330). Segue a regra do manual (registro 0010): qualificação da pessoa jurídica 01 PJ em geral, 02 componente do sistema financeiro, 03 seguradoras, de capitalização ou entidade aberta de previdência complementar, 04 SAF; para imunes e isentas vale o tipo da entidade (0010.TIP_ENT): 11 associação de poupança e empréstimo, 12 previdência aberta sem fins lucrativos, 06 previdência fechada, 15 partidos políticos e os demais tipos, imunes e isentas em geral. Como o perfil tem vigência, o segmento muda no tempo e a ECF usa o do período da escrituração. Não é o ID_Segmento_Csll: o domínio é outro. |
 | **ID_Forma_Tributacao_Ecf** | *referência (Cad_Classe_Sistema, domínio = forma_tributacao_ecf), opcional* | Revisão 18 (D-N329): a forma de tributação da empresa na ECF (campo FORMA_TRIB do registro 0010) com os dez valores do manual (D-N329). Muda no tempo, pela vigência do perfil. Vazio para a empresa que não entrega a ECF. Com o segmento escolhe a aba de plano referencial; nos valores mistos e no arbitrado (3, 4 e 6) a forma muda por trimestre e vale a de cada período (Regime_Aplicado da apuração, FORMA_TRIB_PER do manual). |
 | **ID_Tipo_Entidade_Imune_Ecf** | *referência (Cad_Classe_Sistema, domínio = tipo_entidade_imune_ecf), opcional* | Revisão 18 (D-N331): o tipo de pessoa jurídica imune ou isenta (campo TIP_ENT do registro 0010, dezesseis códigos: 01 a 15 e 99). Obrigatório quando ID_Forma_Tributacao_Ecf é imune (8) ou isenta (9); vazio nos demais casos (D-N331). O segmento sozinho não preenche o 0010.TIP_ENT, porque vários tipos caem no mesmo segmento. |
-| **Optante_Refis** | *booleano* | Revisão 25 (D-N373 e D-N374, documentos 126 a 128, Q126-2, Q128-1 e Q128-2, respondidas por Alberto em 27/10/2026): se a empresa é optante do Refis (campo OPT_REFIS do registro 0010 da ECF). O perfil tem vigência, e o campo vale por **datas exatas**: Vigencia_Inicio é o ingresso e Vigencia_Fim é a exclusão (ou 31/12/9999); o Motivo_Vigencia guarda o ato. O optante muda de período para período (Q126-2). O trimestre é de Refis quando a empresa foi optante em **algum dia** dele (Q128-1, lida como valendo a Q126-2; o contador confirma a regra), os meses do Y680 saem do mesmo período, e o OPT_REFIS da ECF é S se houve Refis em algum trimestre do ano, com aviso no ano partido (Q128-2). O P130 e o P230 só existem com lucro presumido, qualificação 01, OPT_REFIS = S e IND_RED_ISEN = S (Q125-5, regra do manual). A exclusão do Refis vale a partir do trimestre seguinte (manual); o regime de tributação é escolhido no começo do ano e não muda no preenchimento da ECF: o ERP avisa e orienta a trocar no ano seguinte (Q128-5, lida com ressalva; o contador confirma). |
-| **Criterio_Reconhecimento_Receita** | *enumeração {caixa, competencia}, opcional* | Revisão 25 (D-N373 e D-N374, documentos 126 e 127, Q126-3, respondida por Alberto em 27/10/2026): o critério de reconhecimento da receita no lucro presumido (campo IND_REC_RECEITA do registro 0010 da ECF; RIR, art. 215, § 9º: competência ou caixa). Obrigatório quando a forma de tributação é lucro presumido. Com caixa, a receita por percentual sai das baixas dos títulos a receber, repartidas entre as atividades pelos itens da nota (desenho no documento 127, que ainda espera as Q127-2 a Q127-5); o adiantamento de cliente só conta na aplicação contra o título da nota (Q127-6). Revisão 28 (documentos 127 e 152): na mudança de critério o ERP indica o que deveria ser ajustado e o usuário confirma; nunca altera a receita por caixa sozinho (Q127-4). |
+| **Optante_Refis** | *booleano* | Revisão 25 (D-N373 e D-N374, documentos 126 a 128, Q126-2, Q128-1 e Q128-2, respondidas por Alberto em 27/10/2026): se a empresa é optante do Refis (campo OPT_REFIS do registro 0010 da ECF). O perfil tem vigência, e o campo vale por **datas exatas**: Vigencia_Inicio é o ingresso e Vigencia_Fim é a exclusão (ou 31/12/9999); o Motivo_Vigencia guarda o ato. O optante muda de período para período (Q126-2). O trimestre é de Refis quando a empresa foi optante em **algum dia** dele (Q128-1, lida como valendo a Q126-2; o contador confirma a regra), os meses do Y680 saem do mesmo período, e o OPT_REFIS da ECF é S se houve Refis em algum trimestre do ano, com aviso no ano partido (Q128-2). O P130 e o P230 só existem com lucro presumido, qualificação 01, OPT_REFIS = S e IND_RED_ISEN = S (Q125-5, regra do manual). A exclusão do Refis vale a partir do trimestre seguinte (manual); o regime de tributação é escolhido no começo do ano e não muda no preenchimento da ECF: o ERP avisa e orienta a trocar no ano seguinte (Q128-5, lida com ressalva; o contador confirma). **Revisão 105 (documento 380): ** a exclusão vale **desde o mês seguinte à ciência** (Lei 9.964, art. 5º, § 2º), e não desde o trimestre seguinte. Quem só podia usar o presumido por causa do Refis perde esse direito (TC7). |
+| **Criterio_Reconhecimento_Receita** | *enumeração {caixa, competencia}, opcional* | Revisão 25 (D-N373 e D-N374, documentos 126 e 127, Q126-3, respondida por Alberto em 27/10/2026): o critério de reconhecimento da receita no lucro presumido (campo IND_REC_RECEITA do registro 0010 da ECF; RIR, art. 215, § 9º: competência ou caixa). Obrigatório quando a forma de tributação é lucro presumido. Com caixa, a receita por percentual sai das baixas dos títulos a receber, repartidas entre as atividades pelos itens da nota (desenho no documento 127, que ainda espera as Q127-2 a Q127-5); o adiantamento de cliente só conta na aplicação contra o título da nota (Q127-6). Revisão 28 (documentos 127 e 152): na mudança de critério o ERP indica o que deveria ser ajustado e o usuário confirma; nunca altera a receita por caixa sozinho (Q127-4). Revisão 93 (documento 345): com caixa, o adiantamento entra no que vier primeiro: nota, entrega ou fim do serviço (muda a Q127-6). O critério vale o ano inteiro: o ERP **barra** a troca no meio do ano. |
 | **Sujeita_Tef_Saf** | *booleano* | Revisão 27 (documento 147, Q147-1): a empresa é SAF e paga pelo TEF (Tributação Específica do Futebol). Não é opção: o art. 421 do Decreto 12.955 diz que as operações da SAF ficam sujeitas ao regime (substitui o Opcao_Tef_Saf dos documentos 70 e 94). Quem marca é o contador, e a mudança é versão nova do perfil, com vigência. Com o campo verdadeiro, o ERP não apura IRPJ, CSLL nem a contribuição previdenciária patronal pelos caminhos do lucro real ou presumido: a apuração é a de Mov_Apuracao_Tef; apurações antigas de IRPJ e CSLL no mesmo período geram aviso, não bloqueio. O valor tef_saf da forma de tributação da ECF é o que a ECF lê; a conferência entre os dois campos é aviso. |
+| **Forma_Recolhimento_Ibs_Cbs** | *enumeração {estimativa_e_acerto, integral_no_mes_seguinte}, opcional* | Revisão 106 (documento 382): (Q382-2) como a empresa paga a CBS e o IBS de março a outubro de 2027. Vazio vale estimativa_e_acerto. |
 | **Atividade_Principal_Family_Office** | *booleano, opcional* | Revisão 30 (documento 156, seção 4.6, Q156-11; D-N463 e D-N465): Verdadeiro quando a atividade principal da sociedade é a gestão de bens e ativos financeiros de pessoas físicas (art. 57, § 2º da LC 214; Decreto, art. 63, § 4º). Vazio quer dizer que a empresa não declarou. A hipótese de family office de Cad_Regra_Uso_Consumo_Pessoal só vale com ele verdadeiro. |
 | **Eh_Plataforma_Digital** | *booleano* | Revisão 41 (documento 212, seção 5.3; D-N553: Q212-3): A empresa é plataforma digital (LC 214, art. 22, § 1º). Liga os demais campos e o aviso de inscrição (art. 23). Padrão falso. |
 | **Controla_Cobranca** | *booleano, opcional* | Revisão 41 (documento 212, seção 5.3; D-N553: Q212-3): O elemento essencial "cobrança" (§ 1º, II, "a"). Vazio quando não é plataforma. |
@@ -2838,6 +2943,8 @@ concessão vem por ato, com prazo.
 
 *Vigência: sim --- a concessão tem prazo.*
 
+*Único: (ID_Filial, ID_Estado, ID_Tipo_Regime_Icms, Numero_Ato, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Filial_Regime_Icms** | *identificador* | --- |
@@ -2861,6 +2968,8 @@ Nova na revisão 15 (Bloco 2). Os benefícios fiscais de ICMS (cBenef) que
 o estabelecimento pode usar.
 
 *Vigência: sim.*
+
+*Único: (ID_Filial, ID_Beneficio_Fiscal_Icms, Vigencia_Inicio).*
 
   ------------------------------ ------------------------------ ----------------------------------------
   **Campo**                      **Tipo lógico**                **Descrição / regra**
@@ -3029,6 +3138,8 @@ oficiais o vínculo é por posição ou por código).
 
 *Vigência: sim.*
 
+*Único: (ID_Natureza_Receita, ID_Classificacao, ID_Ex_Tipi, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Natureza_Classificacao** | *identificador* | --- |
@@ -3057,6 +3168,8 @@ Nova na revisão 15 (Bloco 2). Percentuais de presunção do Lucro
 Presumido, por atividade.
 
 *Vigência: sim --- a lei altera percentuais por data.*
+
+*Único: (ID_Atividade_Presuncao, Vigencia_Inicio).*
 
   ----------------------------- ----------------------- ----------------------------------------
   **Campo**                     **Tipo lógico**         **Descrição / regra**
@@ -3100,7 +3213,8 @@ revisado ano a ano, é uma linha com vigência, e não um valor no código.
 | **ID_Imposto** | *referência (Cad_Imposto) --- identidade* | Novo na revisão 4 (documento 51). IRPJ ou CSLL. Uma linha por imposto e por vigência: o acréscimo vale desde 01/01/2026 para o IRPJ e desde 01/04/2026 para a CSLL (LC 224, art. 14, I, "a", e III). |
 | **Limite_Receita_Anual** | *número* | A receita bruta anual acima da qual se aplica o acréscimo. Só a parcela que exceder o limite recebe o acréscimo. Carga: IRPJ 5.000.000 desde 01/01/2026; CSLL 3.750.000 de 01/04/2026 a 31/12/2026 (três trimestres de R$ 1,25 milhão; validado pelo contador em 16/11/2026 (Revisão 46, documento 224, D-N590: C21): é o limite vigente em 2026 e pode mudar em 2027, por isso a linha de 2027 era provisória (revisão 49: validada, ver `Situacao_Dado`); a resposta não cita a MP 1.303/2025 (leitura minha, não conferida na fonte: sem efeito sobre o limite)) e 5.000.000 desde 01/01/2027 (regra permanente do art. 4º, § 5º, da LC 224/2025). |
 | **Limite_Receita_Trimestral** | *número, opcional* | Novo na revisão 5 (documento 53, D-N125). Limite de receita do trimestre (IN RFB 2.305, art. 15, § 2º, na redação da IN RFB 2.306). Carga: 1.250.000 no IRPJ e também na CSLL (revisão 49, documento 226, D-N600: Q226-5: o item 11 das perguntas e respostas da Receita vale para os dois impostos; validado). |
-| **Percentual_Acrescimo** | *número* | 10, hoje. Incide sobre os percentuais de presunção de IRPJ e CSLL. |
+| **Percentual_Acrescimo** | *número* | 10, hoje. Incide sobre os percentuais de presunção de IRPJ e CSLL. Revisão 101 (documento 369): **20** a partir de 01/01/2027 no IRPJ e de **01/03/2027** na CSLL (LC 239/2026, arts. 4º e 15). A linha da CSLL traz `Criterio_Meio_Trimestre` = proporcional_receita. |
+| **Criterio_Meio_Trimestre** | *enumeração {proporcional_receita, trimestre_inteiro}, opcional* | Revisão 101 (documento 369): como tratar o trimestre em que o acréscimo muda. Só se preenche na linha que começa no meio de um trimestre. |
 | **Fundamento_Legal** | *texto, opcional* | Revisão 49 (documento 226; D-N600: Q226-5): LC 224/2025, art. 4º, § 5º (limite de receita bruta de R$ 5 milhões por ano e de R$ 1,25 milhão por trimestre); IN RFB 2.305/2025, art. 15, na redação da IN RFB 2.306/2026; perguntas e respostas da Receita "Redução dos Incentivos e Benefícios Tributários" (versão 2), itens 11 a 13. **Ressalva:** o texto da LC 224 não foi lido nesta sessão (o art. 4º, § 5º veio do documento 51), e a Receita não fala de 2027 nos itens lidos. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | Novo na revisão 4 (documento 51). Fase 0, seção 9. Toda a carga entra provisória até o texto oficial das INs RFB 2.305/2025 e 2.306/2026. Revisão 46 (documento 224; D-N590: C21): a linha da CSLL de 01/04/2026 a 31/12/2026 (R$ 3.750.000) passa a **validado**; a linha de 2027 (R$ 5.000.000) e o limite trimestral de R$ 1.250.000 na CSLL passam a **validado** na revisão 49 (documento 226; D-N600: Q226-5), pelo art. 4º, § 5º, da LC 224/2025 e pelos itens 11 a 13 das perguntas e respostas da Receita (com a ressalva do texto da LC 224, em `Fundamento_Legal`). |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia, opcional)* | Novo na revisão 4 (documento 51). Validação pela régua de aprovação (Fase 0, seção 9). |
@@ -3127,6 +3241,8 @@ proporção; nada disso fica no código.
 *Vigência: não --- pertence à linha de Cad_Presuncao_Acrescimo e herda a
 vigência dela; quando o limite é revisto, a nova linha traz as suas
 proporções.*
+
+*Único: (ID_Presuncao_Acrescimo, ID_Periodicidade).*
 
   ------------------------------------ ---------------------------------- ----------------------------------------
   **Campo**                            **Tipo lógico**                    **Descrição / regra**
@@ -3178,10 +3294,10 @@ empresa, para um período.
 | **Tipo_Apuracao** | *enumeração {trimestral, estimativa_mensal, anual}* | Estimativa mensal e balancete de suspensão ou redução ficam em estimativa_mensal. Revisão 24 (D-N365): a estimativa pela receita e o balancete de suspensão ou redução continuam em estimativa_mensal e passam a ser separados por Base_Estimativa. |
 | **Base_Estimativa** | *enumeração {receita_bruta, balancete_reducao}, opcional* | Revisão 24 (D-N365): (documento 93, seção 5.2, Q93-3, respondida por Alberto em 22/10/2026): a base da estimativa mensal, só para Tipo_Apuracao = estimativa_mensal. É o que a função BAL_RED da fórmula lê: receita_bruta (estimativa pela receita) ou balancete_reducao (balancete de suspensão ou redução). Vazio nos demais tipos. |
 | **Regime_Aplicado** | *enumeração {lucro_real, lucro_presumido, arbitrado}* | Cópia do regime vigente na época. |
-| **Criterio_Reconhecimento_Aplicado** | *enumeração {caixa, competencia}, opcional* | Revisão 28 (documento 127, seção 4.1, Q127-2 e Q127-4; documento 152): cópia do Criterio_Reconhecimento_Receita do perfil fiscal vigente na época, como o Regime_Aplicado (só no lucro presumido). Na mudança de critério o ERP nunca altera sozinho a receita por caixa (Q127-4): ele indica o que deveria ser ajustado (os recebimentos de nota já tributada por competência, ao passar para caixa; o valor auferido e não recebido, ao passar para competência), com o motivo, e o usuário confirma cada ajuste; sem confirmação nada muda. A confirmação de cada ajuste fica em Mov_Apuracao_Ajuste_Criterio (Q152-2, aprovada na revisão 29; D-N441): uma linha por título ou documento fiscal, com o valor sugerido, o confirmado, a situação (proposto, confirmado ou recusado), o usuário e a data. |
+| **Criterio_Reconhecimento_Aplicado** | *enumeração {caixa, competencia}, opcional* | Revisão 28 (documento 127, seção 4.1, Q127-2 e Q127-4; documento 152): cópia do Criterio_Reconhecimento_Receita do perfil fiscal vigente na época, como o Regime_Aplicado (só no lucro presumido). Na mudança de critério o ERP nunca altera sozinho a receita por caixa (Q127-4): ele indica o que deveria ser ajustado (os recebimentos de nota já tributada por competência, ao passar para caixa; o valor auferido e não recebido, ao passar para competência), com o motivo, e o usuário confirma cada ajuste; sem confirmação nada muda. A confirmação de cada ajuste fica em Mov_Apuracao_Ajuste_Criterio (Q152-2, aprovada na revisão 29; D-N441): uma linha por título ou documento fiscal, com o valor sugerido, o confirmado, a situação (proposto, confirmado ou recusado), o usuário e a data. Revisão 93 (documento 345): a troca só é aceita em 1º de janeiro. |
 | **Receita_Bruta** | *número* | --- |
 | **Status** | *enumeração {calculada, pendente_decisao, confirmada}* | Confirmada = gerou o lançamento contábil. Revisão 17: pendente_decisao acrescentado --- enquanto houver valor em discussão sem decisão registrada em Mov_Apuracao_Decisao_Risco, a apuração fica com pendência e não pode ser confirmada. |
-| **ID_Lote** | *referência (Mov_Lote_Lancamento, opcional)* | O lote que contabilizou a provisão. Revisão 25 (D-N373, documento 126, Q126-1, respondida por Alberto em 27/10/2026): o lançamento da provisão do IRPJ e da CSLL usa o **valor da apuração** (a soma das linhas já arredondadas, igual ao P300 e ao P500), para a contabilidade e a ECF não divergirem em R$ 0,01; a conferência da Q99-3 continua só aviso. |
+| **ID_Lote** | *referência (Mov_Lote_Lancamento, opcional)* | O lote que contabilizou a provisão. Revisão 25 (D-N373, documento 126, Q126-1, respondida por Alberto em 27/10/2026): o lançamento da provisão do IRPJ e da CSLL usa o **valor da apuração** (a soma das linhas já arredondadas, igual ao P300 e ao P500), para a contabilidade e a ECF não divergirem em R$ 0,01; a conferência da Q99-3 continua só aviso. **Revisão 105 (documento 380): (Q380-6; muda em parte a D-N491)** a CSLL a recolher continua pelo valor da apuração. A **despesa** nasce menor quando há bônus esperado (TC8). |
 | **ID_Processo_Suspensao** | *referência (Mov_Processo_Suspensao, opcional)* | Adicionado na revisão 17 (Bloco 3). A decisão que suspende a exigibilidade de parte do tributo apurado, como a do acréscimo da LC 224/2025 sob liminar. Fase 8 --- Jurídico, seção 5. |
 | **Valor_Suspenso** | *número, opcional* | Adicionado na revisão 17 (Bloco 3). A parte do tributo com exigibilidade suspensa. |
 | **ID_Plano_Referencial_Patrimonial** | *referência (Cad_Plano_Referencial), opcional* | Revisão 19 (D-N336): o plano das contas patrimoniais escolhido pelo contador no período arbitrado (Q91-10, Alberto, 21/10/2026: guardar a escolha). Obrigatório quando Regime_Aplicado é arbitrado e a escrituração é gerada; nos outros regimes o ERP escolhe pela regra do ID_Plano_Referencial de Cad_Ecf_Tabela_Dinamica e o campo fica vazio. |
@@ -3431,6 +3547,8 @@ competência, guardado no fechamento do bloco fiscal.
 
 *Vigência: não --- retrato de um período fechado.*
 
+*Único: (ID_Lalur_Conta_Parte_B, Competencia).*
+
   ---------------------------- ---------------------------- ----------------------------------------
   **Campo**                    **Tipo lógico**              **Descrição / regra**
 
@@ -3604,6 +3722,7 @@ data do recebimento integral; a regra fica fixada na data da opção
 | **Data_Inscricao_Cnpj_Empreendimento** | *data, opcional* | A inscrição do CNPJ específico do empreendimento (evento 109). |
 | **Data_Baixa_Cnpj_Empreendimento** | *data, opcional* | A baixa do CNPJ do empreendimento, feita depois do fim do regime (IN 2.179, art. 36). |
 | **Data_Recebimento_Integral** | *data, opcional* | O recebimento integral das vendas das unidades ou do contrato, quando o RET termina. |
+| **Data_Conclusao_Obra** | *data, opcional* | Revisão 95 (documento 353): habite-se, termo de verificação da obra ou documento equivalente. Dispara o recálculo do art. 375-A. |
 | **Data_Retratacao_Opcao** | *data, opcional* | Adicionado na revisão 16. A data em que a opção foi desfeita, quando a regra admite retratação (Cad_Regra_Imobiliaria.Opcao_Irretratavel falso). Preenchida, o empreendimento volta ao regime geral de bens imóveis a partir dela. |
 
 *Revisão 11 --- campos alterados: Data_Opcao_Ibs_Cbs.*
@@ -3620,6 +3739,8 @@ da regra.
 *Vigência: sim --- a lei muda critérios, códigos, limites e efeitos por
 data; uma mudança é uma nova linha, e a antiga continua valendo para os
 empreendimentos que optaram na sua época.*
+
+*Único: (ID_Tipo_Regime_Imobiliario, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -3657,6 +3778,8 @@ uma composição até dezembro de 2026 e com outra depois (LC 214, arts.
 *Vigência: sim --- própria, pela competência; o percentual conjunto e o
 de cada tributo mudam por lei, e uma mudança é uma nova linha.*
 
+*Único: (ID_Regra_Imobiliaria, ID_Imposto, Tipo_Linha, Condicao_Opcao_Ibs_Cbs, Vigencia_Inicio).*
+
   ------------------------------------- --------------------------- -------------------------------------------------
   **Campo**                             **Tipo lógico**             **Descrição / regra**
 
@@ -3685,13 +3808,13 @@ de cada tributo mudam por lei, e uma mudança é uma nova linha.*
                                                                     definição clara. Carga inicial do RET geral até
                                                                     dezembro de 2026: 1,26 de IRPJ, 0,66 de CSLL,
                                                                     0,37 de PIS e 1,71 de COFINS, somando 4. A partir
-                                                                    de 1º de janeiro de 2027 (data inicial
+                                                                    de 1º de março de 2027 (data inicial
                                                                     provisória), com a opção: 1,92 de IRPJ e CSLL,
                                                                     que a carga inicial divide como antes, 1,26 de
                                                                     IRPJ e 0,66 de CSLL (provisório), e 2,08
                                                                     conjuntos de IBS e CBS, somando 4. No de
                                                                     interesse social: 0,31, 0,16, 0,09 e 0,44
-                                                                    (soma 1) e, a partir de 1º de janeiro de 2027
+                                                                    (soma 1) e, a partir de 1º de março de 2027
                                                                     (provisório), 0,47 de IRPJ e CSLL, que a carga
                                                                     inicial divide como antes, 0,31 de IRPJ e 0,16 de
                                                                     CSLL (provisório), e 0,53 de IBS e CBS (soma 1).
@@ -3923,6 +4046,8 @@ art. 487; um contrato pode abranger mais de um imóvel.
 
 *Vigência: não.*
 
+*Único: (ID_Locacao_Opcao, ID_Imovel).*
+
   ----------------------------- ---------------------- ----------------------------------------
   **Campo**                     **Tipo lógico**        **Descrição / regra**
 
@@ -4098,7 +4223,11 @@ demais tabelas de sucessão do dicionário.
 
   **Criterio_Alocacao_Redutor**     *enumeração        valor_mercado ou area na divisão (art.
                                     {valor_mercado,    257, § 6º, I e II); integral na fusão e
-                                    area, integral}*   no novo código.
+                                    area, integral}*   no novo código. Revisão 95 (documento
+                                                       353): na incorporação e no parcelamento,
+                                                       a empresa pode escolher a área mesmo com
+                                                       o valor de mercado conhecido (art. 373,
+                                                       parágrafo único).
 
   **Percentual_Alocacao_Redutor**   *número*           A parcela do redutor da origem que vai
                                                        para este destino; 100 na fusão e no
@@ -4117,6 +4246,8 @@ valor corrigido na data da alienação é calculado a partir do índice.
 (Mov_Imovel_Redutor_Componente) e pela correção do índice; a situação
 muda pela alienação.*
 
+*Único: (ID_Imovel).*
+
   ------------------------------ ------------------------------ ----------------------------------------
   **Campo**                      **Tipo lógico**                **Descrição / regra**
 
@@ -4131,7 +4262,11 @@ muda pela alienação.*
                                  tipo_valor_inicial_redutor)*   (II), aquisicao_nao_contribuinte (III),
                                                                 mantido_do_alienante (art. 257, § 4º, I,
                                                                 e art. 258, § 10), alocado_sucessao
-                                                                (art. 257, §§ 5º e 6º).
+                                                                (art. 257, §§ 5º e 6º). Revisão 95
+                                                                (documento 353): construcao_2026 vale
+                                                                também para o loteamento com obra em
+                                                                andamento em 31/12/2026 (art. 375, §
+                                                                4º-A).
 
   **Data_Constituicao**          *data*                         31 de dezembro de 2026 nos casos I e II
                                                                 do art. 258; a data da operação no caso
@@ -4140,6 +4275,19 @@ muda pela alienação.*
   **Valor_Inicial**              *número*                       O valor inicial, já atualizado pelo IPCA
                                                                 até a data de constituição quando
                                                                 aplicável (art. 258, § 4º).
+
+  **Data_Composicao_Definitiva** *data, opcional*               Revisão 95 (documento 353): a primeira
+                                                                venda de unidade desde 01/01/2027: daí
+                                                                em diante o redutor só muda pelo IPCA
+                                                                (art. 375, § 12).
+
+  **Percentual_Valor_Venda**     *número, opcional*             Revisão 95 (documento 353): o percentual
+                                                                das vendas que paga o terreno.
+
+  **Eh_Valor_Estimado**          *booleano*                     Revisão 95 (documento 353): o terreno é
+                                                                pago com percentual das vendas, e o
+                                                                valor é estimado (art. 375, § 11, II).
+                                                                Padrão falso.
 
   **ID_Serie_Cotacao**           *referência                    A série do IPCA, ou do índice que o
                                  (Cad_Serie_Cotacao)*           substituir, que corrige o valor da
@@ -4195,6 +4343,14 @@ linha.*
 
   **Valor**                   *número*                       ---
 
+  **Valor_Definitivo**        *número, opcional*             Revisão 95 (documento 353): o que se
+                                                             gastou de fato, para o recálculo.
+
+  **Eh_Estimado**             *booleano*                     Revisão 95 (documento 353):
+                                                             contrapartida ainda não entregue ou não
+                                                             paga no início das vendas (art. 375, §
+                                                             11, I). Padrão falso.
+
   **ID_Titulo_Baixa**         *referência (Mov_Titulo_Baixa, O pagamento que originou o componente,
                               opcional)*                     quando existe no sistema.
 
@@ -4209,6 +4365,8 @@ Nova na revisão 15 (Bloco 2). Os valores do redutor social (arts. 259 e
 260): dado com vigência, e não valor no código.
 
 *Vigência: sim --- o valor e o índice mudam por lei.*
+
+*Único: (ID_Tipo_Redutor_Social, Vigencia_Inicio).*
 
   ---------------------------- ----------------------- ----------------------------------------
   **Campo**                    **Tipo lógico**         **Descrição / regra**
@@ -4269,6 +4427,7 @@ mudança é uma nova linha.*
 | **Percentual_Reducao_Aliquota** | *número* | 50 nas operações do Capítulo; 70 na locação, cessão onerosa e arrendamento (art. 261 e parágrafo único). |
 | **Momento_Fato_Gerador** | *enumeração {ato_alienacao, celebracao_ato, pagamento, fornecimento}* | Art. 254: no ato da alienação, na celebração do ato de direito real, no pagamento (locação, administração e intermediação) ou no fornecimento (construção civil). |
 | **Devido_Em_Cada_Pagamento** | *booleano* | Se o imposto é devido em cada pagamento, o caso da locação e da administração (art. 254, § 2º) e da alienação na incorporação e no parcelamento (art. 262). |
+| **Criterio_Data_Aliquota** | *enumeração {data_alienacao, data_fato_gerador}* | Revisão 95 (documento 353): data_alienacao: cada parcela paga a alíquota do **dia da venda**, na incorporação e no parcelamento do solo (art. 380, § 7º). Padrão data_fato_gerador. |
 | **Permite_Redutor_Ajuste** | *booleano* | Se o redutor de ajuste reduz a base (alienação, art. 257, § 1º). |
 | **Permite_Redutor_Social** | *booleano* | Se o redutor social reduz a base (alienação residencial nova, lote e locação residencial). |
 | **Momento_Fato_Gerador_Nao_Oneroso** | *enumeração {fornecimento, termino_administracao}, opcional* | Revisão 31 (documento 157, seção 3.6, Q157-1; D-N466 e D-N469): Decreto, art. 363, § 3º: na locação não onerosa o fato gerador é o fornecimento e na administração não onerosa é o término. Vazia onde não há regra. |
@@ -4337,6 +4496,12 @@ imóvel (art. 262, § 4º), inclusive as pagas antes de 1º de janeiro de
 
   **Data_Pagamento**                 *data*                        ---
 
+  **Natureza_Pagamento**             *enumeração {parcela, sinal,  Revisão 95 (documento 353): sinal é
+                                     caucao, caucao_revertida}*    tributado como adiantamento. caucao não
+                                                                   paga imposto; caucao_revertida paga, na
+                                                                   parte que ficou com a empresa (art. 363,
+                                                                   §§ 5º a 7º). Padrão parcela.
+
   **Valor_Pago**                     *número*                      ---
 
   **Percentual_Sobre_Valor_Total**   *número*                      A razão entre o valor pago e o valor
@@ -4351,6 +4516,9 @@ imóvel (art. 262, § 4º), inclusive as pagas antes de 1º de janeiro de
                                                                    base.
 
   **Valor_Base_Calculo**             *número*                      O valor pago menos os redutores.
+
+  **Data_Aliquota**                  *data, opcional*              Revisão 95 (documento 353): o dia cuja
+                                                                   alíquota foi usada.
 
   **ID_Titulo_Baixa**                *referência                   A baixa do título que recebeu o
                                      (Mov_Titulo_Baixa, opcional)* pagamento.
@@ -4399,6 +4567,12 @@ pagamento).
   **Valor_Torna**                   *número, opcional*                 A torna, que é tributada; vazio se não
                                                                        houver.
 
+  **Valor_Torna_Bens_Servicos**     *número, opcional*                 Revisão 95 (documento 353): a parte da
+                                                                       torna em bens ou serviços, sem imóvel.
+                                                                       Quando a empresa paga, é uma venda à
+                                                                       parte, com nota própria (art. 360, § 4º,
+                                                                       II).
+
   **Sentido_Torna**                 *enumeração {paga, recebe},        Se a empresa paga ou recebe a torna;
                                     opcional*                          decide o cálculo do redutor do imóvel
                                                                        recebido (art. 252, § 5º-A, II, alíneas
@@ -4411,9 +4585,12 @@ pagamento).
                                                                        dado_mais_torna (b) ou dado_menos_torna
                                                                        (c).
 
-  **Valor_Redutor_Recebido**        *número*                           O redutor constituído para o imóvel
+  **Valor_Redutor_Recebido**        *número, opcional*                 O redutor constituído para o imóvel
                                                                        recebido; vazio se ele não existe ainda
-                                                                       ou se não é constituído.
+                                                                       ou se não é constituído. Revisão 88
+                                                                       (documento 332; D-N907; F3): passa a
+                                                                       **opcional**: vazio quando não há
+                                                                       redutor.
 
   **ID_Operacao_Torna**             *referência                        A operação que tributa a torna.
                                     (Mov_Operacao_Imobiliaria,         
@@ -4428,6 +4605,8 @@ rateia o redutor de ajuste e o redutor social (art. 257, § 7º; art. 259,
 § 4º).
 
 *Vigência: sim --- o contrato de parceria pode ser aditado.*
+
+*Único: (ID_Empreendimento, ID_Participante, Vigencia_Inicio).*
 
   -------------------------------- ----------------------------------- ----------------------------------------
   **Campo**                        **Tipo lógico**                     **Descrição / regra**
@@ -4702,7 +4881,7 @@ formato AAAA-MM).*
 | **ID_Entidade_Ligada** | *identificador* | --- |
 | **ID_Entidade_Ligada_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Entidade_Ligada_Reinf_Versao). ID_Entidade_Ligada é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | O contribuinte que administra o fundo ou clube, ou que é sócio ostensivo da SCP. |
-| **ID_Participante** | *referência (Cad_Participante)* | A entidade ligada (cnpjLig). |
+| **ID_Participante** | *referência (Cad_Participante) --- identidade* | A entidade ligada (cnpjLig). Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Tipo_Entidade** | *enumeração {fundo_investimento, fundo_investimento_imobiliario, clube_investimento, sociedade_conta_participacao}* | tpEntLig, valores 1 a 4. |
 | **Descricao_Objeto** | *texto, opcional* | Novo na revisão 3 (documento 44). Objeto da SCP (0035.DESC_SCP). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -4819,6 +4998,8 @@ tipos que a natureza permite.
 
 *Vigência: sim --- acompanha a versão da natureza.*
 
+*Único: (ID_Natureza_Rendimento, Categoria, Codigo_Tipo, Vigencia_Inicio).*
+
   ---------------------------- ---------------------------- ----------------------------------------
   **Campo**                    **Tipo lógico**              **Descrição / regra**
 
@@ -4881,6 +5062,8 @@ linha representa uma combinação de natureza, evento, tributo, residência
 e classificação, com o código de receita e a frequência de apuração.
 
 *Vigência: sim.*
+
+*Único: (ID_Natureza_Rendimento, Evento_Reinf, Tributo, Residencia_Fiscal_Exterior, Aplica_Classificacao_85, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -5030,7 +5213,9 @@ transmissão de espetáculos, com a retenção que essas empresas fizeram. O
 R-2040 é o espelho, enviado pela empresa que repassou. Os dois têm a
 mesma forma e por isso são uma entidade só, com o sentido. Uma empresa
 domiciliada no exterior e sem CNPJ (recEmprExt e nmEmprExt do R-2030) é
-participante estrangeiro; não há campo próprio.
+participante estrangeiro; não há campo próprio. Desde a revisão 93
+(documento 348), o ERP calcula a retenção de 5% e deixa a SAF de fora:
+regra RT4, no anexo 69.
 
 Mov_Reinf_Repasse_Associacao_Desportiva
 
@@ -5308,6 +5493,8 @@ Nova na revisão 18 (Bloco 4). Um boletim do espetáculo (de 1 em diante
 por espetáculo).
 
 *Vigência: não --- é um fato.*
+
+*Único: (ID_Espetaculo, Numero_Boletim).*
 
   ------------------------------- ------------------------- ----------------------------------------
   **Campo**                       **Tipo lógico**           **Descrição / regra**
@@ -5948,7 +6135,7 @@ em Mov_Reinf_Retorno.
 | **Resultado_Validacao_Esquema** | *enumeração {nao_validado, valido, invalido}* | Evento inválido não passa para em_lote. |
 | **Mensagem_Validacao_Esquema** | *texto, opcional* | Erros do esquema, campo a campo, para o usuário corrigir. |
 | **Data_Hora_Validacao** | *data/hora, opcional* | --- |
-| **Status** | *enumeração {pendente, em_lote, enviado, processando, aceito, rejeitado, excluido, retificado}* | excluido: um R-9000 aceito apagou o evento. retificado: um evento posterior o substituiu. |
+| **Status** | *enumeração {pendente, em_lote, enviado, processando, aceito, rejeitado, excluido, retificado}* | excluido: um R-9000 aceito apagou o evento. retificado: um evento posterior o substituiu. **Revisão 85 (documento 326; D-N894: Q326-1, FO3):** `pendente` significa **liberado pelo Fiscal** para entrar em lote (**sem estado novo**); o motor só pega evento `pendente` com `Resultado_Validacao_Esquema` = `valido`. O **fechamento** (R-2098, R-2099 e R-4099) é **ato de uma pessoa do Fiscal**, depois da conciliação do período; o motor só sequencia (lote separado, depois do processamento). |
 | **Numero_Recibo** | *código (52), opcional* | nrRecibo: preenchido quando Status = aceito. |
 | **Data_Hora_Envio** | *data/hora, opcional* | --- |
 | **ID_Lote_Reinf** | *referência (Mov_Reinf_Lote, opcional)* | --- |
@@ -6525,7 +6712,7 @@ uma nova apuração, ligada à anterior.
 | **ID_Apuracao_Anterior** | *referência (Mov_Mit_Apuracao, autorreferência, opcional)* | A apuração que esta retifica. |
 | **Resultado_Validacao** | *enumeração {nao_validado, valido, invalido}* | Resultado do esquema JSON e das regras condicionais. Apuração inválida não gera arquivo. |
 | **Mensagem_Validacao** | *texto, opcional* | Erros campo a campo, para o usuário corrigir. |
-| **Status** | *enumeração {em_preparo, arquivo_gerado, encerramento_enviado, encerrada_no_ecac, substituida, aguardando_manual}* | encerramento_enviado: o encerramento foi enviado pelo Integra Contador e aguarda a confirmação (novo na revisão 5, documento 57, D-N139). encerrada_no_ecac: a pessoa confirma que importou e encerrou a apuração no MIT, ou a consulta da situação confirma. substituida: uma retificação a substituiu. |
+| **Status** | *enumeração {em_preparo, arquivo_gerado, encerramento_enviado, encerrada_no_ecac, substituida, aguardando_manual}* | encerramento_enviado: o encerramento foi enviado pelo Integra Contador e aguarda a confirmação (novo na revisão 5, documento 57, D-N139). encerrada_no_ecac: a pessoa confirma que importou e encerrou a apuração no MIT, ou a consulta da situação confirma. substituida: uma retificação a substituiu. **Revisão 85 (documento 326; D-N894: Q326-2, FO4):** o motor só chama o serviço de **encerrar a apuração** (canal da API) com a apuração em `arquivo_gerado` **e liberada por uma pessoa** pela régua de aprovação; consulta não precisa. A Receita aceita encerrar **só apuração sem pendências** (Serpro, 09/04/2025): é **barreira da autoridade**; o ERP decide antes. |
 | **Nome_Arquivo** | *texto (40), opcional* | Raiz do CNPJ, "-MIT-", AAAAMM e ".json". |
 | **Arquivo_Json** | *texto, opcional* | O JSON efetivamente gerado. |
 | **Hash_Arquivo** | *código (64), opcional* | Hash do arquivo gerado. |
@@ -6595,7 +6782,7 @@ próprio.
 | **Codigo_Municipio_Ouro** | *código (7), opcional* | Município de origem do ouro, obrigatório no código 402802 do IOF. |
 | **Valor_Debito** | *número* | ValorDebito, com até 2 casas decimais. |
 | **Origem_Tipo** | *enumeração {apuracao_irpj_csll, apuracao_tributo, apuracao_imobiliaria, lancamento_manual, apuracao_pis_cofins}* | Referência genérica do fato que gerou o débito. Alterado na revisão 3: tipo atualizado. |
-| **ID_Origem** | *referência genérica* | Conforme Origem_Tipo: Mov_Apuracao_Irpj_Csll_Item, Mov_Apuracao_Tributo_Item ou Mov_Apuracao_Imobiliaria. Vazio no lançamento manual. |
+| **ID_Origem** | *referência genérica, opcional* | Conforme Origem_Tipo: Mov_Apuracao_Irpj_Csll_Item, Mov_Apuracao_Tributo_Item ou Mov_Apuracao_Imobiliaria. Vazio no lançamento manual. Revisão 88 (documento 332; D-N907; F3): passa a **opcional**: vazio no lançamento manual. |
 | **Justificativa** | *texto, opcional* | Obrigatória no lançamento manual. |
 | **Data_Vencimento_Calculada** | *data* | Previsão pela regra de Cad_Regra_Vencimento e pelo calendário. |
 
@@ -6696,7 +6883,7 @@ saída. Retificar ou excluir gera nova linha, ligada à anterior.
 | **ID_Procuracao** | *referência (Cad_Procuracao, opcional)* | A procuração eletrônica, quando quem transmitiu foi um procurador. |
 | **ID_Processo_Trabalhista** | *referência (Mov_Rh_Processo_Trabalhista, opcional)* | Só na Reclamatória Trabalhista. |
 | **Data_Prazo_Entrega** | *data* | Previsão pela regra de entrega e pelo calendário. |
-| **Status** | *enumeração {transmitida_pelo_erp, importada, conciliada, com_divergencia, substituida, excluida, aguardando_manual}* | transmitida_pelo_erp: o ERP transmitiu a declaração pelo Integra Contador (novo na revisão 5, documento 57, D-N139). substituida: uma retificadora a substituiu. excluida: uma exclusão a anulou. |
+| **Status** | *enumeração {transmitida_pelo_erp, importada, conciliada, com_divergencia, substituida, excluida, aguardando_manual}* | transmitida_pelo_erp: o ERP transmitiu a declaração pelo Integra Contador (novo na revisão 5, documento 57, D-N139). substituida: uma retificadora a substituiu. excluida: uma exclusão a anulou. **Revisão 85 (documento 326; D-N894: Q326-2, FO4):** `transmitida_pelo_erp` só nasce de declaração **montada, conferida e liberada por uma pessoa** pela régua de aprovação (a transmissão é ato de quem declara); a importação do XML de saída e as consultas não precisam de liberação. |
 | **Canal_Retorno** | *enumeração {manual, api_integra_contador}* | Canal do retorno (recibo e declaração): manual ou api_integra_contador. A transmissão tem campo próprio, Canal_Transmissao. Revisão 5 (documento 57). |
 | **Canal_Transmissao** | *enumeração {manual, api_integra_contador}, opcional* | Novo na revisão 5 (documento 57, D-N139). Por onde a declaração foi transmitida. |
 | **ID_Documento_Xml_Assinado** | *referência (Cad_Documento, opcional)* | Novo na revisão 5 (documento 57, D-N139). O XML assinado enviado na transmissão pelo Integra Contador, guardado no GED. |
@@ -7291,6 +7478,18 @@ Nova na revisão 19 (Bloco 5). O débito que uma declaração de compensação q
   **Periodo_Apuracao**        *competência*                          ---
 
   **Valor_Compensado**        *número*                               ---
+
+  **Justificativa**           *texto (500), opcional*                Revisão 101 (documento 369): obrigatória
+                                                                     quando a pessoa segue com vedada ou
+                                                                     em_discussao.
+
+  **Resultado_Regra**         *enumeração {permitida, por_pedido,    Revisão 101 (documento 369): cópia do
+                              vedada, em_discussao}, opcional*       resultado naquele dia. Mudança posterior da
+                                                                     regra não altera a declaração já transmitida.
+
+  **ID_Regra_Compensacao**    *referência                            Revisão 101 (documento 369): a linha da tabela
+                              (Cad_Regra_Compensacao_Federal),       que valia no dia da transmissão.
+                              opcional*
   --------------------------- -------------------------------------- ----------------------------------------------
 
 Pagamento a maior (decisão de 01/10/2026, fecha a P-37): quando uma
@@ -8224,7 +8423,7 @@ Documentos referenciados pela nota (obrigatório em devolução, complementar e 
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Nota_Fiscal_Saida_Referenciada** | *identificador* | --- |
 | **ID_Nota** | *referência (Mov_Nota_Fiscal_Saida)* | Nota que referencia o documento. |
-| **Tipo_Referencia** | *enumeração {nfe, nfse, cte, nota_modelo_1, nota_produtor_rural, cupom_fiscal, cte_substituido, cte_complementado, cte_multimodal, substituicao, cofaturamento, compra_governamental_anterior, pagamento_antecipado, bpe_substituido, bpe_multa_juros, bpe_multiplo}* | Ganha cte_substituido, cte_complementado e cte_multimodal: o CT-e de substituição, de complemento e de serviço vinculado a multimodal referencia o CT-e original. Somar aos valores que o doc 34 acrescenta (compra governamental). Revisão 30 (documento 164, Q164-5): bpe_substituido (infBPeSub/chBPe), bpe_multa_juros (gMultaJuros/chBPeRef) e bpe_multiplo (infBPeVinculado/chBPeMultiplo, aéreo: o BP-e múltiplo a que o bilhete se vincula). |
+| **Tipo_Referencia** | *enumeração {nfe, nfse, cte, nota_modelo_1, nota_produtor_rural, cupom_fiscal, cte_substituido, cte_complementado, cte_multimodal, substituicao, cofaturamento, compra_governamental_anterior, pagamento_antecipado, bpe_substituido, bpe_multa_juros, bpe_multiplo}* | Ganha cte_substituido, cte_complementado e cte_multimodal: o CT-e de substituição, de complemento e de serviço vinculado a multimodal referencia o CT-e original. Somar aos valores que o doc 34 acrescenta (compra governamental). Revisão 30 (documento 164, Q164-5): bpe_substituido (infBPeSub/chBPe), bpe_multa_juros (gMultaJuros/chBPeRef) e bpe_multiplo (infBPeVinculado/chBPeMultiplo, aéreo: o BP-e múltiplo a que o bilhete se vincula). Revisão 94 (documento 351): pagamento_antecipado: na NF-e, a referência vai no **item**. No cabeçalho é recusada a partir de 26/04/2027, e o ERP já não usa. |
 | **Chave_Referenciada** | *código (até 50), opcional* | Chave de acesso do documento referenciado (refNFe, refCTe, NFS-e); vazia em nota modelo 1, de produtor rural e cupom fiscal, que se identificam por outros campos. Revisão 50 (documento 234; D-N604: Q231-2 (c)): na devolução (finNFe = 4) a chave pode vir aqui, no cabeçalho, ou no item (`Mov_Nota_Fiscal_Saida_Item_Referencia`), **nunca nos dois** (NT 2025.002 v1.53; UB12-10, nota). No cabeçalho a devolução, a complementar e a nota de crédito dos tipos 1, 3 e 4 admitem **uma só ocorrência** (B25-40, rejeição 255, produção em 16/11/2026); mais de uma nota original exige o referenciamento por item. Decisão minha (a v1.53 fala em "permitido referenciar no cabeçalho ou no item"; a observação 1 da VC02-14 ainda diz "fica proibido", Q234-1). |
 | **ID_Documento_Fiscal_Referenciado** | *referência (Mov_Documento_Fiscal, opcional)* | O documento referenciado, quando ele está no ERP. |
 | **Competencia_Emissao** | *competência, opcional* | gSub/gNF e gCofat/gNF CompetEmis: ano e mês da emissão da nota substituída ou da operadora local (AAAAMM). |
@@ -8438,6 +8637,10 @@ Veículo de tração ou reboque usado no transporte rodoviário (CT-e e MDF-e): 
 | **Tara_Kg** | *número* | Tara do veículo em kg (tag tara). |
 | **Capacidade_Kg** | *número* | Capacidade de carga em kg (tag capKG). |
 | **Capacidade_M3** | *número, opcional* | Capacidade volumétrica em m3 (tag capM3). |
+| **Comprimento_M** | *número, opcional* | Revisão 116 (documento 418): com a carroceria. É por ele, pela largura e pelo peso que a cidade diz se o caminhão entra (HR5). |
+| **Largura_M** | *número, opcional* | Revisão 116 (documento 418): --- |
+| **Altura_M** | *número, opcional* | Revisão 116 (documento 418): --- |
+| **Quantidade_Eixos** | *número, opcional* | Revisão 116 (documento 418): --- |
 | **Tipo_Veiculo** | *enumeração {tracao, reboque}* | Veículo de tração ou reboque. |
 | **Rntrc** | *código (8), opcional* | Registro Nacional de Transportadores Rodoviários de Carga do veículo, na ANTT. |
 | **ID_Participante_Proprietario** | *referência (Cad_Participante, opcional)* | Proprietário do veículo quando não é a empresa (grupo prop do MDF-e). |
@@ -8800,7 +9003,7 @@ Limites legais do Simples Nacional e do MEI: limite anual de receita, sublimite 
 | **ID_Imposto** | *referência (Cad_Imposto, opcional) --- identidade* | Tributo a que o sublimite se aplica (ICMS, ISS ou IBS); vazio nos demais limites. Campo acrescentado pela consolidação, não consta do doc 33. |
 | **Valor** | *número* | Valor do limite em reais. |
 | **Percentual_Tolerancia** | *número, opcional* | Tolerância de excesso sobre o limite, em percentual (20% sobre o limite geral). |
-| **ID_Estado** | *referência (Cad_Estado, opcional)* | UF do sublimite (o sublimite vale por UF e é publicado por Portaria CGSN); vazio nos limites nacionais. Faz parte da identidade do sublimite. |
+| **ID_Estado** | *referência (Cad_Estado, opcional) --- identidade* | UF do sublimite (o sublimite vale por UF e é publicado por Portaria CGSN); vazio nos limites nacionais. Faz parte da identidade do sublimite. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -8966,7 +9169,7 @@ A declaração mensal (PGDAS-D): período, tipo (original ou retificadora), regi
 | **Folha_12_Meses** | *número, opcional* | Folha dos 12 meses anteriores para o Fator R. |
 | **Fator_R** | *número, opcional* | Fator R calculado (folha dos 12 meses ÷ RBT12). |
 | **Sem_Movimento** | *booleano* | Declaração sem movimento. |
-| **Status** | *enumeração {rascunho, validada, transmitida, das_gerado, paga, retificada}* | Etapa da declaração. |
+| **Status** | *enumeração {rascunho, validada, transmitida, das_gerado, paga, retificada}* | Etapa da declaração. **Revisão 85 (documento 326; D-N894: Q326-2, FO4):** o motor **só transmite apuração `validada`**, e a **liberação é de uma pessoa**, pela régua de aprovação (sem campo novo); consulta e leitura não precisam de liberação. |
 | **Numero_Declaracao** | *código (até 20), opcional* | Número da declaração atribuído pelo PGDAS-D. |
 | **Data_Hora_Transmissao** | *data/hora, opcional* | Quando a declaração foi transmitida. |
 | **Canal_Envio** | *enumeração {integra_contador, portal_manual}* | Via de envio (D-N3): API Integra Contador ou portal, com recibo registrado à mão. |
@@ -9060,7 +9263,7 @@ Cada tentativa de envio ou consulta do PGDAS-D, do DAS, da DEFIS ou da DASN-SIME
 | **ID_Integra_Contador_Servico** | *referência (Cad_Integra_Contador_Servico, opcional)* | Novo na revisão 5 (documento 57, D-N134). O serviço do catálogo chamado; obrigatório quando Canal = integra_contador. O enum Servico continua como nome interno. |
 | **Canal** | *enumeração {integra_contador, portal_manual, aplicativo_sedif_sn}* | Via usada (D-N3): Integra Contador (API), portal com registro manual ou, na DeSTDA, o aplicativo SEDIF-SN da SEFAZ-SP (entrega manual). |
 | **Motivo_Canal_Manual** | *enumeração {sem_contrato, fora_do_ar, servico_indisponivel_para_a_empresa}, opcional* | Por que o envio foi pelo canal manual: empresa sem contrato do Integra Contador, serviço fora do ar ou serviço indisponível para a empresa. |
-| **Situacao** | *enumeração {enviada, processada, rejeitada, erro_comunicacao, registrada_manual, aguardando_manual}* | Situação da tentativa. aguardando_manual: o limite de tentativas com erro_comunicacao foi atingido e o usuário deve digitar no portal e registrar o recibo. |
+| **Situacao** | *enumeração {enviada, processada, rejeitada, erro_comunicacao, registrada_manual, aguardando_manual}* | Situação da tentativa. aguardando_manual: o limite de tentativas com erro_comunicacao foi atingido e o usuário deve digitar no portal e registrar o recibo. Revisão 83: o **limite de tentativas** é o parâmetro `transmissao_tentativas_max` (valor inicial 3; arquivo 01, anexo 55). |
 | **Protocolo** | *código (até 60), opcional* | Protocolo devolvido pelo serviço. |
 | **Codigo_Retorno** | *código (até 20), opcional* | Código de retorno do serviço. |
 | **Mensagem_Retorno** | *texto, opcional* | Mensagem de retorno do serviço. |
@@ -9110,7 +9313,7 @@ Declaração anual do Simples: DEFIS até 2026, informações do PGDAS-D anual a
 | **ID_Empresa** | *referência (Cad_Empresa)* | Empresa optante. |
 | **Tipo** | *enumeração {defis, pgdasd_anual}* | DEFIS ou informações anuais do PGDAS-D. |
 | **Ano_Calendario** | *número* | Ano-calendário declarado. |
-| **Status** | *enumeração {rascunho, transmitida, retificada}* | Situação da declaração anual. |
+| **Status** | *enumeração {rascunho, validada, transmitida, retificada}* | Situação da declaração anual. **Revisão 85 (documento 326; D-N894: Q326-2, FO4):** entra o valor **`validada`**, igual ao da apuração do PGDAS-D; o motor **só transmite declaração `validada`**, liberada por uma pessoa pela régua de aprovação. |
 | **Numero_Recibo** | *código (até 30), opcional* | Número do recibo de entrega. |
 | **Data_Hora_Transmissao** | *data/hora, opcional* | Quando a declaração foi transmitida. |
 | **Situacao_Declaracao** | *enumeração {normal, especial}* | Normal ou de situação especial (pessoa jurídica extinta, cindida, fusionada ou incorporada); a especial bloqueia o PGDAS-D dos períodos posteriores ao evento. |
@@ -9224,9 +9427,9 @@ Catálogo dos códigos de ajuste da apuração do ICMS e do IPI (tabela 5.1.1 da
 | **Codigo** | *código (até 10) --- identidade* | Código do ajuste como a tabela 5.1.1 e a UF o publicam (UF + tipo + natureza + sequência); vai ao campo COD_AJ_APUR dos registros E111, E220, E311 e E530. |
 | **Descricao** | *texto* | Descrição oficial do ajuste. |
 | **Tipo_Apuracao** | *enumeração {icms_proprio, icms_st, difal_fcp, ipi, difal, fcp}* | Apuração a que o ajuste se refere; difal e fcp são separados (a proposta do doc 33 os juntava em difal_fcp). Revisão 32 (documento 172, seção 5.1): na carga do validador vem do 3º caractere do código nas linhas de UF (0 icms_proprio, 1 icms_st, 2 difal, 3 fcp); nas 13 linhas de IPI (sem UF) é ipi. |
-| **Natureza** | *enumeração {debito, credito, estorno_debito, estorno_credito, deducao, debito_especial, controle_extra_apuracao}* | Natureza do ajuste; controle_extra_apuracao é o código UF099999 da tb1875. Revisão 32 (documento 172, seção 5.1): na carga vem do 4º caractere (0 debito, 1 estorno_credito, 2 credito, 3 estorno_debito, 4 deducao, 5 debito_especial, 9 controle_extra_apuracao); nos códigos de IPI vem da letra C (crédito) ou D (débito) do texto. |
-| **Tabela_Origem** | *enumeração {apuracao_5_1_1, documento_5_3}, opcional* | Tabela do código: 5.1.1 (ajustes da apuração: E111, E220, E311) ou 5.3 (ajustes provenientes de documento fiscal: C197, C597, D197, D737). O terceiro caractere de um código da 5.3 diz em qual campo do E110/E210 o valor entra. Revisão 32 (documento 172, seção 5.1, Q172-3 e Q172-C1; D-N479): passa a opcional. O arquivo do validador não distingue a 5.1.1 da 5.3; a carga deixa o campo vazio e a classificação vem só do Guia (por ora). O ERP avisa quando um ajuste de documento (C197) usa código sem classificação. |
-| **Indicador_Subapuracao** | *código (1), opcional* | Quarto caractere do código (3 a 8) quando o ajuste alimenta a sub-apuração do 1900; vazio nos demais. Revisão 32 (documento 172, seção 5.1, C2): conferência: nas 10.626 linhas de UF do validador o 4º caractere vai de 0 a 5 e 9 e é o tipo do ajuste; o texto "3 a 8" não bate com a tabela e segue ao contador (C2). O campo não muda. |
+| **Natureza** | *enumeração {debito, credito, estorno_debito, estorno_credito, deducao, debito_especial, controle_extra_apuracao, informativo}* | Natureza do ajuste; controle_extra_apuracao é o código UF099999 da tb1875. Revisão 32 (documento 172, seção 5.1): na carga vem do 4º caractere (0 debito, 1 estorno_credito, 2 credito, 3 estorno_debito, 4 deducao, 5 debito_especial, 9 controle_extra_apuracao); nos códigos de IPI vem da letra C (crédito) ou D (débito) do texto. Revisão 113 (documento 405): `informativo`: na 5.3, o terceiro caractere 9. **Na 5.3 o terceiro caractere diz a natureza:** 0 crédito por entrada, 1 outros créditos, 2 estorno de débito, 3 débito por saída, 4 outros débitos, 5 estorno de crédito, 6 dedução, 7 débito especial, 9 informativo (NT EFD 2026.001). |
+| **Tabela_Origem** | *enumeração {apuracao_5_1_1, documento_5_3}, opcional* | Tabela do código: 5.1.1 (ajustes da apuração: E111, E220, E311) ou 5.3 (ajustes provenientes de documento fiscal: C197, C597, D197, D737). O terceiro caractere de um código da 5.3 diz em qual campo do E110/E210 o valor entra. Revisão 32 (documento 172, seção 5.1, Q172-3 e Q172-C1; D-N479): passa a opcional. O arquivo do validador não distingue a 5.1.1 da 5.3; a carga deixa o campo vazio e a classificação vem só do Guia (por ora). O ERP avisa quando um ajuste de documento (C197) usa código sem classificação. Revisão 113 (documento 405): o arquivo `AJ_BENEF_INCENTIVO` do validador **é a tabela 5.3** e carrega aqui, com `documento_5_3`. O tamanho separa as duas (NT EFD 2026.001): 5.1.1 tem 8 caracteres; 5.3 tem 10. |
+| **Indicador_Subapuracao** | *código (1), opcional* | Quarto caractere do código (3 a 8) quando o ajuste alimenta a sub-apuração do 1900; vazio nos demais. Revisão 32 (documento 172, seção 5.1, C2): conferência: nas 10.626 linhas de UF do validador o 4º caractere vai de 0 a 5 e 9 e é o tipo do ajuste; o texto "3 a 8" não bate com a tabela e segue ao contador (C2). O campo não muda. Revisão 113 (documento 405): a regra «quarto caractere de 3 a 8» é da **tabela 5.3** (10 caracteres). Na 5.1.1 (8 caracteres) o quarto caractere é o tipo do ajuste, de 0 a 5 e 9. Na 5.3: 0 operação própria, 1 ST, 2 outras apurações, 3 a 8 as apurações 1 a 6 do 1900, 9 informativo (NT EFD 2026.001). As duas leituras estavam certas, cada uma na sua tabela. |
 | **ID_Indicador_Beneficio_Padrao** | *referência (Cad_Classe_Sistema, domínio = indicador_beneficio_icms), opcional* | Revisão 30 (documento 168, seção 3.1, G1; D-N460 e D-N461): Sugestão do indicador para este código de ajuste. O usuário confirma no lançamento. A sugestão muda por versão (vigência), porque a UF pode reclassificar o código. Vazio nos códigos cujo terceiro dígito é 9 (não exigem o indicador). |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | Revisão 32 (documento 172, seção 5.1; D-N474 e D-N479): provisorio na carga do validador; validado quando o contador aprova a tabela da UF. |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | Revisão 32 (documento 172, seção 5.1; D-N474 e D-N479): A validação do contador (área validacao_dado_legal). |
@@ -9391,6 +9594,8 @@ Ajuste de qualquer apuração estadual (registros E111, E220, E311 e E530): cód
 | **ID_Codigo_Ajuste** | *referência (Cad_Icms_Codigo_Ajuste)* | O código de ajuste da tabela 5.1.1 ou da UF; o código vale pela data do fato. |
 | **Descricao_Complementar** | *texto, opcional* | Descrição complementar do ajuste (DESCR_COMPL_AJ). |
 | **Valor_Ajuste** | *número* | Valor do ajuste (VL_AJ_APUR). |
+| **ID_Icms_St_Mudanca_Regime** | *referência (Mov_Icms_St_Mudanca_Regime), opcional* | Revisão 104 (documento 378): quando o ajuste é uma parcela do estoque que entrou ou saiu da ST. |
+| **Numero_Parcela** | *número, opcional* | Revisão 104 (documento 378): a parcela. Obrigatória com o campo acima. |
 | **ID_Indicador_Beneficio** | *referência (Cad_Classe_Sistema, domínio = indicador_beneficio_icms), opcional* | Revisão 30 (documento 168, seção 3.1, G1; D-N460 e D-N461): IND_BENEFICIO do E111, E220 e 1921 (campo 05). Obrigatório no arquivo a partir de 01/2027 quando o terceiro dígito do código não é 9. Sem valor escondido: o ERP sugere o padrão do código e o usuário confirma; sem confirmação, a geração avisa e deixa o campo em branco. |
 
 *Revisão 30 --- campos novos: ID_Indicador_Beneficio.*
@@ -9599,7 +9804,7 @@ Arquivo gerado de uma escrituração ou declaração (EFD ICMS/IPI, EFD-Contribu
 | **Hash** | *código (até 64), opcional* | Hash do arquivo gerado no fechamento, cópia do conteúdo no ERP para detectar alteração depois da geração; o arquivo reproduz o original e substitui o antigo Hash_Fechamento do período. Revisão 7 (documento 59, D-N140). Hash_Escrituracao continua sendo o hash do recibo. |
 | **Data_Hora_Fechamento** | *data/hora, opcional* | Novo na revisão 7 (documento 59, D-N140). Momento em que o retrato foi congelado e o arquivo gerado. Gravado uma vez. |
 | **ID_Usuario_Fechamento** | *referência (Cad_Usuario, opcional)* | Novo na revisão 7 (documento 59, D-N140). Quem fechou a escrituração. |
-| **Resultado_Validador** | *enumeração {pendente, aprovado, aprovado_com_avisos, reprovado}* | Resultado do validador oficial (PVA) sobre o arquivo; as mensagens ficam em Mov_Escrituracao_Arquivo_Ocorrencia. |
+| **Resultado_Validador** | *enumeração {pendente, aprovado, aprovado_com_avisos, reprovado}* | Resultado do validador oficial (PVA) sobre o arquivo; as mensagens ficam em Mov_Escrituracao_Arquivo_Ocorrencia. **Revisão 83 (documento 322; D-N886: Q322-2 e Q322-4):** o motor **só transmite arquivo `fechada`**; `reprovado` **nunca** é transmitido; `aprovado_com_avisos` **só com o aceite de uma pessoa** pela régua de aprovação, **sem campo novo** (FO1, anexo 64). |
 | **Numero_Recibo** | *código (até 60), opcional* | Número do recibo de entrega devolvido pela Receita ou pela SEFAZ. |
 | **Data_Hora_Transmissao** | *data/hora, opcional* | Quando o arquivo foi transmitido. |
 | **ID_Arquivo_Substituido** | *referência (Mov_Escrituracao_Arquivo, opcional)* | O arquivo que esta retificadora substitui. |
@@ -9674,6 +9879,8 @@ Cad_Gestao_Contrato_Imovel
 Liga o contrato (locação, administração, intermediação ou venda) ao imóvel, com o papel da empresa no contrato.
 
 *Vigência: não.*
+
+*Único: (ID_Contrato, ID_Imovel, Papel_Empresa).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -9890,8 +10097,10 @@ Documento fiscal referenciado por item (det/DFeReferenciado): chave de acesso e 
 | **ID_Nota_Fiscal_Saida_Item_Referencia** | *identificador* | --- |
 | **ID_Item** | *referência (Mov_Nota_Fiscal_Saida_Item, opcional)* | Item da nota emitida a que o grupo pertence; exatamente um entre ID_Item e ID_Item_Entrada é informado. |
 | **ID_Item_Entrada** | *referência (Mov_Nota_Fiscal_Entrada_Item, opcional)* | Item da nota recebida a que o grupo pertence (D-N15); vazio quando o grupo é de item de nota emitida. |
-| **Chave_Acesso_Referenciada** | *código (44)* | det/DFeReferenciado/chaveAcesso: chave de acesso do DF-e referenciado. Revisão 50 (documento 234; D-N604: Q231-2 (c)): na devolução (finNFe = 4) é a chave da nota devolvida; sem referência no cabeçalho, todo item tem uma (VC02-14, rejeição 321; exceção: CFOP 5.921 e 6.921). O emitente (CNPJ base ou CPF) é o mesmo em todos os itens (VC02-40, rejeição 1193) e, em devolução de saída, é o destinatário da nota (VC02-50, rejeição 1194). |
-| **Numero_Item_Referenciado** | *número, opcional* | det/DFeReferenciado/nItem: número do item do documento referenciado (atributo nItem do det). Revisão 50 (documento 234; D-N604: Q231-2 (c)): na devolução é opcional (v1.53); o Motor o informa sempre que a nota original está no ERP. A VC03-20 (rejeição 1048) e a VC02-20 (duplicidade, rejeição 1072) são "implementação futura", sem data, e não entram na carga. |
+| **Tipo_Referencia** | *enumeração {documento_anterior, pagamento_antecipado}* | Revisão 94 (documento 351): documento_anterior: DFeReferenciado, como até aqui. pagamento_antecipado: gPagAntecipado/gRefNFe, até 99 notas por item. Padrão documento_anterior. |
+| **Chave_Acesso_Referenciada** | *código (44)* | det/DFeReferenciado/chaveAcesso: chave de acesso do DF-e referenciado. Revisão 50 (documento 234; D-N604: Q231-2 (c)): na devolução (finNFe = 4) é a chave da nota devolvida; sem referência no cabeçalho, todo item tem uma (VC02-14, rejeição 321; exceção: CFOP 5.921 e 6.921). O emitente (CNPJ base ou CPF) é o mesmo em todos os itens (VC02-40, rejeição 1193) e, em devolução de saída, é o destinatário da nota (VC02-50, rejeição 1194). Revisão 94 (documento 351): na nota técnica v1.60, a VC02-14 virou VC01-50, a VC02-40 virou VC02-60 e a VC02-50 virou VC02-70, com as mesmas rejeições. Desde 26/04/2027, na devolução de uma nota de **entrada**, o emitente dela é o próprio emitente (VC02-72, rejeição 1330). |
+| **Numero_Item_Referenciado** | *número, opcional* | det/DFeReferenciado/nItem: número do item do documento referenciado (atributo nItem do det). Revisão 50 (documento 234; D-N604: Q231-2 (c)): na devolução é opcional (v1.53); o Motor o informa sempre que a nota original está no ERP. A VC03-20 (rejeição 1048) e a VC02-20 (duplicidade, rejeição 1072) são "implementação futura", sem data, e não entram na carga. Revisão 94 (documento 351): na nota de débito 03 é vedado (VC03-10). |
+| **Tributo_Estornado** | *enumeração {ibs_cbs, icms, ibs_cbs_e_icms}, opcional* | Revisão 94 (documento 351): indRefPerda, 1 a 3: só na nota de débito 07, perda em estoque. Diz qual tributo se estorna de cada nota de compra. |
 | **ID_Documento_Fiscal_Referenciado** | *referência (Mov_Documento_Fiscal, opcional)* | Documento referenciado, quando ele está no ERP. |
 | **Indicador_Nota_Anterior_Papel** | *booleano, opcional* | det/@indNFComAntPapelFatCentral (NT 2024.002): indica que a nota anterior referenciada no faturamento centralizado é de papel. |
 
@@ -9934,7 +10143,7 @@ Complemento da linha de apuração por item, uma linha por tipo (domínio fechad
 | **Valor_Especifico_Unidade** | *número, opcional* | Alíquota ad rem do imposto diferido (adRemICMSDif), em reais por unidade. Revisão 31 (documento 170, seção 11): também a alíquota específica da CBS ou do IBS monofásico (adRemCBS, adRemIBS e variantes de Reten e Ret), além da alíquota ad rem do imposto diferido. |
 | **ID_Cst** | *referência (Cad_Cst, opcional)* | CST do complemento: CSTReg na tributação regular (CST caso a condição não seja cumprida). |
 | **ID_Cclasstrib** | *referência (Cad_Cclasstrib, opcional)* | Classificação tributária do complemento: cClassTribReg na tributação regular. |
-| **Competencia** | *competência, opcional* | Período de apuração do ajuste de competência (gAjusteCompet/competApur, AAAA-MM). |
+| **Competencia** | *competência, opcional* | Período de apuração do ajuste de competência (gAjusteCompet/competApur, AAAA-MM). Revisão 94 (documento 351): também o mês da transferência de crédito (gTransfCred/competApur). |
 | **Codigo_Classificacao** | *código (até 10), opcional* | Código do crédito presumido da operação (cCredPres, IT 2025.002), do crédito presumido de ICMS do produto (cCredPresumido), tipo de aplicação da alíquota zero da CBS na ZFM (tpALCZFMCBS) ou classificação do benefício. Revisão 24 (D-N366, documento 96, Q96-8, respondida por Alberto em 22/10/2026): para o crédito presumido, é a operação da nota que indica a categoria: o Motor lê o código cCredPres da operação, acha o código em Cad_Credito_Presumido_Ibs_Cbs, que aponta a categoria (ID_Categoria_Credito_Presumido), e aplica o coeficiente e o ressarcimento vigentes. Não há campo novo na nota. |
 | **Numero_Processo** | *código (até 12), opcional* | Número do processo na Suframa do item comercializado (gALCZFMCBS/nProcSuframa, 8 a 12 posições). |
 | **Valor_Condicao_Suspensiva** | *número, opcional* | Valor do crédito presumido sob condição suspensiva (gIBSCredPres/vCredPresCondSus), só para cCredPres que prevê condição. |
@@ -9947,7 +10156,7 @@ Complemento da linha de apuração por item, uma linha por tipo (domínio fechad
 
 *Revisão 53 --- campos novos: Percentual_Municipio, Valor_Municipio; campos alterados: Valor; valores de enumeração novos: Tipo_Complemento (+monofasia_diferenca_biocombustivel).*
 
-**Revisão 53 (documento 241; D-N621): diferença do biocombustível e IBS monofásico ad valorem com UF e município.** (Q241-6) novo tipo `monofasia_diferenca_biocombustivel` (`gpBioDiferenca`). (Q241-7) `Percentual_Municipio` e `Valor_Municipio` guardam a parte do município do IBS ad valorem (`pAliqMonoMun` e `vIBSMonoMun`); a UF fica em `Percentual` e `Valor` e a CBS usa só estes. O dicionário guarda só o que chega no XML: `Cad_Aliquota_Combustivel` continua só com a alíquota por unidade e não há regra de cálculo ad valorem até haver fonte legal (provisório).
+**Revisão 53 (documento 241; D-N621): diferença do biocombustível e IBS monofásico ad valorem com UF e município.** (Q241-6) novo tipo `monofasia_diferenca_biocombustivel` (`gpBioDiferenca`). (Q241-7) `Percentual_Municipio` e `Valor_Municipio` guardam a parte do município do IBS ad valorem (`pAliqMonoMun` e `vIBSMonoMun`); a UF fica em `Percentual` e `Valor` e a CBS usa só estes. O dicionário guarda só o que chega no XML: `Cad_Aliquota_Combustivel` continua só com a alíquota por unidade e não há regra de cálculo ad valorem até haver fonte legal (provisório). **Revisão 93 (documento 347):** a fonte legal existe para o IBS de 2027 e 2028: 0,05% do Estado e 0,05% do Município sobre o valor da operação (LC 214, art. 344, parágrafo único, III). A regra é a IB2, no anexo 69.
 
 Mov_Nota_Fiscal_Saida_Transporte_Veiculo
 
@@ -10120,7 +10329,7 @@ Regimes especiais admitidos para o serviço no município, com alíquota própri
 | **ID_Nfse_Aliquota_Servico_Regime_Especial_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Nfse_Aliquota_Servico_Regime_Especial_Versao). ID_Nfse_Aliquota_Servico_Regime_Especial é a identidade; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Nfse_Aliquota_Servico_Municipal** | *referência (Cad_Nfse_Aliquota_Servico_Municipal) --- identidade* | Parametrização do serviço no município a que o regime se aplica. |
 | **Regime_Especial_Tributacao** | *enumeração {ato_cooperado, estimativa, microempresa_municipal, notario_registrador, profissional_autonomo, sociedade_profissionais, outros} --- identidade* | Regime especial de tributação (regEspTrib). |
-| **Documento_Contribuinte** | *código (14), opcional* | CPF ou CNPJ do contribuinte enquadrado, quando o regime vale só para ele. |
+| **Documento_Contribuinte** | *código (14), opcional --- identidade* | CPF ou CNPJ do contribuinte enquadrado, quando o regime vale só para ele. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Aliquota_Iss** | *número, opcional* | Alíquota do ISSQN do regime; vazio quando o regime não altera a alíquota. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
@@ -10181,8 +10390,8 @@ Alvos (serviço ou CPF/CNPJ) de um parâmetro municipal de retenção ou de bene
 | **Tipo_Parametro** | *enumeração {retencao, beneficio} --- identidade* | Tipo do parâmetro municipal a que o alvo pertence. |
 | **ID_Parametro** | *referência genérica --- identidade* | Parâmetro (Cad_Nfse_Retencao_Municipal ou Cad_Nfse_Beneficio_Municipal). |
 | **Tipo_Alvo** | *enumeração {servico, contribuinte} --- identidade* | Se o alvo é um código de serviço ou um contribuinte. |
-| **ID_Servico_Tributacao** | *referência (Cad_Servico_Tributacao_Nacional, opcional)* | Serviço alvo, quando Tipo_Alvo = servico. |
-| **Documento_Contribuinte** | *código (14), opcional* | CPF ou CNPJ alvo, quando Tipo_Alvo = contribuinte. |
+| **ID_Servico_Tributacao** | *referência (Cad_Servico_Tributacao_Nacional, opcional) --- identidade* | Serviço alvo, quando Tipo_Alvo = servico. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
+| **Documento_Contribuinte** | *código (14), opcional --- identidade* | CPF ou CNPJ alvo, quando Tipo_Alvo = contribuinte. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -10412,7 +10621,7 @@ Listagem de associados de uma sociedade cooperativa que opta pelo regime especí
 
 Mov_Cooperativa_Listagem_Envio
 
-Controle do envio da listagem de associados da cooperativa à opção pelo regime específico: ano de efeito, quantidade de registros (REG001 e totalizador REG099), hash do arquivo, certificado da assinatura, recibo, data de transmissão e situação. A opção vale de 01/09 a 31/10 do ano anterior; para 2027 o prazo final é 31/10/2026.
+Controle do envio da listagem de associados da cooperativa à opção pelo regime específico: ano de efeito, quantidade de registros (REG001 e totalizador REG099), hash do arquivo, certificado da assinatura, recibo, data de transmissão e situação. A opção vale de 01/09 a 30/11 do ano anterior (Decreto 13.194/2026; até a opção para 2027, 31/10); para 2027 o prazo final é 31/10/2026.
 
 *Vigência: não.*
 
@@ -10423,7 +10632,7 @@ Controle do envio da listagem de associados da cooperativa à opção pelo regim
 | **ID_Regime_Especifico** | *referência (Cad_Participante_Regime_Especifico, opcional)* | Opção pelo regime específico a que a listagem se refere. |
 | **Ano_Efeito** | *número* | Ano em que a opção produz efeito (1º de janeiro seguinte ao do envio). |
 | **Tipo_Envio** | *enumeração {opcao, alteracao_da_listagem}* | Revisão 31 (documento 150, seção 4.5, Q150-7; D-N468 e D-N469): alteracao_da_listagem é a comunicação do art. 393, § 5º. |
-| **Tipo_Opcao** | *enumeração {periodo_anual, inicio_de_atividade}, opcional* | Revisão 31 (documento 150, seção 4.5, Q150-7; D-N468 e D-N469): Só em opcao: no período de 1º/09 a 31/10 ou simultânea ao registro (art. 393, §§ 1º e 3º). |
+| **Tipo_Opcao** | *enumeração {periodo_anual, inicio_de_atividade}, opcional* | Revisão 31 (documento 150, seção 4.5, Q150-7; D-N468 e D-N469): Só em opcao: no período de 1º/09 a 31/10 ou simultânea ao registro (art. 393, §§ 1º e 3º). Revisão 95 (documento 353): o período passa a ir até **30/11** (art. 393, § 1º). |
 | **Data_Inicio_Efeito** | *data, opcional* | Revisão 31 (documento 150, seção 4.5, Q150-7; D-N468 e D-N469): Só no início de atividade: a data do registro, a partir da qual a opção produz efeito. Nos demais, vale Ano_Efeito. |
 | **Quantidade_Registros** | *número* | Quantidade de registros REG001, igual ao totalizador do REG099. |
 | **Hash_Arquivo** | *código (até 64)* | Hash do arquivo texto gerado (separador ponto e vírgula), para conferir o que foi assinado e transmitido. |
@@ -10569,6 +10778,8 @@ Cad_Observacao_Lancamento_Fiscal
 Tabela de observações do lançamento fiscal de uma empresa (registro 0460 da EFD ICMS/IPI): código e texto padrão, usados nos C195, C590, D195 e nos registros B460 e B470 do DF.
 
 *Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -11326,7 +11537,7 @@ Tabela de retenção federal por código de receita (Mafon 2025), com vigência:
 | **ID_Retencao_Federal_Parametro** | *identificador* | --- |
 | **ID_Retencao_Federal_Parametro_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Retencao_Federal_Parametro_Versao). ID_Retencao_Federal_Parametro é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Codigo_Receita** | *referência (Cad_Codigo_Receita) --- identidade* | Código de receita da retenção (por exemplo 6147, 9060, 6190, 5952, 6256). |
-| **Ente_Pagador** | *enumeração {federal, estadual_municipal} --- identidade* | Ente do órgão pagador: o estadual e o municipal retêm só IR, em guia própria, com o código 6256 na Reinf (p. 244 e 245). |
+| **Ente_Pagador** | *enumeração {federal, estadual_municipal, fabricante_veiculos_autopecas} --- identidade* | Ente do órgão pagador: o estadual e o municipal retêm só IR, em guia própria, com o código 6256 na Reinf (p. 244 e 245). Revisão 93 (documento 348): fabricante_veiculos_autopecas: quem retém na compra de autopeças não é órgão público (Lei 10.485/2002). |
 | **Natureza_Bem_Servico** | *texto* | Natureza do bem ou serviço da linha da tabela do Mafon (p. 241 a 243). |
 | **Percentual_Ir** | *número* | Percentual de IRRF. |
 | **Percentual_Csll** | *número* | Percentual de CSLL. |
@@ -11339,6 +11550,9 @@ Tabela de retenção federal por código de receita (Mafon 2025), com vigência:
 | **Dispensa_Optante_Simples** | *booleano* | Dispensa para optante do Simples em receitas próprias (p. 221). |
 | **Dispensa_Cooperativa_Ato_Cooperado** | *booleano* | Dispensa para cooperativa em ato cooperado (p. 221). |
 | **Dispensa_Orgao_Publico** | *booleano* | Dispensa por condição do órgão público. |
+| **Dispensa_Entidade_Isenta** | *booleano* | Revisão 93 (documento 348): dispensa, com declaração em Cad_Participante_Condicao_Retencao, para a entidade isenta. Não vale no serviço que concorre com empresas (Solução de Consulta Cosit 158/2025). Padrão falso. |
+| **Dispensa_Atacadista_Varejista** | *booleano* | Revisão 93 (documento 348): dispensa, com declaração, para o atacadista e o varejista de autopeças. Padrão falso. |
+| **Exclui_Ipi_Da_Base** | *booleano* | Revisão 93 (documento 348): verdadeiro nas autopeças: a base é o valor sem o IPI (IN RFB 2.121/2022, art. 432). Padrão falso. |
 | **ID_Regra_Vencimento** | *referência (Cad_Regra_Vencimento, opcional)* | Prazo de recolhimento do código (decêndio ou quinzena, p. 222 a 226). |
 | **Fundamento_Legal** | *texto, opcional* | Norma da retenção (por exemplo Lei 9.430, art. 64, e IN RFB 1.234/2012). |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga do Mafon (versão sem data final, "Versão 1.0 – XX/XX/2025") sai provisória até o contador validar. |
@@ -11492,7 +11706,7 @@ Registro 0200: liga a conta (subtítulo e desdobramento) à tarifa bancária do 
 | **ID_Desif_Conta_Tarifa_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Desif_Conta_Tarifa_Versao). ID_Desif_Conta_Tarifa é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Conta_Config** | *referência (Cad_Desif_Conta_Config) --- identidade* | Conta (subtítulo e desdobramento) onde a tarifa é escriturada. |
 | **ID_Tarifa** | *referência (Cad_Desif_Tarifa_Bancaria) --- identidade* | Tarifa do anexo 9 (Idto_Tari). |
-| **Valor_Unitario** | *número* | Valor unitário tabelado da tarifa (Val_Tari_Unit); zero se a tarifa é só percentual. |
+| **Valor_Unitario** | *número (21,10)* | Valor unitário tabelado da tarifa (Val_Tari_Unit); zero se a tarifa é só percentual. Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Valor_Percentual** | *número* | Percentual tabelado da tarifa (Val_Tari_Perc); zero se a tarifa é só unitária. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
@@ -11806,7 +12020,7 @@ Registro 1000: partida de lançamento contábil. Vai no Módulo 4 (sob demanda d
 
 Cad_Destda_Parametro_Uf
 
-Regras da DeSTDA por UF em parâmetro com vigência: se a UF exige, dia de entrega, dispensa sem valores, canal de envio e base legal. Só São Paulo entra por ora (pendência P-DESTDA-2).
+Regras da DeSTDA por UF em parâmetro com vigência: se a UF exige, dia de entrega, dispensa sem valores, canal de envio e base legal. Só São Paulo entrou no começo (P-DESTDA-2). **Revisão 105:** entra a Paraíba, que continua exigindo (C213).
 
 *Vigência: sim.*
 
@@ -11919,6 +12133,8 @@ Terminais adicionais do assinante da NFCom, um por linha, cada um com a UF de ha
 
 *Vigência: não.*
 
+*Único: (ID_Nfcom_Assinante, Numero_Terminal).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Nfcom_Assinante_Terminal** | *identificador* | --- |
@@ -11980,7 +12196,7 @@ Valores do item da NFCom sem a aplicação do processo judicial ou administrativ
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Nfcom_Item_Processo** | *identificador* | --- |
 | **ID_Nfcom_Item** | *referência (Mov_Nfcom_Item)* | O item cujo valor sem o efeito do processo é registrado. |
-| **Valor_Unitario** | *número* | gProcRef/vItem: valor unitário do item sem o processo. |
+| **Valor_Unitario** | *número (21,10)* | gProcRef/vItem: valor unitário do item sem o processo. Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Quantidade_Faturada** | *número* | gProcRef/qFaturada: quantidade faturada. |
 | **Valor_Total** | *número* | gProcRef/vProd: valor total do item sem o processo. |
 | **Valor_Desconto** | *número, opcional* | gProcRef/vDesc: valor do desconto. |
@@ -12572,7 +12788,7 @@ Versões do leiaute de cada escrituração (EFD ICMS/IPI, EFD-Contribuições) e
 | **ID_Leiaute_Versao** | *identificador* | --- |
 | **ID_Leiaute_Versao_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Obrigacao_Leiaute_Versao_Versao). ID_Leiaute_Versao é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Obrigacao** | *referência (Cad_Obrigacao_Acessoria) --- identidade* | SPED_FISCAL, SPED_CONTRIBUICOES ou ECF (revisão 17, D-N318: a ECF entra como mais uma obrigação, leiaute 12, COD_VER 0012). |
-| **Codigo_Versao_Arquivo** | *código (até 4) --- identidade* | COD_LEI/COD_VER: 002, 003, ... 021. O 002 do Contribuições tem duas versões de leiaute (1.01 e 2.00). Revisão 17 (D-N318): passa de 3 para até 4 caracteres, porque o COD_VER da ECF tem 4 (0012); os códigos da EFD (002 a 021) continuam como estão. |
+| **Codigo_Versao_Arquivo** | *código (até 20) --- identidade* | COD_LEI/COD_VER: 002, 003, ... 021. O 002 do Contribuições tem duas versões de leiaute (1.01 e 2.00). Revisão 17 (D-N318): passa de 3 para até 4 caracteres, porque o COD_VER da ECF tem 4 (0012); os códigos da EFD (002 a 021) continuam como estão. Revisão 111 (documento 396): até 20 posições. No Audesp é a data do esquema (20261202); no Sicom, a versão do leiaute. |
 | **Numero_Leiaute** | *código (até 10) --- identidade* | Número do leiaute pelo Guia 3.1.1 (1.00, 1.01, 2.00, 2.01A, 3.0.0, 3.1.0, 3.2.0) ou da tb17816 (1.01 a 1.20); a coluna VERSÃO (101) do arquivo VERSOES_LEIAUTE não é a versão do leiaute. |
 | **Ato_Instituidor** | *texto, opcional* | Ato que instituiu o leiaute (ADE Cofis 31/2010, 34/2010, 20/2012, 82/2018). |
 | **Data_Edicao_Manual** | *data, opcional* | Revisão 17 (D-N318): a edição do manual de onde o leiaute foi lido (o leiaute 12 da ECF teve edições em 20/05/2026 e 23/07/2026). |
@@ -12622,7 +12838,7 @@ O papel que cada conta contábil analítica tem na EFD-Contribuições (receita 
 | **ID_Conta_Papel_Efd** | *identificador* | --- |
 | **ID_Conta_Papel_Efd_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Conta_Contabil_Papel_Efd_Versao). ID_Conta_Papel_Efd é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Conta** | *referência (Cad_Conta_Contabil) --- identidade* | Conta analítica: a sintética agrupa (o Guia aceita a sintética no COD_CTA), mas o valor nasce da analítica. |
-| **Papel_Efd** | *enumeração {receita_financeira, outra_receita, credito_sem_nota, ajuste_base, ajuste_credito, receita_deducao_setorial} --- identidade* | As quatro origens escolhidas por Alberto mais o Bloco I (onda 2, D-N89). Uma conta pode ter mais de um papel. |
+| **Papel_Efd** | *enumeração {receita_financeira, outra_receita, credito_sem_nota, ajuste_base, ajuste_credito} --- identidade* | As quatro origens escolhidas por Alberto. Uma conta pode ter mais de um papel. Revisão 88 (documento 332; D-N907: Q332-8): sai o valor receita_deducao_setorial, porque a entidade de destino (Bloco I) nunca foi criada; volta com o desenho da onda 2. |
 | **ID_Natureza_Operacao_Diversa** | *referência (Cad_Classe_Sistema, domínio = natureza_operacao_fiscal_diversa, opcional)* | Natureza da operação do F100: receita financeira, JCP, aluguel, receita não operacional e outras (domínio do doc 44). |
 | **Modo_Valor** | *enumeração {credito_menos_debito, debito_menos_credito, somente_credito, somente_debito}* | Como o valor sai de Operador_DC dos lançamentos. Receita costuma ser crédito menos débito; despesa com crédito, o contrário. |
 | **Agrupar_Por** | *enumeração {conta, conta_instituicao_financeira, conta_participante, lancamento}* | Granularidade do registro gerado. Aplicação financeira: conta e instituição (a instituição vira o COD_PART do F100). |
@@ -12663,7 +12879,7 @@ A ponte entre o registro fiscal gerado e os lançamentos contábeis que o formar
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Origem_Contabil** | *identificador* | --- |
 | **ID_Geracao** | *referência (Mov_Efd_Geracao_Contabil)* | A execução da geração que criou a ligação. |
-| **Destino_Tipo** | *enumeração {operacao_fiscal_diversa, apuracao_ajuste, receita_deducao_setorial}* | Tipo do registro fiscal gerado: Mov_Operacao_Fiscal_Diversa, Mov_Apuracao_Pis_Cofins_Ajuste ou Mov_Receita_Deducao_Setorial (onda 2). |
+| **Destino_Tipo** | *enumeração {operacao_fiscal_diversa, apuracao_ajuste}* | Tipo do registro fiscal gerado: Mov_Operacao_Fiscal_Diversa ou Mov_Apuracao_Pis_Cofins_Ajuste. Revisão 88 (documento 332; D-N907: Q332-8): sai o valor receita_deducao_setorial, porque a entidade de destino (Bloco I) nunca foi criada; volta com o desenho da onda 2. |
 | **ID_Destino** | *referência genérica* | O registro fiscal gerado, conforme Destino_Tipo. |
 | **ID_Lancamento** | *referência (Mov_Lancamento)* | O lançamento contábil que entrou. |
 | **Valor_Considerado** | *número* | O valor do lançamento que entrou, com o sinal do papel. |
@@ -12726,6 +12942,7 @@ Os profissionais habilitados de uma empresa (sociedade uniprofissional), com reg
 | **ID_Participante** | *referência (Cad_Participante) --- identidade* | O profissional (pessoa física). |
 | **ID_Empresa_Socio** | *referência (Cad_Empresa_Socio, opcional)* | Quando o profissional é sócio. |
 | **ID_Conselho** | *referência (Cad_Classe_Sistema, domínio = conselho_profissional), opcional* | Conselho profissional (OAB, CRM, CREA, CRC e outros); domínio aberto já existente. Revisão 30 (documento 168, G13, B510): opcional quando Indicador_Habilitacao é nao_habilitado. |
+| **ID_Profissao_Reducao** | *referência (Cad_Profissao_Reducao_Ibs_Cbs), opcional* | Revisão 101 (documento 370): a profissão da lista do art. 127 da LC 214. Vazio quando não está na lista. |
 | **Registro_Conselho** | *código (até 30), opcional* | Número do registro no conselho. Revisão 30 (documento 168, G13, B510): opcional quando Indicador_Habilitacao é nao_habilitado. |
 | **Indicador_Habilitacao** | *enumeração {habilitado, nao_habilitado}* | Revisão 30 (documento 168, seção 3.12, G13 (B510); D-N460 e D-N461): IND_PROF do B510: o profissional é habilitado (conselho) ou não (empregado). A entidade passa a cobrir os dois; os campos do conselho ficam opcionais para o não habilitado. |
 | **Escolaridade_Efd** | *enumeração {superior, medio}, opcional* | Revisão 30 (documento 168, seção 3.12, G13 (B510); D-N460 e D-N461): IND_ESC: escolaridade do profissional. O IND_SOC (sócio ou não) sai de ID_Empresa_Socio. |
@@ -12748,10 +12965,10 @@ Tabela de valores do ISS fixo por município, com faixa de receita, valor por pr
 | **ID_Iss_Fixo_Tabela** | *identificador* | --- |
 | **ID_Iss_Fixo_Tabela_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Iss_Fixo_Tabela_Versao). ID_Iss_Fixo_Tabela é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Municipio** | *referência (Cad_Municipio) --- identidade* | Município da tabela. |
-| **ID_Servico_Municipal** | *referência (Cad_Servico_Municipal, opcional)* | Código do serviço municipal. Preenchido quando o valor depende do código, como em São Paulo, onde o código define a alíquota e a linha (documento 55, D-N130). |
-| **Faixa_Receita_Inicial** | *número, opcional* | Início da faixa de receita fixada em lei. |
+| **ID_Servico_Municipal** | *referência (Cad_Servico_Municipal, opcional) --- identidade* | Código do serviço municipal. Preenchido quando o valor depende do código, como em São Paulo, onde o código define a alíquota e a linha (documento 55, D-N130). Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
+| **Faixa_Receita_Inicial** | *número, opcional --- identidade* | Início da faixa de receita fixada em lei. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Faixa_Receita_Final** | *número, opcional* | Fim da faixa de receita fixada em lei. |
-| **Faixa_Profissionais_Inicial** | *número, opcional* | Novo na revisão 5 (documento 55, D-N130). Primeira quantidade de profissionais habilitados da faixa (1, 6, 11, 21, 31, 51 e 101 na tabela de São Paulo). |
+| **Faixa_Profissionais_Inicial** | *número, opcional --- identidade* | Novo na revisão 5 (documento 55, D-N130). Primeira quantidade de profissionais habilitados da faixa (1, 6, 11, 21, 31, 51 e 101 na tabela de São Paulo). Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Faixa_Profissionais_Final** | *número, opcional* | Novo na revisão 5 (documento 55, D-N130). Última quantidade da faixa; vazio na faixa aberta (a partir de 101). |
 | **Base_Calculo_Mensal** | *número, opcional* | Novo na revisão 5 (documento 55, D-N130). Base de cálculo mensal por profissional da tabela (R$ 2.413,62 na primeira faixa de 2026). |
 | **Aliquota** | *número, opcional* | Novo na revisão 5 (documento 55, D-N130). Alíquota da tabela (5 ou 2 em São Paulo). |
@@ -12842,7 +13059,7 @@ O ato concessivo e a habilitação de uma subvenção para investimento (Lei 14.
 | **ID_Subvencao_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Subvencao_Investimento_Versao). ID_Subvencao é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | A empresa beneficiada. |
 | **ID_Participante_Concedente** | *referência (Cad_Participante)* | O ente federativo que concede a subvenção. |
-| **Numero_Ato_Concessivo** | *código (até 60)* | Número do ato concessivo. |
+| **Numero_Ato_Concessivo** | *código (até 60) --- identidade* | Número do ato concessivo. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Data_Ato_Concessivo** | *data* | Deve ser anterior à implantação ou à expansão do empreendimento. |
 | **ID_Documento_Ato** | *referência (Cad_Documento)* | Cópia do ato. |
 | **Descricao_Empreendimento** | *texto* | Empreendimento (implantação ou expansão) a que a subvenção se liga. |
@@ -12943,6 +13160,8 @@ Cad_Informacao_Complementar_Fiscal
 Catálogo de informações complementares do documento fiscal (registro 0450), por empresa, referenciado por C110 e C500.
 
 *Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -13068,7 +13287,7 @@ Receita bruta total do estabelecimento no mês, que não é soma das atividades 
 | **ID_Cprb_Estabelecimento_Periodo** | *identificador* | --- |
 | **ID_Filial** | *referência (Cad_Filial)* | Estabelecimento a que se refere a receita bruta total. |
 | **Competencia** | *competência* | Mês de apuração da receita bruta total do estabelecimento. |
-| **Valor_Receita_Bruta_Total** | *número* | P100.VL_REC_TOT_EST; R-2060 vlrRecBrutaTotal. Calculado e armazenado, congelado no fechamento. |
+| **Valor_Receita_Bruta_Total** | *número* | P100.VL_REC_TOT_EST; R-2060 vlrRecBrutaTotal. Calculado e armazenado, congelado no fechamento. Revisão 104 (documento 378): o Bloco P e o registro 0145 só existem até 12/2024 (Nota Técnica 9/2024). Depois, só o R-2060. |
 | **ID_Periodo** | *referência (Mov_Efd_Contribuicoes_Periodo)* | Versão, status e fechamento vêm do arquivo do retrato (Mov_Escrituracao_Arquivo; revisão 7, documento 59, D-N140). |
 
 *Revisão 7 --- campos alterados: ID_Periodo.*
@@ -13450,6 +13669,8 @@ Parâmetro legal com vigência: quais formas de utilização cada tipo de crédi
 
 *Vigência: sim.*
 
+*Único: (ID_Tipo_Credito, Forma_Utilizacao, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Tipo_Credito_Utilizacao** | *identificador* | --- |
@@ -13498,6 +13719,8 @@ Receita e base presumida de cada atividade na apuração do lucro presumido, por
 | **Receita_Bruta_Atividade** | *número* | Receita bruta da atividade no período. |
 | **Percentual_Presuncao_Padrao** | *número* | O percentual vigente de Cad_Percentual_Presuncao para o imposto, copiado na data da apuração. |
 | **Percentual_Presuncao_Majorado** | *número, opcional* | O percentual padrão com o acréscimo relativo (8 vira 8,8). Vazio quando não há excedente. |
+| **Proporcao_Acrescimo_Novo** | *número, opcional* | Revisão 101 (documento 369): quando o acréscimo muda no meio do trimestre: a receita dos meses com o acréscimo novo sobre a do trimestre. |
+| **Percentual_Acrescimo_Aplicado** | *número, opcional* | Revisão 101 (documento 369): o acréscimo que resultou. Por exemplo, 14 quando 40% da receita é de março (10 mais 40% de 10). |
 | **Receita_Faixa_Padrao** | *número* | A parte da receita da atividade que cabe no limite do período. |
 | **Receita_Faixa_Majorada** | *número* | A parte da receita da atividade que excede o limite do período. |
 | **Base_Presumida** | *número* | Receita da faixa padrão vezes o percentual padrão, mais receita da faixa majorada vezes o percentual majorado. |
@@ -13528,7 +13751,7 @@ Limite proporcional e ajuste do acréscimo da presunção na apuração do lucro
 
 Cad_Reducao_Beneficio_Federal
 
-Parâmetro da redução linear de 10% dos incentivos e benefícios federais da LC 224/2025, art. 4º (documento 51, D-N120): uma linha por tributo, regime e forma de benefício, com os percentuais do § 4º. Vale desde 01/01/2026 para IRPJ e Imposto de Importação e desde 01/04/2026 para os demais tributos (art. 14, I, "a"). O Decreto 12.808/2025 e a Portaria MF 3.278/2025 foram lidos na revisão 5 (documentos 53 e 56): o Decreto dá os percentuais e as alíquotas padrão (arts. 3º a 12), e a carga genérica por tributo, regime e forma vem dele (D-N133), provisória, com vigência de 01/01/2026 (IRPJ e Imposto de Importação) ou 01/04/2026 (demais tributos). A regra por produto depende do demonstrativo de gastos tributários da LOA 2026 e da orientação da Receita, e continua sem carga.
+Parâmetro da redução linear de 10% dos incentivos e benefícios federais da LC 224/2025, art. 4º (documento 51, D-N120): uma linha por tributo, regime e forma de benefício, com os percentuais do § 4º. Vale desde 01/01/2026 para IRPJ e Imposto de Importação e desde 01/04/2026 para os demais tributos (art. 14, I, "a"). O Decreto 12.808/2025 e a Portaria MF 3.278/2025 foram lidos na revisão 5 (documentos 53 e 56): o Decreto dá os percentuais e as alíquotas padrão (arts. 3º a 12), e a carga genérica por tributo, regime e forma vem dele (D-N133), provisória, com vigência de 01/01/2026 (IRPJ e Imposto de Importação) ou 01/04/2026 (demais tributos). A regra por produto depende do demonstrativo de gastos tributários da LOA 2026 e da orientação da Receita, e continua sem carga. Revisão 101 (documento 369): a LC 239/2026 leva a redução a **20%**: versão nova de cada linha, com 20 no lugar de 10 e 80 no lugar de 90, desde 01/01/2027 (IRPJ e Imposto de Importação) ou 01/03/2027 (demais tributos).
 
 *Vigência: sim.*
 
@@ -13763,13 +13986,13 @@ Registro de cada chamada ao Integra Contador e do seu equivalente manual no port
 | **Papel_Autor_Pedido** | *enumeração {contratante, procurador, contribuinte}* | Cópia do papel usado na chamada (D-N135). |
 | **Canal** | *enumeração {integra_contador, portal_manual}* | Via usada (D-N3 e D-N103). |
 | **Motivo_Canal_Manual** | *enumeração {sem_contrato, fora_do_ar, servico_indisponivel_para_a_empresa}, opcional* | Por que a chamada foi pelo canal manual. |
-| **Situacao** | *enumeração {enviada, processada, rejeitada, erro_comunicacao, registrada_manual, aguardando_manual}* | Mesma regra de Mov_Simples_Transmissao: aguardando_manual quando o limite de tentativas com erro de comunicação é atingido. |
+| **Situacao** | *enumeração {enviada, processada, rejeitada, erro_comunicacao, registrada_manual, aguardando_manual}* | Mesma regra de Mov_Simples_Transmissao: aguardando_manual quando o limite de tentativas com erro de comunicação é atingido. Revisão 83: o limite é o parâmetro `transmissao_tentativas_max` (arquivo 01, anexo 55). **Revisão 85 (documento 326; D-N894: FO4):** a chamada que **declara** (transmitir declaração, encerrar apuração, enviar anual) só nasce com a obrigação liberada pelo dono; **consulta e leitura não precisam**. |
 | **Tentativa** | *número* | Número da tentativa para a mesma origem e serviço. |
 | **Protocolo** | *código (até 60), opcional* | Protocolo devolvido pelo serviço (por exemplo, o protocolo de encerramento do MIT). |
 | **Codigo_Retorno** | *código (até 20), opcional* | Código de retorno. |
 | **Mensagem_Retorno** | *texto, opcional* | Mensagem de retorno. |
 | **Data_Hora_Envio** | *data/hora* | Quando a chamada foi feita ou, no canal manual, registrada. |
-| **ID_Documento_Envio** | *referência (Cad_Documento, opcional)* | O pedido enviado (incluindo o XML assinado), guardado no GED. |
+| **ID_Documento_Envio** | *referência (Cad_Documento, opcional)* | O pedido enviado (incluindo o XML assinado), guardado no GED. **Revisão 85 (D-N894: FO5):** o **relatório de conferência** (antes do envio) e o de **digitação** (na falha do canal) são **montados pelo módulo dono da obrigação**; o motor só os anexa aqui. |
 | **ID_Documento_Retorno** | *referência (Cad_Documento, opcional)* | O retorno ou o recibo (PDF, XML), guardado no GED. |
 | **ID_Usuario_Registro** | *referência (Cad_Usuario, opcional)* | Quem registrou à mão a chamada feita no portal. |
 
@@ -13811,6 +14034,7 @@ Extensão 1:1 de Mov_Documento_Fiscal (como Mov_Cte). Chave, protocolo, números
 | **ID_Natureza_Operacao** | *referência (Cad_Classe_Sistema, domínio = natureza_operacao_abi)* | gModNat/natOper, 2 posições. |
 | **ID_Detalhe_Operacao** | *referência (Cad_Classe_Sistema, domínio = detalhe_operacao_abi, opcional)* | gModNat/detOper, 2 posições. |
 | **ID_Finalidade** | *referência (Cad_Classe_Sistema, domínio = finalidade_nfeabi)* | ide/finNFe, valores 1 e 2. Sem definição no MOC v1.00a (Q62-1). |
+| **Tipo_Abi** | *enumeração {simplificada, completa, transicao, conclusao_obra, alocacao_creditos}, opcional* | Revisão 106 (documento 382): o tipo da nota (Ato Conjunto 12/2026, arts. 180 e 182). Vazio na recebida que não o traz. |
 | **Tipo_Nota** | *código (1)* | ide/tpNF, 0 ou 1. Sem definição no MOC v1.00a (Q62-1); guardado como veio. |
 | **ID_Tipo_Emitente** | *referência (Cad_Classe_Sistema, domínio = tipo_emitente_abi)* | emit/tpEmit: 01 a 10 e 99. Quem emite em nome da operação; a tabela está no Anexo I (Q62-1). |
 | **Percentual_Transmissao_Imovel** | *número, opcional* | infOper/pTransImovel: percentual do imóvel transmitido. |
@@ -13840,6 +14064,8 @@ Mov_Nfeabi_Parte
 Alienantes (transmit, 1 a 99) e adquirentes (adquirente, 1 a 99). O emitente é o do documento fiscal comum.
 
 *Vigência: não.*
+
+*Único: (ID_Nfeabi, Papel_Parte, Numero_Ordem).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -13923,6 +14149,8 @@ Mov_Nfeabi_Tributacao
 O grupo de tributação IBS e CBS, o mesmo no corpo da nota e no evento de pagamento de parcela: exatamente um entre ID_Nfeabi e ID_Dfe_Evento é informado (a mesma regra de Mov_Nota_Fiscal_Saida_Compra_Governamental).
 
 *Vigência: não.*
+
+*Único: (ID_Nfeabi) quando preenchido.*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -14056,6 +14284,8 @@ O ponto de serviço contratado por nós: ligação de água, assinatura de comun
 
 *Vigência: não.*
 
+*Único: (ID_Participante_Fornecedor, Tipo_Servico, Codigo_Cliente, Identificador_Ponto).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Ponto_Servico_Utilidade** | *identificador* | --- |
@@ -14076,9 +14306,9 @@ O ponto de serviço contratado por nós: ligação de água, assinatura de comun
 | **Data_Contrato_Inicio** | *data, opcional* | --- |
 | **Data_Contrato_Fim** | *data, opcional* | --- |
 | **ID_Destinacao_Padrao** | *referência (Cad_Destinacao, opcional)* | Rateio padrão do consumo. |
-| **ID_Tipo_Acesso** | *enumeração (0 a 8), opcional* | Revisão 29 (documento 165, seção 7, Q165-3): tpAcesso da NF3e (0 a 8); na NFGas, tpInstalacao (1 a 3). Dado da instalação, que se repete a cada nota. |
+| **ID_Tipo_Acesso** | *enumeração {0, 1, 2, 3, 4, 5, 6, 7, 8}, opcional* | Revisão 29 (documento 165, seção 7, Q165-3): tpAcesso da NF3e (0 a 8); na NFGas, tpInstalacao (1 a 3). Dado da instalação, que se repete a cada nota. Revisão 117: os valores aceitos passam a ser escritos. |
 | **ID_Subclasse_Consumo** | *código (2), opcional* | Revisão 29 (documento 165, seção 7, Q165-3): tpSubClasse: a subclasse de consumo da instalação. |
-| **ID_Modalidade_Tarifaria** | *enumeração (01 a 10), opcional* | Revisão 29 (documento 165, seção 7, Q165-3): tpModTar: a modalidade tarifária da instalação. |
+| **ID_Modalidade_Tarifaria** | *enumeração {01, 02, 03, 04, 05, 06, 07, 08, 09, 10}, opcional* | Revisão 29 (documento 165, seção 7, Q165-3): tpModTar: a modalidade tarifária da instalação. Revisão 117: os valores aceitos passam a ser escritos. |
 | **Nome_Unidade_Consumidora** | *texto, opcional* | Revisão 29 (documento 165, seção 7, Q165-3): xNomeUC: o nome da unidade consumidora. |
 | **Detalhe_Classe_Consumo** | *texto, opcional* | Revisão 29 (documento 165, seção 7, Q165-3): xClasse: o detalhe da classe de consumo quando a classe é "outros". Classe, fase e tensão ficam no Mov_Nota_Fiscal_Utilidade existente (mapa às tabelas SPED 4.4.x: Q165-E4). |
 | **Numero_Contrato_Fornecimento** | *texto, opcional* | Revisão 29 (documento 165, seção 7, Q165-3): nContrato: o número do contrato de fornecimento da instalação. |
@@ -14110,7 +14340,7 @@ Extensão 1:1 da nota de entrada modelo 62. Não é Mov_Nfcom (que continua liga
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Nfcom_Entrada** | *identificador* | --- |
-| **ID_Nota_Fiscal_Entrada** | *referência (Mov_Nota_Fiscal_Entrada)* | 1:1. |
+| **ID_Nota_Fiscal_Entrada** | *referência (Mov_Nota_Fiscal_Entrada)* | 1:1. Revisão 104 (documento 378): na EFD-Contribuições, o modelo 62 entra no D500 desde 01/04/2025, com a chave da nota (campo 23, Nota Técnica 9/2024). A chave vem de `Mov_Nota_Fiscal_Entrada.Chave_Acesso`. |
 | **ID_Ponto_Servico_Utilidade** | *referência (Cad_Ponto_Servico_Utilidade, opcional)* | Resolvido no passo 3. |
 | **Codigo_Assinante** | *código (até 30)* | Como veio na nota (retrato). |
 | **Numero_Terminal_Principal** | *código (até 12), opcional* | Como veio na nota. |
@@ -14312,6 +14542,8 @@ Regra por natureza de saldo, com vigência. A linha existir significa que a form
 
 *Vigência: sim.*
 
+*Único: (ID_Natureza_Saldo, ID_Imposto_Destino, Forma_Utilizacao, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Regra_Utilizacao** | *identificador* | --- |
@@ -14325,7 +14557,7 @@ Regra por natureza de saldo, com vigência. A linha existir significa que a form
 | **Expira_Automaticamente** | *booleano* | Novo na revisão 8 (documento 65, D-N161). Verdadeiro onde o prazo é expresso em lei (arts. 379 a 381): a rotina mensal marca o crédito vencido como expirado e lança a perda. Falso no saldo acumulado enquanto o contador não confirmar o prazo: a rotina só avisa o vencimento provável. |
 | **Numero_Parcelas** | *número, opcional* | 12 no estoque de abertura. |
 | **Percentual_Credito_Mercado_Nacional** | *número, opcional* | 9,25 no estoque de abertura de bens do mercado nacional. |
-| **ID_Calendario_Extincao_Contribuicoes** | *referência (Cad_Calendario_Transicao, opcional)* | Revisão 11 (documento 72, D-N193): A linha do calendário com o parâmetro extincao_pis_cofins (31/12/2026, valor corrente; se o governo prorrogar a extinção, nasce versão nova da linha, com vigência; Q61-12 e Q72-7 respondidas em 19/10/2026): marco do saldo acumulado --- o crédito de competência até essa data, apropriado ou não, e registrado na EFD-Contribuições, permanece válido (art. 378, caput e II, da LC 214). Antes Data_Extincao_Contribuicoes, data. |
+| **ID_Calendario_Extincao_Contribuicoes** | *referência (Cad_Calendario_Transicao, opcional)* | Revisão 11 (documento 72, D-N193): A linha do calendário com o parâmetro extincao_pis_cofins (28/02/2027, provisório, revisão 101; era 31/12/2026; se o governo prorrogar a extinção, nasce versão nova da linha, com vigência; Q61-12 e Q72-7 respondidas em 19/10/2026): marco do saldo acumulado --- o crédito de competência até essa data, apropriado ou não, e registrado na EFD-Contribuições, permanece válido (art. 378, caput e II, da LC 214). Antes Data_Extincao_Contribuicoes, data. |
 | **ID_Calendario_Base_Estoque** | *referência (Cad_Calendario_Transicao, opcional)* | Revisão 11 (documento 72, D-N193): A linha do calendário com o parâmetro base_estoque_cbs (1º/1/2027): data de existência do estoque (arts. 605 e 606 do Regulamento da CBS). O inventário é de 31/12/2026 (ID_Calendario_Inventario). Antes Data_Base_Estoque, data. |
 | **ID_Calendario_Inventario** | *referência (Cad_Calendario_Transicao, opcional)* | Revisão 11 (documento 72, D-N193): A linha do calendário com o parâmetro inventario_estoque_cbs (31/12/2026): data do inventário que verifica e valora o estoque de abertura; 1º/1/2027 fica excluído da contagem (art. 608, § 1º, do Regulamento da CBS). Antes Data_Inventario, data. |
 | **ID_Calendario_Limite_Apropriacao** | *referência (Cad_Calendario_Transicao, opcional)* | Revisão 11 (documento 72, D-N193): A linha do calendário com o parâmetro limite_apropriacao_estoque_cbs (30/06/2027): prazo da apuração e da apropriação do crédito do estoque. Antes Data_Limite_Apropriacao, data. |
@@ -14347,6 +14579,8 @@ Mov_Pedido_Utilizacao_Credito
 O pedido de utilização de crédito do art. 602 do Regulamento. O procedimento ainda não foi definido pela RFB: a via é domínio aberto.
 
 *Vigência: não.*
+
+*Único: (ID_Empresa, ID_Tributo, Ano_Referencia, Trimestre_Referencia) quando Situacao diferente de cancelado.*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -14394,6 +14628,8 @@ Mov_Credito_Fiscal_Parcela
 As parcelas mensais do crédito presumido (12 no estoque de abertura). Também serve a qualquer crédito que a regra parcelar no futuro. Se a parcela não usada acumula para os meses seguintes não está nas fontes (Q61-3); enquanto isso o ERP deixa o saldo da parcela disponível até o prazo de 5 anos.
 
 *Vigência: não.*
+
+*Único: (ID_Credito, Numero_Parcela).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -14545,12 +14781,15 @@ Aquisição de máquina, veículo ou equipamento usado com direito à CBS com al
 | **Valor_Icms_Credito** | *número, opcional* | ICMS da aquisição que permitiu crédito (art. 614, § 4º, II). |
 | **Valor_Pis_Credito** | *número, opcional* | PIS da aquisição que permitiu crédito. |
 | **Valor_Cofins_Credito** | *número, opcional* | Cofins da aquisição que permitiu crédito. |
+| **Valor_Icms_Sem_Credito** | *número, opcional* | Revisão 94 (documento 351): art. 406, § 6º, II: na compra de 2027 a 2032, soma-se à base do IBS e da CBS para achar o valor líquido. |
 | **Origem_Pis_Cofins** | *enumeração {informado_nota, presumido_aliquota_padrao, nao_aplicavel}* | presumido_aliquota_padrao quando a nota não traz PIS e Cofins: 1,65% e 7,6% sobre o valor da nota (art. 614, § 5º). |
 | **Valor_Liquido_Aquisicao** | *número* | Total da aquisição menos ICMS, PIS e Cofins que permitiram crédito. Calculado e gravado. |
 | **Aquisicao_Com_Pis_Cofins_Aliquota_Positiva** | *booleano* | Art. 614, § 1º, II: a aquisição esteve sujeita ao PIS/Cofins com alíquota nominal positiva. |
+| **Aquisicao_Com_Icms_Aliquota_Positiva** | *booleano, opcional* | Revisão 94 (documento 351): art. 406, § 3º, II: sem isso não há redução de IBS. |
 | **Adquirido_De_Pessoa_Fisica** | *booleano* | Art. 615, § 3º: veda o benefício da revenda. |
 | **Documento_Fiscal_Idoneo** | *booleano* | Art. 614, I e 615, § 1º, II. |
 | **Valor_Base_Beneficiada_Anterior** | *número, opcional* | Art. 615, § 4º: a parte da base que foi beneficiada com alíquota zero na aquisição a partir de 2027. |
+| **Valor_Base_Beneficiada_Anterior_Ibs** | *número, opcional* | Revisão 94 (documento 351): art. 407, § 4º, II: a redução de IBS que veio na nota de compra (vRedBCIBS). |
 | **Quantidade_Vendida** | *número* | Soma das vendas, por Mov_Bem_Usado_Venda. |
 
 Mov_Bem_Usado_Venda
@@ -14567,8 +14806,10 @@ Cálculo da venda ou revenda do bem usado ligado ao item da nota de saída: divi
 | **Quantidade** | *número* | Não passa do saldo (Quantidade menos Quantidade_Vendida). |
 | **Valor_Base_Cbs** | *número* | Base de cálculo da CBS da operação, para a quantidade vendida. |
 | **Valor_Liquido_Considerado** | *número* | Valor líquido de aquisição proporcional à quantidade vendida (nos casos do art. 615, § 4º, a parcela beneficiada anterior). |
-| **Valor_Base_Aliquota_Zero** | *número* | O menor entre Valor_Base_Cbs e Valor_Liquido_Considerado (art. 614, § 2º, I; art. 615, § 2º, I e § 4º, I). |
+| **Valor_Base_Aliquota_Zero** | *número* | O menor entre Valor_Base_Cbs e Valor_Liquido_Considerado (art. 614, § 2º, I; art. 615, § 2º, I e § 4º, I). Revisão 94 (documento 351): é o vRedBCCBS da nota. |
 | **Valor_Base_Aliquota_Operacao** | *número* | O que passa: Valor_Base_Cbs menos a parcela com alíquota zero (art. 614, § 2º, II; art. 615, § 2º, II e § 4º, II). |
+| **Fator_Reducao_Ibs** | *número, opcional* | Revisão 94 (documento 351): 1 nas compras até 2028; 0,9 em 2029; 0,8 em 2030; 0,7 em 2031; 0,6 em 2032. Vem do calendário da transição. |
+| **Valor_Reducao_Base_Ibs** | *número, opcional* | Revisão 94 (documento 351): vRedBCIBS: o menor entre a base e o valor líquido vezes o fator. Vendas a partir de 2029 (art. 406, § 4º). |
 | **Elegivel** | *booleano* | Falso quando alguma condição não vale na data da venda. |
 | **ID_Motivo_Inelegibilidade** | *referência (Cad_Classe_Sistema, domínio = motivo_inelegibilidade_bem_usado_cbs, opcional)* | Obrigatório quando Elegivel é falso. Domínio novo: aquisição depois de 2026 sem o benefício, sem PIS/Cofins com alíquota positiva, menos de 12 meses no imobilizado, adquirido de pessoa física, vendedor fora do regime regular, sem documento idôneo. |
 
@@ -14576,15 +14817,17 @@ Cálculo da venda ou revenda do bem usado ligado ao item da nota de saída: divi
 
 Cad_Regra_Transicao_Contribuicoes
 
-Parâmetro, com vigência, da regra de transição do art. 616 do Regulamento da CBS: na mesma situação que é fato gerador do PIS/Cofins até 31/12/2026 e da CBS depois, e na receita pelo regime de caixa recebida depois da extinção, exigem-se as contribuições e não a CBS (inverte nos regimes opcionais dos arts. 461 a 463). Documento 67, D-N175.
+Parâmetro, com vigência, da regra de transição do art. 616 do Regulamento da CBS: na mesma situação que é fato gerador do PIS/Cofins até 28/02/2027 (revisão 101; era 31/12/2026) e da CBS depois, e na receita pelo regime de caixa recebida depois da extinção, exigem-se as contribuições e não a CBS (inverte nos regimes opcionais dos arts. 461 a 463). Documento 67, D-N175.
 
 *Vigência: sim.*
+
+*Único: (Situacao_Transicao, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Regra_Transicao** | *identificador* | --- |
 | **Situacao_Transicao** | *enumeração {mesmo_fato_gerador, receita_regime_caixa}* | § 1º ou § 3º. |
-| **ID_Calendario_Corte** | *referência (Cad_Calendario_Transicao)* | Revisão 11 (documento 72, D-N193): A linha do calendário com o parâmetro corte_regra_contribuicoes (31/12/2026; art. 616 do Regulamento da CBS e art. 408 da LC 214). A data de extinção das contribuições (extincao_pis_cofins) é outro parâmetro, mantido separado para poderem divergir se uma prorrogação separar os dois (Q61-12 respondida em 19/10/2026). Antes Data_Corte, data. |
+| **ID_Calendario_Corte** | *referência (Cad_Calendario_Transicao)* | Revisão 11 (documento 72, D-N193): A linha do calendário com o parâmetro corte_regra_contribuicoes (28/02/2027, provisório, revisão 101; era 31/12/2026; art. 616 do Regulamento da CBS e art. 408 da LC 214). A data de extinção das contribuições (extincao_pis_cofins) é outro parâmetro, mantido separado para poderem divergir se uma prorrogação separar os dois (Q61-12 respondida em 19/10/2026). Antes Data_Corte, data. |
 | **Tributo_Exigido** | *enumeração {pis_cofins, cbs}* | pis_cofins nos dois casos. |
 | **Tributo_Afastado** | *enumeração {pis_cofins, cbs}* | cbs nos dois casos. |
 | **Momento_Exigencia** | *enumeração {fato_gerador, recebimento}* | recebimento no regime de caixa. |
@@ -14617,7 +14860,7 @@ Marca da operação (documento fiscal ou título) a que a regra de transição d
 | **Competencia_Fato_Gerador_Pis_Cofins** | *competência* | --- |
 | **Opcao_Regime_Arts_461_463** | *booleano* | Verdadeiro quando a CBS foi apurada pelos regimes opcionais: inverte a regra (§ 2º). |
 | **ID_Empreendimento** | *referência (Cad_Empreendimento_Imobiliario, opcional)* | Nos regimes opcionais de incorporação e de parcelamento do solo. |
-| **Tributo_Exigido_Aplicado** | *enumeração {pis_cofins, cbs}* | O resultado, depois da inversão do § 2º. |
+| **Tributo_Exigido_Aplicado** | *enumeração {pis_cofins, cbs}* | O resultado, depois da inversão do § 2º. Revisão 94 (documento 351): pis_cofins faz a nota levar o indTransicao408 (regra NF5). |
 | **Situacao** | *enumeração {aberta, encerrada}* | encerrada quando todo o título foi recebido. |
 
 Mov_Transicao_Contribuicoes_Recebimento
@@ -14646,6 +14889,8 @@ Cad_Regra_Ressarcimento_Cbs
 Parâmetro, com vigência, dos prazos e percentuais do ressarcimento do saldo a recuperar da CBS: prazo do pedido, prazos de apreciação de 30, 60 e 180 dias, 15 dias para pagar, 360 dias de fiscalização, 150% da média do art. 40, janela de 24 meses, juros de 1% no mês do pagamento e 5 anos de suspensão na opção pelo Simples (Regulamento da CBS, arts. 39 e 40). Documento 67, D-N176.
 
 *Vigência: sim.*
+
+*Único: (Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -14830,6 +15075,8 @@ Como a contraparte se relaciona com a empresa (não relacionada, controladora, c
 
 *Vigência: sim.*
 
+*Único: (ID_Empresa, ID_Participante, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Vinculacao** | *identificador* | --- |
@@ -14838,6 +15085,9 @@ Como a contraparte se relaciona com a empresa (não relacionada, controladora, c
 | **Tipo_Vinculacao** | *enumeração {nao_relacionada, controladora, controlada, coligada, matriz, filial_ou_sucursal, outra_parte_relacionada, controle_comum}* | Como a contraparte se relaciona com a empresa. nao_relacionada é o valor explícito de "não é coligada nem relacionada", para a contraparte já analisada. A lista é a do art. 4º, § 1º, da Lei 14.596/2023 (revisão 17, D-N325); o contador confere os incisos no texto oficial, porque a redação usada veio de resumo. A mesma entidade serve à parte relacionada do art. 5º da LC 214/2025 (D-N288). Revisão 15 (D-N235, Q76-3): controle_comum para empresas sob o mesmo controle (as irmãs), caso comum em grupos. As demais hipóteses do art. 4º da Lei 14.596/2023 (participação de 25% nos lucros, sócio comum com 20% do capital, parentes e cônjuges) entram como outra_parte_relacionada, com o inciso no fundamento. A operação com jurisdição de tributação favorecida ou regime privilegiado não é vinculação: vem de Cad_Jurisdicao_Tributacao_Favorecida e Cad_Regime_Fiscal_Privilegiado. O conceito de vinculada da ECF é a parte relacionada do art. 4º mais a tributação favorecida e o regime privilegiado (indicador operacao_vinculada_ou_favorecida, revisão 17, D-N308); a interposta pessoa só entra por confirmação do contador. Sociedade em conta de participação, consórcio e outros arranjos sem personalidade (art. 4º, § 2º) entram como outra_parte_relacionada, com o fundamento escrito pelo contador (D-N325); não há tipo grupo_consolidado (o inciso IV entra como outra_parte_relacionada, com fundamento). |
 | **ID_Investida** | *referência (Cad_Investida, opcional)* | A investida, quando a relação nasce de participação no capital (alimenta os registros de participação no exterior). |
 | **Fundamento_Vinculacao** | *texto, opcional* | O fundamento (hipótese legal, contrato ou participação); obrigatório quando o tipo é outra_parte_relacionada. Revisão 15 (D-N235): em outra_parte_relacionada, o fundamento cita o inciso do art. 4º, § 1º, da Lei 14.596/2023. |
+| **Categoria_Cpc05** | *enumeração {controladora, controle_conjunto_ou_influencia, controlada, coligada, empreendimento_conjunto, pessoal_chave, outra}, opcional* | Revisão 108 (documento 386): (Q386-4) a categoria da nota de partes relacionadas (CPC 05, item 19). Vazio: não é parte relacionada, ou ainda não foi analisada. Não muda a lista da ECF. |
+| **Relacao_Pessoa** | *enumeração {administrador, familiar_proximo, empresa_de_administrador_ou_familiar, plano_pos_emprego}, opcional* | Revisão 108 (documento 386): o motivo, quando a ligação vem de pessoa ou de plano de benefício (item 9). |
+| **Ente_Governo** | *booleano, opcional* | Revisão 108 (documento 386): verdadeiro: governo que controla a empresa, ou empresa do mesmo governo. Usa a nota mais curta (itens 25 a 27). |
 | **ID_Usuario_Confirmacao** | *referência (Cad_Usuario)* | Revisão 17 (D-N312): o contador que declarou a classificação. Só o perfil de contador cria e altera linhas desta entidade, porque as outras empresas do grupo podem não usar o sistema e a vinculação não é deduzida delas; o ERP preenche usuário e data a cada gravação. |
 | **Data_Hora_Confirmacao** | *data/hora* | Revisão 17 (D-N312): quando o contador declarou. A parte relacionada que nunca negociou com a empresa só entra aqui se o contador a cadastrar antes como participante (D-N313): o participante é o cadastro único de contraparte. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -14932,8 +15182,8 @@ Os registros de cada versão de leiaute de uma obrigação, em cadastro com vig�
 | **ID_Leiaute_Registro** | *identificador* | --- |
 | **ID_Leiaute_Registro_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Obrigacao_Leiaute_Registro_Versao). ID_Leiaute_Registro é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Leiaute_Versao** | *referência (Cad_Obrigacao_Leiaute_Versao) --- identidade* | O leiaute a que o registro pertence. |
-| **Codigo_Registro** | *código (até 4) --- identidade* | O REG: 0000, X292, Y520, W100 e assim por diante. |
-| **Bloco** | *código (1)* | A letra do bloco (0, C, E, J, K, L, M, N, P, Q, S, T, U, V, W, X, Y, 9). |
+| **Codigo_Registro** | *código (até 60) --- identidade* | O REG: 0000, X292, Y520, W100 e assim por diante. Revisão 111 (documento 396): até 60 posições. No Audesp e no Sigfis, o nome do bloco ou do arquivo (`descritor`, `RemessaEmpenho`); no Sicom, a sigla do arquivo e o tipo do registro. |
+| **Bloco** | *código (1), opcional* | A letra do bloco (0, C, E, J, K, L, M, N, P, Q, S, T, U, V, W, X, Y, 9). Revisão 111 (documento 396): vazio nos leiautes sem bloco. |
 | **Nivel_Hierarquico** | *número* | Nível do registro na hierarquia do manual. |
 | **ID_Leiaute_Registro_Pai** | *referência (Cad_Obrigacao_Leiaute_Registro, autorreferência, opcional)* | O registro pai da hierarquia; vazio nos de nível 0 e 1 sem pai. |
 | **Ocorrencia** | *enumeração {um_um, zero_um, um_n, zero_n, outra}* | A ocorrência do manual (1:1, 0:1, 1:N, 0:N); outra cobre os poucos casos limitados (por exemplo 0:12 e 1:13), com o limite em Ocorrencia_Maxima. |
@@ -14956,9 +15206,9 @@ Os campos de cada registro do leiaute, em cadastro com vigência (posição, nom
 | **ID_Leiaute_Campo_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Obrigacao_Leiaute_Campo_Versao). ID_Leiaute_Campo é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Leiaute_Registro** | *referência (Cad_Obrigacao_Leiaute_Registro) --- identidade* | O registro a que o campo pertence. |
 | **Numero_Campo** | *número --- identidade* | A posição do campo no registro (o REG é o 1). |
-| **Nome_Campo** | *código (até 40)* | O nome no manual (IND_OP_EXT, VL_PERIODO e assim por diante). |
+| **Nome_Campo** | *código (até 60)* | O nome no manual (IND_OP_EXT, VL_PERIODO e assim por diante). Revisão 111 (documento 396): até 60 posições. |
 | **Descricao** | *texto, opcional* | A descrição resumida do campo. Revisão 24 (D-N366, documento 96, Q96-7, respondida por Alberto em 22/10/2026): nos 34 campos que o manual da ECF classifica como NS (numérico com sinal), a descrição da carga começa com "Tipo NS (numérico com sinal)", e o nome do campo do leiaute fica como o manual traz (D-N326). |
-| **Tipo_Dado** | *enumeração {caractere, numerico}* | C ou N do manual. |
+| **Tipo_Dado** | *enumeração {caractere, numerico, data, data_hora, logico}* | C ou N do manual. Revisão 111 (documento 396): tipos do JSON e do XML. |
 | **Tamanho** | *número, opcional* | O tamanho; vazio quando o manual traz traço (campo de tamanho livre). |
 | **Decimais** | *número, opcional* | As casas decimais, nos numéricos. |
 | **Valores_Validos** | *texto, opcional* | A lista de valores válidos do manual (por exemplo 0; 1; 2; 3), ou o nome da tabela dinâmica quando os valores vêm de tabela externa. |
@@ -15246,6 +15496,7 @@ Regras por tipo de operação equiparada (brinde, bonificação, doação, amost
 | **Restringe_Contribuinte_Regime_Regular** | *booleano* | Retirada por sócio: só vale para sócio que não seja contribuinte do regime regular (art. 5º, III). |
 | **Alcanca_Valor_Inferior_Mercado** | *booleano* | Revisão 30 (documento 156, seção 3.4, Q156-2; D-N463 e D-N465): A regra vale também quando o fornecimento é a valor inferior ao de mercado (inciso I e inciso IV), e não só quando é gratuito. |
 | **Exige_Credito_Na_Aquisicao** | *booleano* | Revisão 30 (documento 156, seção 3.4, Q156-2; D-N463 e D-N465): O bem só entra se a aquisição permitiu crédito (inciso I, alínea a, e inciso III). O Motor lê isso do crédito do item. |
+| **Veda_Credito_Recebedor** | *booleano* | Revisão 95 (documento 353): verdadeiro na doação: a CBS e o IBS destacados na nota **não** dão crédito a quem recebe (art. 6º, § 6º). Padrão falso. |
 | **Aplica_Excecao_Preponderancia** | *booleano* | Revisão 30 (documento 156, seção 3.4, Q156-2; D-N463 e D-N465): A regra admite a exceção do § 8º (só as alíneas a e b do inciso I). |
 | **Tributa_Se_Aliquota_Especifica** | *booleano* | Revisão 30 (documento 156, seção 3.4, Q156-2; D-N463 e D-N465): O § 1º, II diz que o bem em bonificação com alíquota específica por unidade de medida continua tributado, mesmo constando do documento. Verdadeiro na bonificação. |
 | **Permite_Dispensa_Verificacao_Conformidade** | *booleano* | Revisão 30 (documento 156, seção 3.4, Q156-2; D-N463 e D-N465): Gancho do § 7º: o regulamento poderá flexibilizar a verificação do valor de mercado entre partes relacionadas em programas de conformidade. Nasce falso, porque o Decreto não regulamentou. |
@@ -15359,6 +15610,8 @@ Mapa que o contador mantém: título de tal origem, de tal tipo, de tal CFOP ou 
 
 *Vigência: sim.*
 
+*Único: (ID_Empresa, Origem_Tipo_Titulo, Tipo_Exterior, Prefixo_CFOP, Prefixo_NBS, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Natureza_Sugestao** | *identificador* | --- |
@@ -15394,7 +15647,7 @@ O valor de cada linha de tabela dinâmica da ECF, por apuração (D-N365; docume
 | **ID_Tabela_Linha** | *referência (Cad_Ecf_Tabela_Dinamica_Linha) --- identidade* | A linha, na versão vigente no período. |
 | **Mes_Competencia** | *número, opcional --- identidade* | Revisão 28 (documento 128, seção 6.5, Q128-3, Q128-4; documento 152): o mês (1 a 12) a que o valor se refere, preenchido só nas linhas mensais do Y681 (17 linhas por mês) e vazio nas demais; entra na identidade da linha (apuração, linha e mês). O Y680 sai dos meses em que a empresa foi optante do Refis em algum dia, e o mês da adesão e o da exclusão contam (leitura minha; o contador confirma). O contador altera uma linha do Y681 como altera as outras (Eh_Alterado e Motivo_Alteracao). O Y681 com valor zero é aceito e correto (Q128-4): o ERP gera o Y681 das contas mapeadas, inclusive zerado, sem aviso, e só avisa quando o Y681 importado diverge do gerado; Situacao_Dado provisório até o contador validar no PVA. |
 | **Valor_Com_Sinal** | *número* | O valor da linha. Aceita sinal e não tem indicador de natureza: leva Com_Sinal pela regra D-N344. |
-| **Origem** | *enumeração {calculo, lancamento, manual, importado_ecf, contas_mapeadas}* | De onde veio: fórmula, soma dos lançamentos da Parte A, digitado pelo contador, ou importado de uma ECF. Revisão 25 (D-N372 e D-N385, documentos 125 e 132, Q99-2 e Q125-1): contas_mapeadas é o valor que vem da soma das contas contábeis ligadas à linha em Cad_Ecf_Linha_Mapeamento (P130, P200 e P400 do presumido). Sem mapeamento o ERP não inventa valor e avisa o contador; o ajuste do contador usa Eh_Alterado e o motivo. As conferências do presumido (P130 contra P200, P300 8 contra P230 37, mapeamento sem saldo) só avisam (Q99-3). Revisão 26 (documentos 134 e 135, Q134-1 a Q134-6 e Q135-1 a Q135-4, respondidas por Alberto em 28/10/2026): **demais atividades do P130** (linhas 74 a 77, e 79 e 80 se a Q134-5 couber): o valor derivado entra com Origem = calculo, e é Receita total(p) menos Incentivadas(p), onde Receita total(p) é a soma de Receita_Bruta_Atividade do IRPJ com Percentual_Presuncao_Padrao = p (o mesmo do P200) e Incentivadas(p) é a soma das quatro linhas de receita de cada um dos oito blocos incentivados. Só se calcula depois das oito linhas incentivadas do percentual e recalcula quando o contador altera uma delas, a menos que ele tenha alterado a própria linha (o valor do contador fica e o ERP só **avisa a diferença**, sem sugestão preenchida, para correção manual, Q134-3). Só existe quando o presumido tem IND_RED_ISEN = S e OPT_REFIS = S. Cada linha é arredondada a centavos, então a soma dos nove lucros do P130 pode diferir do P200 10 em R$ 0,01 (aviso, não erro); a conferência dessa soma usa as linhas P130 6, 15, 24, 33, 42, 51, 60, 69 e 78 (Q134-6: o manual traz P130/68 na orientação da linha 6, tratado como erro de digitação até a Receita responder). Derivada **negativa vira zero**, com aviso (qual percentual, quanto e quais contas), sem bloquear a geração (Q134-2). **Caixa:** com o critério de caixa o ERP calcula do mesmo jeito, mostra um aviso fixo de que a linha incentivada vem de conta por competência e exige o ajuste do contador, com motivo, antes de confirmar o P130 (Q134-4). **Linhas 79 e 80** (demais atividades): P200 15 e P200 14 menos os oito blocos incentivados, com o mesmo tratamento de negativo e de alteração (Q134-5, leitura minha: o manual não diz). **Versão da linha (documento 135):** o motor escolhe a versão pela data de início do período; referência a linha fora de vigência vale zero, com registro (Q135-2); a base da CSLL de 2025 é gravada como publicada, podendo ser negativa, com aviso ao contador (Q135-3); o leitor da fórmula aceita aspas tipográficas e retas, e a carga mantém o texto (Q135-4); na P200 26 de 2026 o ERP para e avisa enquanto as linhas 25.210 a 25.250 estiverem com parêntese a mais (Q135-5). |
+| **Origem** | *enumeração {calculo, lancamento, manual, importado_ecf, contas_mapeadas, recebimentos}* | De onde veio: fórmula, soma dos lançamentos da Parte A, digitado pelo contador, ou importado de uma ECF. Revisão 25 (D-N372 e D-N385, documentos 125 e 132, Q99-2 e Q125-1): contas_mapeadas é o valor que vem da soma das contas contábeis ligadas à linha em Cad_Ecf_Linha_Mapeamento (P130, P200 e P400 do presumido). Sem mapeamento o ERP não inventa valor e avisa o contador; o ajuste do contador usa Eh_Alterado e o motivo. As conferências do presumido (P130 contra P200, P300 8 contra P230 37, mapeamento sem saldo) só avisam (Q99-3). Revisão 26 (documentos 134 e 135, Q134-1 a Q134-6 e Q135-1 a Q135-4, respondidas por Alberto em 28/10/2026): **demais atividades do P130** (linhas 74 a 77, e 79 e 80 se a Q134-5 couber): o valor derivado entra com Origem = calculo, e é Receita total(p) menos Incentivadas(p), onde Receita total(p) é a soma de Receita_Bruta_Atividade do IRPJ com Percentual_Presuncao_Padrao = p (o mesmo do P200) e Incentivadas(p) é a soma das quatro linhas de receita de cada um dos oito blocos incentivados. Só se calcula depois das oito linhas incentivadas do percentual e recalcula quando o contador altera uma delas, a menos que ele tenha alterado a própria linha (o valor do contador fica e o ERP só **avisa a diferença**, sem sugestão preenchida, para correção manual, Q134-3). Só existe quando o presumido tem IND_RED_ISEN = S e OPT_REFIS = S. Cada linha é arredondada a centavos, então a soma dos nove lucros do P130 pode diferir do P200 10 em R$ 0,01 (aviso, não erro); a conferência dessa soma usa as linhas P130 6, 15, 24, 33, 42, 51, 60, 69 e 78 (Q134-6: o manual traz P130/68 na orientação da linha 6, tratado como erro de digitação até a Receita responder). Derivada **negativa vira zero**, com aviso (qual percentual, quanto e quais contas), sem bloquear a geração (Q134-2). **Caixa:** com o critério de caixa o ERP calcula do mesmo jeito, mostra um aviso fixo de que a linha incentivada vem de conta por competência e exige o ajuste do contador, com motivo, antes de confirmar o P130 (Q134-4). **Linhas 79 e 80** (demais atividades): P200 15 e P200 14 menos os oito blocos incentivados, com o mesmo tratamento de negativo e de alteração (Q134-5, leitura minha: o manual não diz). **Versão da linha (documento 135):** o motor escolhe a versão pela data de início do período; referência a linha fora de vigência vale zero, com registro (Q135-2); a base da CSLL de 2025 é gravada como publicada, podendo ser negativa, com aviso ao contador (Q135-3); o leitor da fórmula aceita aspas tipográficas e retas, e a carga mantém o texto (Q135-4); na P200 26 de 2026 o ERP para e avisa enquanto as linhas 25.210 a 25.250 estiverem com parêntese a mais (Q135-5). **Revisão 105 (documento 380): ** `recebimentos`: no presumido por **caixa**, as linhas incentivadas do P130 saem dos recebimentos do trimestre, com a nota de cada um (TC2). **Substitui** o ajuste obrigatório da Q134-4: o contador ainda pode ajustar, com motivo. |
 | **Valor_Calculado_Com_Sinal** | *número, opcional* | O que a fórmula deu, quando o contador alterou o valor; permite mostrar a diferença. |
 | **Eh_Alterado** | *booleano* | Linha do tipo "cálculo alterável" ou "editável" com valor diferente do calculado. Linha "não alterável" nunca é alterada. |
 | **Motivo_Alteracao** | *texto, opcional* | Obrigatório quando Eh_Alterado. |
@@ -15460,9 +15713,11 @@ Revisão 25 do dicionário: o mapeamento de contas às linhas do P130, do P200 e
 
 Cad_Ecf_Linha_Mapeamento
 
-O mapeamento de contas às linhas editáveis do P130, do P200 e do P400 do lucro presumido (D-N372 e D-N385; documentos 125 e 132, Q99-1, Q99-2 e Q125-1, respondidas por Alberto em 27/10/2026: "eu posso ter mais de uma linha do plano de contas mapeado para linha do P130, P200 em diante", lido como várias contas somando numa mesma linha). O P130 pede receita por benefício e por percentual, e a conta de receita não diz se a receita é incentivada; a conta "receita de serviços do projeto na área da Sudene" é ligada, por exemplo, à linha "redução de 75%, receita sujeita a 32%". Tabela de janela, com a vigência do mapeamento, no padrão de Cad_Conta_Contabil_Referencial. Regras: valor da linha = soma, na Operacao, do movimento líquido do período (o trimestre da apuração) das contas mapeadas, na natureza da conta de resultado; uma conta **não entra em duas linhas da mesma aba** na mesma vigência (o ERP bloqueia); sem mapeamento o ERP não inventa valor e avisa o contador, que pode ajustar com motivo (Mov_Ecf_Apuracao_Linha_Valor.Eh_Alterado); o movimento da conta segue a competência, e a empresa que apura a receita do presumido por caixa precisa do ajuste do contador (ver Optante_Refis e Criterio_Reconhecimento_Receita no perfil fiscal); as linhas "demais atividades" do P130 (74 a 77) são o total da receita por percentual menos os blocos incentivados, e a Q125-2 segue aberta. Linha de cálculo ou rótulo não aceita mapeamento.
+O mapeamento de contas às linhas editáveis do P130, do P200 e do P400 do lucro presumido (D-N372 e D-N385; documentos 125 e 132, Q99-1, Q99-2 e Q125-1, respondidas por Alberto em 27/10/2026: "eu posso ter mais de uma linha do plano de contas mapeado para linha do P130, P200 em diante", lido como várias contas somando numa mesma linha). O P130 pede receita por benefício e por percentual, e a conta de receita não diz se a receita é incentivada; a conta "receita de serviços do projeto na área da Sudene" é ligada, por exemplo, à linha "redução de 75%, receita sujeita a 32%". Tabela de janela, com a vigência do mapeamento, no padrão de Cad_Conta_Contabil_Referencial. Regras: valor da linha = soma, na Operacao, do movimento líquido do período (o trimestre da apuração) das contas mapeadas, na natureza da conta de resultado; uma conta **não entra em duas linhas da mesma aba** na mesma vigência (o ERP bloqueia); sem mapeamento o ERP não inventa valor e avisa o contador, que pode ajustar com motivo (Mov_Ecf_Apuracao_Linha_Valor.Eh_Alterado); o movimento da conta segue a competência, e a empresa que apura a receita do presumido por caixa **usa os recebimentos no lugar do movimento** (revisão 105, TC2; ver Optante_Refis e Criterio_Reconhecimento_Receita no perfil fiscal); as linhas "demais atividades" do P130 (74 a 77) são o total da receita por percentual menos os blocos incentivados, e a Q125-2 segue aberta. Linha de cálculo ou rótulo não aceita mapeamento.
 
 *Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Tabela_Linha, Tipo_Origem, ID_Conta_Contabil, ID_Codigo_Referencial, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -15485,6 +15740,8 @@ O cadastro de **cada benefício fiscal, projeto e estabelecimento** do IRPJ (D-N
 
 *Vigência: sim.*
 
+*Único: (ID_Filial, Tipo_Beneficio, Orgao_Concedente, Tipo_Projeto, Ato_Concessorio, ID_Classificacao_NCM, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Incentivo_Fiscal_Ir** | *identificador* | --- |
@@ -15505,6 +15762,8 @@ Mov_Ecf_Incentivo_Ano
 O valor de **cada projeto em cada ano-calendário** do X280 (D-N385 e D-N387; documento 132, Q132-1 e Q132-2, respondidas por Alberto em 27/10/2026). Sem vigência (é um fato do ano). **Como os valores nascem (Q132-2, sim):** quando o ano tem **um só projeto** do tipo, o ERP **sugere** o Valor_Incentivo pela apuração (P230 linha 6 no presumido; as linhas do N610 no lucro real) e a receita pela soma das linhas do P130 ou do N600; quando há **mais de um projeto do mesmo tipo**, o contador **reparte** o total entre eles; em qualquer caso o contador pode alterar. As conferências **só avisam**, mesmo as que são erro no PVA, e o aviso diz qual é a regra da Receita: isenção no presumido (forma 5 ou 7) contra a soma do P230 linha 6 nos quatro trimestres; isenção no lucro real contra as linhas do N610 (5, 20, 25, 30, 35 e 40; com concedente Sudam ou Sudene, 10 e 15); reduções contra as linhas 45, 50, 55, 60, 65, 70, 75 e 77 do N610, nessa ordem; receita líquida contra o N600 (e, no presumido, o P130), que é aviso; com IND_LUC_EXP ou IND_RED_ISEN = S, existir X280 de tipo 01 a 08 e benefício (N630 linha 17 mais P300 linha 8) maior que zero, cuja frase do manual é ambígua (documento 131).
 
 *Vigência: não.*
+
+*Único: (ID_Incentivo_Fiscal_Ir, Ano_Calendario).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -15557,9 +15816,9 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Codigo_Unidade_Rfb_Declarada** | *código (7), opcional* | Unidade da RFB em que as mercadorias serão conferidas. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.unidadeDeclarada.codigo`. |
 | **Codigo_Motivo_Situacao_Especial** | *código (5), opcional* | Motivo da situação especial de despacho, quando houver. Leiaute da Duimp (Nota 77): bloco 1, `carga.motivoSituacaoEspecial`; bloco 5, `carga.motivoSituacaoEspecial.codigo`. |
 | **ID_Moeda_Seguro** | *referência (Cad_Moeda), opcional* | Moeda negociada do seguro. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.seguro.codigoMoedaNegociada`. |
-| **Valor_Seguro_Moeda_Negociada** | *número (13,2), opcional* | Seguro na moeda negociada. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.seguro.valorMoedaNegociada`. |
+| **Valor_Seguro_Moeda_Negociada** | *número (15,2), opcional* | Seguro na moeda negociada. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.seguro.valorMoedaNegociada`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,2 (inteiros, decimais). |
 | **ID_Moeda_Frete** | *referência (Cad_Moeda), opcional* | Moeda negociada do frete. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.frete.codigoMoedaNegociada`. |
-| **Valor_Frete_Moeda_Negociada** | *número (13,2), opcional* | Frete na moeda negociada. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.frete.valorMoedaNegociada`. |
+| **Valor_Frete_Moeda_Negociada** | *número (15,2), opcional* | Frete na moeda negociada. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.frete.valorMoedaNegociada`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,2 (inteiros, decimais). |
 | **ID_Pais_Procedencia** | *referência (Cad_Pais), opcional* | País de procedência (ISO 3166-1 alfa-2). Leiaute da Duimp (Nota 77): bloco 1+5, `carga.paisProcedencia.codigo`. |
 | **Indicador_Multiplos_Conhecimentos** | *código (3), opcional* | Uso de múltiplos conhecimentos de carga: SIM, NAO ou NA. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.multiplosConhecimentosCarga.indicadorUsoMultiplosConhecimentosCarga`. |
 | **Indicador_Entrega_Fracionada** | *código (3), opcional* | Carga fracionada: SIM, NAO ou NA. Sem informação vale NAO. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.indicadores.entregaFracionada`. |
@@ -15567,12 +15826,12 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Codigo_Recinto_Entrega** | *código (7), opcional* | Recinto onde será feita a entrega da carga. Leiaute da Duimp (Nota 77): bloco 1, `carga.recintoEntregaMotivo`; bloco 5, `carga.recintoEntrega`. |
 | **Tipo_Recinto_Entrega** | *código (40), opcional* | Origem do recinto: ORIGEM_IN_ENTREGA_FUNDAMENTO ou ORIGEM_IN_ENTREGA_MOTIVO. Leiaute da Duimp (Nota 77): bloco 5, `carga.tipoRecintoEntrega`. |
 | **ID_Moeda_Frete_Consolidado** | *referência (Cad_Moeda), opcional* | Moeda do frete da carga principal (múltiplos conhecimentos). Recebido do Portal. Leiaute da Duimp (Nota 77): bloco 5, `carga.consolidada.freteCargaMoeda`. |
-| **Valor_Frete_Consolidado** | *número (16,7), opcional* | Soma dos fretes na moeda negociada. Recebido do Portal; o ERP confere com a soma das cargas referenciadas. Leiaute da Duimp (Nota 77): bloco 5, `carga.consolidada.freteCargaValor`. |
-| **Valor_Frete_Consolidado_Reais** | *número (16,7), opcional* | Soma dos fretes em reais. Recebido do Portal; conferir com a soma. Leiaute da Duimp (Nota 77): bloco 5, `carga.consolidada.freteCargaValorReal`. |
-| **Valor_Frete_Total_Reais** | *número (16,7), opcional* | Frete total em reais da Duimp. Leiaute da Duimp (Nota 77): bloco 3, `carga.frete.valorTotalBRL`. |
-| **Valor_Seguro_Total_Reais** | *número (16,7), opcional* | Seguro total em reais da Duimp. Leiaute da Duimp (Nota 77): bloco 3, `carga.seguro.valorTotalBRL`. |
-| **Valor_Mercadoria_Local_Embarque_Reais** | *número (16,7), opcional* | Valor total da mercadoria no local de embarque, em reais. Leiaute da Duimp (Nota 77): bloco 3, `mercadoriaLocalEmbarque.valorTotalBRL`; bloco 5, `tributos.mercadoria.valorTotalLocalEmbarqueBRL`. |
-| **Valor_Mercadoria_Local_Embarque_Dolar** | *número (16,7), opcional* | Valor total da mercadoria no local de embarque, em dólares. Leiaute da Duimp (Nota 77): bloco 5, `tributos.mercadoria.valorTotalLocalEmbarqueUSD`. |
+| **Valor_Frete_Consolidado** | *número (23,7), opcional* | Soma dos fretes na moeda negociada. Recebido do Portal; o ERP confere com a soma das cargas referenciadas. Leiaute da Duimp (Nota 77): bloco 5, `carga.consolidada.freteCargaValor`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Frete_Consolidado_Reais** | *número (23,7), opcional* | Soma dos fretes em reais. Recebido do Portal; conferir com a soma. Leiaute da Duimp (Nota 77): bloco 5, `carga.consolidada.freteCargaValorReal`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Frete_Total_Reais** | *número (23,7), opcional* | Frete total em reais da Duimp. Leiaute da Duimp (Nota 77): bloco 3, `carga.frete.valorTotalBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Seguro_Total_Reais** | *número (23,7), opcional* | Seguro total em reais da Duimp. Leiaute da Duimp (Nota 77): bloco 3, `carga.seguro.valorTotalBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Mercadoria_Local_Embarque_Reais** | *número (23,7), opcional* | Valor total da mercadoria no local de embarque, em reais. Leiaute da Duimp (Nota 77): bloco 3, `mercadoriaLocalEmbarque.valorTotalBRL`; bloco 5, `tributos.mercadoria.valorTotalLocalEmbarqueBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Mercadoria_Local_Embarque_Dolar** | *número (23,7), opcional* | Valor total da mercadoria no local de embarque, em dólares. Leiaute da Duimp (Nota 77): bloco 5, `tributos.mercadoria.valorTotalLocalEmbarqueUSD`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 | **Quantidade_Itens_Informada** | *número, opcional* | Quantidade de itens que o Portal informa. O ERP confere com os itens importados. Leiaute da Duimp (Nota 77): bloco 5, `quantidadeItens`. |
 | **Indicador_Uso_Processo** | *código (3), opcional* | Uso de processo na Duimp: SIM, NAO ou NA. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.indicadorUsoProcesso`. |
 | **ID_Documento_Json** | *referência (Cad_Documento), opcional* | O arquivo JSON de origem, guardado no GED como prova (proposta minha, fora do leiaute). |
@@ -15673,10 +15932,10 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Tipo_Identificacao_Carga** | *enumeração {ce, ruc}, opcional* | CE ou RUC da carga referenciada. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].tipoIdentificacaoCarga`. |
 | **Identificacao_Carga** | *texto (32), opcional* | Número de identificação da carga referenciada. Leiaute da Duimp (Nota 77): bloco 1+5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].identificacaoCarga`. |
 | **ID_Moeda_Frete** | *referência (Cad_Moeda), opcional* | Moeda do frete da carga referenciada. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].freteTotalMoeda`. |
-| **Valor_Frete_Total_Moeda** | *número (16,7), opcional* | Frete total na moeda da carga referenciada. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].freteTotalValor`. |
-| **Valor_Frete_Reais** | *número (16,7), opcional* | Frete total em reais. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].freteValorReal`. |
-| **Valor_Afrmm_Devido** | *número (16,7), opcional* | AFRMM ou TUM devido. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].dadosAfrmmTum.valorDevido`. |
-| **Valor_Afrmm_Pago** | *número (16,7), opcional* | AFRMM pago. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].dadosAfrmmTum.valorPago`. |
+| **Valor_Frete_Total_Moeda** | *número (23,7), opcional* | Frete total na moeda da carga referenciada. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].freteTotalValor`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Frete_Reais** | *número (23,7), opcional* | Frete total em reais. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].freteValorReal`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Afrmm_Devido** | *número (23,7), opcional* | AFRMM ou TUM devido. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].dadosAfrmmTum.valorDevido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Afrmm_Pago** | *número (23,7), opcional* | AFRMM pago. Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].dadosAfrmmTum.valorPago`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 | **Indicador_Afrmm_Quitado** | *código (10), opcional* | Se os dados do AFRMM foram quitados (valor como o Portal envia). Leiaute da Duimp (Nota 77): bloco 5, `carga.multiplosConhecimentosCarga.cargasReferenciadas[].dadosAfrmmTum.quitado`. |
 
 Mov_Duimp_Documento_Instrucao
@@ -15755,14 +16014,14 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **ID_Duimp_Tributo_Total** | *identificador* | Identificador interno. |
 | **ID_Duimp_Versao** | *referência (Mov_Duimp_Versao) --- identidade* | A versão. |
 | **Tipo_Tributo** | *enumeração {II, SALVAGUARDA, IPI, PIS, COFINS, CIDE, ANTIDUMPING, MEDIDAS_COMPENSATORIAS, CBS, IBS_ESTADUAL, IBS_MUNICIPAL, TAXA_UTILIZACAO} --- identidade* | II, SALVAGUARDA, IPI, PIS, COFINS, CIDE, ANTIDUMPING, MEDIDAS_COMPENSATORIAS, CBS, IBS_ESTADUAL, IBS_MUNICIPAL, TAXA_UTILIZACAO. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.tipo`. |
-| **Valor_Calculado** | *número (16,7), opcional* | Valor do tributo calculado, em reais. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.calculado`. |
-| **Valor_A_Reduzir** | *número (16,7), opcional* | Valor a reduzir. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.aReduzir`. |
-| **Valor_Devido** | *número (16,7), opcional* | Valor devido. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.devido`. |
-| **Valor_Suspenso** | *número (16,7), opcional* | Valor suspenso. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.suspenso`. |
-| **Valor_A_Recolher** | *número (16,7), opcional* | Valor a recolher. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.aRecolher`. |
-| **Valor_Recolhido** | *número (16,7), opcional* | Valor já recolhido (pago). Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.recolhido`. |
-| **Valor_Complementar** | *número (16,7), opcional* | Valor complementar para pagamento. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.complementar`. |
-| **Valor_Juros** | *número (16,7), opcional* | Valor de juros. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.juros`. |
+| **Valor_Calculado** | *número (23,7), opcional* | Valor do tributo calculado, em reais. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.calculado`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_A_Reduzir** | *número (23,7), opcional* | Valor a reduzir. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.aReduzir`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Devido** | *número (23,7), opcional* | Valor devido. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.devido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Suspenso** | *número (23,7), opcional* | Valor suspenso. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.suspenso`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_A_Recolher** | *número (23,7), opcional* | Valor a recolher. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.aRecolher`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Recolhido** | *número (23,7), opcional* | Valor já recolhido (pago). Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.recolhido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Complementar** | *número (23,7), opcional* | Valor complementar para pagamento. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.complementar`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Juros** | *número (23,7), opcional* | Valor de juros. Leiaute da Duimp (Nota 77): bloco 3, `tributosCalculados.valoresBRL.juros`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 | **ID_Titulo** | *referência (Mov_Titulo), opcional* | O título de tributo gerado, quando o parâmetro mandar gerar (proposta minha, fora do leiaute). |
 
 Mov_Duimp_Processo_Tributo
@@ -15776,13 +16035,13 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **ID_Duimp_Processo_Tributo** | *identificador* | Identificador interno. |
 | **ID_Duimp_Versao** | *referência (Mov_Duimp_Versao)* | A versão. |
 | **Tipo_Tributo** | *enumeração {II, SALVAGUARDA, IPI, PIS, COFINS, CIDE, ANTIDUMPING, MEDIDAS_COMPENSATORIAS, CBS, IBS_ESTADUAL, IBS_MUNICIPAL, TAXA_UTILIZACAO}, opcional* | Tipo do tributo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].tributo`. |
-| **Valor_Calculado_Processo** | *número (16,7), opcional* | Calculado devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorCalculado`. |
-| **Valor_A_Reduzir_Processo** | *número (16,7), opcional* | A reduzir devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorReduzir`. |
-| **Valor_Devido_Processo** | *número (16,7), opcional* | Devido devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorDevido`. |
-| **Valor_Suspenso_Processo** | *número (16,7), opcional* | Suspenso devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorSuspenso`. |
-| **Valor_A_Recolher_Processo** | *número (16,7), opcional* | A recolher devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorRecolher`. |
-| **Valor_Recolhido_Processo** | *número (16,7), opcional* | Recolhido devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorRecolhido`. |
-| **Valor_Complementar_Processo** | *número (16,7), opcional* | Complementar devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorComplementar`. |
+| **Valor_Calculado_Processo** | *número (23,7), opcional* | Calculado devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorCalculado`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_A_Reduzir_Processo** | *número (23,7), opcional* | A reduzir devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorReduzir`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Devido_Processo** | *número (23,7), opcional* | Devido devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorDevido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Suspenso_Processo** | *número (23,7), opcional* | Suspenso devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorSuspenso`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_A_Recolher_Processo** | *número (23,7), opcional* | A recolher devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorRecolher`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Recolhido_Processo** | *número (23,7), opcional* | Recolhido devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorRecolhido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Complementar_Processo** | *número (23,7), opcional* | Complementar devido a processo. Leiaute da Duimp (Nota 77): bloco 5, `utilizacaoProcesso.valores.tributosProcesso[].valorComplementar`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 
 40.2. Duimp: itens, tributos, rateio e catálogo (documentos 142, 143 e 144)
 
@@ -15812,17 +16071,17 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Codigo_Tipo_Aplicacao** | *código (10), opcional* | Destinação da mercadoria. Domínio do Portal. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.tipoAplicacao.codigo`. |
 | **Condicao_Mercadoria** | *código (10), opcional* | Nova ou usada. Domínio do Portal. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.condicao`. |
 | **Unidade_Comercial** | *texto, opcional* | Unidade de medida da comercialização, como o Portal envia. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.unidadeComercial`. |
-| **Quantidade_Comercial** | *número (9,5), opcional* | Quantidade na unidade comercial. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.quantidadeComercial`. |
-| **Quantidade_Medida_Estatistica** | *número (9,5), opcional* | Quantidade na unidade estatística da NCM. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.quantidadeMedidaEstatistica`. |
-| **Peso_Liquido_Kg** | *número (9,5), opcional* | Peso líquido total do item, em quilogramas. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.pesoLiquido`. |
+| **Quantidade_Comercial** | *número (14,5), opcional* | Quantidade na unidade comercial. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.quantidadeComercial`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 9,5 (inteiros, decimais). |
+| **Quantidade_Medida_Estatistica** | *número (14,5), opcional* | Quantidade na unidade estatística da NCM. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.quantidadeMedidaEstatistica`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 9,5 (inteiros, decimais). |
+| **Peso_Liquido_Kg** | *número (14,5), opcional* | Peso líquido total do item, em quilogramas. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.pesoLiquido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 9,5 (inteiros, decimais). |
 | **ID_Moeda_Negociada** | *referência (Cad_Moeda), opcional* | Moeda da negociação da mercadoria. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.moedaNegociada.codigo`. |
-| **Valor_Unitario_Moeda_Negociada** | *número (13,7), opcional* | Valor unitário na condição de venda, na moeda negociada. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.valorUnitarioMoedaNegociada`. |
+| **Valor_Unitario_Moeda_Negociada** | *número (20,7), opcional* | Valor unitário na condição de venda, na moeda negociada. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.valorUnitarioMoedaNegociada`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,7 (inteiros, decimais). |
 | **Descricao_Complementar** | *texto (4000), opcional* | Descrição complementar da mercadoria. Leiaute da Duimp (Nota 77): bloco 2, `mercadoria.descricao`. |
 | **Codigo_Metodo_Valoracao** | *número, opcional* | Método de valoração aduaneira (tabela do Siscomex). Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.metodoValoracao.codigo`. |
 | **Codigo_Incoterm** | *código (3), opcional* | Condição de venda: EXW, FAS, FCA, FOB, CFR, CIF e demais do domínio. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.incoterm.codigo`. |
 | **Complemento_Incoterm** | *texto (250), opcional* | Descrição complementar da condição de venda. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.incoterm.complemento`. |
-| **Valor_Frete_Situacao_Especial_Reais** | *número (17,2), opcional* | Frete em reais do item, só na Duimp de situação especial de despacho. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.frete.valor`. |
-| **Valor_Seguro_Situacao_Especial_Reais** | *número (17,2), opcional* | Seguro em reais do item, só na Duimp de situação especial de despacho. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.seguro.valor`. |
+| **Valor_Frete_Situacao_Especial_Reais** | *número (19,2), opcional* | Frete em reais do item, só na Duimp de situação especial de despacho. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.frete.valor`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 17,2 (inteiros, decimais). |
+| **Valor_Seguro_Situacao_Especial_Reais** | *número (19,2), opcional* | Seguro em reais do item, só na Duimp de situação especial de despacho. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.seguro.valor`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 17,2 (inteiros, decimais). |
 | **ID_Estado_Consumo** | *referência (Cad_Estado), opcional* | UF do local de consumo, para a tributação de CBS e IBS. Leiaute da Duimp (Nota 77): bloco 2, `localConsumo.uf`. |
 | **ID_Municipio_Consumo** | *referência (Cad_Municipio), opcional* | Município (IBGE) do local de consumo. Leiaute da Duimp (Nota 77): bloco 2, `localConsumo.municipio`. |
 
@@ -15836,14 +16095,14 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Duimp_Item_Valor** | *identificador* | Identificador interno. |
 | **ID_Duimp_Item** | *referência (Mov_Duimp_Item)* | O item. |
-| **Valor_Condicao_Venda_Reais** | *número (16,7), opcional* | Valor da mercadoria na condição de venda, em reais. Leiaute da Duimp (Nota 77): bloco 4, `condicaoVenda.valorBRL`. |
-| **Valor_Frete_Reais** | *número (16,7), opcional* | Frete do item, em reais. Leiaute da Duimp (Nota 77): bloco 4, `frete.valorBRL`. |
-| **Valor_Seguro_Reais** | *número (16,7), opcional* | Seguro do item, em reais. Leiaute da Duimp (Nota 77): bloco 4, `seguro.valorBRL`. |
-| **Valor_Local_Embarque_Reais** | *número (16,7), opcional* | Valor da mercadoria no local de embarque. O Portal devolve nulo quando há cobrança de tributo suspenso. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.valorLocalEmbarqueBRL`. |
-| **Valor_Aduaneiro_Reais** | *número (16,7), opcional* | Valor aduaneiro do item, em reais. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.valorAduaneiroBRL`. |
-| **Valor_Taxa_Utilizacao_Rateada** | *número (13,2), opcional* | Taxa de utilização (Siscomex) rateada ao item. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.taxaUtilizacao`. |
-| **Valor_Afrmm_Rateado** | *número (13,2), opcional* | AFRMM rateado ao item. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.afrmm`. |
-| **Valor_Tum_Rateado** | *número (13,2), opcional* | TUM rateada ao item. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.tum`. |
+| **Valor_Condicao_Venda_Reais** | *número (23,7), opcional* | Valor da mercadoria na condição de venda, em reais. Leiaute da Duimp (Nota 77): bloco 4, `condicaoVenda.valorBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Frete_Reais** | *número (23,7), opcional* | Frete do item, em reais. Leiaute da Duimp (Nota 77): bloco 4, `frete.valorBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Seguro_Reais** | *número (23,7), opcional* | Seguro do item, em reais. Leiaute da Duimp (Nota 77): bloco 4, `seguro.valorBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Local_Embarque_Reais** | *número (23,7), opcional* | Valor da mercadoria no local de embarque. O Portal devolve nulo quando há cobrança de tributo suspenso. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.valorLocalEmbarqueBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Aduaneiro_Reais** | *número (23,7), opcional* | Valor aduaneiro do item, em reais. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.valorAduaneiroBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Taxa_Utilizacao_Rateada** | *número (15,2), opcional* | Taxa de utilização (Siscomex) rateada ao item. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.taxaUtilizacao`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,2 (inteiros, decimais). |
+| **Valor_Afrmm_Rateado** | *número (15,2), opcional* | AFRMM rateado ao item. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.afrmm`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,2 (inteiros, decimais). |
+| **Valor_Tum_Rateado** | *número (15,2), opcional* | TUM rateada ao item. Leiaute da Duimp (Nota 77): bloco 4, `mercadoria.tum`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,2 (inteiros, decimais). |
 
 Mov_Duimp_Item_Acrescimo_Deducao
 
@@ -15858,8 +16117,8 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Tipo_Operacao** | *enumeração {acrescimo, deducao}, opcional* | Acréscimo ou dedução. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.acrescimosDeducoes[].tipo`; bloco 4, `acrescimosDeducoes[].tipo`. |
 | **Codigo_Denominacao** | *número, opcional* | Denominação do acréscimo ou da dedução (tabela do Siscomex, 1 a 99). Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.acrescimosDeducoes[].denominacao.codigo`; bloco 4, `acrescimosDeducoes[].denominacao.codigo`. |
 | **ID_Moeda** | *referência (Cad_Moeda), opcional* | Moeda negociada do acréscimo ou dedução. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.acrescimosDeducoes[].moeda.codigo`. |
-| **Valor_Moeda_Negociada** | *número (13,2), opcional* | Valor na moeda negociada. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.acrescimosDeducoes[].moeda.valor`. |
-| **Valor_Reais** | *número (16,7), opcional* | Valor em reais. Leiaute da Duimp (Nota 77): bloco 4, `acrescimosDeducoes[].valorBRL`. |
+| **Valor_Moeda_Negociada** | *número (15,2), opcional* | Valor na moeda negociada. Leiaute da Duimp (Nota 77): bloco 2, `condicaoVenda.acrescimosDeducoes[].moeda.valor`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,2 (inteiros, decimais). |
+| **Valor_Reais** | *número (23,7), opcional* | Valor em reais. Leiaute da Duimp (Nota 77): bloco 4, `acrescimosDeducoes[].valorBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 
 Mov_Duimp_Item_Lpco
 
@@ -15886,7 +16145,7 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **ID_Duimp_Item** | *referência (Mov_Duimp_Item)* | O item. |
 | **Tipo_Certificado** | *código (10), opcional* | Tipo do certificado Mercosul. Domínio do Portal. Leiaute da Duimp (Nota 77): bloco 2, `certificadoMercosul[].tipo`. |
 | **Numero_Certificado** | *texto (20), opcional* | Número do certificado. Leiaute da Duimp (Nota 77): bloco 2, `certificadoMercosul[].numero`. |
-| **Quantidade_Estatistica** | *número (11,5), opcional* | Quantidade da mercadoria na unidade estatística. Leiaute da Duimp (Nota 77): bloco 2, `certificadoMercosul[].quantidade`. |
+| **Quantidade_Estatistica** | *número (16,5), opcional* | Quantidade da mercadoria na unidade estatística. Leiaute da Duimp (Nota 77): bloco 2, `certificadoMercosul[].quantidade`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 11,5 (inteiros, decimais). |
 
 Mov_Duimp_Item_Declaracao_Vinculada
 
@@ -15903,16 +16162,16 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Numero_Item_Declaracao** | *número, opcional* | Item ou adição da declaração vinculada. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].numeroItem`. |
 | **Chave_Acesso_Duimp_Vinculada** | *texto, opcional* | Chave de acesso da Duimp vinculada (campo de saída do Portal). Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].chaveAcesso`. |
 | **Item_Produto_Di** | *número, opcional* | Item ou produto da adição da DI. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.itemProdutoDI`. |
-| **Valor_Frete_Internacional_Di** | *número (16,7), opcional* | Frete internacional da DI, em reais. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.freteInternacional`. |
-| **Valor_Seguro_Internacional_Di** | *número (16,7), opcional* | Seguro internacional da DI, em reais. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.seguroInternacional`. |
+| **Valor_Frete_Internacional_Di** | *número (23,7), opcional* | Frete internacional da DI, em reais. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.freteInternacional`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Seguro_Internacional_Di** | *número (23,7), opcional* | Seguro internacional da DI, em reais. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.seguroInternacional`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 | **Codigo_Fundamento_Legal_Di** | *número, opcional* | Fundamento legal do regime tributário usado na DI. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.fundamentoLegal`. |
 | **Tipo_Cobertura_Cambial_Di** | *código (10), opcional* | Cobertura cambial da DI. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.tipoCoberturaCambial`. |
 | **Codigo_Recinto_Armazenamento_Di** | *código (7), opcional* | Recinto de armazenamento da DI. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.recintoArmazenamento`. |
 | **Ni_Importador_Di** | *texto (14), opcional* | Importador da DI. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.identificacaoImportador`. |
 | **Ncm_Associada_Di** | *código (8), opcional* | NCM do item da DI. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.itemNcmAssociada`. |
-| **Quantidade_Ume_Di** | *número (16,5), opcional* | Quantidade na unidade estatística da DI. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.quantidadeUME`. |
-| **Valor_Afrmm_Rateado_Di** | *número (16,2), opcional* | AFRMM rateado proporcional à UME do item. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.valorAfrmm`. |
-| **Valor_Tum_Rateado_Di** | *número (16,2), opcional* | TUM rateada proporcional à UME do item. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.valorTum`. |
+| **Quantidade_Ume_Di** | *número (21,5), opcional* | Quantidade na unidade estatística da DI. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.quantidadeUME`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,5 (inteiros, decimais). |
+| **Valor_Afrmm_Rateado_Di** | *número (18,2), opcional* | AFRMM rateado proporcional à UME do item. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.valorAfrmm`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,2 (inteiros, decimais). |
+| **Valor_Tum_Rateado_Di** | *número (18,2), opcional* | TUM rateada proporcional à UME do item. Leiaute da Duimp (Nota 77): bloco 2, `declaracoesVinculadas[].atributosEspecificosDI.valorTum`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,2 (inteiros, decimais). |
 
 Mov_Duimp_Item_Cambio
 
@@ -15927,7 +16186,7 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Codigo_Cobertura_Cambial** | *código (10), opcional* | Cobertura cambial. Domínio do Portal. Leiaute da Duimp (Nota 77): bloco 2, `dadosCambiais.coberturaCambial.codigo`. |
 | **Numero_Rof** | *texto, opcional* | Número do ROF no Banco Central, exigido quando a cobertura é de prazo acima do limite do Bacen. Leiaute da Duimp (Nota 77): bloco 2, `dadosCambiais.numeroROF`. |
 | **Codigo_Instituicao_Financiadora** | *número, opcional* | Instituição financiadora (Tabelas Aduaneiras). Leiaute da Duimp (Nota 77): bloco 2, `dadosCambiais.instituicaoFinanciadora.codigo`. |
-| **Valor_Cobertura_Cambial** | *número (13,2), opcional* | Valor da cobertura cambial. Leiaute da Duimp (Nota 77): bloco 2, `dadosCambiais.valorCoberturaCambial`. |
+| **Valor_Cobertura_Cambial** | *número (15,2), opcional* | Valor da cobertura cambial. Leiaute da Duimp (Nota 77): bloco 2, `dadosCambiais.valorCoberturaCambial`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,2 (inteiros, decimais). |
 | **Codigo_Motivo_Sem_Cobertura** | *número, opcional* | Motivo da ausência de cobertura cambial. Leiaute da Duimp (Nota 77): bloco 2, `dadosCambiais.motivoSemCobertura.codigo`. |
 
 Mov_Duimp_Item_Atributo
@@ -15958,13 +16217,13 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Tipo_Tributo** | *enumeração {II, SALVAGUARDA, IPI, PIS, COFINS, CIDE, ANTIDUMPING, MEDIDAS_COMPENSATORIAS, CBS, IBS_ESTADUAL, IBS_MUNICIPAL, TAXA_UTILIZACAO} --- identidade* | Tipo do tributo. Leiaute da Duimp (Nota 77): bloco 2, `tributos[].tributo.codigo`; bloco 4, `tributosCalculados[].tipo`. |
 | **Codigo_Regime_Tributario** | *número, opcional* | Regime tributário (sistema Tratamento Tributário). Leiaute da Duimp (Nota 77): bloco 2, `tributos[].regime.codigo`. |
 | **Codigo_Fundamento_Informado** | *número, opcional* | Fundamento legal do regime, informado na declaração. Leiaute da Duimp (Nota 77): bloco 2, `tributos[].fundamento.codigo`. |
-| **Valor_Calculado** | *número (16,7), opcional* | Valor calculado, em reais. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.calculado`. |
-| **Valor_A_Reduzir** | *número (16,7), opcional* | Valor a reduzir. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.aReduzir`. |
-| **Valor_Devido** | *número (16,7), opcional* | Valor devido. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.devido`. |
-| **Valor_Suspenso** | *número (16,7), opcional* | Valor suspenso. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.suspenso`. |
-| **Valor_A_Recolher** | *número (16,7), opcional* | Valor a recolher. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.aRecolher`. |
-| **Valor_Original_Devido** | *número (16,7), opcional* | Valor originalmente devido (Duimp com cobrança de tributo suspenso). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.originalDevido`. |
-| **Valor_Calculado_Pagamento_Proporcional** | *número (16,7), opcional* | Valor calculado do pagamento proporcional (cobrança de tributo suspenso). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.calculadoPagProporcional`. |
+| **Valor_Calculado** | *número (23,7), opcional* | Valor calculado, em reais. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.calculado`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_A_Reduzir** | *número (23,7), opcional* | Valor a reduzir. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.aReduzir`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Devido** | *número (23,7), opcional* | Valor devido. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.devido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Suspenso** | *número (23,7), opcional* | Valor suspenso. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.suspenso`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_A_Recolher** | *número (23,7), opcional* | Valor a recolher. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.aRecolher`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Original_Devido** | *número (23,7), opcional* | Valor originalmente devido (Duimp com cobrança de tributo suspenso). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.originalDevido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Calculado_Pagamento_Proporcional** | *número (23,7), opcional* | Valor calculado do pagamento proporcional (cobrança de tributo suspenso). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].valoresBRL.calculadoPagProporcional`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 
 Mov_Duimp_Item_Tributo_Memoria
 
@@ -15977,23 +16236,23 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **ID_Duimp_Item_Tributo_Memoria** | *identificador* | Identificador interno. |
 | **ID_Duimp_Item_Tributo** | *referência (Mov_Duimp_Item_Tributo)* | O tributo do item. |
 | **Codigo_Fundamento_Normal** | *número, opcional* | Fundamento legal do regime normal usado no cálculo. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.codigoFundamentoLegalNormal`. |
-| **Base_Calculo_Reais** | *número (16,7), opcional* | Base de cálculo. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.baseCalculoBRL`. |
-| **Base_Calculo_Especifica_Reais** | *número (16,7), opcional* | Base de cálculo específica. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.baseCalculoEspecificaBRL`. |
-| **Base_Calculo_Reduzida_Reais** | *número (16,7), opcional* | Base de cálculo reduzida. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.baseCalculoReduzidaBRL`. |
-| **Percentual_Reducao_Base_Calculo** | *número (16,5), opcional* | Percentual de redução da base de cálculo. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.percentualReducaoBaseCalculo`. |
+| **Base_Calculo_Reais** | *número (23,7), opcional* | Base de cálculo. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.baseCalculoBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Base_Calculo_Especifica_Reais** | *número (23,7), opcional* | Base de cálculo específica. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.baseCalculoEspecificaBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Base_Calculo_Reduzida_Reais** | *número (23,7), opcional* | Base de cálculo reduzida. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.baseCalculoReduzidaBRL`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Percentual_Reducao_Base_Calculo** | *número (21,5), opcional* | Percentual de redução da base de cálculo. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.percentualReducaoBaseCalculo`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,5 (inteiros, decimais). |
 | **Tipo_Aliquota** | *código (20), opcional* | Tipo de alíquota (por exemplo AD_VALOREM). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.tipoAliquota`. |
-| **Percentual_Reducao_Aliquota_Reduzida** | *número (16,5), opcional* | Percentual de redução da alíquota reduzida. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.percentualReducaoAliquotaReduzida`. |
-| **Valor_Aliquota** | *número (16,7), opcional* | Alíquota (%). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorAliquota`. |
-| **Valor_Aliquota_Especifica** | *número (16,7), opcional* | Alíquota específica. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorAliquotaEspecifica`. |
-| **Valor_Aliquota_Reduzida** | *número (16,7), opcional* | Alíquota reduzida. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorAliquotaReduzida`. |
-| **Valor_Normal_Reais** | *número (16,7), opcional* | Valor normal, em reais. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.normal`. |
+| **Percentual_Reducao_Aliquota_Reduzida** | *número (21,5), opcional* | Percentual de redução da alíquota reduzida. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.percentualReducaoAliquotaReduzida`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,5 (inteiros, decimais). |
+| **Valor_Aliquota** | *número (23,7), opcional* | Alíquota (%). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorAliquota`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Aliquota_Especifica** | *número (23,7), opcional* | Alíquota específica. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorAliquotaEspecifica`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Aliquota_Reduzida** | *número (23,7), opcional* | Alíquota reduzida. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorAliquotaReduzida`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Normal_Reais** | *número (23,7), opcional* | Valor normal, em reais. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.normal`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 | **Indicador_Tributado** | *booleano, opcional* | Se há tributação. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.tributado`. |
-| **Percentual_Pagamento** | *número (16,7), opcional* | Percentual de pagamento da admissão temporária com pagamento proporcional (ATUE). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.percentualPagamento`. |
-| **Valor_Monofasico_Padrao** | *número (16,7), opcional* | Valor padrão da tributação monofásica. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorMonofasicoPadrao`. |
-| **Quantidade_Retencao** | *número (16,5), opcional* | Quantidade da tributação monofásica. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.quantidadeRetencao`. |
-| **Aliquota_Retencao** | *número (16,7), opcional* | Alíquota da tributação monofásica (%). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.aliquotaRetencao`. |
-| **Valor_Retencao_Reais** | *número (16,7), opcional* | Valor da tributação monofásica, em reais. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorRetencao`. |
-| **Percentual_Biocombustiveis** | *número (16,2), opcional* | Percentual de biocombustíveis (%). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.percentualBiocombustiveis`. |
+| **Percentual_Pagamento** | *número (23,7), opcional* | Percentual de pagamento da admissão temporária com pagamento proporcional (ATUE). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.percentualPagamento`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Monofasico_Padrao** | *número (23,7), opcional* | Valor padrão da tributação monofásica. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorMonofasicoPadrao`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Quantidade_Retencao** | *número (21,5), opcional* | Quantidade da tributação monofásica. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.quantidadeRetencao`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,5 (inteiros, decimais). |
+| **Aliquota_Retencao** | *número (23,7), opcional* | Alíquota da tributação monofásica (%). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.aliquotaRetencao`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Retencao_Reais** | *número (23,7), opcional* | Valor da tributação monofásica, em reais. Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.valorRetencao`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Percentual_Biocombustiveis** | *número (18,2), opcional* | Percentual de biocombustíveis (%). Leiaute da Duimp (Nota 77): bloco 4, `tributosCalculados[].memoriaCalculo.percentualBiocombustiveis`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,2 (inteiros, decimais). |
 
 Mov_Duimp_Item_Tributo_Fundamento
 
@@ -16027,7 +16286,7 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Justificativa_Uso_Processo_Drawback** | *texto (4000), opcional* | Justificativa do uso de processo de drawback. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.drawback.justificativaUsoProcesso`. |
 | **Indicador_Uso_Processo_Valores** | *código (3), opcional* | Uso de processo nos valores. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.indicadorUsoProcesso`. |
 | **Justificativa_Uso_Processo_Valores** | *texto (4000), opcional* | Justificativa do uso de processo nos valores. Só com uso de processo. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.justificativaUsoProcesso`. |
-| **Valor_Aduaneiro_Informado** | *número (16,7), opcional* | Valor aduaneiro informado do item, só com uso de processo. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.valorAduaneiroInformado`. |
+| **Valor_Aduaneiro_Informado** | *número (23,7), opcional* | Valor aduaneiro informado do item, só com uso de processo. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.valorAduaneiroInformado`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 
 Mov_Duimp_Item_Utilizacao_Tributo
 
@@ -16041,21 +16300,21 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **ID_Duimp_Item** | *referência (Mov_Duimp_Item)* | O item. |
 | **Indicador_Tributavel** | *código (10), opcional* | Se é tributável. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].indicadorTributavel`. |
 | **Codigo_Regime_Tributario** | *número, opcional* | Regime tributário. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].regimeTributario`. |
-| **Base_Calculo_Reais** | *número (16,7), opcional* | Base de cálculo. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].baseCalculo`. |
-| **Base_Calculo_Especifica** | *número (16,7), opcional* | Base de cálculo específica. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].baseCalculoEspecifica`. |
-| **Base_Calculo_Reduzida_Reais** | *número (16,7), opcional* | Base de cálculo reduzida. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].baseCalculoReduzida`. |
-| **Percentual_Reducao_Base_Calculo** | *número (16,5), opcional* | Percentual de redução da base. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].percentualReducaoBaseCalculo`. |
+| **Base_Calculo_Reais** | *número (23,7), opcional* | Base de cálculo. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].baseCalculo`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Base_Calculo_Especifica** | *número (23,7), opcional* | Base de cálculo específica. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].baseCalculoEspecifica`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Base_Calculo_Reduzida_Reais** | *número (23,7), opcional* | Base de cálculo reduzida. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].baseCalculoReduzida`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Percentual_Reducao_Base_Calculo** | *número (21,5), opcional* | Percentual de redução da base. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].percentualReducaoBaseCalculo`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,5 (inteiros, decimais). |
 | **Tipo_Aliquota** | *código (20), opcional* | Tipo de alíquota. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].tipoAliquota`. |
-| **Aliquota_Ad_Valorem** | *número (16,7), opcional* | Alíquota normal (ad valorem). Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].aliquotaAdValorem`. |
-| **Aliquota_Especifica** | *número (16,7), opcional* | Alíquota específica. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].aliquotaEspecifica`. |
-| **Aliquota_Reduzida** | *número (16,7), opcional* | Alíquota reduzida. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].aliquotaReduzida`. |
-| **Percentual_Reducao_Aliquota_Reduzida** | *número (16,5), opcional* | Percentual de redução da alíquota reduzida. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].percentualReducaoAliquotaReduzida`. |
-| **Valor_Calculado** | *número (16,7), opcional* | Valor calculado, em reais. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorCalculado`. |
-| **Valor_A_Reduzir** | *número (16,7), opcional* | Valor a reduzir. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorReduzir`. |
-| **Valor_Devido** | *número (16,7), opcional* | Valor devido. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorDevido`. |
-| **Valor_Suspenso** | *número (16,7), opcional* | Valor suspenso. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorSuspenso`. |
-| **Valor_A_Recolher** | *número (16,7), opcional* | Valor a recolher. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorRecolher`. |
-| **Percentual_Proporcionalidade_Atue** | *número (16,5), opcional* | Percentual de proporcionalidade no regime ATUE. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].percentualProporcionalidadeRegimeATUE`. |
+| **Aliquota_Ad_Valorem** | *número (23,7), opcional* | Alíquota normal (ad valorem). Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].aliquotaAdValorem`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Aliquota_Especifica** | *número (23,7), opcional* | Alíquota específica. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].aliquotaEspecifica`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Aliquota_Reduzida** | *número (23,7), opcional* | Alíquota reduzida. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].aliquotaReduzida`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Percentual_Reducao_Aliquota_Reduzida** | *número (21,5), opcional* | Percentual de redução da alíquota reduzida. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].percentualReducaoAliquotaReduzida`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,5 (inteiros, decimais). |
+| **Valor_Calculado** | *número (23,7), opcional* | Valor calculado, em reais. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorCalculado`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_A_Reduzir** | *número (23,7), opcional* | Valor a reduzir. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorReduzir`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Devido** | *número (23,7), opcional* | Valor devido. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorDevido`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Suspenso** | *número (23,7), opcional* | Valor suspenso. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorSuspenso`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_A_Recolher** | *número (23,7), opcional* | Valor a recolher. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].valorRecolher`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Percentual_Proporcionalidade_Atue** | *número (21,5), opcional* | Percentual de proporcionalidade no regime ATUE. Leiaute da Duimp (Nota 77): bloco 2, `utilizacaoProcesso.valores.tributosInformados[].percentualProporcionalidadeRegimeATUE`. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,5 (inteiros, decimais). |
 
 Mov_Duimp_Item_Acrescimo_Base_Cbs_Ibs
 
@@ -16067,8 +16326,8 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Duimp_Item_Acrescimo_Base** | *identificador* | Identificador interno. |
 | **ID_Duimp_Item** | *referência (Mov_Duimp_Item)* | O item. |
-| **Tipo_Acrescimo** | *enumeração {tsa, tfvs, tffa, outros}, opcional* | TSA (Suframa), TFVS (vigilância sanitária), TFFA (fiscalização agropecuária) ou outros impostos, taxas, contribuições e direitos até a liberação. |
-| **Valor_Reais** | *número (16,7), opcional* | Valor do item (rateado por peso líquido ou valor aduaneiro quando não há como individualizar). |
+| **Tipo_Acrescimo** | *enumeração {tsa, tfvs, tffa, outros, inmetro, exercito_tfpc, suframa_tcif}, opcional* | TSA (Suframa), TFVS (vigilância sanitária), TFFA (fiscalização agropecuária) ou outros impostos, taxas, contribuições e direitos até a liberação. Revisão 106 (documento 382): as taxas do Ato Conjunto 19/2026, art. 2º. |
+| **Valor_Reais** | *número (23,7), opcional* | Valor do item (rateado por peso líquido ou valor aduaneiro quando não há como individualizar). Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
 | **ID_Documento_Memoria_Calculo** | *referência (Cad_Documento), opcional* | O documento do tipo Memória de Cálculo (MEMOCALC), obrigatório quando houver valor diferente de zero. |
 
 Mov_Duimp_Despesa_Rateio
@@ -16084,7 +16343,7 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **ID_Nota_Fiscal_Entrada** | *referência (Mov_Nota_Fiscal_Entrada), opcional* | Revisão 26 (documento 144, Q143-8): a nota de entrada de onde vem a parcela do cabeçalho (frete, seguro, outras despesas ou desconto), distribuída pelos itens da nota. A soma dos itens fecha com a parcela; o resto vai para o último item. |
 | **Tipo_Despesa** | *código (40)* | Tipo da parcela: frete, seguro, outras_despesas ou desconto (valores de partida do domínio tipo_despesa_importacao de Cad_Classe_Sistema, aberto, Q143-8). Desconto tem Valor_Total positivo e o ERP o subtrai. |
 | **Descricao** | *texto (200), opcional* | Descrição da despesa. Fonte: proposta minha. |
-| **Valor_Total** | *número (16,2)* | Valor a distribuir. Fonte: proposta minha. |
+| **Valor_Total** | *número (18,2)* | Valor a distribuir. Fonte: proposta minha. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,2 (inteiros, decimais). |
 | **Criterio_Rateio** | *enumeração {valor, peso_liquido, valor_aduaneiro, quantidade, manual}* | Critério. Padrão: valor (o valor do item na nota, antes das despesas, Q143-8). Para a base de CBS e IBS a norma fixa o peso líquido ou o valor aduaneiro (art. 80 do Decreto 12.955). |
 | **Origem_Tipo** | *código (60), opcional* | Entidade de onde a despesa veio (por exemplo, Mov_Titulo), no padrão da referência genérica do dicionário. Fonte: proposta minha. |
 | **ID_Origem** | *identificador do registro de origem, opcional* | O registro de origem. Fonte: proposta minha. |
@@ -16103,8 +16362,8 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **ID_Duimp_Despesa_Rateio** | *referência (Mov_Duimp_Despesa_Rateio)* | O rateio. |
 | **ID_Duimp_Item** | *referência (Mov_Duimp_Item), opcional* | O item da Duimp. Exige este campo ou ID_Nota_Fiscal_Entrada_Item (revisão 26). |
 | **ID_Nota_Fiscal_Entrada_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | Revisão 26 (documento 144): o item da nota que recebe a parte. O valor rateado também é gravado no campo correspondente do item (Valor_Frete_Item, Valor_Seguro_Item, Valor_Outras_Despesas_Item ou Valor_Desconto_Item). |
-| **Base_Rateio** | *número (16,7), opcional* | Peso, valor ou quantidade do item usados como base. Fonte: proposta minha. |
-| **Valor_Rateado** | *número (16,2)* | Valor da despesa que cabe ao item. Fonte: proposta minha. |
+| **Base_Rateio** | *número (23,7), opcional* | Peso, valor ou quantidade do item usados como base. Fonte: proposta minha. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,7 (inteiros, decimais). |
+| **Valor_Rateado** | *número (18,2)* | Valor da despesa que cabe ao item. Fonte: proposta minha. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,2 (inteiros, decimais). |
 
 40.3. Duimp: cadastros e parâmetros (documentos 142 e 143)
 
@@ -16183,7 +16442,7 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Duimp_Tributo_Parametro** | *identificador* | Identificador interno. |
 | **ID_Duimp_Tributo_Parametro_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Duimp_Tributo_Parametro_Versao). ID_Duimp_Tributo_Parametro é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
-| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Revisão 26 (Q143-4): a empresa a que o parâmetro vale; linha sem empresa é o padrão do grupo e a linha da empresa prevalece. |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional --- identidade* | Revisão 26 (Q143-4): a empresa a que o parâmetro vale; linha sem empresa é o padrão do grupo e a linha da empresa prevalece. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Tipo_Tributo** | *enumeração {II, SALVAGUARDA, IPI, PIS, COFINS, CIDE, ANTIDUMPING, MEDIDAS_COMPENSATORIAS, CBS, IBS_ESTADUAL, IBS_MUNICIPAL, TAXA_UTILIZACAO} --- identidade* | O tipo. |
 | **Gera_Titulo** | *booleano* | Se a Duimp registrada gera título de tributo no Contas a Pagar. |
 | **Debito_Automatico** | *booleano* | Revisão 26 (Q142-6 e Q143-4): se o tributo é pago pelo débito automático do PCCE. Partida: ligado nos 9 tipos que o Portal aceita no registro (oito tributos federais e a taxa de utilização) e desligado em CBS e IBS, que o Portal não debita na versão 75.2.0. |
@@ -16196,7 +16455,7 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 
 Cad_Produto_Catalogo
 
-Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" de Alberto de 28/10/2026, e os campos que não vêm do leiaute da Duimp nem das especificações do Portal estão marcados como "proposta minha"): Produto do Catálogo de Produtos do Portal Único, por código e versão, como o item da Duimp o aponta. O Portal liga a Duimp ao código e à versão vigentes **no dia do registro**; retificar ou desativar o produto depois não muda Duimp já registrada (P&R do Catálogo, perguntas 32, 39 e 41). Chave única: Ni_Responsavel + Codigo_Produto + Versao_Produto. Entra por exportação em JSON do Catálogo ou por digitação; não se inventa produto. Um produto do ERP (`Cad_Produto`) pode ter várias versões e vários códigos do Catálogo.
+Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" de Alberto de 28/10/2026, e os campos que não vêm do leiaute da Duimp nem das especificações do Portal estão marcados como "proposta minha"): Produto do Catálogo de Produtos do Portal Único, por código e versão, como o item da Duimp o aponta. O Portal liga a Duimp ao código e à versão vigentes **no dia do registro**; retificar ou desativar o produto depois não muda Duimp já registrada (P&R do Catálogo, perguntas 32, 39 e 41). Chave única: Ni_Responsavel + Codigo_Produto + Versao_Produto. Entra por exportação em JSON do Catálogo ou por digitação; não se inventa produto. Um produto do ERP (`Cad_Produto_Servico`) pode ter várias versões e vários códigos do Catálogo.
 
 *Vigência: não.*
 
@@ -16372,8 +16631,8 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Tipo_Tributo** | *código (30), opcional* | Revisão 26: o tipo de tributo do pagamento no registro (a API paga por tipo, com principal e juros). |
 | **Data_Hora** | *data/hora* | Quando. |
 | **Protocolo_Referencia** | *texto (40), opcional* | Protocolo ou referência do débito (no método novo traz o número da Duimp). |
-| **Valor** | *número (16,2), opcional* | Valor debitado ou estornado. |
-| **Valor_Juros** | *número (13,2), opcional* | Revisão 26: juros do pagamento do registro, quando houver. |
+| **Valor** | *número (18,2), opcional* | Valor debitado ou estornado. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,2 (inteiros, decimais). |
+| **Valor_Juros** | *número (15,2), opcional* | Revisão 26: juros do pagamento do registro, quando houver. Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,2 (inteiros, decimais). |
 | **Numero_Darf** | *texto (20), opcional* | Número do DARF pago, dos dados adicionais. |
 | **Mensagem_Erro** | *texto (500), opcional* | Motivo da recusa (sem saldo, sem autorização do titular, CPF não autorizado). |
 | **ID_Titulo_Baixa** | *referência (Mov_Titulo_Baixa), opcional* | A baixa do título de tributo feita por este débito (Q141-4). |
@@ -16393,18 +16652,18 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Tipo_Solicitacao** | *enumeração {exoneracao_integral, pagamento_integral, exoneracao_pagamento, pagamento_parcial, acao_judicial}* | Os cinco tipos do manual. |
 | **Forma_Importacao** | *enumeração {propria, conta_e_ordem, encomenda}, opcional* | Como a importação é feita. |
 | **Tipo_Tratamento** | *enumeração {manual, declaratorio, automatico, calculo_sefaz}, opcional* | Revisão 26 (API do PCCE): o tipo de tratamento do ICMS. Substitui Tratamento_Duimp. |
-| **Valor_Icms_Declarado** | *número (16,2), opcional* | Valor declarado. |
-| **Valor_Demais_Despesas_Aduaneiras** | *número (16,2), opcional* | Demais despesas aduaneiras. |
+| **Valor_Icms_Declarado** | *número (18,2), opcional* | Valor declarado. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,2 (inteiros, decimais). |
+| **Valor_Demais_Despesas_Aduaneiras** | *número (18,2), opcional* | Demais despesas aduaneiras. Revisão 88 (F5): tamanho corrigido, o leiaute traz 16,2 (inteiros, decimais). |
 | **Descricao_Demais_Despesas** | *texto (200), opcional* | Descrição das demais despesas, ou "não há demais despesas". |
 | **Informacao_Complementar** | *texto (400), opcional* | Informação complementar. |
 | **Periodo_Referencia** | *texto (7), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): Período de referência, AAAA-MM. |
-| **Valor_Pagar_Icms** | *número (15,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): ICMS a pagar. |
-| **Valor_Pago_Icms** | *número (15,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): ICMS pago. |
-| **Valor_Cif_Exonerado** | *número (15,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): Valor CIF exonerado. |
-| **Valor_Cif_Pagamento** | *número (15,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): Valor CIF do pagamento. |
-| **Valor_Afrmm** | *número (15,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): AFRMM. |
-| **Valor_Afrmm_Sem_Tum** | *número (15,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): AFRMM sem a TUM. |
-| **Valor_Tum** | *número (15,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): TUM. |
+| **Valor_Pagar_Icms** | *número (17,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): ICMS a pagar. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Pago_Icms** | *número (17,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): ICMS pago. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Cif_Exonerado** | *número (17,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): Valor CIF exonerado. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Cif_Pagamento** | *número (17,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): Valor CIF do pagamento. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Afrmm** | *número (17,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): AFRMM. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Afrmm_Sem_Tum** | *número (17,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): AFRMM sem a TUM. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Tum** | *número (17,2), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): TUM. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
 | **Numero_Mandado_Judicial** | *texto (30), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): Número do mandado judicial. |
 | **Cpf_Solicitante** | *texto (11), opcional* | Revisão 26 (API do PCCE, declaração de ICMS): CPF do solicitante. Dado pessoal (LGPD): só para auditoria. |
 | **Forma_Pagamento** | *enumeração {guia_estado, guia_gnre, despachante_repassa}, opcional* | Revisão 26 (Q142-9): como o ICMS é pago: guia do Estado, guia da GNRE ou o despachante paga e repassa. |
@@ -16464,12 +16723,12 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **Numero_Controle** | *texto (20), opcional* | Número de controle da Sefaz (nosso número). Fonte: API PCCE 1.0.0: numeroControle. |
 | **Data_Vencimento** | *data* | Vencimento da guia. Fonte: API PCCE 1.0.0: dataVencimento. |
 | **Data_Limite_Pagamento** | *data, opcional* | Data limite para pagar. Fonte: API PCCE 1.0.0: dataLimitePagamento. |
-| **Valor_Calculado** | *número (15,2), opcional* | Valor calculado sem benefícios ou onerações. Fonte: API PCCE 1.0.0: valorCalculado. |
-| **Valor_Devido** | *número (15,2), opcional* | Valor efetivamente devido. Fonte: API PCCE 1.0.0: valorDevido. |
-| **Valor_Juros** | *número (15,2), opcional* | Juros. Fonte: API PCCE 1.0.0: valorJuros. |
-| **Valor_Multa** | *número (15,2), opcional* | Multa. Fonte: API PCCE 1.0.0: valorMulta. |
-| **Valor_Atualizacao_Monetaria** | *número (15,2), opcional* | Atualização monetária. Fonte: API PCCE 1.0.0: valorAtualizacaoMonetaria. |
-| **Valor_Total** | *número (15,2), opcional* | Devido mais juros, multa e atualização. Fonte: API PCCE 1.0.0: valorTotal. |
+| **Valor_Calculado** | *número (17,2), opcional* | Valor calculado sem benefícios ou onerações. Fonte: API PCCE 1.0.0: valorCalculado. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Devido** | *número (17,2), opcional* | Valor efetivamente devido. Fonte: API PCCE 1.0.0: valorDevido. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Juros** | *número (17,2), opcional* | Juros. Fonte: API PCCE 1.0.0: valorJuros. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Multa** | *número (17,2), opcional* | Multa. Fonte: API PCCE 1.0.0: valorMulta. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Atualizacao_Monetaria** | *número (17,2), opcional* | Atualização monetária. Fonte: API PCCE 1.0.0: valorAtualizacaoMonetaria. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
+| **Valor_Total** | *número (17,2), opcional* | Devido mais juros, multa e atualização. Fonte: API PCCE 1.0.0: valorTotal. Revisão 88 (F5): tamanho corrigido, o leiaute traz 15,2 (inteiros, decimais). |
 | **Data_Hora_Pagamento** | *data/hora, opcional* | Quando foi paga. Fonte: API PCCE 1.0.0: dataPagamento. |
 | **Data_Hora_Cancelamento** | *data/hora, opcional* | Quando foi cancelada. Fonte: API PCCE 1.0.0: dataCancelamento. |
 | **ID_Titulo** | *referência (Mov_Titulo), opcional* | O título a pagar gerado pela guia. Fonte: proposta minha. |
@@ -16543,6 +16802,8 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 
 *Vigência: não.*
 
+*Único: (ID_Contrato, ID_Imovel, Competencia, ID_Participante_Locador).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Locacao_Pagamento** | *identificador* | Identificador interno. |
@@ -16551,11 +16812,13 @@ Revisão 26 (B1, documentos 142, 143 e 144; o desenho entrou com o "consolidar" 
 | **ID_Imovel** | *referência (Cad_Imovel)* | O imóvel alugado. Fonte: proposta minha. |
 | **Competencia** | *competência* | Mês do aluguel. Fonte: proposta minha. |
 | **ID_Participante_Locador** | *referência (Cad_Participante)* | O locador, pessoa física ou jurídica. Fonte: proposta minha. |
-| **Valor_Aluguel** | *número* | Valor do aluguel do mês. Fonte: proposta minha. |
+| **Percentual_Participacao** | *número* | Revisão 93 (documento 345): a parte deste dono no imóvel. Padrão 100. Com vários donos, uma linha para cada um, e a soma é 100. |
+| **Valor_Aluguel** | *número* | Valor do aluguel do mês. Fonte: proposta minha. Revisão 93 (documento 345): com vários donos, é a parte deste. |
 | **Valor_Iptu** | *número, opcional* | IPTU repassado à empresa na cobrança; fora da base do IBS e da CBS. Fonte: proposta minha. |
 | **Valor_Condominio** | *número, opcional* | Condomínio repassado; fora da base. Fonte: proposta minha. |
 | **Valor_Emolumentos** | *número, opcional* | Emolumentos repassados; fora da base. Fonte: proposta minha. |
-| **Valor_Irrf_Retido** | *número, opcional* | IRRF retido pela empresa quando o locador é pessoa física, se devido (a regra é do contador, Q144-8). Fonte: proposta minha. |
+| **Valor_Irrf_Retido** | *número, opcional* | IRRF retido pela empresa quando o locador é pessoa física, se devido (a regra é do contador, Q144-8). Fonte: proposta minha. Revisão 93 (documento 345): a empresa **retém pela tabela mensal**, por dono do imóvel, mesmo pagando por imobiliária (Solução de Consulta Cosit 55/2020). Responde à Q144-8. |
+| **Valor_Base_Irrf** | *número, opcional* | Revisão 93 (documento 345): a parte do aluguel deste locador, sem os impostos e despesas do imóvel que ele pagou. A tabela mensal soma tudo o que a empresa pagou a ele no mês. |
 | **Situacao_Documento** | *enumeração {aguardando_nota, nota_recebida, nota_rejeitada, sem_nota_locador_nao_contribuinte}* | Estado do documento fiscal do aluguel. Lista de partida, proposta minha. Fonte: proposta minha. |
 | **Motivo_Sem_Nota** | *texto, opcional* | Por que não há nota (por exemplo, locador pessoa física abaixo dos limites). Fonte: proposta minha. |
 | **ID_Nota_Fiscal_Entrada** | *referência (Mov_Nota_Fiscal_Entrada), opcional* | A nota de entrada da NFS-e de locação recebida. Fonte: proposta minha. |
@@ -16641,7 +16904,7 @@ Revisão 27 (TEF da SAF; documentos 146, 147 e 149, aprovados por Alberto e cons
 | **Aliquota** | *número (7,4)* | Percentual aplicado à base do mês, em 4 casas, como publicado. |
 | **Origem_Valor** | *enumeração {texto_expresso, derivado_da_regra, a_confirmar}* | texto_expresso: o número está escrito no decreto ou na lei. derivado_da_regra: calculado por regra da lei (a CBS de 2029 a 2032 = alíquota-base sem redução). a_confirmar: valor sob dúvida (o IBS de 2032). |
 | **Incide_Exportacao_Direito_Desportivo** | *booleano* | Se este tributo incide sobre o item marcado como exportação de direitos desportivos (art. 429 do Decreto 12.955), naquele ano. Carga provisória: tributos_federais verdadeiro; cbs e ibs falsos. Mudar quem incide é versão nova da linha; o item copia o resultado na hora do cálculo (o ERP não subtrai percentuais da alíquota total: lê a marca por tributo). |
-| **Incide_Adiantamento_Recebido** | *booleano* | Se este tributo incide sobre o adiantamento de cliente no recebimento, naquele ano. Carga provisória (resposta de Alberto, Q149-2): tributos_federais falso ("hoje não é tributada"); cbs e ibs verdadeiros, quando entrarem. Cada tributo conta uma vez: no recebimento, se verdadeiro, ou na aplicação do adiantamento contra o título, se falso (Q149-14). |
+| **Incide_Adiantamento_Recebido** | *booleano* | Se este tributo incide sobre o adiantamento de cliente no recebimento, naquele ano. Carga provisória (resposta de Alberto, Q149-2): tributos_federais falso ("hoje não é tributada"); cbs e ibs verdadeiros, quando entrarem. Cada tributo conta uma vez: no recebimento, se verdadeiro, ou na aplicação do adiantamento contra o título, se falso (Q149-14). Revisão 93 (documento 347): **tributos_federais passa a verdadeiro** a partir de 2027: a LC 214 dá uma base só para os cinco tributos, o que foi recebido no mês. Muda a Q149-2 e a Q149-10. Provisório até o contador confirmar. |
 | **Fundamento_Legal** | *texto* | Artigo e parágrafo, com a fonte (por exemplo, "LC 214, art. 294, III, e; Decreto 12.955, art. 425, III"). |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar (área validacao_dado_legal). |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação do contador. |
@@ -16752,7 +17015,7 @@ Revisão 27 (TEF da SAF; documentos 146, 147 e 149, aprovados por Alberto e cons
 
 | **Carga** | **Conteúdo** |
 |---|---|
-| Cad_Regime_Tef_Parametro (21 linhas) | Tributos federais: 4% de 2027 a 2033 (7 linhas, texto_expresso), Incide_Exportacao_Direito_Desportivo verdadeiro, Incide_Adiantamento_Recebido falso. CBS: 0,9% em 2027 e 2028 (texto_expresso), 1% de 2029 a 2032 (derivado_da_regra), 1% em 2033 (texto_expresso), exportação falso, adiantamento verdadeiro. IBS: 0,1%, 0,1%, 0,3%, 0,6%, 0,9% (texto_expresso), 1,2% em 2032 (a_confirmar, com aviso) e 1% em 2033, exportação falso, adiantamento verdadeiro. Todas com Situacao_Dado provisório |
+| Cad_Regime_Tef_Parametro (21 linhas) | Tributos federais: 4% de 2027 a 2033 (7 linhas, texto_expresso), Incide_Exportacao_Direito_Desportivo verdadeiro, Incide_Adiantamento_Recebido **verdadeiro** (revisão 93, Q347-6; era falso). CBS: 0,9% em 2027 e 2028 (texto_expresso), 1% de 2029 a 2032 (derivado_da_regra), 1% em 2033 (texto_expresso), exportação falso, adiantamento verdadeiro. IBS: 0,1%, 0,1%, 0,3%, 0,6%, 0,9% (texto_expresso), 1,2% em 2032 (a_confirmar, com aviso) e 1% em 2033, exportação falso, adiantamento verdadeiro. Todas com Situacao_Dado provisório |
 | Cad_Regime_Tef_Reparticao (5 linhas) | tributos_federais: irpj 43,5, csll 18,6, contribuicoes_previdenciarias 37,9; ibs: ibs_estadual 50, ibs_municipal 50. Provisórias; a soma por base fecha 100% |
 | Cad_Classe_Sistema, domínio bloco_destino_baixa | linha nova tef_saf (documento 149, Q149-3); Cad_Tipo_Baixa_Bloco não tem linha de partida para ele: cada tipo de baixa é decidido pelo usuário, e o tipo sem linha gera a pendência tipo_baixa_sem_regra |
 | Cad_Classe_Sistema, domínio categoria_receita_tef (17 valores, aberto) | premios (1 prêmios); bilheteria_socio_torcedor (2 bilheteria e sócio-torcedor); cessao_direitos_desportivos (3 cessão de direitos desportivos); imagem_transmissao (4 imagem e transmissão); transferencia_atleta_retorno (5 transferência de atleta e retorno); contrapartida_formacao (6 contrapartida pela formação); pi_propria_ou_cedida (7 propriedade intelectual própria ou cedida); pi_terceiros_futebol (8 propriedade intelectual de terceiros ligada ao futebol); exploracao_ativos_imoveis (9 exploração de ativos, inclusive imóveis); outras_atividades_eventos (10 outras atividades ligadas ao futebol e ao patrimônio, com eventos); permuta_troca_dacao (11 permuta, troca, dação e outras alienações); locacao (12 locação); licenciamento_cessao (13 licenciamento, concessão e cessão); emprestimo_oneroso (14 empréstimo oneroso); doacao_com_contrapartida (15 doação com contrapartida ao doador); direitos_reais_onerosos (16 constituição onerosa de direitos reais); receitas_financeiras (17 receitas financeiras). A numeração dos incisos é a da leitura do documento 147 (seção 2) e o contador confere (Q147-8) |
@@ -16770,6 +17033,8 @@ Cad_Atividade_Presuncao_Mapa
 Revisão 28 (documentos 127 e 152, respostas Q127-2 a Q127-5 de Alberto, aprovada e consolidada em 29/10/2026): o mapa que sugere a atividade de presunção do item da nota de saída, por serviço (NBS) ou por CFOP, variando com o CNAE principal da empresa (resposta de Alberto à Q102-7). O percentual não entra no mapa: o mapa só diz qual atividade, e Cad_Percentual_Presuncao (Percentual_Irpj, Percentual_Csll e vigência) dá os números; a linha do P200 também sai da atividade. Assim, uma lei que muda um percentual não obriga a refazer o mapa. Desenho no padrão de Cad_Natureza_Operacao_Sugestao (critérios opcionais, prioridade e vigência). A carga sai vazia: as 17 linhas da planilha de Alberto só entram como linhas de partida provisórias depois de o contador informar o código NBS (hoje "[confirmar]"). Rendimentos de aplicação e JCP não são atividade (são as demais receitas do P200, Q99-2) e não entram no mapa.
 
 *Vigência: sim.*
+
+*Único: (ID_Empresa, Prefixo_Cnae_Principal, Prefixo_NBS, Prefixo_CFOP, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -16791,7 +17056,7 @@ Revisão 28 (documentos 127 e 152, respostas Q127-2 a Q127-5 de Alberto, aprovad
 
 Cad_Adiantamento_Regra_Tributacao
 
-Revisão 28 (adiantamento de clientes; documento 153, respostas Q153-1 a Q153-4 de Alberto em 29/10/2026, D-N436 e D-N438; as leituras de norma são minhas e não foram conferidas com o texto oficial nem com o contador, Q153-C1 a Q153-C6): quando cada tributo incide sobre o adiantamento de cliente, por tributo e por regime de apuração, com vigência, fundamento legal e Situacao_Dado: nada em código. Linhas de partida (6, todas provisórias): CBS e IBS no recebimento (qualquer regime); PIS e Cofins na emissão da nota (caixa); IRPJ e CSLL na aplicação (caixa). Para o regime de competência do PIS, da Cofins, do IRPJ e da CSLL não há linha, de propósito: Alberto respondeu só o caixa, e o ERP não presume nada para a competência (aviso, sem bloquear; Q153-C4). Sem linha para o tributo e o regime, o ERP avisa e não presume (nem zero, nem "no recebimento"). Não troca o Incide_Adiantamento_Recebido de Cad_Regime_Tef_Parametro, que segue valendo para o TEF da SAF (D-N428 e D-N430); os dois convivem (Q153-2). Se a lei mudar o momento, é versão nova da linha.
+Revisão 28 (adiantamento de clientes; documento 153, respostas Q153-1 a Q153-4 de Alberto em 29/10/2026, D-N436 e D-N438; as leituras de norma são minhas e não foram conferidas com o texto oficial nem com o contador, Q153-C1 a Q153-C6): quando cada tributo incide sobre o adiantamento de cliente, por tributo e por regime de apuração, com vigência, fundamento legal e Situacao_Dado: nada em código. Linhas de partida (6, todas provisórias): CBS e IBS no recebimento (qualquer regime); PIS e Cofins na emissão da nota (caixa); IRPJ e CSLL na aplicação (caixa); revisão 93 (documento 345): **IRPJ e CSLL no que vier primeiro, nota, entrega ou fim do serviço**. Para o regime de competência do PIS, da Cofins, do IRPJ e da CSLL não há linha, de propósito: Alberto respondeu só o caixa, e o ERP não presume nada para a competência (aviso, sem bloquear; Q153-C4). **Revisão 105 (documento 380): a competência passa a ter linha**, só na entrega ou no fim do serviço, e pis e cofins no caixa seguem o mesmo critério do IRPJ (leitura minha). Sem linha para o tributo e o regime, o ERP avisa e não presume (nem zero, nem "no recebimento"). Não troca o Incide_Adiantamento_Recebido de Cad_Regime_Tef_Parametro, que segue valendo para o TEF da SAF (D-N428 e D-N430); os dois convivem (Q153-2). Se a lei mudar o momento, é versão nova da linha.
 
 *Vigência: sim.*
 
@@ -16801,14 +17066,14 @@ Revisão 28 (adiantamento de clientes; documento 153, respostas Q153-1 a Q153-4 
 | **ID_Adiantamento_Regra_Tributacao_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Adiantamento_Regra_Tributacao_Versao). ID_Adiantamento_Regra_Tributacao é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **Tributo** | *enumeração {pis, cofins, cbs, ibs, irpj, csll} --- identidade* | O tributo. O IBS é guardado inteiro; a divisão entre Estado e Município está na alíquota do local. |
 | **Regime_Apuracao** | *enumeração {competencia, caixa, qualquer} --- identidade* | O regime de apuração a que a linha se aplica. qualquer vale para IBS e CBS (sem regime de caixa próprio no dicionário, fora o TEF). |
-| **Momento_Tributacao** | *enumeração {recebimento, aplicacao, emissao_nota}* | Quando o adiantamento é tributado: no recebimento do dinheiro, na aplicação contra o título da nota, ou na emissão da nota. |
+| **Momento_Tributacao** | *enumeração {recebimento, aplicacao, emissao_nota, primeiro_entre_nota_entrega_e_conclusao, entrega_ou_conclusao}* | Quando o adiantamento é tributado: no recebimento do dinheiro, na aplicação contra o título da nota, ou na emissão da nota. Revisão 93 (documento 345): primeiro_entre_nota_entrega_e_conclusao: o que vier antes, entre a emissão da nota, a entrega do bem e o fim do serviço. É o valor do IRPJ e da CSLL no presumido por caixa. Revisão 105 (documento 380): `entrega_ou_conclusao`: só na entrega do bem ou no fim do serviço. É o valor das linhas do regime de competência (Cosit 295/2023). |
 | **Base_Calculo** | *enumeração {valor_recebido, valor_recebido_sem_tributo, a_definir}, opcional* | Só para CBS e IBS: se a base do recebimento é o valor recebido cheio ou o valor sem o tributo (a conta "por dentro" ou "por fora"). A carga sai a_definir e o imposto do adiantamento fica pendente até o contador definir (Q153-C1); não há padrão, porque a escolha muda o valor do tributo. Revisão 29 (documento 153, Q153-13): a base do IBS e da CBS no recebimento passa a valor_recebido_sem_tributo (valor recebido ÷ (1 + alíquotas do item)), provisória; a revisão 29 grava versão nova das duas linhas (Origem_Valor = resposta_do_gestor, fundamento: cartilha do CG-IBS, item 1.3 e Cenário 5), sem mudar a estrutura. O contador valida na Q153-C1 (a CBS no divisor não está provada). |
 | **Fundamento_Legal** | *texto* | Artigo e parágrafo, com a fonte (por exemplo, "LC 214, art. 10, § 4º, leitura do gestor; D-N436"). |
 | **Origem_Valor** | *enumeração {texto_expresso, resposta_do_gestor, a_confirmar}* | Como no parâmetro do TEF: texto_expresso está escrito na lei ou no decreto; resposta_do_gestor vem de resposta de Alberto (D-N435, D-N436, Q127-6); a_confirmar é leitura minha sob dúvida. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar (área validacao_dado_legal). |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação do contador. |
 | **Criterio_Data_Aliquota** | *enumeração {menor_entre_emissao_documento_e_pagamento, data_pagamento, a_definir}, opcional* | Revisão 31 (documento 157, seção 3.4, Q157-1; D-N466 e D-N469): A alíquota da antecipação é a vigente na data da emissão do documento fiscal do pagamento ou na do pagamento, a que vier primeiro (LC, art. 10, § 4º, I, a, 2; Decreto, art. 11, § 5º, I, a, 2). Carga: menor_entre_emissao_documento_e_pagamento nas linhas de CBS e IBS, texto_expresso. Vazio nas linhas federais (PIS, Cofins, IRPJ, CSLL), onde não se aplica. O dicionário dizia só "alíquota do local" (Q128-6) e silenciava sobre a data. |
-| **Prazo_Maximo_Dias_Ate_Fornecimento** | *número, opcional* | Revisão 31 (documento 157, seção 3.4, Q157-1; D-N466 e D-N469): Reserva da regra dos 5 dias (LC, art. 10, § 7º). O Decreto não a regulamentou. Vazio significa que a regra não existe; o ERP não presume. Entra por versão nova da linha quando o regulamento definir. |
+| **Prazo_Maximo_Dias_Ate_Fornecimento** | *número, opcional* | Revisão 31 (documento 157, seção 3.4, Q157-1; D-N466 e D-N469): Reserva da regra dos 5 dias (LC, art. 10, § 7º). O Decreto não a regulamentou. Vazio significa que a regra não existe; o ERP não presume. Entra por versão nova da linha quando o regulamento definir. Revisão 93 (documento 347): o Decreto 13.194/2026 regulamentou: **5 dias** nas linhas de CBS e IBS. Entrega em até 5 dias dispensa a nota do adiantamento (IB3). |
 | **Periodo_Debito_Antecipacao** | *enumeração {periodo_do_pagamento, periodo_do_fornecimento}, opcional* | Revisão 31 (documento 157, seção 3.4, Q157-1; D-N466 e D-N469): Idem: em que período a antecipação consta como débito, nas hipóteses que o regulamento vier a definir. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
@@ -16868,7 +17133,7 @@ Revisão 28 (adiantamento de clientes; documento 153, respostas Q153-1 a Q153-4 
 
 | **Carga** | **Conteúdo** |
 |---|---|
-| Cad_Adiantamento_Regra_Tributacao (6 linhas) | cbs e ibs: regime qualquer, Momento_Tributacao = recebimento, Base_Calculo = a_definir, Origem_Valor = resposta_do_gestor (D-N436). pis e cofins: regime caixa, emissao_nota, resposta_do_gestor (D-N435). irpj e csll: regime caixa, aplicacao, resposta_do_gestor (Q127-6). Todas com Situacao_Dado provisório e vigência a partir de 01/01/2027 nas linhas de IBS e CBS; as de PIS, Cofins, IRPJ e CSLL valem desde 01/01/2026 (o regime já existe). Sem linha de competência |
+| Cad_Adiantamento_Regra_Tributacao (6 linhas) | cbs e ibs: regime qualquer, Momento_Tributacao = recebimento, Base_Calculo = a_definir, Origem_Valor = resposta_do_gestor (D-N436). pis e cofins: regime caixa, emissao_nota, resposta_do_gestor (D-N435). irpj e csll: regime caixa, `primeiro_entre_nota_entrega_e_conclusao`, resposta_do_gestor (Q345-4; até a revisão 92, `aplicacao`). Revisão 93: `Prazo_Maximo_Dias_Ate_Fornecimento` = 5 em cbs e ibs. Todas com Situacao_Dado provisório e vigência a partir de 01/03/2027 (revisão 101; era 01/01/2027) nas linhas de IBS e CBS; as de PIS, Cofins, IRPJ e CSLL valem desde 01/01/2026 (o regime já existe). **Revisão 105:** pis e cofins no caixa também passam a `primeiro_entre_nota_entrega_e_conclusao`, e entram as 4 linhas de competência |
 | Cad_Atividade_Presuncao_Mapa | Vazia. As 17 linhas da planilha de Alberto entram como linhas de partida provisórias só depois de o contador informar o código NBS (documento 127, seção 5.3; Q127-3) |
 | Catálogo de eventos contábeis (2 linhas) | Tributo (IBS e CBS) reconhecido no recebimento do adiantamento e baixa dele na aplicação. Sem conta contábil: o lote sai pendente com aviso até o contador definir (Q153-C3) |
 | Cad_Permissao | Linha "Decidir conflito de reimportação" (Q144-4), por perfil que o usuário indicar. Sem decisão, vale o valor do usuário, com aviso, sem bloquear custo nem fechamento |
@@ -16883,7 +17148,7 @@ Revisão 29 do dicionário (consolidação de 03/11/2026, só com o que Alberto 
 
 Mov_Apuracao_Ajuste_Criterio
 
-Revisão 29 (documentos 127 e 152, Q127-4 e Q152-2, aprovada por Alberto em 29/10/2026; D-N441): a confirmação do usuário na mudança de critério de reconhecimento da receita (caixa para competência ou o inverso). O ERP calcula a lista do que deveria ser ajustado e não a guarda; o que fica guardado é a confirmação, porque ela altera o valor da base e precisa de rastro por título. O ERP nunca altera sozinho a receita por caixa: indica, o usuário confirma, e sem confirmação nada muda. Os 11 campos são os descritos na Q152-2 do documento 152 (a tabela de campos é minha: o documento listou os campos por nome, sem tabela).
+Revisão 29 (documentos 127 e 152, Q127-4 e Q152-2, aprovada por Alberto em 29/10/2026; D-N441): a confirmação do usuário na mudança de critério de reconhecimento da receita (caixa para competência ou o inverso). O ERP calcula a lista do que deveria ser ajustado e não a guarda; o que fica guardado é a confirmação, porque ela altera o valor da base e precisa de rastro por título. O ERP nunca altera sozinho a receita por caixa: indica, o usuário confirma, e sem confirmação nada muda. Revisão 93 (documento 345): a troca só é aceita em 1º de janeiro; no meio do ano o ERP barra. Os 11 campos são os descritos na Q152-2 do documento 152 (a tabela de campos é minha: o documento listou os campos por nome, sem tabela).
 
 *Vigência: não.*
 
@@ -16995,6 +17260,8 @@ Revisão 29 (documento 140, seção 5.1, Q140-1 e Q140-3, aprovadas por Alberto;
 
 *Vigência: sim.*
 
+*Único: (ID_Empresa, ID_Programa, Esfera, ID_Estado, ID_Municipio, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Empresa_Programa** | *identificador* | --- |
@@ -17005,6 +17272,7 @@ Revisão 29 (documento 140, seção 5.1, Q140-1 e Q140-3, aprovadas por Alberto;
 | **ID_Municipio** | *referência (Cad_Municipio), opcional* | Só em programa municipal. |
 | **Situacao** | *enumeração {admitida, em_processo_de_exclusao, excluida}* | Em processo de exclusão: o OEA fica sem as facilitações desde a ciência da abertura (art. 36, § 3º). |
 | **ID_Classificacao** | *referência (Cad_Classe_Sistema, domínio = classificacao_programa_conformidade), opcional* | Grau de classificação no Sintonia (o selo só vem no maior grau, art. 40, II) ou modalidade e nível do OEA (art. 37, I, b). Domínio aberto e sem carga: quem define os valores é ato da RFB que não li. |
+| **ID_Participante_Responsavel** | *referência (Cad_Participante), opcional* | Revisão 106 (documento 382): o contador que a empresa indicou no PNCT, com a concordância dele (Ato Conjunto 9/2026, art. 10). |
 | **Numero_Ato_Admissao** | *código (até 40), opcional* | Número do ato ou protocolo da admissão, digitado. |
 | **Data_Ato_Admissao** | *data, opcional* | Revisão 35 (documento 191, seção 4.2; D-N515: Q191-2): A data da publicação do ADE de admissão no DOU (IN RFB 2.295/2025, art. 21). O primeiro bônus do Confia só vem depois de 12 meses dela (art. 5º, § 4º, III); o Motor avisa se há bônus antes disso. Em até 60 dias dela o contribuinte pode confessar crédito não constituído sem multa (art. 21, § 3º): o ERP avisa o prazo. |
 | **Numero_Ato_Exclusao** | *código (até 40), opcional* | Número do ato declaratório executivo de exclusão (art. 28, § 3º) ou do ato do OEA. |
@@ -17072,6 +17340,8 @@ Revisão 29 (documento 140, seção 5.4, Q140-1; D-N447): os números do art. 41
 
 *Vigência: sim.*
 
+*Único: (Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Parametro_Bonus** | *identificador* | --- |
@@ -17093,7 +17363,7 @@ Revisão 29 (documento 140, seção 5.4, Q140-1; D-N447): os números do art. 41
 
 Mov_Bonus_Adimplencia_Csll
 
-Revisão 29 (documento 140, seção 5.5, Q140-1; D-N447): o bônus de adimplência de uma apuração de CSLL (LC 225, art. 41). Calculado pelo ERP a partir da linha de CSLL que ele já tem, entra provisório e só vale com a aprovação. Só vale com o título pago à vista até o vencimento; senão o valor concedido fica zero e a situação vira perdido. Não vale no Simples Nacional. O primeiro bônus só pode existir a partir de abril de 2027 (conta minha, arts. 40 a 47 em vigor desde 09/04/2026 e 12 meses de selo). O bônus não entra na base de tributo algum (art. 41, § 5º); o tratamento contábil e na ECF é ponto do contador (Q140-6). Revisão 33 (documentos 180 e 181; D-N491 e D-N492): a Q140-5 foi respondida para o ERP: cada apuração de CSLL (estimativa mensal, trimestre e ajuste anual) calcula o seu bônus pelo próprio período; a guia entra pelo valor total e, na baixa, Valor_Baixado é o valor total do título, com Valor_Desconto (o desconto) e o dinheiro (Valor_Financeiro) separados; o desconto fica registrado em Valor_Desconto_Na_Baixa para a ECF; no ajuste anual as estimativas pagas com bônus abatem o valor total da guia (Q181-3). Três avisos do Motor (sem bloqueio, ainda não programados): baixa de título de CSLL com desconto e sem bônus previsto; bônus calculado e baixa sem desconto até o vencimento (situação perdido); desconto da baixa diferente do calculado. A chave Vale_Estimativa_Mensal não é criada (Q181-4). Aguardam o contador a Q140-6 (conta do bônus, exclusão na Parte A e linha da ECF) e a Receita as dúvidas 5b, 5d e 5e (pergunta 26 do documento 179); o ERP não lança o bônus até o contador responder (Q180-2).
+Revisão 29 (documento 140, seção 5.5, Q140-1; D-N447): o bônus de adimplência de uma apuração de CSLL (LC 225, art. 41). Calculado pelo ERP a partir da linha de CSLL que ele já tem, entra provisório e só vale com a aprovação. Só vale com o título pago à vista até o vencimento; senão o valor concedido fica zero e a situação vira perdido. Não vale no Simples Nacional. O primeiro bônus só pode existir a partir de abril de 2027 (conta minha, arts. 40 a 47 em vigor desde 09/04/2026 e 12 meses de selo). O bônus não entra na base de tributo algum (art. 41, § 5º); o tratamento contábil e na ECF é ponto do contador (Q140-6). Revisão 33 (documentos 180 e 181; D-N491 e D-N492): a Q140-5 foi respondida para o ERP: cada apuração de CSLL (estimativa mensal, trimestre e ajuste anual) calcula o seu bônus pelo próprio período; a guia entra pelo valor total e, na baixa, Valor_Baixado é o valor total do título, com Valor_Desconto (o desconto) e o dinheiro (Valor_Financeiro) separados; o desconto fica registrado em Valor_Desconto_Na_Baixa para a ECF; no ajuste anual as estimativas pagas com bônus abatem o valor total da guia (Q181-3). Três avisos do Motor (sem bloqueio, ainda não programados): baixa de título de CSLL com desconto e sem bônus previsto; bônus calculado e baixa sem desconto até o vencimento (situação perdido); desconto da baixa diferente do calculado. A chave Vale_Estimativa_Mensal não é criada (Q181-4). Aguardam o contador a Q140-6 (conta do bônus, exclusão na Parte A e linha da ECF) e a Receita as dúvidas 5b, 5d e 5e (pergunta 26 do documento 179); o ERP não lançava o bônus até o contador responder (Q180-2). **Revisão 105 (Q380-6): passa a lançar**, pela regra TC8; a linha da ECF segue com o contador (C211).
 
 *Vigência: não.*
 
@@ -17111,6 +17381,9 @@ Revisão 29 (documento 140, seção 5.5, Q140-1; D-N447): o bônus de adimplênc
 | **Limite_Anual_Aplicavel** | *número* | O limite do Ano_Do_Beneficio. |
 | **Valor_Bonus_Ja_Concedido_No_Ano** | *número* | Soma do que já foi concedido no mesmo ano do benefício. |
 | **Valor_Bonus_Concedido** | *número* | O menor entre o teórico e o que sobra do limite anual. Zero se não pagou à vista até o vencimento. |
+| **Espera_Pagar_Em_Dia** | *booleano* | Revisão 105 (documento 380): (Q380-6) nasce verdadeiro quando há selo com 12 meses e a CSLL não está vencida. O contador pode desmarcar. |
+| **Valor_Bonus_Na_Provisao** | *número, opcional* | Revisão 105 (documento 380): (Q380-6) o desconto que já reduziu a despesa de CSLL do período. Vazio: a despesa nasceu cheia. |
+| **ID_Lote_Acerto** | *referência (Mov_Lote_Lancamento), opcional* | Revisão 105 (documento 380): (Q380-6) o lançamento que desfaz ou completa a diferença, quando o desconto da baixa for outro. |
 | **Valor_Bonus_Nao_Aproveitado** | *número* | Parcela perdida: não passa para outro período (art. 41, § 4º). Informativo. |
 | **Pago_A_Vista_Ate_Vencimento** | *booleano* | O bônus só vale no pagamento à vista até o vencimento (art. 41, I). Preenchido pela baixa do título; pode ser corrigido pelo contador. Revisão 33 (documento 181; D-N491): vem da baixa ligada (ID_Baixa), e não de outra fonte. |
 | **Data_Pagamento** | *data, opcional* | --- |
@@ -17174,7 +17447,7 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nfgas_Entrada_Item** | *identificador* | --- |
 | **ID_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item)* | 1:1. O item comum |
 | **ID_Classificacao_Item** | *referência (Cad_Classe_Sistema, domínio = classificacao_item_nfgas), opcional* | cClass: 7 dígitos, da tabela de classificação de item do gás (validada por regra de validação). A tabela não veio (Q165-12) Na consolidação: o documento 165 apontava para uma entidade Cad_Classificacao_Item_Utilidade que não existe; como a tabela não chegou, o campo usa um domínio aberto de Cad_Classe_Sistema, como a NFAg (classificacao_item_nfag) e a NF3e. |
-| **ID_Origem_Quantidade** | *enumeração (domínio origem_quantidade_nfgas, 1 a 8)* | indOrigemQtd: média, medido, contratada, residual estimado, residual medido e os demais do schema |
+| **ID_Origem_Quantidade** | *enumeração {1, 2, 3, 4, 5, 6, 7, 8}* | indOrigemQtd: média, medido, contratada, residual estimado, residual medido e os demais do schema Revisão 117: os valores aceitos passam a ser escritos. |
 | **Fator_Poder_Calorifico** | *número, opcional* | fatorPCS. Se informado, multiplica o valor unitário; deve ser maior que zero |
 | **Fator_Correcao_Ptz** | *número, opcional* | fatorPTZ |
 | **Fator_Correcao_Pressao** | *número, opcional* | fatorP |
@@ -17201,7 +17474,7 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **Numero_Ato** | *texto (4)* | nAto: o ato da agência que aprovou a tarifa |
 | **Ano_Ato** | *número (4)* | anoAto |
 | **ID_Faixa_Prevista_Consumo** | *enumeração {fixa, media}* | tpFaixaCons |
-| **Valor_Tarifa_Aplicada** | *número (9,8)* | vTarifAplic |
+| **Valor_Tarifa_Aplicada** | *número (17,8)* | vTarifAplic Revisão 88 (F5): tamanho corrigido, o leiaute traz 9,8 (inteiros, decimais). |
 
 Mov_Nfgas_Entrada_Medidor
 
@@ -17216,9 +17489,9 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **Numero_Medidor** | *número (01 a 99)* | @nMed: o número que os itens usam para citar a medição |
 | **Identificacao_Equipamento** | *texto (até 20)* | idEqp |
 | **Data_Leitura_Anterior** | *data* | dMedAnt. Na primeira leitura, a data de instalação do hidrômetro ou medidor |
-| **Valor_Leitura_Anterior** | *número (13,4)* | vMedAnt |
+| **Valor_Leitura_Anterior** | *número (17,4)* | vMedAnt Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,4 (inteiros, decimais). |
 | **Data_Leitura_Atual** | *data* | dMedAtu |
-| **Valor_Leitura_Atual** | *número (13,4)* | vMedAtu |
+| **Valor_Leitura_Atual** | *número (17,4)* | vMedAtu Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,4 (inteiros, decimais). |
 | **Data_Proxima_Leitura** | *data, opcional* | dMedProx |
 | **Tipo_Equipamento** | *enumeração {medidor, conversor}* | tpEqp |
 | **Tipo_Medidor** | *enumeração {turbina, rotativo, diafragma, ultrassonico}, opcional* | tpMedidor. Só quando o equipamento é medidor |
@@ -17236,7 +17509,7 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nfgas_Entrada_Item** | *referência (Mov_Nfgas_Entrada_Item)* | 1:1. O item |
 | **ID_Nfgas_Entrada_Medidor** | *referência (Mov_Nfgas_Entrada_Medidor)* | gMedicao/nMed |
 | **ID_Nfgas_Entrada_Volume_Contratado** | *referência (Mov_Nfgas_Entrada_Volume_Contratado), opcional* | gMedicao/nContrat |
-| **Valor_Medido** | *número (13,4), opcional* | gMedida/vMed = (leitura atual − anterior) × constante. Em m³. Conferido, com aviso |
+| **Valor_Medido** | *número (17,4), opcional* | gMedida/vMed = (leitura atual − anterior) × constante. Em m³. Conferido, com aviso Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,4 (inteiros, decimais). |
 | **ID_Motivo_Nao_Leitura** | *enumeração {consumidor, distribuidora, independente}, opcional* | tpMotNaoLeitura. Só quando não houve medida |
 | **Descricao_Motivo_Nao_Leitura** | *texto (até 200), opcional* | xMotNaoLeitura |
 
@@ -17251,8 +17524,8 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nfgas_Entrada_Volume_Contratado** | *identificador* | --- |
 | **ID_Nfgas_Entrada** | *referência (Mov_Nfgas_Entrada)* | A nota |
 | **Numero_Volume_Contratado** | *número (01 a 20)* | @nContrat |
-| **ID_Tipo_Volume_Contratado** | *enumeração (domínio tipo_volume_contratado_nfgas)* | tpVolContrat: 1 demanda mínima, 2 montante de uso do sistema de distribuição, 3 encargo de capacidade, 4 volume contratado |
-| **Quantidade_Contratada_M3** | *número (13,6)* | qUnidContrat, em m³ |
+| **ID_Tipo_Volume_Contratado** | *enumeração {1, 2, 3, 4}* | tpVolContrat: 1 demanda mínima, 2 montante de uso do sistema de distribuição, 3 encargo de capacidade, 4 volume contratado Revisão 117: os valores aceitos passam a ser escritos. |
+| **Quantidade_Contratada_M3** | *número (19,6)* | qUnidContrat, em m³ Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,6 (inteiros, decimais). |
 
 43.7. NF3e, modelo 66: entrada (documento 165)
 
@@ -17271,7 +17544,7 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **Identificador_Acesso** | *texto (até 15)* | idAcesso como veio |
 | **ID_Municipio_Fato_Gerador** | *referência (Cad_Municipio)* | ide/cMunFG |
 | **Tipo_Pagamento_Antecipado** | *enumeração {nao_continuado, continuado, abatimento}, opcional* | ide/tpPagAnt (1, 2 e 3) |
-| **ID_Tipo_Participacao_Scee** | *enumeração (1 a 5), opcional* | gSCEE/tpPartComp (1 a 5): minigeração ou microgeração (uma UC), autoconsumo remoto, geração compartilhada, etc. Vazio quando a nota não participa do SCEE |
+| **ID_Tipo_Participacao_Scee** | *enumeração {1, 2, 3, 4, 5}, opcional* | gSCEE/tpPartComp (1 a 5): minigeração ou microgeração (uma UC), autoconsumo remoto, geração compartilhada, etc. Vazio quando a nota não participa do SCEE Revisão 117: os valores aceitos passam a ser escritos. |
 | **Chave_Nf3e_Origem_Judicial** | *código (44), opcional* | gJudic/chNF3e: a NF3e original que foi separada judicialmente. Também vai para a referência de documento (separada_judicialmente); aqui fica só a chave para consulta direta |
 
 Mov_Nf3e_Entrada_Item
@@ -17285,13 +17558,13 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nf3e_Entrada_Item** | *identificador* | --- |
 | **ID_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item)* | 1:1. O item comum |
 | **ID_Classificacao_Item** | *referência (Cad_Classe_Sistema, domínio = classificacao_item_nf3e), opcional* | cClass: tabela de classificação de item da NF3e de energia (não veio) |
-| **ID_Origem_Quantidade** | *enumeração (domínio origem_quantidade_nf3e, 1 a 6)* | indOrigemQtd: média, medida, contratada, calculada, custo de disponibilidade e o último do schema |
+| **ID_Origem_Quantidade** | *enumeração {1, 2, 3, 4, 5, 6}* | indOrigemQtd: média, medida, contratada, calculada, custo de disponibilidade e o último do schema Revisão 117: os valores aceitos passam a ser escritos. |
 | **Indicador_Preco_Acl** | *booleano* | indPrecoACL: valor declarado na DEVEC (convênio ICMS 77/11). Exige ICMS10 e proíbe o grupo de tarifa |
 | **Indicador_Devolucao** | *booleano* | indDevolucao |
 | **Valor_Pis_Efetivo** | *número, opcional* | vPISEfet. O PIS "efetivo" é o que o fornecedor realmente recolheu (Q165-C2) |
 | **Valor_Cofins_Efetivo** | *número, opcional* | vCOFINSEfet |
-| **ID_Tipo_Ajuste** | *enumeração (1 a 4), opcional* | gAjusteNF3eAnt/tpAjuste (1 a 4). Descontinuado com a finalidade 3; mantido só para notas já recebidas |
-| **ID_Motivo_Ajuste** | *enumeração (1 a 5), opcional* | motAjuste (1 a 5) |
+| **ID_Tipo_Ajuste** | *enumeração {1, 2, 3, 4}, opcional* | gAjusteNF3eAnt/tpAjuste (1 a 4). Descontinuado com a finalidade 3; mantido só para notas já recebidas Revisão 117: os valores aceitos passam a ser escritos. |
+| **ID_Motivo_Ajuste** | *enumeração {1, 2, 3, 4, 5}, opcional* | motAjuste (1 a 5) Revisão 117: os valores aceitos passam a ser escritos. |
 | **Chave_Nota_Anterior** | *código (44), opcional* | NFdet/@chNF3eAnt |
 | **Numero_Item_Anterior** | *número, opcional* | det/@nItemAnt |
 | **Hash_Nota_Mod6_Anterior** | *texto (32), opcional* | NFdet/@mod6HashAnt: hash do registro da nota modelo 06 anterior |
@@ -17312,11 +17585,11 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **Numero_Ato** | *texto (4)* | nAto |
 | **Ano_Ato** | *número (4)* | anoAto |
 | **ID_Tipo_Tarifa** | *enumeração {te, tusd}* | tpTarif |
-| **ID_Posto_Tarifario** | *enumeração (domínio posto_tarifario, 0 a 7)* | cPosTarif: único, ponta, fora ponta, intermediário e os demais |
+| **ID_Posto_Tarifario** | *enumeração {0, 1, 2, 3, 4, 5, 6, 7}* | cPosTarif: único, ponta, fora ponta, intermediário e os demais Revisão 117: os valores aceitos passam a ser escritos. |
 | **ID_Unidade_Medida** | *enumeração {kw, kwh}* | uMed (kW só na TUSD) |
-| **Valor_Tarifa_Homologada** | *número (9,8)* | vTarifHom |
-| **Valor_Tarifa_Aplicada** | *número (9,8)* | vTarifAplic |
-| **ID_Motivo_Diferenca_Tarifa** | *enumeração (01 a 04)* | motDifTarif: decisão judicial, decisão da distribuidora e os demais. Aviso quando a aplicada difere da homologada e o motivo falta |
+| **Valor_Tarifa_Homologada** | *número (17,8)* | vTarifHom Revisão 88 (F5): tamanho corrigido, o leiaute traz 9,8 (inteiros, decimais). |
+| **Valor_Tarifa_Aplicada** | *número (17,8)* | vTarifAplic Revisão 88 (F5): tamanho corrigido, o leiaute traz 9,8 (inteiros, decimais). |
+| **ID_Motivo_Diferenca_Tarifa** | *enumeração {01, 02, 03, 04}* | motDifTarif: decisão judicial, decisão da distribuidora e os demais. Aviso quando a aplicada difere da homologada e o motivo falta Revisão 117: os valores aceitos passam a ser escritos. |
 
 Mov_Nf3e_Entrada_Item_Bandeira
 
@@ -17330,10 +17603,10 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nf3e_Entrada_Item** | *referência (Mov_Nf3e_Entrada_Item)* | O item |
 | **Data_Inicio_Adicional** | *data* | dIniAdBand |
 | **Data_Fim_Adicional** | *data* | dFimAdBand |
-| **ID_Tipo_Bandeira** | *enumeração (domínio bandeira_tarifaria, 1 a 5)* | tpBand: verde, amarela, vermelha patamar 1, vermelha patamar 2, escassez |
-| **Valor_Adicional** | *número (13,10)* | vAdBand: o adicional pelo consumo faturado |
-| **Valor_Adicional_Aplicado** | *número (13,10)* | vAdBandAplic |
-| **ID_Motivo_Diferenca_Adicional** | *enumeração (01 a 04)* | motDifBand |
+| **ID_Tipo_Bandeira** | *enumeração {1, 2, 3, 4, 5}* | tpBand: verde, amarela, vermelha patamar 1, vermelha patamar 2, escassez Revisão 117: os valores aceitos passam a ser escritos. |
+| **Valor_Adicional** | *número (23,10)* | vAdBand: o adicional pelo consumo faturado Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,10 (inteiros, decimais). |
+| **Valor_Adicional_Aplicado** | *número (23,10)* | vAdBandAplic Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,10 (inteiros, decimais). |
+| **ID_Motivo_Diferenca_Adicional** | *enumeração {01, 02, 03, 04}* | motDifBand Revisão 117: os valores aceitos passam a ser escritos. |
 
 Mov_Nf3e_Entrada_Grandeza_Contratada
 
@@ -17346,9 +17619,9 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nf3e_Entrada_Grandeza_Contratada** | *identificador* | --- |
 | **ID_Nf3e_Entrada** | *referência (Mov_Nf3e_Entrada)* | A nota |
 | **Numero_Contrato** | *número (01 a 20)* | @nContrat |
-| **ID_Tipo_Grandeza_Contratada** | *enumeração (1 a 4)* | tpGrContrat: demanda, montante de uso do sistema de distribuição e os demais |
-| **ID_Posto_Tarifario** | *enumeração (0 a 3)* | tpPosTar |
-| **Quantidade_Contratada** | *número (13,6)* | qUnidContrat, em kW ou kWh |
+| **ID_Tipo_Grandeza_Contratada** | *enumeração {1, 2, 3, 4}* | tpGrContrat: demanda, montante de uso do sistema de distribuição e os demais Revisão 117: os valores aceitos passam a ser escritos. |
+| **ID_Posto_Tarifario** | *enumeração {0, 1, 2, 3}* | tpPosTar Revisão 117: os valores aceitos passam a ser escritos. |
+| **Quantidade_Contratada** | *número (19,6)* | qUnidContrat, em kW ou kWh Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,6 (inteiros, decimais). |
 
 Mov_Nf3e_Entrada_Medidor
 
@@ -17377,16 +17650,16 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nf3e_Entrada_Item** | *referência (Mov_Nf3e_Entrada_Item)* | 1:1. O item |
 | **ID_Nf3e_Entrada_Medidor** | *referência (Mov_Nf3e_Entrada_Medidor)* | gMedicao/nMed |
 | **ID_Nf3e_Entrada_Grandeza_Contratada** | *referência (Mov_Nf3e_Entrada_Grandeza_Contratada), opcional* | gMedicao/nContrat |
-| **ID_Tipo_Grandeza_Medida** | *enumeração (domínio tipo_grandeza_medida, 00 a 05)* | tpGrMed: demanda, demanda reativa, energia ativa, energia ativa injetada e os demais |
-| **ID_Posto_Tarifario** | *enumeração (0 a 7)* | cPosTarif |
+| **ID_Tipo_Grandeza_Medida** | *enumeração {00, 01, 02, 03, 04, 05}* | tpGrMed: demanda, demanda reativa, energia ativa, energia ativa injetada e os demais Revisão 117: os valores aceitos passam a ser escritos. |
+| **ID_Posto_Tarifario** | *enumeração {0, 1, 2, 3, 4, 5, 6, 7}* | cPosTarif Revisão 117: os valores aceitos passam a ser escritos. |
 | **ID_Unidade_Medida** | *enumeração {kw, kwh, kvar, kvarh}* | uMed |
-| **Valor_Leitura_Anterior** | *número (13,4)* | vMedAnt |
-| **Valor_Leitura_Atual** | *número (13,4)* | vMedAtu |
-| **Fator_Multiplicacao** | *número (13,6)* | vConst |
-| **Valor_Medido** | *número (13,4)* | vMed = (atual − anterior) × constante. Conferido, com aviso |
+| **Valor_Leitura_Anterior** | *número (17,4)* | vMedAnt Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,4 (inteiros, decimais). |
+| **Valor_Leitura_Atual** | *número (17,4)* | vMedAtu Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,4 (inteiros, decimais). |
+| **Fator_Multiplicacao** | *número (19,6)* | vConst Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,6 (inteiros, decimais). |
+| **Valor_Medido** | *número (17,4)* | vMed = (atual − anterior) × constante. Conferido, com aviso Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,4 (inteiros, decimais). |
 | **Percentual_Perda_Transformacao** | *número* | pPerdaTran |
-| **Valor_Medido_Apos_Perda_Transformacao** | *número (13,4)* | vMedPerdaTran = vMed × (1 + perda/100). Conferido |
-| **Valor_Medido_Apos_Perda_Tecnica** | *número (13,4), opcional* | vMedPerdaTec |
+| **Valor_Medido_Apos_Perda_Transformacao** | *número (17,4)* | vMedPerdaTran = vMed × (1 + perda/100). Conferido Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,4 (inteiros, decimais). |
+| **Valor_Medido_Apos_Perda_Tecnica** | *número (17,4), opcional* | vMedPerdaTec Revisão 88 (F5): tamanho corrigido, o leiaute traz 13,4 (inteiros, decimais). |
 | **ID_Motivo_Nao_Leitura** | *enumeração {consumidor, distribuidora, independente}, opcional* | tpMotNaoLeitura. Exclusivo com a medida |
 
 Mov_Nf3e_Entrada_Scee_Geradora
@@ -17400,12 +17673,12 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nf3e_Entrada_Scee_Geradora** | *identificador* | --- |
 | **ID_Nf3e_Entrada** | *referência (Mov_Nf3e_Entrada)* | A nota |
 | **Identificador_Unidade_Geradora** | *texto (até 20)* | idAcessGer |
-| **Potencia_Instalada_Kw** | *número (5,3)* | vPotInst |
-| **ID_Fonte_Energia** | *enumeração (1 a 5)* | tpFonteEnergia: hidráulica, solar, eólica, térmica, híbrida |
-| **Energia_Alocada_Kwh** | *número (8,3)* | enerAloc |
-| **ID_Posto_Tarifario_Alocada** | *enumeração (0 a 3)* | tpPosTar |
-| **Energia_Injetada_Kwh** | *número (8,3)* | enerInjet |
-| **ID_Posto_Tarifario_Injetada** | *enumeração (0 a 3)* | tpPosTarInjet |
+| **Potencia_Instalada_Kw** | *número (8,3)* | vPotInst Revisão 88 (F5): tamanho corrigido, o leiaute traz 5,3 (inteiros, decimais). |
+| **ID_Fonte_Energia** | *enumeração {1, 2, 3, 4, 5}* | tpFonteEnergia: hidráulica, solar, eólica, térmica, híbrida Revisão 117: os valores aceitos passam a ser escritos. |
+| **Energia_Alocada_Kwh** | *número (11,3)* | enerAloc Revisão 88 (F5): tamanho corrigido, o leiaute traz 8,3 (inteiros, decimais). |
+| **ID_Posto_Tarifario_Alocada** | *enumeração {0, 1, 2, 3}* | tpPosTar Revisão 117: os valores aceitos passam a ser escritos. |
+| **Energia_Injetada_Kwh** | *número (11,3)* | enerInjet Revisão 88 (F5): tamanho corrigido, o leiaute traz 8,3 (inteiros, decimais). |
+| **ID_Posto_Tarifario_Injetada** | *enumeração {0, 1, 2, 3}* | tpPosTarInjet Revisão 117: os valores aceitos passam a ser escritos. |
 
 Mov_Nf3e_Entrada_Scee_Saldo
 
@@ -17418,11 +17691,11 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **ID_Nf3e_Entrada_Scee_Saldo** | *identificador* | --- |
 | **ID_Nf3e_Entrada** | *referência (Mov_Nf3e_Entrada)* | A nota |
 | **Numero_Tipo_Saldo** | *número (1 a 10), opcional* | @nTipoSaldo: agrupador de saldos múltiplos por posto; vazio no saldo simples |
-| **ID_Posto_Tarifario** | *enumeração (0 a 3)* | tpPosTar |
-| **Saldo_Anterior_Kwh** | *número (11,4)* | vSaldAnt |
-| **Creditos_Expirados_Kwh** | *número (11,4)* | vCredExpirado |
-| **Saldo_Atual_Kwh** | *número (11,4)* | vSaldAtual |
-| **Creditos_A_Expirar_Kwh** | *número (11,4)* | vCredExpirar: a próxima parcela a expirar |
+| **ID_Posto_Tarifario** | *enumeração {0, 1, 2, 3}* | tpPosTar Revisão 117: os valores aceitos passam a ser escritos. |
+| **Saldo_Anterior_Kwh** | *número (15,4)* | vSaldAnt Revisão 88 (F5): tamanho corrigido, o leiaute traz 11,4 (inteiros, decimais). |
+| **Creditos_Expirados_Kwh** | *número (15,4)* | vCredExpirado Revisão 88 (F5): tamanho corrigido, o leiaute traz 11,4 (inteiros, decimais). |
+| **Saldo_Atual_Kwh** | *número (15,4)* | vSaldAtual Revisão 88 (F5): tamanho corrigido, o leiaute traz 11,4 (inteiros, decimais). |
+| **Creditos_A_Expirar_Kwh** | *número (15,4)* | vCredExpirar: a próxima parcela a expirar Revisão 88 (F5): tamanho corrigido, o leiaute traz 11,4 (inteiros, decimais). |
 | **Competencia_Expiracao** | *competência* | CompetExpirar |
 
 **Cargas de partida da revisão 29 (linhas de tabela, não campos)**
@@ -17430,8 +17703,8 @@ Revisão 29 (documento 165, Q165-1 a Q165-12, "sim para todas", Alberto em 03/11
 | **Carga** | **Conteúdo** |
 |---|---|
 | Cad_Obrigacao_Parametro_Definicao (2 linhas) | presumido_somente_por_refis: obrigação ECF, booleano, nível empresa, Armazenamento = central, Obrigatorio = falso (valor vazio: o aviso da exclusão do Refis não dispara; Q152-1 e Q155-5). gera_rascunho_nota_debito_antecipacao: obrigação da apuração do IBS e da CBS (a carga cria a linha em Cad_Obrigacao_Acessoria se não existir), booleano, nível empresa, central (Q153-14) |
-| Cad_Obrigacao_Parametro_Valor (1 linha) | gera_rascunho_nota_debito_antecipacao ligado, Origem_Valor = resposta_do_gestor, Situacao_Dado provisório. presumido_somente_por_refis sai sem valor: ninguém respondeu |
-| Cad_Adiantamento_Regra_Tributacao (2 versões novas) | cbs e ibs: Base_Calculo = valor_recebido_sem_tributo (Q153-13), Origem_Valor = resposta_do_gestor, provisório, fundamento: cartilha do CG-IBS, item 1.3 e Cenário 5. A versão da revisão 28 (a_definir) fica no histórico; a data de início da nova é leitura minha (mesmo início da anterior, 01/01/2027) |
+| Cad_Obrigacao_Parametro_Valor (1 linha) | gera_rascunho_nota_debito_antecipacao ligado, Origem_Valor = resposta_do_gestor, Situacao_Dado provisório. presumido_somente_por_refis sai sem valor: ninguém respondeu. **Revisão 105:** vazio com Refis encerrado faz o ERP perguntar antes de fechar o trimestre (TC7) |
+| Cad_Adiantamento_Regra_Tributacao (2 versões novas) | cbs e ibs: Base_Calculo = valor_recebido_sem_tributo (Q153-13), Origem_Valor = resposta_do_gestor, provisório, fundamento: cartilha do CG-IBS, item 1.3 e Cenário 5. A versão da revisão 28 (a_definir) fica no histórico; a data de início da nova é leitura minha (mesmo início da anterior; revisão 101: 01/03/2027, era 01/01/2027) |
 | Cad_Parametro_Bonus_Adimplencia (1 linha) | Percentual_Inicial 1, Meses_Minimos_Selo 12, Incremento_Percentual 1, Meses_Por_Periodo 12, Percentual_Maximo 3, limites anuais R$ 250.000, R$ 500.000 e R$ 1.000.000, Aplica_Simples_Nacional falso, fundamento LC 225/2026, art. 41; provisória; vigência desde 09/04/2026 (conta minha) |
 | Cad_Classe_Sistema, domínios novos (todos abertos) | programa_conformidade: confia, sintonia, oea. classificacao_programa_conformidade: sem carga. motivo_exclusao_programa: deixou_criterios_de_adesao (art. 28, I), descumpriu_principios (art. 28, II), ma_fe_fraude_ou_simulacao (art. 28, III), devedor_contumaz (art. 36, § 9º), nao_atendeu_criterios_oea (art. 36), a_pedido (art. 36, § 10), outro. motivo_cancelamento_selo: exclusao_do_programa (arts. 43 e 45), medida_cautelar_fiscal (art. 44, I), inadimplencia (art. 44, II), falencia_ou_extincao (art. 44, III), situacao_cadastral_irregular (art. 44, IV), devedor_contumaz (art. 44, V), outro. tipo_documento_ajuste_ibs_cbs: evento_nao_ocorrencia_fornecimento_pagamento_antecipado. indicacao_registro_medicamento: doencas_raras, doencas_negligenciadas, oncologia, diabetes, hiv_aids_ist, cardiovasculares, farmacia_popular. meio_pagamento_vinculo_dfe: 15 Boleto, 17 Pix QRCode, 18 TED, 20 PIX chave ou QRCode estático, 23 Pix automático (provisório), 24 TEF/booktransfer (provisório). motivo_substituicao_nfgas (01 a 06) e motivo_substituicao_nf3e (01 a 05): códigos do schema, textos a carregar. classificacao_item_nfgas e classificacao_item_nf3e: só o código (a tabela não chegou) |
 | Cad_Classe_Sistema, domínios existentes | tipo_lista_legal ganha medicamento_art146; origem_parcelamento_tributario ganha confia_art_25 e sintonia_art_32; tipo_evento_dfe ganha 412140 (Tributação do Simples Nacional), 110001 (Cancelamento de Evento) e desfazimento_alienacao_abi (código a carregar); tipo_faturamento_nfag ganha 4 (agregado) e 5 (agregador); modelo_documento_fiscal ganha 66 e 76 se ainda não existirem |
@@ -17674,7 +17947,7 @@ Revisão 30 (documento 156, Q156-7, aprovada por Alberto em 04/11/2026; D-N463 e
 | **ID_Regra_Valor_Mercado** | *referência (Cad_Regra_Valor_Mercado)* | O método aplicado. |
 | **Data_Referencia** | *data* | O fato gerador. |
 | **Quantidade** | *número* | O valor total de mercado sai de quantidade vezes o unitário e não é gravado. |
-| **Valor_Mercado_Unitario** | *número* | --- |
+| **Valor_Mercado_Unitario** | *número (21,10)* | Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Periodo_Amostra_Inicio** | *data, opcional* | O início do período das operações comparadas. |
 | **Periodo_Amostra_Fim** | *data, opcional* | O fim do período das operações comparadas. |
 | **Valor_Custo_Total** | *número, opcional* | Custo direto e indireto, nos métodos de custo. |
@@ -17688,6 +17961,10 @@ Revisão 30 (documento 156, Q156-7, aprovada por Alberto em 04/11/2026; D-N463 e
 | **Data_Hora_Confirmacao** | *data/hora, opcional* | --- |
 | **ID_Valor_Mercado_Locacao_Parametro** | *referência (Cad_Valor_Mercado_Locacao_Parametro), opcional* | Revisão 31 (documento 157, seção 6.5, Q157-9; D-N466 e D-N469): O percentual do valor de referência usado. "Características e localização semelhantes" não tem critério numérico: registro manual, com aviso. |
 | **ID_Imovel_Valor_Referencia** | *referência (Mov_Imovel_Valor_Referencia), opcional* | Revisão 31 (documento 157, seção 6.5, Q157-9; D-N466 e D-N469): O valor de referência do imóvel usado. |
+| **Percentual_Aplicado** | *número, opcional* | Revisão 105 (documento 380): o percentual que a empresa escolheu dentro da faixa, ou o do direito real (Q380-4). |
+| **Justificativa_Percentual** | *texto, opcional* | Revisão 105 (documento 380): obrigatória quando a empresa escolhe. O fisco pode trocar o percentual, dentro da mesma faixa. |
+| **Prazo_Meses** | *número, opcional* | Revisão 105 (documento 380): só no direito temporário: o prazo do contrato. |
+| **Taxa_Real_Anual** | *número, opcional* | Revisão 105 (documento 380): só no direito temporário: a Selic menos o IPCA na data do fato gerador (Ato 25, art. 5º, § 3º). |
 
 *Revisão 31 --- campos novos: ID_Valor_Mercado_Locacao_Parametro, ID_Imovel_Valor_Referencia.*
 
@@ -17705,7 +17982,7 @@ Revisão 30 (documento 156, Q156-7, aprovada por Alberto em 04/11/2026; D-N463 e
 | **ID_Documento_Fiscal** | *referência (Mov_Documento_Fiscal), opcional* | A nota da operação própria. |
 | **Data_Operacao** | *data* | --- |
 | **Quantidade** | *número* | --- |
-| **Valor_Unitario** | *número* | --- |
+| **Valor_Unitario** | *número (21,10)* | Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Parte_Nao_Relacionada** | *booleano* | A contraparte não é parte relacionada (a LC compara com "partes não relacionadas"). |
 | **Descricao** | *texto, opcional* | --- |
 
@@ -17735,6 +18012,8 @@ Cad_Regra_Conversao_Cambial_Base
 Revisão 30 (documento 156, Q156-8, aprovada por Alberto em 04/11/2026; D-N463 e D-N465): como converter o valor em moeda estrangeira para a base (art. 12, § 5º da LC; Decreto, art. 13, § 4º): PTAX de venda do dólar do dia anterior ao fato gerador, última taxa disponível e conversão via dólar para moeda sem cotação; a importação de bens materiais usa a taxa do Imposto de Importação (Decreto, art. 81; B1). Carga provisória de 2 linhas. Regra de Alberto (Q156-8): a variação cambial da venda é o valor convertido na data; a da baixa vem da baixa do contas a pagar e receber, com a taxa do contrato de câmbio (Mov_Titulo_Baixa.Taxa_Cambio; documentos 101 e 121), e não muda a base.
 
 *Vigência: sim.*
+
+*Único: (Aplica_Em, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -17897,7 +18176,7 @@ Revisão 30 (documento 168, G6, registro C180, Q167-1 e Q168-1 a Q168-5, aprovad
 | **ID_Responsavel_Retencao** | *referência (Cad_Classe_Sistema, domínio = responsavel_retencao_icms_st)* | COD_RESP_RET. |
 | **Quantidade_Convertida** | *número* | QUANT_CONV (6 decimais). |
 | **ID_Unidade_Conversao** | *referência (Cad_Unidade_Medida)* | UNID: a unidade usada em QUANT_CONV. |
-| **Valor_Unitario_Convertido** | *número* | VL_UNIT_CONV. |
+| **Valor_Unitario_Convertido** | *número (21,10)* | VL_UNIT_CONV. Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Icms_Operacao_Propria_Unitario** | *número* | VL_UNIT_ICMS_OP_CONV: o ICMS próprio que daria crédito no regime comum. |
 | **Base_St_Unitaria_Convertida** | *número, opcional* | VL_UNIT_BC_ST_CONV (campo 07 do guia). |
 | **Icms_St_Unitario_Convertido** | *número* | VL_UNIT_ICMS_ST_CONV. |
@@ -17927,7 +18206,7 @@ Revisão 30 (documento 168, G6, registro C181, Q167-1 e Q168-1 a Q168-5, aprovad
 | **Data_Emissao_Saida** | *data, opcional* | DT_DOC_SAIDA: só quando ID_Item_Saida está vazio. |
 | **Numero_Item_Saida** | *número, opcional* | NUM_ITEM_SAIDA: só quando ID_Item_Saida está vazio. |
 | **Numero_Fabricacao_Ecf_Saida** | *código (até 20), opcional* | ECF_FAB_SAIDA: só quando ID_Item_Saida está vazio. |
-| **Valor_Unitario_Convertido_Saida** | *número* | VL_UNIT_CONV_SAIDA. |
+| **Valor_Unitario_Convertido_Saida** | *número (21,10)* | VL_UNIT_CONV_SAIDA. Revisão 88 (F10): 10 decimais, como na NF-e. |
 
 *Revisão 32 --- campos alterados: ID_Motivo_Restituicao_Complemento.*
 
@@ -17944,7 +18223,7 @@ Revisão 30 (documento 168, G6, registro C185, Q167-1 e Q168-1 a Q168-5, aprovad
 | **ID_Motivo_Restituicao_Complemento** | *referência (Cad_Efd_Codigo_Estadual), opcional* | COD_MOT_REST_COMPL: o motivo da tabela 5.7 (Cad_Efd_Codigo_Estadual, tabela cod_mot_rest_compl_st). Revisão 32 (documento 172, seção 7, Q172-9; D-N474 e D-N479): deixa de apontar para o domínio motivo_restituicao_complemento_icms_st. A carga cobre as 7 UFs que publicam a tabela (MG, MS, PA, RJ, RO, RS e SE); nas demais o ERP avisa, como a Q167-5 previa. Por isso o campo passa a opcional. |
 | **Quantidade_Convertida** | *número* | QUANT_CONV (6 decimais). |
 | **ID_Unidade_Conversao** | *referência (Cad_Unidade_Medida)* | UNID: a unidade usada em QUANT_CONV. |
-| **Valor_Unitario_Convertido** | *número* | VL_UNIT_CONV. |
+| **Valor_Unitario_Convertido** | *número (21,10)* | VL_UNIT_CONV. Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Icms_Unitario_Na_Operacao** | *número* | VL_UNIT_ICMS_NA_OPERACAO. |
 | **Icms_Operacao_Propria_Unitario** | *número* | VL_UNIT_ICMS_OP_CONV. |
 | **Icms_Operacao_Propria_Estoque_Unitario** | *número* | VL_UNIT_ICMS_OP_ESTOQUE_CONV: valor unitário do estoque. |
@@ -17977,7 +18256,7 @@ Revisão 30 (documento 168, G6, registro C186, Q167-1 e Q168-1 a Q168-5, aprovad
 | **Chave_Documento_Entrada** | *código (até 50), opcional* | CHV_DFE_ENTRADA: só quando ID_Item_Entrada está vazio. |
 | **Data_Emissao_Entrada** | *data, opcional* | DT_DOC_ENTRADA: só quando ID_Item_Entrada está vazio. |
 | **Numero_Item_Entrada** | *número, opcional* | NUM_ITEM_ENTRADA: só quando ID_Item_Entrada está vazio. |
-| **Valor_Unitario_Convertido_Entrada** | *número* | VL_UNIT_CONV_ENTRADA. |
+| **Valor_Unitario_Convertido_Entrada** | *número (21,10)* | VL_UNIT_CONV_ENTRADA. Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Icms_Operacao_Propria_Unitario_Entrada** | *número* | VL_UNIT_ICMS_OP_CONV_ENTRADA. |
 | **Base_St_Unitaria** | *número* | VL_UNIT_BC_ICMS_ST_ENTRADA. |
 | **Icms_St_Unitario_Entrada** | *número* | VL_UNIT_ICMS_ST_CONV_ENTRADA. |
@@ -18339,7 +18618,7 @@ Revisão 31 (documento 157, Q157-2, "Sim para todas" de Alberto em 04/11/2026; D
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Cbs_Ajuste_Efeito_Regra** | *identificador* | --- |
-| **ID_Tipo_Ajuste** | *referência (Cad_Classe_Sistema, domínio = tipo_ajuste_operacao_cbs), opcional* | Vazio vale para qualquer tipo (devolução e cancelamento têm a mesma matriz). |
+| **ID_Tipo_Ajuste** | *referência (Cad_Classe_Sistema, domínio = tipo_ajuste_operacao_cbs), opcional --- identidade* | Vazio vale para qualquer tipo (devolução e cancelamento têm a mesma matriz). Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Lado** | *enumeração {adquirente, fornecedor} --- identidade* | --- |
 | **Operacao_Gerou_Credito** | *booleano --- identidade* | O art. 57, § 2º (gerou) ou § 3º (não gerou). |
 | **Parcela** | *enumeração {credito_a_apropriar, credito_apropriado_nao_utilizado, credito_utilizado, debito_nao_extinto, debito_extinto} --- identidade* | A parcela sobre a qual o efeito incide. |
@@ -18356,9 +18635,11 @@ Revisão 31 (documento 157, Q157-2, "Sim para todas" de Alberto em 04/11/2026; D
 
 Cad_Acrescimo_Legal_Cbs
 
-Revisão 31 (documento 157, Q157-3 e Q157-7, "Sim para todas" de Alberto em 04/11/2026; D-N466 e D-N469): os parâmetros dos acréscimos do art. 27 da LC 214 (multa de mora por dia com limite, juros pela Selic com defasagem e acréscimo de 1% no mês do pagamento, juros sobre multa punitiva). Uma linha de carga, com vigência inicial provisória de 01/01/2027 (Q157-C7). O valor calculado é gravado só para conferir com a Receita.
+Revisão 31 (documento 157, Q157-3 e Q157-7, "Sim para todas" de Alberto em 04/11/2026; D-N466 e D-N469): os parâmetros dos acréscimos do art. 27 da LC 214 (multa de mora por dia com limite, juros pela Selic com defasagem e acréscimo de 1% no mês do pagamento, juros sobre multa punitiva). Uma linha de carga, com vigência inicial provisória de 01/03/2027 (Q157-C7; revisão 101, era 01/01/2027). O valor calculado é gravado só para conferir com a Receita.
 
 *Vigência: sim.*
+
+*Único: (Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -18413,14 +18694,15 @@ Revisão 31 (documento 157, Q157-9, "Sim para todas" de Alberto em 04/11/2026; D
 | **ID_Valor_Mercado_Locacao_Parametro** | *identificador* | --- |
 | **Tipo_Operacao** | *enumeração {locacao_cessao_arrendamento, direito_real} --- identidade* | A servidão, a cessão de espaço, a permissão de uso e o direito de passagem seguem a locação (Decreto, art. 360, § 2º). |
 | **ID_Tipo_Imovel** | *referência (Cad_Classe_Sistema, domínio = tipo_imovel), opcional --- identidade* | O percentual pode variar por tipo (§ 9º). |
-| **Uso_Imovel** | *enumeração {residencial, nao_residencial}, opcional --- identidade* | O uso do imóvel (o mesmo de Cad_Imovel). |
+| **Uso_Imovel** | *enumeração {residencial, nao_residencial, rural}, opcional --- identidade* | O uso do imóvel (o mesmo de Cad_Imovel). Revisão 105 (documento 380): `rural`: arrendamento ou parceria tributável, sobre o valor de referência rural (Ato Conjunto 25/2026, art. 3º, parágrafo único). |
 | **ID_Estado** | *referência (Cad_Estado), opcional --- identidade* | A região. |
 | **ID_Municipio** | *referência (Cad_Municipio), opcional --- identidade* | A região. |
-| **Tipo_Direito_Real** | *texto, opcional* | Só em direito_real (o ato conjunto fixa por tipo). |
-| **Percentual_Valor_Referencia** | *número* | --- |
-| **Periodicidade_Percentual** | *enumeração {mensal, anual, a_definir}* | O texto não diz se o percentual é mensal ou anual. Sem padrão escondido: a_definir até o contador responder (Q157-C9). |
-| **Percentual_Minimo** | *número, opcional* | Os limites do ato conjunto. |
-| **Percentual_Maximo** | *número, opcional* | Os limites do ato conjunto. |
+| **Tipo_Direito_Real** | *enumeração {superficie, concessao_uso, usufruto_temporario, usufruto_vitalicio_ate_40, usufruto_vitalicio_41_a_65, usufruto_vitalicio_acima_65, laje_nao_construida, laje_construida, laje_com_matricula, nua_propriedade, dominio_util, dominio_direto, demais}, opcional --- identidade* | Revisão 105 (documento 380): só em direito_real. Os tipos do Ato Conjunto 25/2026, art. 5º, com a idade do titular no usufruto vitalício. |
+| **Base_Percentual** | *enumeração {imovel, terreno, unidade_equivalente}, opcional* | Revisão 105 (documento 380): sobre que valor o percentual incide. No domínio útil é o terreno, e as benfeitorias entram inteiras. |
+| **Percentual_Valor_Referencia** | *número, opcional* | Revisão 105 (documento 380): só nos direitos reais. Na locação fica vazio: a empresa escolhe dentro da faixa (Q380-4). |
+| **Periodicidade_Percentual** | *enumeração {mensal, anual, a_definir}* | O texto não diz se o percentual é mensal ou anual. Sem padrão escondido: a_definir até o contador responder (Q157-C9). **Revisão 105 (documento 380): ** na locação é **mensal**; o ano é 12 vezes o mês (Ato 25, art. 4º). |
+| **Percentual_Minimo** | *número, opcional* | Os limites do ato conjunto. Revisão 105 (documento 380): obrigatório na locação. |
+| **Percentual_Maximo** | *número, opcional* | Os limites do ato conjunto. Revisão 105 (documento 380): obrigatório na locação. |
 | **Ato_Conjunto** | *texto* | Número e data do ato. |
 | **Fundamento_Legal** | *texto* | --- |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar. |
@@ -18441,7 +18723,9 @@ Revisão 31 (documento 157, Q157-9, "Sim para todas" de Alberto em 04/11/2026; D
 | **ID_Imovel** | *referência (Cad_Imovel)* | --- |
 | **Data_Referencia** | *data* | --- |
 | **Valor_Referencia** | *número* | --- |
-| **Origem** | *enumeração {sinter, impugnacao_deferida}* | A impugnação do art. 367 só como origem do valor corrigido. |
+| **Origem** | *enumeração {sinter, impugnacao_deferida, laudo, iptu, itbi_itcmd, referencia_itbi, itr, vendas_equivalentes}* | A impugnação do art. 367 só como origem do valor corrigido. Revisão 106 (documento 382): os valores novos são a **estimativa** de 31/12/2026, quando a Receita não publicou o valor (Ato Conjunto 11/2026, arts. 7º e 8º; AC19). |
+| **ID_Documento_Estimativa** | *referência (Cad_Documento), opcional* | Revisão 106 (documento 382): o laudo ou a prova da estimativa. Obrigatório na estimativa. |
+| **Data_Opcao** | *data, opcional* | Revisão 106 (documento 382): a primeira venda em que a estimativa foi declarada. Depois dela, a escolha não volta atrás. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
 
 Mov_Cbs_Transicao_2026_Periodo
@@ -18542,6 +18826,8 @@ Revisão 31 (documento 157, Q157-14, "Sim para todas" de Alberto em 04/11/2026; 
 
 *Vigência: sim.*
 
+*Único: (Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Produtor_Rural_Parametro** | *identificador* | --- |
@@ -18586,11 +18872,11 @@ Revisão 31 (documento 170, Q170-6, "Sim para Todos" de Alberto em 04/11/2026; D
 |---|---|
 | Cad_Regra_Fato_Gerador (12 linhas) | Anexo A do documento 157: uma linha por hipótese de fato gerador (LC 214, arts. 10, 65 e 67; Decreto, art. 11); provisória |
 | Cad_Cbs_Ajuste_Efeito_Regra (21 linhas) | Anexo B do documento 157: a matriz de efeitos do ajuste da operação por lado, geração de crédito, parcela e modalidade de extinção; provisória |
-| Cad_Acrescimo_Legal_Cbs (1 linha) | 0,33% ao dia com limite de 20%, Selic com defasagem e 1% no mês do pagamento, juros sobre multa punitiva; vigência inicial provisória 01/01/2027 (Q157-C7) |
+| Cad_Acrescimo_Legal_Cbs (1 linha) | 0,33% ao dia com limite de 20%, Selic com defasagem e 1% no mês do pagamento, juros sobre multa punitiva; vigência inicial provisória 01/03/2027 (Q157-C7; revisão 101, era 01/01/2027) |
 | Cad_Acrescimo_Legal_Hipotese (28 linhas) | Anexo C do documento 157: as 28 hipóteses do art. 27 com a faixa e o termo inicial; provisória |
 | Cad_Qualificacao_Cbs_Inicio_Obrigacao (3 linhas) e Cad_Produtor_Rural_Parametro_Cbs (1 linha) | Início da obrigação da pessoa física e do produtor rural (Decreto, arts. 105, 115 e 239); limite de R$ 3.600.000,00, tolerância de 20%, 2 meses de efeito; provisórias |
 | Cad_Calendario_Transicao (6 linhas novas) | Os prazos prazo_ressarcimento_transicao_2026 e prazo_suprimento_intimacao_2026 (60 dias cada, Tipo_Valor = numero) e as demais linhas do capítulo 7 do documento 157; reducao_cbs_art_585 passa a reducao_cbs_transicao |
-| Cad_Regra_Valor_Mercado (de 8 para 10 linhas) | percentual_valor_referencia_imovel e estimativa_valor_imovel (Decreto, art. 364, §§ 8º a 10 e art. 375, § 2º); o percentual da locação (Cad_Valor_Mercado_Locacao_Parametro) entra vazio até o ato conjunto |
+| Cad_Regra_Valor_Mercado (de 8 para 10 linhas) | percentual_valor_referencia_imovel e estimativa_valor_imovel (Decreto, art. 364, §§ 8º a 10 e art. 375, § 2º); o percentual da locação (Cad_Valor_Mercado_Locacao_Parametro) entrou vazio até o ato conjunto. **Revisão 105:** 16 linhas do Ato Conjunto 25/2026 |
 | Cad_Dfe_Parametro_Regra (1 linha) e Cad_Regra_Vencimento (1 linha) | DFE-ENTREGA-ARQUIVO-PRAZO, com valor vazio (Q157-C12); e comunicacao_cadastral (art. 108 do Decreto: último dia útil do mês seguinte) |
 | Cad_Modelo_Documento_Fiscal e Cad_Cclasstrib | As 4 marcas de entrega do arquivo (Decreto, art. 134) por modelo e Aplica_Reducao_Transicao_Cbs por classificação, preenchidas na carga |
 | Cad_Regra_Base_Calculo_Cbs (2 linhas novas), Cad_Locacao_Temporada_Regra (1 linha) | Gorjeta e valor de plataforma; e LOCACAO-TEMPORADA-RESIDENCIAL (90 dias; documento 150); provisórias |
@@ -18616,26 +18902,7 @@ Revisão 32 do dicionário (consolidação de 05/11/2026, com o escopo "também 
 
 46.1. Tabelas do validador da EFD-ICMS/IPI por UF (documento 172)
 
-Cad_Icms_Beneficio_Ajuste_Codigo
-
-Revisão 32 (documento 172, seção 5.2, Q172-1; D-N474 e D-N479): o catálogo do ajuste de benefício da EFD-ICMS/IPI (AJ_BENEF_INCENTIVO): 3.383 linhas lidas, todas no formato UF mais 8 dígitos, com carga provisória. O vínculo com o ajuste da apuração (Cad_Icms_Codigo_Ajuste) não está no arquivo e só é preenchido por pessoa. Não é a tabela 5.1.2 do Guia (que é da CPRB na EFD-Contribuições; documento 175, seção 9.4).
-
-*Vigência: sim.*
-
-| **Campo** | **Tipo lógico** | **Descrição / regra** |
-|--------------------|----------------------------|----------------------------------------|
-| **ID_Icms_Beneficio_Ajuste_Codigo** | *identificador* | --- |
-| **ID_Icms_Beneficio_Ajuste_Codigo_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Icms_Beneficio_Ajuste_Codigo_Versao). ID_Icms_Beneficio_Ajuste_Codigo é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
-| **ID_Estado** | *referência (Cad_Estado) --- identidade* | A UF do arquivo. |
-| **Codigo** | *código (10) --- identidade* | O código como a UF o publica. Mais o início da vigência, a chave de cada versão. |
-| **Descricao** | *texto* | Como veio, sem limpeza. |
-| **ID_Icms_Codigo_Ajuste** | *referência (Cad_Icms_Codigo_Ajuste), opcional* | O ajuste da 5.1.1 a que o benefício se liga. Só preenchido por pessoa. |
-| **Situacao_Dado** | *enumeração {provisorio, validado}* | provisorio na carga. |
-| **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação do contador. |
-| **Alerta_Carga** | *texto, opcional* | O aviso da carga. |
-| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
-| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
-| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+*Revisão 113 (documento 405): saiu daqui a entidade do catálogo `AJ_BENEF_INCENTIVO`. Ele é a tabela 5.3 do Guia (ajustes por documento fiscal: C197, C597, D197 e D737), e as suas 3.376 linhas passam a `Cad_Icms_Codigo_Ajuste`, com `Tabela_Origem` = `documento_5_3`.*
 
 Cad_Icms_Informacao_Adicional_Codigo
 
@@ -19159,8 +19426,8 @@ Revisão 32 (documento 175, seção 7.1; D-N480, Q175-1 a Q175-9, com os ajustes
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Bilhete_Passagem_Municipio** | *identificador* | --- |
-| **ID_Bilhete_Passagem_Consolidado** | *referência (Mov_Bilhete_Passagem_Consolidado), opcional* | O pai no D300 ou no D410. |
-| **ID_Reducao_Z** | *referência (Mov_Ecf_Reducao_Z), opcional* | O pai no ECF de bilhete (D370). |
+| **ID_Bilhete_Passagem_Consolidado** | *referência (Mov_Bilhete_Passagem_Consolidado), opcional --- identidade* | O pai no D300 ou no D410. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
+| **ID_Reducao_Z** | *referência (Mov_Ecf_Reducao_Z), opcional --- identidade* | O pai no ECF de bilhete (D370). Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **ID_Municipio_Origem** | *referência (Cad_Municipio) --- identidade* | COD_MUN_ORIG. |
 | **Valor_Servico** | *número* | VL_SERV. |
 | **Quantidade_Bilhetes** | *número, opcional* | QTD_BILH: só no D370. |
@@ -19212,7 +19479,7 @@ Revisão 32 (documento 176, seção 5.4, Q176-3; D-N482 e D-N484): a regra do re
 | **Carga** | **Conteúdo** |
 |---|---|
 | Cad_Icms_Codigo_Ajuste (10.670 linhas) | AJ_APUR_DED das 26 UFs e da GENERICA (10.657) mais os 13 códigos de IPI (AJ_APUR_IPI); versão mais nova de cada arquivo; Tipo_Apuracao e Natureza decodificados do código; Tabela_Origem vazia (só o Guia; Q172-C1); provisória; avisos em Alerta_Carga (documento 172, seção 5.1) |
-| Cad_Icms_Beneficio_Ajuste_Codigo (3.376 linhas) | AJ_BENEF_INCENTIVO: 3.383 linhas menos as 7 de teste da própria fonte (RO TESTE_ED e TESTE_EC; cinco do RS), que **não carregam** e ficam no registro da carga com o motivo "linha de teste da fonte" (Q172-5) |
+| Cad_Icms_Codigo_Ajuste, tabela 5.3 (3.376 linhas; revisão 113: antes iam a uma entidade própria) | AJ_BENEF_INCENTIVO: 3.383 linhas menos as 7 de teste da própria fonte (RO TESTE_ED e TESTE_EC; cinco do RS), que **não carregam** e ficam no registro da carga com o motivo "linha de teste da fonte" (Q172-5) |
 | Cad_Icms_Informacao_Adicional_Codigo (6.831 linhas) | INF_ADIC_APUR das UFs; textos como vieram; o vínculo ao cBenef só por pessoa |
 | Cad_Icms_Obrigacao_Recolher (2.162 linhas) | REC_REF_OBRIGACAO (26 UFs e GENERICA); obrigação nacional vazia; ID_Natureza_Receita sugerida só nas 730 linhas com um único termo reconhecível, as outras 1.432 vazias (Q172-6); o dia do vencimento do SC fica só no texto (Q172-C6) |
 | Cad_Efd_Codigo_Estadual (1.247 linhas) | 1.226 das listas por UF (tp_util_cred_fiscais 257, cod_item_ipm e cod_item_ipm_st 568, cod_prod_usinas 39, cod_mot_rest_compl_st 117, cod_inf_item 196 e ind_subap 49) mais os 21 padrões da tabela 4.4.6 (tot_parc_redz, sem UF, vigência desde 01/01/2009; documento 175, seção 9.1), que revogam a decisão antiga do documento 43 de tratá-la como legado |
@@ -19233,17 +19500,17 @@ Revisão 32 (documento 176, seção 5.4, Q176-3; D-N482 e D-N484): a regra do re
 | Chave da carga do validador | Tabela, UF, código e início da vigência; a versão mais nova do arquivo substitui a anterior (nenhuma chave some, só fecha fim de vigência ou acrescenta código); o texto vai como veio, com aviso em Alerta_Carga (vigência de um dia, texto truncado, aspas ou tabulação); as linhas de um dia do MT e do RS carregam como vieram (Q172-C4) |
 | UF sem tabela no validador (RR) | O ERP avisa e pede o código (Q172-4) |
 | Tabela 5.1.2 | É a da CPRB (P110) da EFD-Contribuições, e não o ajuste de benefício da EFD-ICMS/IPI: o rótulo do documento 172 estava errado (documento 175, seção 9.4; Q175-7). O catálogo AJ_BENEF_INCENTIVO fica sem número de tabela do Guia |
-| C197 | Só se gera em UF que publicou a tabela 5.3 (FAQ 11.14): o Motor só gera o C197 quando existe a carga da tabela 5.3 da UF em Cad_Efd_Codigo_Estadual; sem ela, aviso e o ajuste vai na apuração (E111, tabela 5.1.1) |
+| C197 | Só se gera em UF que publicou a tabela 5.3 (FAQ 11.14): o Motor só gera o C197 quando existe a carga da tabela 5.3 da UF em Cad_Icms_Codigo_Ajuste, com Tabela_Origem = documento_5_3 (revisão 113: a regra citava Cad_Efd_Codigo_Estadual, que não tem a 5.3); sem ela, aviso e o ajuste vai na apuração (E111, tabela 5.1.1) |
 | C130 | Só na saída (Guia 3.2.4: na entrada, "não apresentar"); 1:1 com o C100; gerado só quando há ao menos um dos valores (serviço não tributado, ISSQN, IRRF ou previdência); o DF não preenche (usa o Bloco B) (D-N487; Q176-12) |
 | C171 e Bloco 1 de combustíveis | Desenhados no documento 218 (revisão 44; anexo 57 deste documento): o C171 em `Mov_Nota_Fiscal_Entrada_Item_Tanque` e o Bloco 1 (1300 a 1391) nas outras oito entidades, atrás da habilitação `efd_combustivel_lmc_1300` (posto) ou `efd_usina_1390` (usina). O C165 é de distribuidora, refinaria e revendedora, e não de posto (FAQ 11.8.1.1) |
 | C170: COD_ENQ e custo | COD_ENQ sai sempre vazio (a Receita não publicou a tabela); ID_Enquadramento_Ipi (cEnq da NF-e) nunca o alimenta. O adquirente sem direito a crédito de IPI ou de ICMS-ST soma esses valores ao VL_MERC do C100 e ao VL_ITEM do C170 e não informa VL_IPI e VL_ICMS_ST nos C100, C170 e C190 (FAQ 11.13.2.1): é regra de geração do arquivo, e o valor da nota continua guardado como veio |
 | C178 | CL_ENQ do C178 é opcional e sem habilitação (os setores do C178 usam a NF-e e a Receita diz que o registro não é preenchido; Q176-7) |
-| C500 | VL_TERC inclui a taxa de iluminação pública, e o Motor avisa se a taxa vier em grupo de cClass fora do mapa; o campo de informação complementar aceita um só código, cuja descrição vai no 0450 com as observações de interesse fiscal concatenadas; a água canalizada (modelo 29) vai no C500 e no C590 (FAQ 11.17) |
-| Valores brutos (FAQ 19.2 e 19.3) | VL_DOC = vNF, VL_MERC = vProd e VL_ITEM = vProd do item; CT-e, NF3e, NFCom, BP-e e NFGás também pelo valor bruto. Valor_Total_Liquido e Valor_Unitario_Liquido (NT 2026.008) nunca alimentam o C100 nem o C170; CBS, IBS e IS não são apurados na EFD-ICMS/IPI |
+| C500 | VL_TERC inclui a taxa de iluminação pública, e o Motor avisa se a taxa vier em grupo de cClass fora do mapa; o campo de informação complementar aceita um só código, cuja descrição vai no 0450 com as observações de interesse fiscal concatenadas; a água canalizada (modelo 29) vai no C500 e no C590 (FAQ 11.17). Revisão 113 (documento 405): **NFGás** (Nota Orientativa EFD 2026.001): VL_FORN é o que está na incidência do ICMS; VL_SERV_NT, o que está fora; VL_TERC, o cobrado em nome de terceiros; OUTRAS_DED, o grupo de deduções. A nota **só com itens sem CST não se escritura**, e item sem CST fica fora do C590. COD_CONS, TP_LIGACAO, COD_GRUPO_TENSAO e SUB vão vazios; FIN_DOCe só 1 ou 2; a chave é obrigatória. A nota não publica os grupos de cClass do gás: o mapa segue sem carga |
+| Valores brutos (**os itens 19.2 e 19.3 do FAQ saíram na versão 7.9, de 24/11/2026**) | VL_DOC = vNF, VL_MERC = vProd e VL_ITEM = vProd do item; CT-e, NF3e, NFCom, BP-e e NFGás também pelo valor bruto. Valor_Total_Liquido e Valor_Unitario_Liquido (NT 2026.008) nunca alimentam o C100 nem o C170; CBS, IBS e IS não são apurados na EFD-ICMS/IPI. Revisão 113 (documento 405): a Receita retirou a orientação e manda perguntar ao **Estado do contribuinte**. A regra fica como está, agora como escolha nossa e não mais como resposta da Receita, até o contador confirmar por Estado (C421). O vProd não traz IBS, CBS nem IS (NT 2026.008 v1.01), e o vNFTot nunca alimenta o VL_DOC |
 | 1601 | Não se grava: deriva das baixas de título (efd_1601 no mecanismo de blocos da baixa); o estabelecimento que informa é a filial titular da conta bancária onde o dinheiro caiu (Cad_Conta_Bancaria.ID_Filial, ligada à baixa pela conta contábil), e não a que emitiu a nota (D-N484); o Motor não gera o 1601 para filial do PR e avisa, porque a dispensa vale só para algumas empresas e o critério não foi dado (Q176-C8); TOT_OUTROS tem origem na nota sem CST; o recebimento sem nota usa Classe_Incidencia_1601 |
 | Bloco K | Nenhum registro do Bloco K ficou sem entidade (confronto com o FAQ). COD_INS_SUBST não é criado no K235, no K255 nem no K275 (D-N483; K275: escolha de Alberto, a frase "não preencher" não existe no Guia). A correção de apontamento em ordem aberta aceita as duas vias (K270/K275 e K230/K235), sem aviso por UF (D-N486). Estabelecimento que não controla por ordem de produção: DT_INI_OP, DT_FIN_OP e COD_DOC_OP em branco (Cad_Filial_Perfil_Fiscal.Informa_Ordem_Producao_Bloco_K). Três regras de geração sem aviso: a transferência entre filiais entra no estoque da filial de destino quando entra no C170; a ordem reaberta em outro período é nova ordem; o K200 de quem não teve movimento repete o saldo do mês anterior |
 | Registros derivados | Os indicadores do 1010 e o H005 são derivados e não se gravam; o C591 (FCP) sai por derivação de Mov_Apuracao_Tributo_Item_Parcela_Icms (o documento 167 estava errado ao dizer que não havia campo); o 1400 é informado e não calculado (a regra de cada UF não está no Guia; Q175-C1) |
-| Avisos do Motor da revisão 32 (18, sem bloqueio: 14 do documento 176, 2 da D-N484 e 2 do documento 175) | Bloco K (9): insumo igual ao produto no mesmo K230/K235; reprocesso em outra fase ou com código diferente; desmontagem encerrada sem item de destino; item tipo 06 em estrutura de produção ou consumo; produção em elaboração no K200; K270 de origem K220 sem K275 filho; K280 que ajusta diferença entre o K200 e o inventário; correção conhecida no próprio mês por K270; nota de ajuste de inventário com data diferente da do inventário. 1601 (4): baixa de tipo que entra no 1601 sem instituição de pagamento; UF sem linha em Cad_Efd_1601_Regra_Uf; filial da conta diferente da filial da nota; filial do PR (não gera). C420 (2): código xxTnnnn com NR_TOT vazio ou fora de 01 a 30, e código que não casa com o padrão da 4.4.6 ou com a alíquota do C490. C197 (1) sem tabela 5.3 da UF. C500 (1) taxa de iluminação fora do mapa. NFGás sem carga de cClass (1) |
+| Avisos do Motor da revisão 32 (18, sem bloqueio: 14 do documento 176, 2 da D-N484 e 2 do documento 175) | Bloco K (9): insumo igual ao produto no mesmo K230/K235; reprocesso em outra fase ou com código diferente; desmontagem encerrada sem item de destino; item tipo 06 em estrutura de produção ou consumo; produção em elaboração no K200; K270 de origem K220 sem K275 filho; K280 que ajusta diferença entre o K200 e o inventário; correção conhecida no próprio mês por K270; nota de ajuste de inventário com data diferente da do inventário. 1601 (4): baixa de tipo que entra no 1601 sem instituição de pagamento; UF sem linha em Cad_Efd_1601_Regra_Uf; filial da conta diferente da filial da nota; filial do PR (não gera). C420 (2): código xxTnnnn com NR_TOT vazio ou fora de 01 a 30, e código que não casa com o padrão da 4.4.6 ou com a alíquota do C490. C197 (1) sem tabela 5.3 da UF. C500 (1) taxa de iluminação fora do mapa. NFGás sem carga de cClass (1) **Revisão 113 (documento 405):** programados; o catálogo é `Cad_Aviso_Motor` (Fase 0, seção 85), com mais quatro: ordem com movimento no mês e sem apontamento, conta contábil ligada a mais de uma conta bancária, e ajuste sem o indicador de benefício (na nota e na apuração). |
 
 
 
@@ -19291,10 +19558,11 @@ Revisão 34 (documento 183, seção 4.1; D-N495: Q183-1, Q183-2, Q183-9 e Q183-1
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Documento_Complementar** | *identificador* | --- |
-| **ID_Escrituracao_Arquivo** | *referência (Mov_Escrituracao_Arquivo)* | O arquivo da ECD. |
-| **ID_Tipo_Documento** | *referência (Cad_Classe_Sistema, domínio = tipo_documento_ecd)* | 001 resultado abrangente, 002 fluxos de caixa, 003 valor adicionado, 010 notas explicativas, 011 relatório da administração, 012 parecer dos auditores, 099 outros. |
+| **ID_Escrituracao_Arquivo** | *referência (Mov_Escrituracao_Arquivo)* | O arquivo da ECD. Revisão 114 (documento 408): vale também para a **ECF** (Y800): laudo de avaliação, memória de cálculo de incorporação e outros. |
+| **ID_Tipo_Documento** | *referência (Cad_Classe_Sistema, domínio = tipo_documento_ecd)* | 001 resultado abrangente, 002 fluxos de caixa, 003 valor adicionado, 010 notas explicativas, 011 relatório da administração, 012 parecer dos auditores, 099 outros. Revisão 114 (documento 408): na ECF, o domínio é `tipo_documento_ecf`: 001 memória de cálculo de incorporação, 002 laudo de avaliação a valor justo, 003 outros. |
 | **Descricao** | *texto, opcional* | DESC_RTF. |
-| **ID_Documento** | *referência (Cad_Documento)* | O RTF no GED (até 30 MB). O hash do RTF é calculado na geração, não é digitado. |
+| **ID_Documento** | *referência (Cad_Documento)* | O RTF no GED (até 30 MB). O hash do RTF é calculado na geração, não é digitado. Revisão 114 (documento 408): na ECD o limite é de 30 MB por arquivo; na ECF não há limite. |
+| **ID_Demonstracao_Contabil** | *referência (Mov_Demonstracao_Contabil), opcional* | Revisão 114 (documento 408): as demonstrações de onde o arquivo saiu. Vazio quando a pessoa anexou um arquivo feito fora do ERP. |
 
 47.2. Moeda funcional (Q183-3; documento 184, seção 2)
 
@@ -19303,6 +19571,8 @@ Mov_Saldo_Contabil_Base
 Revisão 34 (documento 184, seção 2.3; D-N496 e D-N498: Q184-1 a Q184-14 "Sim para todos"): o retrato do saldo da conta, e da abertura por centro de custo, em cada base de mensuração (nacional e funcional em reais), para a empresa com moeda funcional diferente do real. `Mov_Saldo_Contabil` não muda: continua na moeda funcional da empresa. Sem vigência (é fato). Habilitada por empresa (`ecd_moeda_funcional`).
 
 *Vigência: não.*
+
+*Único: (ID_Saldo_Contabil, ID_Saldo_Contabil_Dimensao, Base_Mensuracao).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -19606,7 +19876,7 @@ Revisão 34 (documento 158, seção 3.5; D-N478: Q158-1 a Q158-13 "Sim para toda
 | **Zera_Ibs_Estadual** | *booleano* | A alíquota estadual do IBS vai a zero (União e município). |
 | **Zera_Ibs_Municipal** | *booleano* | A alíquota municipal do IBS vai a zero (União e estado). |
 | **Afasta_Se_Presencial_E_Dispensada** | *booleano* | Verdadeiro: o regime não se aplica à aquisição que, cumulativamente, é presencial e dispensada de licitação (LC, arts. 472, parágrafo único, I, e 473, § 2º; Decreto, arts. 439, § 2º, e 442, § 1º, I). O Motor lê as duas marcas do grupo da nota. |
-| **Aplica_Redutor** | *booleano* | Se o redutor se aplica na janela: desde 01/01/2027 (LC, art. 472; Decreto, art. 442). O percentual do ano é parâmetro do calendário (`redutor_compras_governamentais`), fixado por resolução do Senado. |
+| **Aplica_Redutor** | *booleano* | Se o redutor se aplica na janela: desde 01/03/2027 (revisão 101; era 01/01/2027) (LC, art. 472; Decreto, art. 442). O percentual do ano é parâmetro do calendário (`redutor_compras_governamentais`), fixado por resolução do Senado. |
 | **Afasta_Redutor_Se_Aliquota_Uniforme** | *booleano* | Verdadeiro: o redutor não se aplica a aquisição sujeita a alíquota nacionalmente uniforme (LC, art. 472, parágrafo único, II; Decreto, art. 442, § 1º, II). |
 | **Afasta_Redutor_Se_Simples_Mei** | *booleano* | Verdadeiro: o redutor não se aplica a aquisição sujeita ao Simples Nacional ou ao MEI (LC, art. 472, parágrafo único, III; Decreto, art. 442, § 1º, III). |
 | **Alcanca_Importacao** | *booleano* | Verdadeiro: a importação do ente, direta ou por conta e ordem, segue o mesmo regime (LC, art. 473, § 3º; Decreto, art. 440). |
@@ -19634,7 +19904,7 @@ Revisão 34 (documento 158, seção 4.4; D-N478: Q158-1 a Q158-13 "Sim para toda
 | **Tipo_Area** | *enumeração {zfm, alc}* | Decide quais benefícios valem (Cad_Zfm_Alc_Regra.Tipo_Area). |
 | **ID_Estado** | *referência (Cad_Estado)* | O estado da área (cada área de livre comércio fica num só estado). |
 | **Norma_Criacao** | *texto, opcional* | A lei ou o decreto que criou ou regulamentou a área (art. 437). |
-| **Data_Fim_Beneficios** | *data, opcional* | Último dia dos benefícios (art. 92-A do ADCT; Decreto, arts. 432 e 436). A carga traz 31/12/2073, provisório (leitura do documento 10, seção 9). |
+| **Data_Fim_Beneficios** | *data, opcional* | Último dia dos benefícios (art. 92-A do ADCT; Decreto, arts. 432 e 436). Revisão 103 (documento 376): (Q376-4) na Zona Franca, **05/10/2073**: 25, mais 10, mais 50 anos de 05/10/1988 (ADCT, arts. 40, 92 e 92-A). Nas áreas de livre comércio segue 31/12/2073, provisório: não achei a data na norma. |
 | **Fundamento_Legal** | *texto* | Artigo que lista a área. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar. |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação do contador (área validacao_dado_legal). |
@@ -19676,7 +19946,7 @@ Revisão 34 (documento 158, seção 4.6; D-N478: Q158-1 a Q158-13 "Sim para toda
 | **ID_Participante_Inscricao** | *referência (Cad_Participante_Inscricao)* | A inscrição específica no cadastro da Suframa (`Tipo_Inscricao` = suframa), que a nota do remetente leva em campo próprio (Decreto, art. 529, § 2º). O número fica no cadastro de inscrições, e não aqui. |
 | **Numero_Projeto_Tecnico_Economico** | *código (até 30), opcional* | O projeto aprovado pelo Conselho de Administração da Suframa. Obrigatório na indústria incentivada. |
 | **Data_Aprovacao_Projeto** | *data, opcional* | Data da aprovação do projeto. |
-| **Situacao_Convalidacao** | *enumeração {nao_aplicavel, pendente, convalidado}* | Projeto aprovado antes da LC: permanece válido para a CBS, desde que o Conselho o convalide nos prazos do ato conjunto da RFB, da Suframa e do CGIBS (art. 435, § 6º, II; art. 438, § 7º, II). |
+| **Situacao_Convalidacao** | *enumeração {nao_aplicavel, pendente, convalidado}* | Projeto aprovado antes da LC: permanece válido para a CBS, desde que o Conselho o convalide nos prazos do ato conjunto da RFB, da Suframa e do CGIBS (art. 435, § 6º, II; art. 438, § 7º, II). **Revisão 105 (documento 380): ** `pendente` **não** suspende nada: o projeto antigo segue valendo enquanto o prazo corre. O ERP só avisa. |
 | **Data_Convalidacao** | *data, opcional* | Quando o Conselho convalidou. |
 | **Fundamento_Legal** | *texto, opcional* | --- |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -19809,8 +20079,10 @@ Revisão 34 (documento 158, seção 5.3; D-N478: Q158-1 a Q158-13 "Sim para toda
 | **Data_Conversao** | *data, opcional* | --- |
 | **ID_Ativo_Imobilizado** | *referência (Cad_Ativo_Imobilizado), opcional* | O bem no ativo imobilizado, de onde vêm a depreciação integral e a permanência. |
 | **Data_Saida_Para_Fora** | *data, opcional* | A remessa para fora da área antes da conversão. |
-| **Motivo_Excecao_Saida** | *enumeração {conserto_reparo, revisao, limpeza, recondicionamento, demonstracao_feira, industrializacao_encomenda}, opcional* | As seis saídas do § 4º. A industrialização por encomenda fora da área só se o processo produtivo básico autorizar (§ 6º). |
+| **Motivo_Excecao_Saida** | *enumeração {conserto_reparo, revisao, limpeza, recondicionamento, demonstracao_feira, industrializacao_encomenda, calibracao_ensaio, treinamento_pessoal}, opcional* | As seis saídas do § 4º. A industrialização por encomenda fora da área só se o processo produtivo básico autorizar (§ 6º). Revisão 95 (documento 353): agora são oito saídas: entram a calibração ou o ensaio em laboratório credenciado e o treinamento de pessoal. |
 | **Data_Retorno** | *data, opcional* | Retorno dentro de 180 dias da emissão do documento (§ 5º). |
+| **Motivo_Declaracao** | *enumeração {remessa_para_fora, nao_convertida, uso_consumo_pessoal}, opcional* | Revisão 95 (documento 353): por que o tributo suspenso passou a ser devido. remessa_para_fora inclui venda, transferência, locação, comodato, doação e arrendamento (§ 3º). |
+| **ID_Credito_Fiscal** | *referência (Mov_Credito_Fiscal), opcional* | Revisão 95 (documento 353): o crédito do que foi pago, sem os acréscimos. Não há no uso pessoal. |
 | **ID_Dfe_Evento_Declaracao** | *referência (Mov_Dfe_Evento), opcional* | O evento que declara a CBS suspensa com acréscimos no documento de importação (§ 3º). |
 | **Observacao** | *texto, opcional* | --- |
 
@@ -19840,7 +20112,7 @@ Revisão 34 (documento 158, seção 5.4; D-N478: Q158-1 a Q158-13 "Sim para toda
 | **Carga** | **Conteúdo** |
 |---|---|
 | Cad_Regra_Compra_Governamental (42 linhas) | 6 tipos de ente em 7 janelas (2026; 2027 e 2028; 2029; 2030; 2031; 2032; 2033 em diante), pela LC 214, art. 372, para todos os entes; provisória (documento 158, Q158-C1) |
-| Cad_Area_Incentivada (7 linhas) | A Zona Franca de Manaus e as seis áreas de livre comércio; fim dos benefícios em 31/12/2073, provisório (Q158-C10) |
+| Cad_Area_Incentivada (7 linhas) | A Zona Franca de Manaus e as seis áreas de livre comércio; fim dos benefícios em 05/10/2073 na Zona Franca (revisão 103) e em 31/12/2073, provisório, nas áreas de livre comércio |
 | Cad_Area_Incentivada_Municipio (12 linhas) | Três municípios da ZFM (parciais) e nove das áreas de livre comércio; provisória |
 | Cad_Zfm_Alc_Regra (23 linhas) | 15 benefícios da ZFM e 8 das áreas de livre comércio; provisória |
 | Cad_Classe_Sistema, domínios novos | beneficio_zfm_alc (10 valores), natureza_subconta_ecd (25), relacionamento_ecd (11), tipo_documento_ecd (7), motivo_substituicao_ecd (6) e plano_referencial_ecd (10) |
@@ -19903,6 +20175,7 @@ Revisão 35 (documento 192, seção 4; D-N519: Q192-1 a Q192-7): os campos do re
 | **Data_Situacao_Especial** | *data, opcional* | 0000, campo 9 (DT_SIT_ESP); vazia quando a situação é normal. O prazo de entrega da situação especial lê este campo. |
 | **Percentual_Patrimonio_Remanescente_Cisao** | *número, opcional* | 0000, campo 8 (PAT_REMAN_CIS), de 0 a 100, com 4 casas decimais; só na cisão parcial; alimenta o controle de saldos da parte B. |
 | **Tipo_Ecf** | *enumeração {empresa_sem_scp, socio_ostensivo_de_scp, scp}* | 0000, campo 14 (TIP_ECF); o ERP sugere a partir das entidades ligadas e o contador confirma. |
+| **Tipo_Escrituracao_Presumido** | *enumeração {contabil, livro_caixa}, opcional* | Revisão 114 (documento 408): 0010 (TIP_ESC_PRE): só no lucro presumido e nas imunes e isentas. `contabil` (C) obriga a recuperar a ECD; `livro_caixa` (L) deixa os blocos C, E, J e K vazios (manual do leiaute 12, item 1.3). |
 | **ID_Evento_Scp** | *referência (Cad_Classe_Sistema, domínio = ecf_evento_scp), opcional* | 0000, campo 16 (EVENTO_SCP); só na ECF da SCP. |
 | **Mudanca_Forma_Tributacao** | *booleano* | RETIFICADORA = "F": ECF original com mudança de forma de tributação; exige o recibo anterior. |
 | **Hash_Ecf_Anterior** | *código (até 40), opcional* | 0010, campo 2 (HASH_ECF_ANTERIOR): o Hash_Escrituracao da ECF aceita do período anterior. No lucro real, com situação de início 0, 3 ou 6, o programa da ECF exige recuperar a ECF anterior; os saldos iniciais da parte B e das contas referenciais dependem dela. |
@@ -19967,7 +20240,7 @@ Revisão 36 (documento 159, seção 4.2; D-N524 e D-N525: Q159-2, Q159-3 e Q159-
 | **Codigo** | *código (60) --- identidade* | Estável, em minúsculas, por exemplo prazo_consulta_pagamento_sem_penalidade. É o que o Motor e as telas leem. |
 | **Rotulo** | *texto* | O nome na tela. |
 | **Valor_Numerico** | *número* | O valor, na unidade abaixo. |
-| **Unidade** | *enumeração {dias_corridos, dias_uteis, anos, reais, percentual}* | Decide como a tela mostra o valor e como o Motor o lê. |
+| **Unidade** | *enumeração {dias_corridos, dias_uteis, anos, reais, percentual, dia_do_mes}* | Decide como a tela mostra o valor e como o Motor o lê. Revisão 93 (documento 347): dia_do_mes: o dia do mês seguinte. |
 | **Fundamento_Legal** | *texto* | Artigo, parágrafo e inciso de onde vem o número. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar. |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação do contador (área validacao_dado_legal). |
@@ -20290,9 +20563,11 @@ Revisão 37 (documento 198, seção 5.2; D-N529 e D-N530: Q198-8): O ativo que g
 | **Valor_Variacao_Mensal** | *número* | Variação do valor no mês. |
 | **Valor_Principal_Liquidado** | *número* | Principal liquidado ou resgatado. |
 | **Valor_Rendimento_Liquidacao** | *número* | Rendimento na liquidação ou no resgate. |
+| **Meses_Como_Garantidor** | *número, opcional* | Revisão 106 (documento 382): meses, desde 01/01/2027, em que o ativo garantiu a provisão (Ato Conjunto 23/2026, art. 2º). |
+| **Meses_Detencao** | *número, opcional* | Revisão 106 (documento 382): meses, desde 01/01/2027, em que a empresa teve o ativo. |
 | **Valor_Saldo_Final** | *número* | Calculado: saldo inicial mais variação menos principal liquidado. |
 | **Proporcao_Premios_Sem_Credito** | *número, opcional* | Só na base de seguro: prêmios de operações que não geram crédito ao segurado sobre o total dos prêmios do período (Decreto, art. 319, I, b). Vazio nas demais bases. |
-| **Valor_Apurado** | *número* | Calculado: rendimentos periódicos mais rendimento na liquidação, vezes a proporção no seguro. O usuário leva este valor à linha da DeRE da receita financeira; só avisa se diferente. |
+| **Valor_Apurado** | *número* | Calculado: rendimentos periódicos mais rendimento na liquidação, vezes a proporção no seguro. O usuário leva este valor à linha da DeRE da receita financeira; só avisa se diferente. Revisão 106 (documento 382): multiplica também por `Meses_Como_Garantidor` / `Meses_Detencao`, quando preenchidos (AC25). |
 
 Mov_Dere_Deducao_Documento
 
@@ -20306,8 +20581,9 @@ Revisão 37 (documento 198, seção 5.2; D-N529 e D-N530: Q198-9): O documento f
 | **ID_Empresa** | *referência (Cad_Empresa)* | A empresa. |
 | **ID_Periodo_Referencia** | *referência (Cad_Periodo_Fechamento, ID_Bloco = contabilidade)* | O mês. |
 | **ID_Componente_Base_Regime** | *referência (Cad_Componente_Base_Regime)* | A dedução do catálogo. |
-| **ID_Documento_Fiscal** | *referência (Mov_Documento_Fiscal), opcional* | O documento que comprova. Vazio quando o comprovante não está no ERP (reembolso a beneficiário); nesse caso vale a descrição. |
-| **Descricao_Comprovante** | *texto, opcional* | O comprovante, quando não há documento no ERP. Obrigatória sem documento (aviso). |
+| **ID_Documento_Fiscal** | *referência (Mov_Documento_Fiscal), opcional* | O documento que comprova. Vazio quando o comprovante não está no ERP (reembolso a beneficiário); nesse caso vale a descrição. Revisão 93 (documento 347): obrigatório no reembolso do plano de saúde. |
+| **ID_Periodo_Emissao** | *referência (Cad_Periodo_Fechamento), opcional* | Revisão 95 (documento 353): o mês da emissão do documento, em que ele é informado à DeRE, mesmo que a dedução só seja usada depois (arts. 279, 334 e 351, § 2º). |
+| **Descricao_Comprovante** | *texto, opcional* | O comprovante, quando não há documento no ERP. Obrigatória sem documento (aviso). Revisão 93 (documento 347): no reembolso do plano de saúde a descrição **não basta**: só é dedutível com documento fiscal idôneo (Decreto 12.955, art. 332, §§ 5º, II, e 6º). |
 | **Valor_Deduzido** | *número* | A parte do documento que entra como dedução. |
 | **ID_Participante_Destinatario** | *referência (Cad_Participante), opcional* | Quando o componente exige individualização, o adquirente a quem a dedução se liga. |
 | **Documento_Idoneo_No_Registro** | *booleano, opcional* | Gravado no momento: a situação de idoneidade do documento (Situacao_Idoneidade_Federal). Vazio sem documento. |
@@ -20320,7 +20596,7 @@ Revisão 37 (documento 198, seção 5.2; D-N529 e D-N530: Q198-9): O documento f
 |---|---|
 | Cad_Classe_Sistema, 2 domínios novos (34 linhas) | base_regime_especifico (23) e tipo_relacao_dere (11); provisória |
 | Cad_Componente_Base_Regime (92 linhas) | Catálogo legal de 34 receitas, 50 deduções e 8 itens que a lei tira da base, em 19 das 23 bases (resseguro, intermediação, FGTS e proteção mutualista ficam sem componente); 88 de lei e 4 só do decreto; provisória |
-| Cad_Regime_Aliquota_Soma (14 linhas) | Soma de IBS e CBS do art. 233 (10,85% em 2027 e 2028 até 12,50% em 2033 e 2034 em diante), reduções com ISS, resseguro zero, saúde e funerário com redução de 60%, pet com 30% e as três bases de alíquota do bem; vigência desde 01/01/2027; provisória |
+| Cad_Regime_Aliquota_Soma (14 linhas) | Soma de IBS e CBS do art. 233 (10,85% em 2027 e 2028 até 12,50% em 2033 e 2034 em diante), reduções com ISS, resseguro zero, saúde e funerário com redução de 60%, pet com 30% e as três bases de alíquota do bem; vigência desde 01/03/2027 (revisão 101; era 01/01/2027); provisória |
 | Cad_Coeficiente_Rateio_Plano_Saude (10 linhas) | Os dez coeficientes por faixa etária do art. 339, § 2º, II (0,17 a 1,00); provisória |
 | Cad_Obrigacao_Acessoria (1 linha) | DERE: início em 01/01/2026 (uso no ERP, não a data legal) |
 | Cad_Parametro_Legal_Ibs_Cbs (1 linha) | prazo_base_negativa_regime_anos = 5 anos (Decreto, arts. 278 e 333, parágrafo único); provisória |
@@ -20383,9 +20659,9 @@ Revisão 38 (documento 200, seção 5.2; D-N533 e D-N534: Q200-2): O catálogo l
 | **Codigo** | *código (até 30) --- identidade* | Estável, em minúsculas, com o prefixo cred_ (por exemplo, cred_operacao_credito). |
 | **ID_Base_Regime** | *referência (Cad_Classe_Sistema, domínio = base_regime_especifico)* | A base de cálculo do fornecedor a que a regra se liga (a mesma lista do B4). |
 | **Descricao** | *texto* | A situação do tomador em palavras do dicionário. |
-| **Forma_Calculo** | *enumeração {excedente_principal_selic, excedente_curva_di, parcela_pela_aliquota, valor_pago_pelo_fornecedor, proporcao_debito_fornecedor, sem_credito}* | Como o crédito nasce. excedente_principal_selic: despesa financeira paga menos o principal e a Selic sobre o principal (LC 214, art. 194). excedente_curva_di: parcela do deságio que passa da curva DI (arts. 196 e 219, § 5º). parcela_pela_aliquota: a parcela paga vezes a alíquota da receita do fornecedor (art. 203). valor_pago_pelo_fornecedor: o crédito é o tributo que o fornecedor informou ter pago (arts. 190, 198, 205, 218, 221 e outros). proporcao_debito_fornecedor: o débito do fornecedor vezes uma proporção (plano de saúde e capitalização). sem_credito: a lei veda. |
+| **Forma_Calculo** | *enumeração {excedente_principal_selic, excedente_curva_di, parcela_pela_aliquota, valor_pago_pelo_fornecedor, proporcao_debito_fornecedor, sem_credito}* | Como o crédito nasce. excedente_principal_selic: despesa financeira paga menos o principal e a Selic sobre o principal (LC 214, art. 194). excedente_curva_di: parcela do deságio que passa da curva DI (arts. 196 e 219, § 5º). parcela_pela_aliquota: a parcela paga vezes a alíquota da receita do fornecedor (art. 203). valor_pago_pelo_fornecedor: o crédito é o tributo que o fornecedor informou ter pago (arts. 190, 198, 205, 218, 221 e outros). proporcao_debito_fornecedor: o débito do fornecedor vezes uma proporção (plano de saúde e capitalização). sem_credito: a lei veda. Revisão 93 (documento 347): no arrendamento financeiro, parcela_pela_aliquota faz a conta duas vezes, uma por Parte_Parcela. |
 | **Regime_Caixa** | *booleano* | O crédito nasce no efetivo pagamento. |
-| **Aplica_Proporcao_Extincao** | *booleano* | O crédito segue a parte da CBS que o fornecedor extinguiu: integral se a base dele foi zero ou negativa, proporcional se a extinção foi parcial, nenhum se não pagou (Decreto, art. 291). Vale só para empréstimo, título de dívida e desconto. |
+| **Aplica_Proporcao_Extincao** | *booleano* | O crédito segue a parte da CBS que o fornecedor extinguiu: integral se a base dele foi zero ou negativa, proporcional se a extinção foi parcial, nenhum se não pagou (Decreto, art. 291). Vale só para empréstimo, título de dívida e desconto. Revisão 95 (documento 353): vale **também na antecipação de cartão** (art. 314, § 11, I). |
 | **Veda_Associado_Cooperativa** | *booleano* | Não dá crédito ao associado de cooperativa de crédito que exerceu a opção do art. 271 (LC 214, art. 197, I; Decreto, art. 284, I). |
 | **Veda_Referenciado_Moeda_Estrangeira** | *booleano* | Não dá crédito a operação de crédito nem a título de dívida referenciados em moeda estrangeira (LC 214, art. 197, II; Decreto, art. 284, II). Tarifas e comissões continuam com crédito (art. 198). |
 | **Admite_Tomador_Regime_Especifico** | *booleano* | O tomador que também está em regime específico pode tomar o crédito (tarifas e comissões, desde que a despesa não seja deduzida da base dele: LC 214, art. 198, parágrafo único). Falso: só quem está fora do regime específico da seção toma o crédito. |
@@ -20434,6 +20710,8 @@ Revisão 38 (documento 200, seção 5.2; D-N533 e D-N534: Q200-5): Cada pagament
 
 *Vigência: não.*
 
+*Único: (ID_Arrendamento_Mercantil, Tipo_Pagamento, Numero_Parcela).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Arrendamento_Parcela** | *identificador* | --- |
@@ -20442,7 +20720,7 @@ Revisão 38 (documento 200, seção 5.2; D-N533 e D-N534: Q200-5): Cada pagament
 | **Tipo_Pagamento** | *enumeração {contraprestacao, valor_residual, alienacao_bem}* | contraprestacao: parcela periódica. valor_residual: o pago no exercício da opção de compra (financeiro). alienacao_bem: o valor de alienação do bem no arrendamento operacional (Decreto, art. 296). |
 | **Data_Vencimento** | *data* | O vencimento. |
 | **Valor_Parcela** | *número* | O valor total da parcela, com tarifas e comissões incluídas. |
-| **Valor_Encargos_Financeiros** | *número, opcional* | A parte de encargos financeiros da parcela, quando o arrendador a informa. Serve à leitura alternativa do crédito (C241): o fornecedor tributa só essa parte no arrendamento financeiro (Decreto, art. 297, § 1º). |
+| **Valor_Encargos_Financeiros** | *número, opcional* | A parte de encargos financeiros da parcela, quando o arrendador a informa. Serve à leitura alternativa do crédito (C241): o fornecedor tributa só essa parte no arrendamento financeiro (Decreto, art. 297, § 1º). Revisão 93 (documento 347): deixa de ser leitura alternativa: no arrendamento **financeiro**, o crédito usa duas alíquotas, uma para os encargos e outra para o resto. Vazio nesse tipo: o ERP não calcula o crédito e avisa. |
 | **ID_Titulo** | *referência (Mov_Titulo), opcional* | O título a pagar da parcela (Origem_Tipo = arrendamento_parcela). O pagamento é a baixa dele. |
 
 Mov_Antecipacao_Recebivel
@@ -20464,6 +20742,7 @@ Revisão 38 (documento 200, seção 5.2; D-N533 e D-N534: Q200-6): A operação 
 | **Valor_Liquido_Recebido** | *número* | Calculado: a soma do valor líquido dos itens, sem as tarifas. |
 | **Valor_Desagio_Total** | *número* | Calculado: face menos líquido (o deságio ou desconto da operação). |
 | **Valor_Tarifas_Comissoes** | *número, opcional* | Tarifas e comissões cobradas à parte. Dão crédito pela regra cred_tarifa_comissao, com base no que o fornecedor pagou (LC 214, art. 198). |
+| **Tributos_Inclusos** | *booleano, opcional* | Revisão 93 (documento 347): se o deságio já inclui o IBS e a CBS. Verdadeiro: a base do crédito é dividida por 1 mais as alíquotas. Vazio: o ERP pergunta e não calcula o crédito. |
 | **ID_Conta_Contabil** | *referência (Cad_Conta_Contabil, ID_Tipo_Conta = Banco/Caixa/Aplicação)* | Onde o dinheiro entrou. |
 | **ID_Documento** | *referência (Cad_Documento), opcional* | O borderô ou o contrato, guardado no GED. |
 | **Situacao** | *enumeração {efetivada, estornada}* | estornada quando a operação foi desfeita; o crédito é estornado junto. |
@@ -20486,8 +20765,9 @@ Revisão 38 (documento 200, seção 5.2; D-N533 e D-N534: Q200-6): Cada recebív
 | **Valor_Face** | *número* | O valor do recebível. |
 | **Valor_Liquido_Antecipado** | *número* | O valor recebido na antecipação. |
 | **Valor_Desagio** | *número* | Calculado: face menos líquido. |
-| **ID_Serie_Di** | *referência (Cad_Serie_Cotacao), opcional* | A série do contrato de DI futuro cujo vencimento é o mais próximo do vencimento do recebível (Decreto, art. 290, parágrafo único, e art. 314, § 2º). |
-| **Taxa_Di_Aplicada** | *número, opcional* | A taxa do contrato na data da operação, gravada. |
+| **ID_Serie_Di** | *referência (Cad_Serie_Cotacao), opcional* | A série do contrato de DI futuro cujo vencimento é o mais próximo do vencimento do recebível (Decreto, art. 290, parágrafo único, e art. 314, § 2º). Revisão 93 (documento 347): dois vencimentos à mesma distância: vale a **menor** taxa na cessão, no desconto e no factoring, e a **maior** na antecipação de cartão (Decreto 12.955, art. 314, § 11). |
+| **Taxa_Di_Aplicada** | *número, opcional* | A taxa do contrato na data da operação, gravada. Revisão 93 (documento 347): é a taxa de fechamento do dia útil anterior (Data_Taxa_Di), e não a do dia da operação. |
+| **Data_Taxa_Di** | *data, opcional* | Revisão 93 (documento 347): o dia da taxa: o dia útil anterior ao da operação (Decreto 12.955, arts. 290, § 4º, e 314, § 10). |
 | **Prazo_Dias_Uteis** | *número, opcional* | O prazo da antecipação, da data da operação ao vencimento. |
 | **Valor_Curva_Di** | *número, opcional* | Calculado: o valor correspondente à curva DI pelo prazo (leitura do documento 200, seção 5.4; C242). Gravado, porque a taxa muda. |
 | **Valor_Desagio_Excedente** | *número, opcional* | Calculado: o deságio menos a curva DI, nunca negativo. É a base do crédito. |
@@ -20506,6 +20786,7 @@ Revisão 38 (documento 200, seção 5.2; D-N533 e D-N534: Q200-7): O registro ú
 | **Competencia_Apuracao** | *competência* | A competência do pagamento (regime de caixa). |
 | **Origem_Tipo** | *enumeração {emprestimo_parcela, arrendamento_parcela, antecipacao_recebivel, titulo_baixa, informacao_fornecedor, beneficio_empregado}* | O que gerou o registro. titulo_baixa: a baixa de um título de tarifa, comissão ou serviço. informacao_fornecedor: o crédito veio da Plataforma, sem cálculo próprio. beneficio_empregado: o registro de Mov_Rh_Beneficio_Credito_Cbs. |
 | **ID_Origem** | *referência genérica* | A parcela do empréstimo, a parcela do arrendamento, a antecipação, a baixa ou o crédito do benefício, conforme Origem_Tipo. |
+| **Parte_Parcela** | *enumeração {integral, encargos_financeiros, restante}* | Revisão 93 (documento 347): no arrendamento financeiro a parcela gera dois registros: encargos_financeiros, pela alíquota dos serviços financeiros, e restante, pela alíquota da venda do bem (Decreto 12.955, arts. 297 e 298). Nos demais casos, integral. |
 | **ID_Participante_Fornecedor** | *referência (Cad_Participante)* | O prestador do serviço financeiro, a operadora do plano ou a arrendadora. |
 | **ID_Titulo_Baixa** | *referência (Mov_Titulo_Baixa), opcional* | O pagamento que gerou o crédito. |
 | **Data_Pagamento** | *data* | O dia do efetivo pagamento. |
@@ -20517,7 +20798,8 @@ Revisão 38 (documento 200, seção 5.2; D-N533 e D-N534: Q200-7): O registro ú
 | **Valor_Selic_Deduzido** | *número, opcional* | Calculado: a Selic aplicada sobre o principal (art. 194, II). |
 | **Valor_Curva_Di_Deduzido** | *número, opcional* | Só na antecipação: a soma da curva DI dos itens (arts. 196 e 219, § 5º). |
 | **Fator_Proporcional** | *número, opcional* | Só na proporção de débito (plano de saúde): a proporção dos empregados vezes a parte que a empresa custeia. |
-| **Valor_Base_Credito** | *número* | Calculado: a base sobre a qual a alíquota incide, ou o débito do fornecedor na proporção de débito. Zero quando não há crédito. |
+| **Divisor_Tributos** | *número, opcional* | Revisão 93 (documento 347): 1 mais as alíquotas, quando o contrato já inclui os tributos (Decreto 12.955, art. 288). Vazio: não dividiu. |
+| **Valor_Base_Credito** | *número* | Calculado: a base sobre a qual a alíquota incide, ou o débito do fornecedor na proporção de débito. Zero quando não há crédito. Revisão 93 (documento 347): com Divisor_Tributos preenchido, a base já sai dividida. |
 | **Aliquota_Cbs_Aplicada** | *número, opcional* | Gravada no momento: a alíquota da CBS do fornecedor (a mesma devida por ele). |
 | **Aliquota_Ibs_Aplicada** | *número, opcional* | Gravada no momento: a alíquota do IBS do fornecedor. |
 | **Valor_Credito_Cbs_Calculado** | *número* | Calculado: o crédito de CBS antes da proporção do art. 291. |
@@ -20598,7 +20880,7 @@ Revisão 38 (documento 201, seção 5.1; D-N535 e D-N536: Q201-2): O efeito de u
 
 | **Carga** | **Conteúdo** |
 |---|---|
-| Cad_Regra_Credito_Tomador (28 linhas) | Catálogo legal do crédito do tomador de serviço financeiro: 26 regras de lei e 2 de decreto, nove vedações (sem_credito); vigência desde 01/01/2027; provisória até o contador validar (C239 a C245) |
+| Cad_Regra_Credito_Tomador (28 linhas) | Catálogo legal do crédito do tomador de serviço financeiro: 26 regras de lei e 2 de decreto, nove vedações (sem_credito); vigência desde 01/03/2027 (revisão 101; era 01/01/2027); provisória até o contador validar (C239 a C245) |
 | Cad_Classe_Sistema (2 valores) | tipo_emprestimo ganha debenture e nota_comercial (domínio aberto; documento 200, Q200-4) |
 | Cad_Serie_Cotacao (1 linha) | Selic diária das compromissadas de um dia (Uso_Legal_Cbs = selic_diaria); criar só se a série ainda não existir. As séries de DI futuro são cadastradas pelo usuário |
 | Cad_Parametro_Documentacao (41 linhas) | 12 parâmetros da regra, 20 chaves de decisão, 4 parâmetros existentes que o B0b-2 lê e 5 leituras provisórias; provisória (documento 201) |
@@ -20611,7 +20893,7 @@ Revisão 38 (documento 201, seção 5.1; D-N535 e D-N536: Q201-2): O efeito de u
 | **Regra** | **Texto** |
 |---|---|
 | Crédito do tomador (Q200-2 e Q200-7) | Regime de caixa: o crédito nasce no pagamento efetivo; a proporção do art. 291 vale só nas regras de empréstimo, título e desconto; a alíquota vem de Cad_Regime_Aliquota_Soma (B4) |
-| Avisos (Q200-10) | Pagamento anterior a 01/01/2027: o ERP avisa, nunca bloqueia (D-N284) |
+| Avisos (Q200-10) | Pagamento anterior a 01/03/2027 (revisão 101; era 01/01/2027): o ERP avisa, nunca bloqueia (D-N284) |
 | Parâmetros (Q201-3 e Q201-4) | Nenhum parâmetro entra no dicionário sem documentação do efeito e da obrigação; leitura provisória é parâmetro por empresa com padrão visível e aviso a cada uso |
 | Declaração à RFB (Q200-11 e Q201-7) | Só registrada (situação, data, protocolo, documento); a emissão espera o ato conjunto; fica documentada em ESCRITURACAO_IBS_CBS com a anotação "ato conjunto não publicado" |
 | Chave adiada (documento 200, seção 5.3) | Cad_Arrendamento_Mercantil.ID_Contrato aponta Cad_Gestao_Contrato, da onda de Gestão de Contratos |
@@ -20640,13 +20922,14 @@ Revisão 39 (documento 202, seção 5.2; D-N541: Q202-2): A parte automotiva da 
 | **Abrange_Veiculo_Eletrico** | *booleano* | O projeto produz veículos com motor elétrico capaz de tracionar sozinho, com ou sem motor a combustão a biocombustível (art. 518, § 2º, I). |
 | **Abrange_Veiculo_Combustao_Biocombustivel** | *booleano* | O projeto produz veículos de motor a combustão com biocombustível (art. 518, § 2º, II). |
 | **Abrange_Partes_Pecas_Pneumaticos** | *booleano* | O projeto produz partes, peças, conjuntos, subconjuntos e pneumáticos para veículos elétricos (art. 518, § 2º, III). Não achei esta alínea no texto do art. 309 da LC 214 que li (C253). |
+| **Abrange_Partes_Pecas_Combustao** | *booleano* | Revisão 95 (documento 353): peças e pneus para veículos a combustão com biocombustível (art. 518, § 2º, IV). Padrão falso. |
 | **Numero_Ato_Concessorio** | *código (até 40)* | O número do ato concessório do benefício, que fixa os compromissos e o período do crédito. |
 | **Data_Ato_Concessorio** | *data* | A data do ato concessório. |
 | **Data_Aprovacao_Projeto** | *data* | A data da aprovação do projeto, que decide a condição do projeto. |
 | **Data_Inicio_Fruicao** | *data* | O primeiro mês de fruição do benefício. O Motor conta daqui o mês de fruição das faixas do art. 521 (leitura minha, C248). |
 | **Periodo_Credito_Inicio** | *competência* | Primeiro mês do período do crédito fixado no ato concessório; é a base da devolução do art. 526. |
 | **Periodo_Credito_Fim** | *competência* | Último mês do período do crédito. |
-| **Data_Limite_Inicio_Producao** | *data* | O prazo para iniciar a produção de veículos no estabelecimento incentivado: 01/01/2028 (art. 518, § 3º, I). |
+| **Data_Limite_Inicio_Producao** | *data* | O prazo para iniciar a produção de veículos no estabelecimento incentivado: 01/01/2028 (art. 518, § 3º, I). Revisão 95 (documento 353): a data é a do **elétrico**: quem produz veículo a combustão tem de começar o elétrico, e quem produz peça de combustão, a do elétrico, até 01/01/2028 (art. 518, § 2º-A; o § 3º, I, foi revogado). |
 | **Data_Inicio_Producao_Veiculos** | *data, opcional* | Quando a produção de veículos de fato começou. Vazia depois do prazo gera aviso. |
 | **Normas_Anteriores_Vigentes** | *booleano* | Verdadeiro enquanto o ato do Poder Executivo do § 4º não sair e o ato concessório segue o Decreto 10.457/2020 ou o Decreto 7.422/2010 (art. 518, § 5º). |
 | **Fundamento_Legal** | *texto, opcional* | Os artigos da LC 214 e do Decreto. |
@@ -20760,8 +21043,8 @@ Revisão 39 (documento 202, seção 5.2; D-N541: Q202-6): O limite mensal de uso
 | **Competencia** | *competência* | O mês do fato gerador dos tributos que se quer compensar. |
 | **Competencia_Base_Inicio** | *competência* | Primeiro dos três meses anteriores. |
 | **Competencia_Base_Fim** | *competência* | Último dos três meses anteriores (o mês imediatamente anterior ao fato gerador). |
-| **Valor_Vendas_Veiculos_Habilitado** | *número* | As vendas de veículos produzidos no estabelecimento habilitado nos três meses, pelas notas fiscais eletrônicas, sem canceladas, devolvidas, tributos e descontos incondicionais (art. 523, § 3º). |
-| **Valor_Vendas_Veiculos_Total** | *número* | As vendas de veículos de todos os estabelecimentos da pessoa jurídica nos mesmos três meses, com as mesmas exclusões. |
+| **Valor_Vendas_Veiculos_Habilitado** | *número* | As vendas de veículos produzidos no estabelecimento habilitado nos três meses, pelas notas fiscais eletrônicas, sem canceladas, devolvidas, tributos e descontos incondicionais (art. 523, § 3º). Revisão 95 (documento 353): entram também peças, conjuntos e pneus, e não só veículos (art. 523, §§ 2º e 3º). |
+| **Valor_Vendas_Veiculos_Total** | *número* | As vendas de veículos de todos os estabelecimentos da pessoa jurídica nos mesmos três meses, com as mesmas exclusões. Revisão 95 (documento 353): entram também peças, conjuntos e pneus, e não só veículos (art. 523, §§ 2º e 3º). |
 | **Fracao_Debitos_Proprios** | *número, opcional* | Calculado: habilitado ÷ total. Vazio quando o total é zero; aí o limite é zero e o ERP avisa. |
 | **Valor_Debitos_Federais_Mes** | *número* | Os débitos da pessoa jurídica nos impostos e contribuições federais do mês, com os acréscimos legais, dos tributos que o parâmetro de composição manda somar (C250). |
 | **Valor_Limite_Uso** | *número* | Calculado: débitos federais do mês × fração. O máximo que o crédito pode abater no mês. |
@@ -20880,13 +21163,13 @@ Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): A ficha téc
 | **Cilindrada_Cc** | *número, opcional* | Cilindrada do motor a combustão, em cm³. Entra na condição do táxi (art. 149, § 2º, I: até 2.000 cm³). |
 | **Numero_Portas** | *número, opcional* | Número de portas, contando a de acesso ao bagageiro (art. 149, caput: no mínimo quatro). |
 | **Massa_Ordem_Marcha_Kg** | *número, opcional* | Massa em ordem de marcha (ABNT NBR ISO 1176), base das fórmulas de consumo máximo CE2 e CE3. |
-| **Peso_Bruto_Total_Kg** | *número, opcional* | Peso bruto total. Decide o caminhão (PBT de 3.500 kg ou mais, MP 1.399, art. 5º, § 1º, I). |
+| **Peso_Bruto_Total_Kg** | *número, opcional* | Peso bruto total. Decide o caminhão (PBT de 3.500 kg ou mais, Lei 15.588/2026, art. 21, § 1º, I). |
 | **Consumo_Energetico_Mj_Km** | *número, opcional* | Consumo energético medido no ciclo combinado (dado do Ibama), guardado para conferir o nível informado. |
 | **Nivel_Eficiencia_Energetica** | *enumeração {item_2, item_3, nao_atende}* | Atende ao item 2 do Anexo III do Decreto 12.549 (redução de 2 pontos), ao item 3 (1 ponto) ou a nenhum. |
 | **Atende_Desempenho_Estrutural** | *booleano* | Cumpre, de série, todos os requisitos dos Grupos A e B do Anexo IV do Decreto 12.549, com a substituição pelo Grupo C quando regulamentada. A MP fala em "item 2" e o Decreto em "item 5" (C257). |
 | **Nivel_Reciclabilidade** | *enumeração {item_17_nivel_2, item_18_nivel_1, nao_atende}* | Atende ao item 17 (nível 2: um veículo em fim de vida para cada cinco) ou ao item 18 (nível 1: um para cada dez) do Anexo III do Decreto 12.435. |
-| **Eh_Picape** | *booleano* | Picape: compartimento de passageiros ligado de fábrica a área aberta de carga, qualquer que seja o PBT. A picape nunca é caminhão (MP 1.399, art. 5º, § 1º, II). |
-| **Uso_Operacional_Forcas_Seguranca** | *booleano* | Versão com características técnicas para uso operacional exclusivo das Forças Armadas ou dos órgãos de segurança pública (MP 1.399, art. 5º, II e § 2º): o IS não incide. |
+| **Eh_Picape** | *booleano* | Picape: compartimento de passageiros ligado de fábrica a área aberta de carga, qualquer que seja o PBT. A picape nunca é caminhão (Lei 15.588/2026, art. 21, § 1º, II). |
+| **Uso_Operacional_Forcas_Seguranca** | *booleano* | Versão com características técnicas para uso operacional exclusivo das Forças Armadas ou dos órgãos de segurança pública (Lei 15.588/2026, art. 21, II e § 2º): o IS não incide. Revisão 93 (documento 347): vale também para aeronave e embarcação dessas forças. |
 | **Documento_Comprovacao** | *texto, opcional* | Onde está a prova: CAT, laudo do Ibama, atestado do fabricante. |
 | **Fundamento_Legal** | *texto, opcional* | Artigos que sustentam os níveis informados. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | Como nos parâmetros legais: a ficha entra provisória até o contador ou o responsável técnico validar. |
@@ -20899,7 +21182,7 @@ Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): A ficha téc
 
 Cad_Veiculo_Versao_Sustentavel
 
-Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): O registro de versão sustentável concedido pelo MDIC (Lei 14.902, art. 11; Decreto 12.549, art. 4º). Dá alíquota zero de IS (MP 1.399, art. 4º, II) e, até 31/12/2026, IPI zero (NC 87-15).
+Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): O registro de versão sustentável concedido pelo MDIC (Lei 14.902, art. 11; Decreto 12.549, art. 4º). Dá alíquota zero de IS (Lei 15.588/2026, art. 20, II) e, até 28/02/2027 (revisão 101; era 31/12/2026), IPI zero (NC 87-15).
 
 *Vigência: sim.*
 
@@ -20917,7 +21200,7 @@ Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): O registro d
 | **Atende_Etapas_Fabris_Pais** | *booleano* | Cumpre o Processo Produtivo Básico: estampagem de painéis externos, soldagem, pintura, fabricação de motor e montagem. |
 | **Categoria_Sustentavel** | *enumeração {subcompacto, compacto, utilitario_esportivo_compacto, picape_compacta, outra}* | A categoria exigida pelo Decreto: subcompacto, compacto, utilitário esportivo compacto ou picape compacta. `outra` não dá o benefício. |
 | **Situacao_Registro** | *enumeração {ativo, suspenso, cancelado}* | Só o registro ativo dá o benefício. |
-| **Fundamento_Legal** | *texto, opcional* | Lei 14.902, art. 11; Decreto 12.549, arts. 4º e 6º; MP 1.399, art. 4º, II. |
+| **Fundamento_Legal** | *texto, opcional* | Lei 14.902, art. 11; Decreto 12.549, arts. 4º e 6º; Lei 15.588/2026, art. 20, II. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | O ato do MDIC sobre o requerimento ainda não está no Projeto (Q204-11). |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -20926,7 +21209,7 @@ Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): O registro d
 
 Cad_Is_Veiculo_Ajuste
 
-Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): A tabela dos ajustes de alíquota por critério: as cinco tabelas dos Anexos II e III da MP 1.399 (Imposto Seletivo, desde 02/02/2027) e as das Notas Complementares NC (87-13) e NC (87-14) da Tipi (IPI, até 31/12/2026). Os valores são idênticos; muda o imposto e a vigência.
+Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): A tabela dos ajustes de alíquota por critério: as cinco tabelas dos Anexos II e III da Lei 15.588/2026 (Imposto Seletivo, desde 01/03/2027; era 02/02/2027) e as das Notas Complementares NC (87-13) e NC (87-14) da Tipi (IPI, até 28/02/2027; era 31/12/2026; revisão 101). Os valores são idênticos; muda o imposto e a vigência.
 
 *Vigência: sim.*
 
@@ -20935,15 +21218,15 @@ Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): A tabela dos
 | **ID_Is_Veiculo_Ajuste** | *identificador* | Chave. |
 | **ID_Is_Veiculo_Ajuste_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Is_Veiculo_Ajuste_Versao). ID_Is_Veiculo_Ajuste é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Imposto** | *referência (Cad_Imposto, Fase 0) --- identidade* | Imposto Seletivo ou IPI. |
-| **Tabela_Ajuste** | *enumeração {tabela_87_03, tabela_8704} --- identidade* | Anexo II da MP (NC 87-13) para a posição 87.03; Anexo III (NC 87-14) para as posições 8704 listadas. |
+| **Tabela_Ajuste** | *enumeração {tabela_87_03, tabela_8704} --- identidade* | Anexo II da Lei 15.588/2026 (NC 87-13) para a posição 87.03; Anexo III (NC 87-14) para as posições 8704 listadas. |
 | **Criterio** | *enumeração {propulsao, eficiencia_energetica, potencia, desempenho_estrutural, reciclabilidade} --- identidade* | Os cinco critérios. |
 | **ID_Tecnologia_Propulsao** | *referência (Cad_Classe_Sistema, domínio = tecnologia_propulsao_veiculo), opcional --- identidade* | Só no critério propulsão. |
 | **Nivel_Chave** | *código (até 30), opcional --- identidade* | O nível dos critérios de eficiência (`item_2`, `item_3`, `nao_atende`), desempenho estrutural (`atende`, `nao_atende`) e reciclabilidade (`item_17_nivel_2`, `item_18_nivel_1`, `nao_atende`). |
 | **Potencia_Ate_Kw** | *número, opcional* | Limite superior da faixa de potência, inclusive. Vazio na última faixa. |
 | **Faixa_Aberta_Superior** | *booleano* | Verdadeiro na linha "acima de 290 kW", que não tem limite superior. |
 | **Ajuste_Pontos** | *número* | O ajuste, em pontos percentuais (negativo reduz). |
-| **Fundamento_Legal** | *texto* | O anexo e o artigo (por exemplo, "MP 1.399/2026, Anexo II, critério 3"). |
-| **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória: a MP precisa ser convertida e o contador valida (C265). |
+| **Fundamento_Legal** | *texto* | O anexo e o artigo (por exemplo, "Lei 15.588/2026, Anexo II, critério 3"). |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória: o contador valida (a MP 1.399 virou a Lei 15.588/2026). |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
@@ -20971,13 +21254,13 @@ Revisão 40 (documento 204, seção 5.2 e documento 205, B1; D-N548: Q204-1 a Q2
 | **Ajuste_Potencia** | *número* | Pontos do critério 3. |
 | **Ajuste_Desempenho_Estrutural** | *número* | Pontos do critério 4. |
 | **Ajuste_Reciclabilidade** | *número* | Pontos do critério 5. |
-| **Aliquota_Inicial** | *número* | Base mais ajustes, com o piso de zero (Decreto 12.549, art. 3º, parágrafo único, por remissão da MP, art. 3º, § 2º, I). |
+| **Aliquota_Inicial** | *número* | Base mais ajustes, com o piso de zero (Decreto 12.549, art. 3º, parágrafo único, por remissão da Lei 15.588/2026, art. 19, § 2º, I). |
 | **Fator_Conversao** | *número* | O fator do Anexo V (1,21 nos veículos). |
 | **Fator_Ajuste_Importacao** | *número, opcional* | O fator do art. 8º (1,17), cumulativo com o de conversão. Vazio na saída do fabricante. |
 | **Aliquota_Final_Aplicada** | *número* | Inicial × conversão × importação, com o arredondamento do parâmetro da empresa (C256). Revisão 46 (documento 224; D-N590: C256): o arredondamento é de **4 casas**, na unidade da alíquota guardada (percentual; leitura minha); o fator 1,21 multiplica a alíquota inicial **exata** e, na importação, o fator 1,17 entra **antes** do arredondamento; as duas contas ficam em `Memoria_Calculo`. O parâmetro `is_veiculo_arredondamento_casas` tem padrão 4, validado. |
 | **Potencia_Kw_Usada** | *número* | A potência que escolheu a faixa, copiada da ficha. |
 | **Hipotese_Excecao** | *enumeração {nenhuma, aliquota_zero_pcd_tea, aliquota_zero_taxi, aliquota_zero_versao_sustentavel, aliquota_zero_nota_complementar_tipi, reducao_50_nota_complementar_tipi, nao_incide_caminhao, nao_incide_uso_operacional}* | Quando diferente de `nenhuma`, a alíquota final é zero (ou 50% na nota 88-2) ou o imposto não incide, e o item guarda o motivo. |
-| **Condicao_Nota_Complementar** | *enumeração {nc_87_2_ambulancia_carro_celular_funerario, nc_88_1_a_concessionaria_linha_regular, nc_88_1_b_aerofotogrametria, nc_88_1_c_aviao_agricola, nc_88_2_taxi_aereo, nc_89_1_empresa_turismo}, opcional* | A nota complementar da Tipi em que a venda se enquadra. Preenchido quando `Hipotese_Excecao` é `aliquota_zero_nota_complementar_tipi` ou `reducao_50_nota_complementar_tipi`. O Motor só aceita a hipótese com este campo preenchido, confere a NCM (87.03 para a NC 87-2; 88.02, exceto 8802.60.00, para a NC 88-1 e a NC 88-2; 8903.2 e 8903.3 para a NC 89-1) e só vale na data da venda até 31/12/2027 (MP 1.399, art. 6º); a NC 88-2 reduz em 50% e as demais zeram. A NC 88-3 não tem valor na lista até o complemento da C267/C263 (documento 205, B1, Q205-2). |
+| **Condicao_Nota_Complementar** | *enumeração {nc_87_2_ambulancia_carro_celular_funerario, nc_88_1_a_concessionaria_linha_regular, nc_88_1_b_aerofotogrametria, nc_88_1_c_aviao_agricola, nc_88_2_taxi_aereo, nc_89_1_empresa_turismo}, opcional* | A nota complementar da Tipi em que a venda se enquadra. Preenchido quando `Hipotese_Excecao` é `aliquota_zero_nota_complementar_tipi` ou `reducao_50_nota_complementar_tipi`. O Motor só aceita a hipótese com este campo preenchido, confere a NCM (87.03 para a NC 87-2; 88.02, exceto 8802.60.00, para a NC 88-1 e a NC 88-2; 8903.2 e 8903.3 para a NC 89-1) e só vale na data da venda até 31/12/2027 (Lei 15.588/2026, art. 22); a NC 88-2 reduz em 50% e as demais zeram. A NC 88-3 não tem valor na lista até o complemento da C267/C263 (documento 205, B1, Q205-2). |
 | **ID_Documento_Condicao** | *referência (Cad_Documento), opcional* | O documento que prova a condição do adquirente: concessão de linha aérea, autorização da Defesa, inscrição no RAB, cadastro de turismo ou laudo do tipo de veículo (documento 205, B1, Q205-2). |
 | **Dados_Provisorios** | *booleano* | Verdadeiro se alguma linha usada está `provisorio`: o relatório avisa. |
 | **Memoria_Calculo** | *texto* | O texto da conta, para auditoria. |
@@ -20986,7 +21269,7 @@ Revisão 40 (documento 204, seção 5.2 e documento 205, B1; D-N548: Q204-1 a Q2
 
 Cad_Beneficio_Veiculo_Reconhecimento
 
-Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): O direito reconhecido a quem compra automóvel com alíquota zero de IBS e CBS (art. 149 da LC 214): o táxi, a pessoa com deficiência e a pessoa com transtorno do espectro autista. O mesmo reconhecimento dá alíquota zero de IS (MP 1.399, art. 4º, I). O reconhecimento é pela administração estadual ou distrital do domicílio e pela RFB (art. 153).
+Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): O direito reconhecido a quem compra automóvel com alíquota zero de IBS e CBS (art. 149 da LC 214): o táxi, a pessoa com deficiência e a pessoa com transtorno do espectro autista. O mesmo reconhecimento dá alíquota zero de IS (Lei 15.588/2026, art. 20, I). O reconhecimento é pela administração estadual ou distrital do domicílio e pela RFB (art. 153).
 
 *Vigência: não.*
 
@@ -21005,6 +21288,8 @@ Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): O direito re
 | **ID_Estado_Reconhecimento** | *referência (Cad_Estado), opcional* | O estado ou o Distrito Federal do domicílio. |
 | **Numero_Reconhecimento_Estadual** | *código (até 40), opcional* | O reconhecimento da administração estadual ou distrital. |
 | **Data_Reconhecimento_Estadual** | *data, opcional* | Data. |
+| **Data_Autorizacao** | *data, opcional* | Revisão 106 (documento 382): a autorização eletrônica da compra (Ato Conjunto 22/2026, art. 4º). |
+| **Data_Validade_Autorizacao** | *data, opcional* | Revisão 106 (documento 382): 270 dias da emissão. Vencida, o ERP barra a venda com alíquota zero. |
 | **ID_Participante_Representante** | *referência (Cad_Participante), opcional* | Representante legal ou mandatário, solidariamente responsável (art. 149, §§ 4º e 5º). |
 | **Situacao** | *enumeração {reconhecido, utilizado, cancelado}* | `utilizado` depois da compra; o intervalo mínimo é conferido na utilização. |
 | **Observacao** | *texto, opcional* | Livre. |
@@ -21027,8 +21312,8 @@ Revisão 40 (documento 204, seção 5.2; D-N548: Q204-1 a Q204-10): A compra com
 | **Valor_Base_Beneficio** | *número* | O valor da operação limitado ao teto do benefício (R$ 100.000,00 na PcD e no TEA; `Cad_Parametro_Legal_Ibs_Cbs`). |
 | **Atende_Preco_Maximo** | *booleano, opcional* | Preço de venda até R$ 200.000,00 (PcD e TEA). |
 | **Atende_Quatro_Portas** | *booleano* | No mínimo quatro portas, com a de acesso ao bagageiro. |
-| **Atende_Fabricacao_Nacional** | *booleano* | Automóvel de passageiros de fabricação nacional. |
-| **Atende_Motorizacao_Taxi** | *booleano, opcional* | Lido da ficha do veículo: elétrico; etanol; flex-fuel; GNV adaptado; híbrido flex ou a etanol; cilindrada de até 2.000 cm³ do motor a combustão (art. 149, § 2º, I). Só táxi. Revisão 46 (documento 224; D-N590: C261): biodiesel não entra e híbrido leve a gasolina ou diesel não vale. O adendo do contador (só veículo produzido no País, regulamentação do DTP ou da SMT, picape e utilitário sem isenção) vira **aviso, sem regra**, até haver norma. |
+| **Atende_Fabricacao_Nacional** | *booleano* | Automóvel de passageiros de fabricação nacional. Revisão 93 (documento 347): é **regra**, e não aviso, também no táxi: carro importado não tem o benefício (LC 214, art. 149). |
+| **Atende_Motorizacao_Taxi** | *booleano, opcional* | Lido da ficha do veículo: elétrico; etanol; flex-fuel; GNV adaptado; híbrido flex ou a etanol; cilindrada de até 2.000 cm³ do motor a combustão (art. 149, § 2º, I). Só táxi. Revisão 46 (documento 224; D-N590: C261): biodiesel não entra e híbrido leve a gasolina ou diesel não vale. O adendo do contador (só veículo produzido no País, regulamentação do DTP ou da SMT, picape e utilitário sem isenção) era aviso. Revisão 93 (documento 347): a fabricação nacional é **regra**, porque está no art. 149 da LC 214; o resto do adendo continua aviso. |
 | **Atende_Intervalo_Minimo** | *booleano* | Passou o intervalo desde a compra anterior com o benefício. |
 | **Perda_Total_Furto_Roubo** | *booleano* | Perda total, furto ou roubo do automóvel anterior: o benefício vale a qualquer tempo (art. 152, parágrafo único). |
 | **Valor_Ibs_Cbs_Dispensado** | *número* | IBS e CBS que seriam devidos sem o benefício. |
@@ -21054,7 +21339,7 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): O ato de regis
 | **ID_Mover_Ato_Registro** | *identificador* | Chave. |
 | **ID_Mover_Ato_Registro_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Mover_Ato_Registro_Versao). ID_Mover_Ato_Registro é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Empresa** | *referência (Cad_Empresa) --- identidade* | A empresa titular do ato (CNPJ da matriz, como no requerimento). |
-| **Numero_Ato** | *código (até 40)* | O número do ato publicado pelo MDIC. A nota e o Duimp do veículo podem citá-lo. |
+| **Numero_Ato** | *código (até 40) --- identidade* | O número do ato publicado pelo MDIC. A nota e o Duimp do veículo podem citá-lo. Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Data_Ato** | *data* | A data de emissão do ato, assinado pelo Secretário de Desenvolvimento Industrial, Inovação, Comércio e Serviços (art. 2º, § 1º, II). |
 | **Tipo_Requerente** | *enumeração {fabricante, importador, fabricante_e_importador}* | Quem o ato alcança. O importador sem vínculo direto com o fabricante fica dispensado do ato (Lei 14.902, art. 4º) e paga a multa do art. 7º do Decreto na importação (C269). |
 | **Abrange_Veiculos_Leves** | *booleano* | O ato cobre os códigos da seção A do Anexo I (veículos leves): metas de eficiência, reciclabilidade, rotulagem e desempenho estrutural (art. 1º, I). |
@@ -21136,7 +21421,7 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): A habilitaçã
 | **ID_Habilitacao** | *referência (Cad_Habilitacao_Regime_Especial) --- identidade* | A habilitação de tipo `mover` (valor novo em `tipo_regime_especial_federal`). O titular é a pessoa jurídica habilitada; o número do ato e a situação ficam lá. |
 | **Programa** | *enumeração {mover, rota_2030}* | `rota_2030` só para a habilitação antiga, que mantém os direitos adquiridos (Decreto 9.557, art. 14, § 4º). |
 | **Modalidade_Habilitacao** | *enumeração {producao_automotiva, projeto_desenvolvimento_producao, servicos_pd_engenharia}* | As três do art. 13: (I) produção de produtos automotivos, sistemas e soluções estratégicas; (II) projeto de desenvolvimento e produção tecnológica aprovado; (III) serviços de pesquisa, desenvolvimento, inovação ou engenharia. No Rota 2030 as modalidades eram outras (Decreto 9.557, art. 13). |
-| **Segmento_Empresa** | *enumeração {automoveis_comerciais_leves, caminhoes_onibus, autopecas_sistemas}* | Decide o dispêndio mínimo: 0,6%, 0,3% ou 0,3% da receita bruta (art. 16, § 4º). Uma empresa com mais de um segmento tem uma habilitação por segmento (C272). |
+| **Segmento_Empresa** | *enumeração {automoveis_comerciais_leves, caminhoes_onibus, maquinas_implementos, autopecas_sistemas}* | Decide o dispêndio mínimo: 0,6%, 0,3% ou 0,3% da receita bruta (art. 16, § 4º). **Revisão 104 (documento 378): ** o segmento **principal**. A empresa com mais de um segmento tem **uma só** habilitação, e a receita de cada um fica em `Mov_Mover_Receita_Segmento` (Portaria GM/MDIC 68/2026, Anexo I). Há dois percentuais: o compromisso do ano e a parte sem crédito (MV1). |
 | **ID_Filial** | *referência (Cad_Filial), opcional* | O estabelecimento da fábrica, planta ou linha: a habilitação do projeto é específica para cada uma (art. 13, § 4º, III). |
 | **Descricao_Planta_Linha** | *texto, opcional* | A fábrica, a planta industrial ou a linha de produção que o projeto instala. |
 | **Tipo_Projeto_Especial** | *enumeração {nova_producao, relocalizacao_unidade, reciclagem_economia_circular, infraestrutura_gnl_baixo_carbono}, opcional* | Os projetos do art. 13, § 4º, I: relocalização de unidade, linha ou célula; unidade de reciclagem ou economia circular; infraestrutura de postos de GNL e fontes de baixa emissão. |
@@ -21156,6 +21441,8 @@ Cad_Mover_Projeto
 Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): O projeto com autorização prévia do MDIC que sustenta os créditos financeiros: de pesquisa e desenvolvimento (art. 16), de investimento em ativos fixos e P&D (art. 19) e de importação de equipamento ou de exportação (art. 20). Sem a autorização prévia e o cronograma, o crédito não se forma (art. 15, § 1º).
 
 *Vigência: não.*
+
+*Único: (ID_Mover_Habilitacao, Codigo_Projeto_Mdic).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -21198,12 +21485,14 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): O valor de cr�
 
 *Vigência: não.*
 
+*Único: (ID_Mover_Projeto, Ano_Calendario).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Mover_Credito_Autorizacao_Ano** | *identificador* | Chave. |
 | **ID_Mover_Projeto** | *referência (Cad_Mover_Projeto)* | O projeto. |
 | **Ano_Calendario** | *número* | O ano da autorização. Único por projeto. |
-| **Valor_Autorizado** | *número* | O crédito autorizado no ano. |
+| **Valor_Autorizado** | *número* | O crédito autorizado no ano. Revisão 104 (documento 378): no crédito de pesquisa e desenvolvimento, a autorização é por trimestre e fica em `Mov_Mover_Solicitacao`. Esta tabela segue para os créditos dos arts. 19 e 20 da lei. |
 | **Valor_Utilizado** | *número, calculado* | Soma de `Mov_Mover_Credito_Apuracao.Credito_Calculado` do projeto no ano. |
 | **Saldo_Autorizado** | *número, calculado* | `Valor_Autorizado` menos `Valor_Utilizado`. O Motor avisa quando o crédito apurado passa do saldo. |
 | **Data_Autorizacao** | *data, opcional* | A data do ato de autorização. |
@@ -21241,13 +21530,15 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): O dispêndio m
 
 *Vigência: não.*
 
+*Único: (ID_Mover_Habilitacao, Ano_Calendario).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Mover_Dispendio_Minimo_Ano** | *identificador* | Chave. |
 | **ID_Mover_Habilitacao** | *referência (Cad_Mover_Habilitacao)* | A habilitação. |
 | **Ano_Calendario** | *número* | O ano. Único por habilitação. |
-| **Receita_Bruta_Base** | *número* | A receita bruta total de venda de bens e serviços do ano, sem os impostos e contribuições sobre a venda. Vem de `Mov_Apuracao_Tributo_Item`. |
-| **Percentual_Minimo** | *número* | 0,6, 0,3 ou 0,3, do parâmetro do `Segmento_Empresa`. |
+| **Receita_Bruta_Base** | *número* | A receita bruta total de venda de bens e serviços do ano, sem os impostos e contribuições sobre a venda. Vem de `Mov_Apuracao_Tributo_Item`. Revisão 104 (documento 378): só a receita dos produtos automotivos, sistemas e soluções (Portaria 68, art. 7º, § 1º). |
+| **Percentual_Minimo** | *número* | 0,6, 0,3 ou 0,3, do parâmetro do `Segmento_Empresa`. **Revisão 104 (documento 378): ** passa a ser o **compromisso** do ano (parâmetro `dispendio_compromisso_percentual`), ponderado pela receita de cada segmento. Os 0,6 e 0,3 são só a parte sem crédito e saem mês a mês. |
 | **Dispendio_Minimo_Exigido** | *número, calculado* | `Receita_Bruta_Base` × `Percentual_Minimo` mais o resíduo do ano anterior. |
 | **Dispendio_Realizado** | *número, calculado* | Soma dos dispêndios aprovados do ano (`Mov_Mover_Dispendio`). |
 | **Residuo_Ano_Anterior** | *número, opcional* | O que faltou no ano anterior e se soma ao mínimo deste (art. 16, § 3º, I). |
@@ -21268,14 +21559,16 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): A apuração m
 | **ID_Mover_Projeto** | *referência (Cad_Mover_Projeto), opcional* | O projeto autorizado, quando o crédito é de projeto. |
 | **Competencia** | *competência* | O mês de apuração. |
 | **Tipo_Credito** | *enumeração {pd_art16, investimento_art19, importacao_equipamento_art20_i, exportacao_art20_ii}* | O crédito apurado. Os indicadores do art. 18 acrescem o `pd_art16` e ficam em `Mov_Mover_Credito_Indicador`. |
-| **Base_Dispendios_Elegiveis** | *número* | Os dispêndios aprovados do mês acima do mínimo (art. 16, § 4º) ou o investimento do art. 19. |
+| **Base_Dispendios_Elegiveis** | *número* | Os dispêndios aprovados do mês acima do mínimo (art. 16, § 4º) ou o investimento do art. 19. Revisão 104 (documento 378): já sem `Parcela_Sem_Credito`. |
+| **Parcela_Sem_Credito** | *número, opcional* | Revisão 104 (documento 378): 0,6% ou 0,3% da receita automotiva do segundo mês anterior, por segmento (Lei 14.902, art. 16, § 4º; Portaria 68, art. 20, § 2º). Sai todo mês. |
+| **ID_Mover_Solicitacao** | *referência (Mov_Mover_Solicitacao), opcional* | Revisão 104 (documento 378): o pedido do trimestre que autorizou o crédito de pesquisa. Sem ele, não há crédito. |
 | **Saldo_Dispendio_Nao_Utilizado_Anterior** | *número* | O dispêndio que ficou sem uso por causa do limite e pode ser usado nos meses seguintes (art. 16, § 1º). |
 | **Receita_Bruta_Segundo_Mes_Anterior** | *número* | A receita bruta total de venda de bens e serviços do segundo mês-calendário anterior, sem impostos (art. 16, II). No limite do art. 18, § 4º, é só a receita dos produtos do inciso III. |
 | **Percentual_Credito** | *número* | 50% sobre o dispêndio (art. 16, I) mais os pontos dos indicadores; 12,5% ou 25% no art. 19. |
 | **Limite_Percentual_Receita** | *número* | 5%, ou 7%, 13% ou 16% com os indicadores (arts. 16, II, e 18, §§ 2º, 4º e 5º). |
 | **Limite_Valor** | *número, calculado* | `Receita_Bruta_Segundo_Mes_Anterior` × `Limite_Percentual_Receita`. |
 | **Credito_Calculado** | *número, calculado* | O menor entre `Percentual_Credito` × (`Base_Dispendios_Elegiveis` + `Saldo_Dispendio_Nao_Utilizado_Anterior`) e `Limite_Valor`. A leitura da soma de indicadores é minha (C274). |
-| **Limitado_Por** | *enumeração {dispendio, limite_receita, autorizacao_anual, nenhum}* | O que travou o crédito do mês. O `autorizacao_anual` vem do saldo de `Mov_Mover_Credito_Autorizacao_Ano`. |
+| **Limitado_Por** | *enumeração {dispendio, limite_receita, autorizacao_anual, nenhum, selecao_trimestral}* | O que travou o crédito do mês. O `autorizacao_anual` vem do saldo de `Mov_Mover_Credito_Autorizacao_Ano`. Revisão 104 (documento 378): `selecao_trimestral`: o MDIC reduziu o gasto escolhido. |
 | **Saldo_Dispendio_Nao_Utilizado_Final** | *número, calculado* | O dispêndio que sobra por causa do limite e passa ao mês seguinte. |
 | **Ajuste_Periodo_Cumulativo** | *número, opcional* | O ajuste do cálculo em períodos cumulativos, abatidos os créditos já pedidos para ressarcimento ou compensação (art. 16, § 2º). |
 | **ID_Credito_Fiscal** | *referência (Mov_Credito_Fiscal), opcional* | O crédito financeiro gerado. Origem `credito_financeiro_mover`. |
@@ -21293,6 +21586,7 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): Os pontos perc
 | **ID_Mover_Credito_Apuracao** | *referência (Mov_Mover_Credito_Apuracao)* | A apuração acrescida. |
 | **Indicador** | *enumeração {atividade_fabril_engenharia, diversificacao_mercados, propulsao_avancada, veiculo_propulsao_avancada_ou_recarga, sistemas_eletronicos_autonomos, volume_investimento}* | Os indicadores do art. 18, I, II, III (a, b, c) e § 8º. |
 | **Pontos_Percentuais** | *número* | Os pontos que o indicador soma. Tetos: 20 pontos para os dois primeiros somados (§ 1º); 250 para o inciso III (§ 3º); 20 para o volume de investimento (§ 8º). |
+| **Base_Dispendio** | *número, opcional* | Revisão 104 (documento 378): o gasto a que o ponto se aplica: todo o do mês nos incisos I e II do art. 18; no inciso III, só o da tecnologia avançada (Portaria 68, art. 30, § 1º). |
 | **Peso_Metodologia** | *número, opcional* | O peso da metodologia do MDIC que pondera os pontos (§ 1º). |
 | **Nivel_Mrl** | *número, opcional* | O nível de maturidade da manufatura (escala MRL) que pondera o inciso III (§§ 3º e 7º). |
 | **ID_Documento_Metodologia** | *referência (Cad_Documento), opcional* | O ato ou a planilha de metodologia do MDIC. |
@@ -21374,6 +21668,8 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): A contrapartid
 
 *Vigência: não.*
 
+*Único: (ID_Habilitacao, Competencia_Desembaraco).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Autopecas_Contrapartida** | *identificador* | Chave. |
@@ -21406,7 +21702,7 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): As obrigaçõe
 | **ID_Mover_Ato_Registro** | *referência (Cad_Mover_Ato_Registro), opcional* | O ato de registro, nas obrigações dele. |
 | **ID_Mover_Habilitacao** | *referência (Cad_Mover_Habilitacao), opcional* | A habilitação do Mover. |
 | **ID_Habilitacao_Autopecas** | *referência (Cad_Habilitacao_Regime_Especial), opcional* | A habilitação das autopeças. |
-| **Tipo_Obrigacao** | *enumeração {relatorio_acompanhamento_requisitos, comprovacao_anual_habilitacao, comprovacao_dispendios_pd, comprovacao_aporte_autopecas, inventario_carbono, pegada_carbono, informacao_importador_autorizado, registro_mensal_beneficio_rota_2030}* | Decreto 12.435, arts. 2º, §§ 2º, V, e 3º, e 7º, II; Lei 14.902, arts. 13, § 2º, 14, § 4º, e 28; Decreto 9.557, art. 30, § 1º. |
+| **Tipo_Obrigacao** | *enumeração {relatorio_acompanhamento_requisitos, comprovacao_anual_habilitacao, comprovacao_dispendios_pd, comprovacao_aporte_autopecas, inventario_carbono, pegada_carbono, informacao_importador_autorizado, registro_mensal_beneficio_rota_2030, solicitacao_credito_trimestre, relatorio_trimestral_credito}* | Decreto 12.435, arts. 2º, §§ 2º, V, e 3º, e 7º, II; Lei 14.902, arts. 13, § 2º, 14, § 4º, e 28; Decreto 9.557, art. 30, § 1º. Revisão 104 (documento 378): o pedido e o relatório de cada trimestre (Portaria GM/MDIC 368/2026). |
 | **Competencia_Referencia** | *competência, opcional* | O mês ou o ano a que a obrigação se refere. |
 | **Data_Limite** | *data, opcional* | O prazo. O ato do MDIC fixa os prazos e modelos; sem o ato, o campo fica vazio e o Motor não avisa vencimento. |
 | **Data_Entrega** | *data, opcional* | Quando foi entregue. |
@@ -21434,7 +21730,7 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): A dedução do
 | **Limite_Imposto_Devido** | *número, calculado* | O imposto devido do período: a dedução não passa dele (art. 19, § 1º). |
 | **Deducao_Utilizada** | *número, calculado* | O menor entre a dedução calculada mais o excedente anterior usado e o limite. |
 | **Excedente_Anterior_Utilizado** | *número, opcional* | O excedente de períodos anteriores, usado até 30% do tributo (art. 19, § 3º). |
-| **Excedente_A_Carregar** | *número, calculado* | O que passou do limite e segue para os períodos seguintes. |
+| **Excedente_A_Carregar** | *número, calculado* | O que passou do limite e segue para os períodos seguintes. Revisão 104 (documento 378): o decreto não dá prazo para usar (C276). |
 | **ID_Apuracao_Item** | *referência (Mov_Apuracao_Irpj_Csll_Item), opcional* | A linha da apuração cujo `Valor_Deducoes` recebe a dedução. |
 
 53.6. Programa Mover: parâmetros legais (documento 206, seção 5.1)
@@ -21450,7 +21746,7 @@ Revisão 40 (documento 206, seção 5; D-N548: Q206-1 a Q206-12): Os parâmetros
 | **ID_Mover_Parametro** | *identificador* | Chave. |
 | **ID_Mover_Parametro_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Mover_Parametro_Versao). ID_Mover_Parametro é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **Codigo_Parametro** | *código (até 60) --- identidade* | O código do parâmetro (Anexo A). |
-| **Segmento_Empresa** | *enumeração {automoveis_comerciais_leves, caminhoes_onibus, autopecas_sistemas}, opcional --- identidade* | Vazio quando o valor vale para todos; preenchido no dispêndio mínimo por segmento. |
+| **Segmento_Empresa** | *enumeração {automoveis_comerciais_leves, caminhoes_onibus, maquinas_implementos, autopecas_sistemas}, opcional --- identidade* | Vazio quando o valor vale para todos; preenchido no dispêndio mínimo por segmento. |
 | **Ano_Referencia** | *número, opcional --- identidade* | O ano, nos tetos globais anuais de crédito (2024 a 2028). |
 | **Valor_Numerico** | *número* | O valor do parâmetro. |
 | **Unidade** | *enumeração {percentual, pontos_percentuais, reais, meses, anos, dias}* | A unidade de `Valor_Numerico`. |
@@ -21488,6 +21784,7 @@ Revisão 40 (documento 209, seção 5.2; D-N548: Q209-1 a Q209-11): O perfil de 
 | **Regime_Fidelidade_Distribuicao** | *enumeração {nenhum, indice_fidelidade_lei_6729_art_8, distribuicao_exclusiva_contrato_fidelidade}* | Revisão 43 (documento 215, seção 6.3; D-N571): A condição do fabricante que dá a MVA de fidelidade (41/08, cláusula 2ª, § 2º, I, "a" e "b"). |
 | **Papel_Substituto_St** | *enumeração {nao_substituto_subsequentes, fabricante_par_4, designado_convencao_marca_par_5, atacadista_controlado_par_6}* | Revisão 43 (documento 215, seção 6.3; D-N571): Quem retém nas saídas subsequentes de todas as peças, mesmo as excetuadas (cláusula 1ª, §§ 4º a 6º). |
 | **ID_Documento_Autorizacao_Fisco** | *referência (Cad_Documento), opcional* | Revisão 43 (documento 215, seção 6.3; D-N571): A autorização do fisco de destino (41/08, § 4º, II e § 8º; BA, § 21). O ERP guarda e não valida. |
+| **ID_Perfil_Destinatario_St** | *referência (Cad_Classe_Sistema, domínio = perfil_destinatario_st), opcional* | Revisão 104 (documento 378): como o Estado dela trata esta pessoa quando ela compra com ST. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -21500,8 +21797,8 @@ Revisão 40 (documento 209, seção 5.2; D-N548: Q209-1 a Q209-11): O perfil de 
 
 | **Carga** | **Conteúdo** |
 |---|---|
-| Cad_Is_Veiculo_Ajuste (124 linhas) | 62 do Imposto Seletivo (MP 1.399, Anexos II e III) e 62 do IPI (NC 87-13 e 87-14, até 31/12/2026); provisória até a MP 1.399 ser convertida e o contador validar (C256 a C265) |
-| Cad_NCM_Imposto_Seletivo (10 linhas) | Anexos I e V da MP 1.399: veículos (8703 e 8704), aeronaves (8802) e embarcações (8903); os veículos com modo composta_por_versao e a alíquota montada pelo Motor |
+| Cad_Is_Veiculo_Ajuste (124 linhas) | 62 do Imposto Seletivo (Lei 15.588/2026, Anexos II e III; desde 01/03/2027) e 62 do IPI (NC 87-13 e 87-14, até 28/02/2027; revisão 101); provisória até o contador validar (C256 a C265) |
+| Cad_NCM_Imposto_Seletivo (10 linhas) | Anexos I e V da Lei 15.588/2026: veículos (8703 e 8704), aeronaves (8802) e embarcações (8903); os veículos com modo composta_por_versao e a alíquota montada pelo Motor |
 | Cad_Classe_Sistema (domínios e valores) | 5 domínios novos (43 valores: tecnologia_propulsao_veiculo 14, categoria_veiculo_eficiencia 8, tipo_atividade_pd_mover 6, destinacao_autopeca_venda 7 e tipo_perfil_autopecas 8), 4 valores em domínios existentes do documento 206 e os valores do documento 209 (tipo_lista_legal e 4 critérios do Motor) |
 | Cad_Mover_Parametro (34 linhas) | 28 códigos de parâmetros do Mover por segmento e ano; provisória (C269 a C277) |
 | Cad_Lista_Legal_Item (80 + 2 linhas) | 80 linhas do Anexo I do Decreto 12.435 (tipo mover_requisitos_anexo_i) e 2 de pneus (NCM 4011 e 4013, tipo pneus_lei_10485); a lista de autopeças não produzidas **tem carga na revisão 51** (Carga51: 11.456 linhas do Ex-tarifário, provisórias; Q206-10 atendida) e a lista "sem similar nacional" da Res. Gecex 553/2024 (Q236-3), que na **revisão 52** passou à versão da Res. Gecex 822/2025 (7.188 linhas, provisória); as listas do **Decreto 12.955/2026** (Repetro, GNL, Reporto, arts. 196 e 197: 369 linhas) e a tabela de depreciação do Anexo I (208 linhas) têm carga na Carga52 |
@@ -21516,7 +21813,7 @@ Revisão 40 (documento 209, seção 5.2; D-N548: Q209-1 a Q209-11): O perfil de 
 | IS do veículo (documento 204) | A alíquota nasce de Cad_NCM_Imposto_Seletivo (base e fatores) mais os cinco ajustes da ficha do veículo (propulsão, eficiência, potência, desempenho estrutural e reciclabilidade), com piso zero; a nota complementar vale só até 31/12/2027 (B1) |
 | Art. 149 da LC 214 (documento 204) | Benefício de PcD, TEA e táxi: reconhecimento, utilização e conferência da condição; o ERP registra e avisa |
 | Mover e Rota 2030 (documento 206) | O ERP registra o ato, a habilitação, o projeto, o dispêndio e o crédito financeiro; multa das autopeças de 30%; legado do Rota 2030 só para direitos adquiridos; avisa, nunca bloqueia (D-N284) |
-| Autopeças por destinação (documento 209) | A destinação (7 valores) escolhe a alíquota de PIS e Cofins da Lei 10.485 até 31/12/2026, a suspensão do IPI (Lei 9.826, art. 5º) e a inaplicabilidade da ST (Convênio 142, cláusula nona); a partir de 01/01/2027 a destinação não muda o cálculo de CBS e IBS (LC 214, art. 542, XVI) |
+| Autopeças por destinação (documento 209) | A destinação (7 valores) escolhe a alíquota de PIS e Cofins da Lei 10.485 até 28/02/2027 (revisão 101; era 31/12/2026), a suspensão do IPI (Lei 9.826, art. 5º) e a inaplicabilidade da ST (Convênio 142, cláusula nona); a partir de 01/03/2027 a destinação não muda o cálculo de CBS e IBS (LC 214, art. 542, XVI) |
 
 
 54\. Anexo --- Marketplace e plataformas digitais (B7): entidades novas da revisão 41, regras e avisos do Motor e cargas de partida
@@ -21615,7 +21912,7 @@ Revisão 41 (documento 212, seção 5.2; D-N553: Q212-1 a Q212-13): Uma linha po
 |---|---|
 | Cad_Parametro_Legal_Ibs_Cbs (2 linhas) | `prazo_emissao_plataforma_dias` = 30 dias corridos (LC 214, art. 22, § 14; Decreto 12.955, art. 20, § 11) e `percentual_receita_nanoempreendedor_plataforma` = 25 por cento (LC 214, art. 26, § 10; Decreto, art. 25, § 14); provisórias até o contador validar (C287 a C295) |
 | Cad_Parametro_Documentacao (2 linhas) | Documentação dos dois parâmetros, pela regra da Q201-3; o efeito por obrigação (`Cad_Parametro_Efeito_Obrigacao`) fica sem linha porque a informação das operações da plataforma (art. 22, § 5º) ainda não tem obrigação nem leiaute no Projeto |
-| Regras R1 a R12 do Motor (texto) | As 12 regras do Anexo A do documento 212, provisórias, com vigência de 01/01/2027; a gravação em `Cad_Motor_Regra` é do carregador do Motor |
+| Regras R1 a R12 do Motor (texto) | As 12 regras do Anexo A do documento 212, provisórias, com vigência de 01/03/2027 (revisão 101; era 01/01/2027); a gravação em `Cad_Motor_Regra` é do carregador do Motor |
 | Avisos 1 a 13 do Motor (texto) | Os 13 avisos da seção 6 do documento 212, em CSV de leitura |
 
 **Regras que o Motor segue (documento 212, Anexo A)**
@@ -21879,14 +22176,14 @@ Revisão 43 (documento 215, seção 6.2; D-N571: Q215-1 a Q215-4): A regra de ST
 | **Prioridade_Aplicacao** | *número* | Quando o item está na lista de dois acordos da mesma UF (MA, itens 1 a 98 em 41/08 e 97/10), vale a regra de menor número. Padrão 1. |
 | **Alcance_Operacao** | *enumeração {interestadual, interna, ambas}* | As operações a que a regra vale. O 41/08 estende à operação interna (cláusula 5ª); o PI, a MG e o MA distinguem prazo e lista. |
 | **ID_Metodo_Calculo** | *referência (Cad_Classe_Sistema, domínio = metodo_calculo_st_uf)* | Como a UF calcula: `mva_do_protocolo`, `mva_da_legislacao_uf`, `iva_st_divulgado_pela_uf` (SP até 30/09/2026), `aliquota_fixa_sobre_documento_entrada` (AL) e `percentual_na_antecipacao_entrada` (nenhuma UF conhecida hoje; ver Q215-6). Domínio aberto. |
-| **Definicao_Alq_Intra** | *enumeração {interna_ou_carga_efetiva_menor, praticada_pelo_substituto_no_destino, prevista_para_operacao_substituida}* | O que é a ALQ intra da fórmula: o 41/08 e a BA usam a primeira, o 97/10 a segunda e o 129/10 a terceira. A alíquota vem de `Cad_Aliquota` (ICMS, UF de destino). |
+| **Definicao_Alq_Intra** | *enumeração {interna_ou_carga_efetiva_menor, praticada_pelo_substituto_no_destino, prevista_para_operacao_substituida}* | O que é a ALQ intra da fórmula: o 41/08 e a BA usam a primeira, o 97/10 a segunda e o 129/10 a terceira. A alíquota vem de `Cad_Aliquota` (ICMS, UF de destino). **Revisão 104 (documento 378): ** os textos de hoje do 41/08 e do 97/10 são **iguais** nesse ponto (cláusula 2ª, § 1º, III): os dois usam `interna_ou_carga_efetiva_menor`. |
 | **Usa_Mva_Original_Se_Alq_Intra_Menor** | *booleano* | A ALQ intra menor que a ALQ inter leva à MVA original (41/08, cláusula 2ª, § 7º; BA, art. 289, § 15). Padrão verdadeiro. |
 | **Remetente_Simples_Usa** | *enumeração {mva_ajustada, mva_original, nao_aplica_ajuste}* | O que a UF manda usar quando o remetente é do Simples Nacional: a BA usa a MVA original (art. 295, § 3º); MG não aplica o ajuste a microempresa e EPP (art. 20, § 6º do Anexo VII). Padrão `mva_ajustada`. |
-| **Exige_Autorizacao_Fisco_Destino** | *booleano* | A UF exige a autorização prévia para a MVA de fidelidade (41/08, cláusula 2ª, § 8º; BA, art. 289, § 21: autorização do titular da inspetoria do domicílio fiscal do destinatário). Padrão falso. |
+| **Exige_Autorizacao_Fisco_Destino** | *booleano* | A UF exige a autorização prévia para a MVA de fidelidade (41/08, cláusula 2ª, § 8º; BA, art. 289, § 21: autorização do titular da inspetoria do domicílio fiscal do destinatário). Padrão falso. Revisão 104 (documento 378): só para máquina agrícola ou rodoviária (cláusula 2ª, § 2º, I, "b"). Para veículo, o protocolo não prevê autorização. |
 | **Adicional_Fundo_Percentual** | *número, opcional* | O adicional de fundo (FECOEP ou FECP) que a UF soma ao imposto da ST nesta regra, quando a própria regra o fixa (AL: 1% no credenciamento). Vazio quando o fundo vem de `Cad_Aliquota`. |
 | **Fonte_Publicacao** | *enumeração {regulamento, anexo_do_regulamento, portaria, portal_sefaz, protocolo}* | Onde a UF publica o que muda: BA no portal (art. 289, § 16); MT, o PMPF e a MVA por portaria; SP, a lista por portaria da CAT. |
 | **Referencia_Publicacao** | *texto, opcional* | O ato, a portaria ou o endereço da publicação, para o contador conferir. |
-| **Observacao_Regra** | *texto, opcional* | O que a UF faz e não cabe em campo (por exemplo, o adicional de 5,39% do credenciamento de AL). Quem preenche ganha o aviso 17. |
+| **Observacao_Regra** | *texto, opcional* | O que a UF faz e não cabe em campo (por exemplo, o adicional de 5,39% do credenciamento de AL). Quem preenche ganha o aviso 17. Revisão 104 (documento 378): o adicional de Alagoas passa a `Cad_Icms_St_Uf_Adicional_Condicao` e é calculado. |
 | **Fundamento_Legal** | *texto* | O artigo e o ato da UF ou do acordo que fixam a regra. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar. |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação do contador (área validacao_dado_legal). |
@@ -21906,6 +22203,7 @@ Revisão 43 (documento 215, seção 6.2; D-N571: Q215-1 a Q215-4): O percentual 
 | **ID_Icms_St_Uf_Mva_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Icms_St_Uf_Mva_Versao). ID_Icms_St_Uf_Mva é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Icms_St_Acordo_Regra** | *referência (Cad_Icms_St_Acordo_Regra) --- identidade* | A regra da UF e do acordo a que o percentual pertence. |
 | **ID_Perfil_Remetente_St** | *referência (Cad_Classe_Sistema, domínio = perfil_remetente_st) --- identidade* | O perfil do remetente: `fabricante_indice_fidelidade`, `distribuicao_exclusiva_contrato`, `atacadista_controlado` e `demais`. Domínio aberto: MG (art. 71) trata a montadora com contrato de fidelidade à parte. |
+| **ID_Perfil_Destinatario_St** | *referência (Cad_Classe_Sistema, domínio = perfil_destinatario_st), opcional --- identidade* | Revisão 104 (documento 378): o perfil de **quem compra**, quando o Estado o usa. Vazio: vale para qualquer comprador. Mato Grosso: Portaria SEFAZ 195/2019. |
 | **ID_Cest** | *referência (Cad_Cest), opcional --- identidade* | O CEST a que o percentual vale; vazio quando vale para toda a lista da regra. Existe porque a lista de uma UF pode trazer percentual por item. |
 | **Tipo_Percentual** | *enumeração {mva_st, iva_st, antecipacao_entrada} --- identidade* | O que o número é: a MVA do protocolo ou da UF, o IVA-ST (SP) ou o percentual de antecipação na entrada (nenhuma UF conhecida hoje; Q215-6). |
 | **Aliquota_Interestadual_Percentual** | *número, opcional --- identidade* | A alíquota interestadual (4, 7 ou 12) quando a UF publica o percentual já ajustado por alíquota (PB, RJ, PI, MA e MG, art. 71); vazio na linha do percentual original. |
@@ -21953,7 +22251,7 @@ Revisão 43 (documento 215, seção 6.2; D-N571: Q215-1 a Q215-4): O prazo, a gu
 | **ID_Icms_St_Uf_Recolhimento** | *identificador* | --- |
 | **ID_Icms_St_Uf_Recolhimento_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Icms_St_Uf_Recolhimento_Versao). ID_Icms_St_Uf_Recolhimento é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Icms_St_Acordo_Regra** | *referência (Cad_Icms_St_Acordo_Regra) --- identidade* | A regra da UF e do acordo. |
-| **Tipo_Operacao** | *enumeração {interestadual_saida, interna_saida, entrada_antecipacao, importacao, ativo_consumo_diferencial, estoque_na_entrada_no_regime} --- identidade* | A operação a que o prazo vale: PI tem prazo diferente para a interna; AL, para a importação; DF e AP, para o estoque na entrada no regime. |
+| **Tipo_Operacao** | *enumeração {interestadual_saida, interna_saida, entrada_antecipacao, importacao, ativo_consumo_diferencial, estoque_na_entrada_no_regime, estoque_na_saida_do_regime} --- identidade* | A operação a que o prazo vale: PI tem prazo diferente para a interna; AL, para a importação; DF e AP, para o estoque na entrada no regime. |
 | **Regra_Prazo** | *enumeração {dia_do_mes_seguinte, periodo_apuracao_da_entrada, dias_apos_desembaraco, regra_geral_da_uf}* | Como o prazo se conta: no dia tal do mês seguinte (protocolo, MG, AP), no período de apuração da entrada (SP, em uma das redações), depois do desembaraço (AL) ou pela regra geral da UF. |
 | **Dia_Numero** | *número, opcional* | O dia (9 ou 15) ou o número de dias. |
 | **Guia** | *enumeração {gnre, dae, gare, outra}* | A guia: a GNRE nas operações interestaduais; DAE, GARE ou outra na interna e na entrada. |
@@ -22027,7 +22325,7 @@ Revisão 43 (documento 215, seção 6.2; D-N571: Q215-1 a Q215-4): A memória do
 | **ID_Item_Saida** | *referência (Mov_Nota_Fiscal_Saida_Item)* | O item de saída. 1:1: um item tem uma memória de ST. |
 | **ID_Icms_St_Acordo_Regra** | *referência (Cad_Icms_St_Acordo_Regra), opcional* | A regra da UF que valeu. Vazio quando o item não está sob regra carregada (aviso 1). |
 | **ID_Estado_Destino** | *referência (Cad_Estado)* | A UF de destino do imposto retido. |
-| **Tipo_Operacao** | *enumeração {interestadual_saida, interna_saida, entrada_antecipacao, importacao, ativo_consumo_diferencial, estoque_na_entrada_no_regime}* | A operação, que escolhe o prazo e a guia em `Cad_Icms_St_Uf_Recolhimento`. |
+| **Tipo_Operacao** | *enumeração {interestadual_saida, interna_saida, entrada_antecipacao, importacao, ativo_consumo_diferencial, estoque_na_entrada_no_regime, estoque_na_saida_do_regime}* | A operação, que escolhe o prazo e a guia em `Cad_Icms_St_Uf_Recolhimento`. |
 | **ID_Metodo_Calculo** | *referência (Cad_Classe_Sistema, domínio = metodo_calculo_st_uf), opcional* | O método da regra, copiado para a memória (a regra pode mudar depois). |
 | **Criterio_Base_Aplicado** | *enumeração {preco_maximo_orgao_publico, pmpf, preco_sugerido_fabricante, preco_praticado_com_encargos_e_mva, valor_documento_entrada, preco_efetivo_ativo_consumo, valor_operacao_mais_diferencial}, opcional* | O critério de `Cad_Icms_St_Uf_Base_Criterio` que formou a base. |
 | **Valor_Preco_Referencia** | *número, opcional* | O preço máximo, o PMPF ou o sugerido, quando o critério é um deles. |
@@ -22035,6 +22333,7 @@ Revisão 43 (documento 215, seção 6.2; D-N571: Q215-1 a Q215-4): A memória do
 | **Valor_Preco_Remetente_Com_Encargos** | *número, opcional* | O preço do remetente com frete, seguro, impostos e encargos, nos critérios que o usam. |
 | **ID_Icms_St_Uf_Mva** | *referência (Cad_Icms_St_Uf_Mva), opcional* | A linha de percentual que valeu. Vazia quando o método não usa percentual ou quando não há carga (aviso 3). |
 | **ID_Perfil_Remetente_St** | *referência (Cad_Classe_Sistema, domínio = perfil_remetente_st), opcional* | O perfil do remetente que escolheu a linha. |
+| **ID_Perfil_Destinatario_St** | *referência (Cad_Classe_Sistema, domínio = perfil_destinatario_st), opcional* | Revisão 104 (documento 378): o perfil de quem compra que escolheu a linha. |
 | **Mva_Original** | *número, opcional* | O percentual original usado, em percentual. |
 | **Aliquota_Interestadual** | *número, opcional* | A ALQ inter da operação. |
 | **Aliquota_Interna_Ou_Carga_Efetiva** | *número* | A ALQ intra, conforme `Definicao_Alq_Intra` da regra. Vale também para o imposto sobre a base. |
@@ -22064,15 +22363,15 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A ficha do pr
 | **ID_Is_Produto_Ficha** | *identificador* | --- |
 | **ID_Is_Produto_Ficha_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Is_Produto_Ficha_Versao). ID_Is_Produto_Ficha é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico) --- identidade* | O produto da ficha. Vale para qualquer produto cuja NCM tenha linha vigente em `Cad_NCM_Imposto_Seletivo`, de qualquer grupo: a ficha não é exclusiva de bebida e fumígeno. |
-| **Teor_Alcoolico_Percentual** | *número, opcional* | Teor alcoólico em % v/v a 20 °C (MP 1.399, art. 6º, § 1º, IV). Obrigatório nas bebidas alcoólicas: escolhe a linha (acima de 14%, abaixo de 8%) e calcula o litro de álcool. |
+| **Teor_Alcoolico_Percentual** | *número, opcional* | Teor alcoólico em % v/v a 20 °C (Lei 15.588/2026, art. 22, § 1º, IV). Obrigatório nas bebidas alcoólicas: escolhe a linha (acima de 14%, abaixo de 8%) e calcula o litro de álcool. |
 | **Volume_Liquido_Litros** | *número, opcional* | Volume líquido da embalagem primária, em litros. |
 | **Litros_Alcool_Puro_Por_Embalagem** | *número, opcional* | Teor × volume ÷ 100. A LC 214, art. 422, § 1º, II, manda a alíquota específica considerar o produto do teor alcoólico pelo volume. Calculado e gravado. |
 | **Unidades_Por_Embalagem** | *número, opcional* | Unidades da embalagem primária. No cigarro, 20 é a vintena (o maço); a alíquota específica é por vintena. |
 | **ID_Condicao_Produto_Is** | *referência (Cad_Classe_Sistema, domínio = condicao_produto_is), opcional* | A condição do produto: vinho da madeira, do porto ou de xerez; aguardente de cana de melaço ou não; bebida refrescante; cigarro feito à mão. O Ex da Tipi do item (`ID_Ex_Tipi`) é que escolhe a linha da NCM; a condição serve de conferência (aviso 4). Domínio aberto. |
 | **Embalagem_Primaria** | *booleano* | Verdadeiro se a unidade vendida é a embalagem em contato direto com o produto e destinada ao consumidor final (LC 214, art. 409, § 2º). Falso gera o aviso 5. |
-| **Preco_Venda_Varejo_Tabelado** | *número, opcional* | Preço de venda a varejo tabelado do fumígeno, base do valor de referência de 15% (MP 1.399, art. 6º, I, a). Vazio quando não há preço tabelado. |
+| **Preco_Venda_Varejo_Tabelado** | *número, opcional* | Preço de venda a varejo tabelado do fumígeno, base do valor de referência de 15% (Lei 15.588/2026, art. 22, I, a). Vazio quando não há preço tabelado. |
 | **Data_Preco_Varejo** | *data, opcional* | A data do preço tabelado. |
-| **Fonte_Preco_Varejo** | *texto, opcional* | O ato ou a lista que tabela o preço (por exemplo, o preço mínimo de venda de cigarros do art. 220-A do Decreto 7.212, que o art. 17 da MP mantém). |
+| **Fonte_Preco_Varejo** | *texto, opcional* | O ato ou a lista que tabela o preço (por exemplo, o preço mínimo de venda de cigarros do art. 220-A do Decreto 7.212, que o art. 33 da Lei 15.588/2026 mantém). |
 | **Atributos_Complementares** | *texto, opcional* | Atributos que uma lei futura venha a exigir de qualquer NCM (por exemplo, teor de açúcar de bebida), em pares nome=valor, até que viram campo próprio. O Motor ignora; o aviso 17 lembra de propor o campo. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A ficha nasce provisória até o responsável fiscal validar. |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação. |
@@ -22093,14 +22392,14 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A metodologia
 | **ID_Grupo_Produto_Is** | *referência (Cad_Classe_Sistema, domínio = grupo_produto_is) --- identidade* | O grupo do art. 409, § 1º, ou o grupo que lei futura acrescentar ao domínio aberto (fumígenos, bens minerais, e qualquer outro quando o ato do art. 414, § 2º, os alcançar). |
 | **ID_Hipotese_Fato_Gerador_Is** | *referência (Cad_Classe_Sistema, domínio = hipotese_fato_gerador_is) --- identidade* | A hipótese do art. 412 a que a regra vale: comercialização, importação, extração, transferência não onerosa, consumo pelo fabricante. |
 | **ID_Metodologia_Valor_Referencia** | *referência (Cad_Classe_Sistema, domínio = metodologia_valor_referencia_is) --- identidade* | A metodologia: percentual do preço de varejo, valor líquido da primeira operação, cotação ou índice de bolsa ou agência, valor de mercado, valor informado. Domínio aberto. |
-| **Condicao_Preco_Tabelado** | *enumeração {com_preco_tabelado, sem_preco_tabelado, indiferente} --- identidade* | Se o produto tem preço de venda tabelado no varejo (MP 1.399, art. 6º, I, a) ou não (alínea b). |
-| **Percentual_Sobre_Base** | *número, opcional* | O percentual aplicado à base da metodologia: 15 sobre o preço de varejo (MP, art. 6º, I, a). |
+| **Condicao_Preco_Tabelado** | *enumeração {com_preco_tabelado, sem_preco_tabelado, indiferente} --- identidade* | Se o produto tem preço de venda tabelado no varejo (Lei 15.588/2026, art. 22, I, a) ou não (alínea b). |
+| **Percentual_Sobre_Base** | *número, opcional* | O percentual aplicado à base da metodologia: 15 sobre o preço de varejo (Lei 15.588/2026, art. 22, I, a). |
 | **ID_Serie_Cotacao** | *referência (Cad_Serie_Cotacao), opcional* | A série de cotação, índice ou preço quando a metodologia é de bolsa ou de agência (LC 214, art. 414, § 2º). |
-| **Exclui_Tributos_Do_Valor** | *booleano* | Verdadeiro quando o valor líquido exclui o ICMS, a CBS e o IBS (MP, art. 6º, I, b). |
-| **Exige_Parte_Nao_Relacionada** | *booleano* | Verdadeiro quando só vale a primeira operação entre partes não relacionadas (LC 214, art. 5º, §§ 2º a 5º, por remissão da MP). |
+| **Exclui_Tributos_Do_Valor** | *booleano* | Verdadeiro quando o valor líquido exclui o ICMS, a CBS e o IBS (Lei 15.588/2026, art. 22, I, b). |
+| **Exige_Parte_Nao_Relacionada** | *booleano* | Verdadeiro quando só vale a primeira operação entre partes não relacionadas (LC 214, art. 5º, §§ 2º a 5º, por remissão da Lei 15.588/2026). |
 | **Base_Importacao_Maior_Valor** | *booleano* | Verdadeiro nos fumígenos importados com alíquota ad valorem: a base é a maior entre o valor de referência e o valor aduaneiro mais o Imposto de Importação (LC 214, art. 434, § 2º-A). |
-| **Ato_Metodologia_Publicado** | *booleano* | Falso enquanto o ato do chefe do Poder Executivo do art. 414, § 2º, não foi publicado: a linha é a regra transitória da MP e vale até 31/12/2027 (art. 6º). |
-| **Fundamento_Legal** | *texto* | MP 1.399/2026, art. 6º, I; LC 214, arts. 414 e 434. |
+| **Ato_Metodologia_Publicado** | *booleano* | Falso enquanto o ato do chefe do Poder Executivo do art. 414, § 2º, não foi publicado: a linha é a regra transitória da Lei 15.588/2026 e vale até 31/12/2027 (art. 22). |
+| **Fundamento_Legal** | *texto* | Lei 15.588/2026, art. 22, I; LC 214, arts. 414 e 434. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar. |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -22109,7 +22408,7 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A metodologia
 
 Cad_Is_Pequeno_Produtor_Faixa
 
-Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A tabela do Anexo VI da MP 1.399: a redução da alíquota ad valorem das bebidas alcoólicas por faixa de volume de álcool do pequeno produtor, e o limite de 250 mil litros.
+Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A tabela do Anexo VI da Lei 15.588/2026: a redução da alíquota ad valorem das bebidas alcoólicas por faixa de volume de álcool do pequeno produtor, e o limite de 250 mil litros.
 
 *Vigência: sim.*
 
@@ -22119,9 +22418,9 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A tabela do A
 | **ID_Is_Pequeno_Produtor_Faixa_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Is_Pequeno_Produtor_Faixa_Versao). ID_Is_Pequeno_Produtor_Faixa é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **Volume_Alcool_Litros_Minimo** | *número --- identidade* | Início da faixa, em litros de álcool, exclusivo (0 na primeira faixa). |
 | **Volume_Alcool_Litros_Maximo** | *número --- identidade* | Fim da faixa, em litros de álcool, inclusive (50.000, 125.000 e 250.000). |
-| **Percentual_Reducao** | *número* | A redução da alíquota ad valorem: 40, 20 ou 10 (MP, Anexo VI). |
-| **Volume_Limite_Pequeno_Produtor** | *número* | O teto do conceito de pequeno produtor: 250.000 litros de álcool (MP, art. 6º, IV). |
-| **Fundamento_Legal** | *texto* | MP 1.399/2026, art. 6º, IV e § 1º, e Anexo VI. |
+| **Percentual_Reducao** | *número* | A redução da alíquota ad valorem: 40, 20 ou 10 (Lei 15.588/2026, Anexo VI). |
+| **Volume_Limite_Pequeno_Produtor** | *número* | O teto do conceito de pequeno produtor: 250.000 litros de álcool (Lei 15.588/2026, art. 22, IV). |
+| **Fundamento_Legal** | *texto* | Lei 15.588/2026, art. 22, IV e § 1º, e Anexo VI. |
 | **Situacao_Dado** | *enumeração {provisorio, validado}* | A carga sai provisória até o contador validar. |
 | **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | A validação. |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -22137,14 +22436,14 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): O volume do a
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Is_Pequeno_Produtor_Volume** | *identificador* | --- |
-| **ID_Empresa** | *referência (Cad_Empresa)* | O contribuinte. O volume soma todos os seus estabelecimentos (MP, art. 6º, § 1º, II, a). |
-| **Ano_Calendario_Base** | *número* | O ano-calendário anterior ao da apuração, que é o que a MP manda considerar. |
-| **ID_Tipo_Pequeno_Produtor** | *referência (Cad_Classe_Sistema, domínio = tipo_pequeno_produtor_is)* | Cervejaria, vinícola, produtor de licores, destilaria, ou associação ou cooperativa (MP, art. 6º, § 1º, III). |
+| **ID_Empresa** | *referência (Cad_Empresa)* | O contribuinte. O volume soma todos os seus estabelecimentos (Lei 15.588/2026, art. 22, § 1º, II, a). |
+| **Ano_Calendario_Base** | *número* | O ano-calendário anterior ao da apuração, que é o que a lei manda considerar. |
+| **ID_Tipo_Pequeno_Produtor** | *referência (Cad_Classe_Sistema, domínio = tipo_pequeno_produtor_is)* | Cervejaria, vinícola, produtor de licores, destilaria, ou associação ou cooperativa (Lei 15.588/2026, art. 22, § 1º, III). |
 | **Associacao_Integrada_So_Por_Pequenos** | *booleano* | Verdadeiro na associação ou cooperativa integrada exclusivamente por pequenos produtores (alínea b do inciso III). |
-| **Criterio_Volume** | *enumeração {fornecimento_art_6_iv, producao_anexo_vi}* | O texto da MP fala em volume de **fornecimento** no art. 6º, IV, e em volume de **produção acumulada** no cabeçalho do Anexo VI. Enquanto a Receita não esclarece (C329), o ERP guarda qual critério foi usado. |
+| **Criterio_Volume** | *enumeração {fornecimento_art_6_iv, producao_anexo_vi}* | O texto da lei fala em volume de **fornecimento** no art. 22, IV, e em volume de **produção acumulada** no cabeçalho do Anexo VI. Enquanto a Receita não esclarece (C329), o ERP guarda qual critério foi usado. |
 | **Volume_Proprio_Litros** | *número* | Litros de bebida fornecidos (ou produzidos, conforme o critério) pelos estabelecimentos do contribuinte no ano-calendário anterior. |
 | **Volume_Partes_Relacionadas_Litros** | *número* | Litros fornecidos pelas partes relacionadas (LC 214, art. 5º, §§ 2º a 5º). |
-| **Volume_Total_Litros_Alcool** | *número* | Soma, em litros de álcool, do produto do teor alcoólico pelo volume de cada bebida (MP, art. 6º, § 1º, I). Calculado pelas fichas. |
+| **Volume_Total_Litros_Alcool** | *número* | Soma, em litros de álcool, do produto do teor alcoólico pelo volume de cada bebida (Lei 15.588/2026, art. 22, § 1º, I). Calculado pelas fichas. |
 | **Enquadra_Pequeno_Produtor** | *booleano* | Verdadeiro quando o volume total de álcool é inferior a 250.000 litros (alínea a do inciso III). |
 | **ID_Is_Pequeno_Produtor_Faixa** | *referência (Cad_Is_Pequeno_Produtor_Faixa), opcional* | A faixa do Anexo VI que vale para o volume. Vazio quando não enquadra. |
 | **Percentual_Reducao_Aplicado** | *número* | A redução da faixa, copiada para o cálculo. Zero quando não enquadra. |
@@ -22177,15 +22476,15 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A memória do
 | **Exclusao_Icms_Iss_Ate_2032** | *número, opcional* | O ICMS e o ISS que não integram a base até 31/12/2032 (LC 214, art. 417, § 4º). |
 | **Aliquota_Inicial_Ad_Valorem** | *número, opcional* | A alíquota inicial do Anexo IV, vinda da linha da NCM. |
 | **Fator_Conversao** | *número, opcional* | O fator de conversão do Anexo IV (1,00 a 1,25), vindo da linha da NCM. |
-| **Fator_Ajuste_Importacao** | *número, opcional* | O fator do art. 8º da MP (1,45 nas bebidas, 1,00 nos fumígenos e nos demais), cumulativo com o de conversão. Vazio fora da importação. |
+| **Fator_Ajuste_Importacao** | *número, opcional* | O fator do art. 24 da Lei 15.588/2026 (1,45 nas bebidas, 1,00 nos fumígenos e nos demais), cumulativo com o de conversão. Vazio fora da importação. |
 | **Aliquota_Final_Ad_Valorem** | *número, opcional* | Inicial × conversão × ajuste, com o arredondamento do parâmetro da empresa. |
 | **Reducao_Pequeno_Produtor_Percentual** | *número, opcional* | A redução do Anexo VI aplicada à alíquota ad valorem da bebida alcoólica. |
-| **Valor_Especifico_Unitario** | *número, opcional* | O valor específico por unidade, já atualizado pelo IPCA (R$ 3,50 por vintena; zero nas bebidas até 31/12/2027). |
+| **Valor_Especifico_Unitario** | *número (21,10), opcional* | O valor específico por unidade, já atualizado pelo IPCA (R$ 3,50 por vintena; zero nas bebidas até 31/12/2027). Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Valor_Ad_Valorem** | *número* | Base × alíquota final, depois da redução. |
 | **Valor_Especifico** | *número* | Quantidade × valor específico unitário. |
 | **Valor_Is_Apurado** | *número* | Soma das duas partes. É o valor gravado em `Mov_Apuracao_Tributo_Item`. |
 | **Hipotese_Excecao** | *enumeração {nenhuma, aliquota_zero_especifica_transitoria, aliquota_zero_mineral_transitoria, aliquota_zero_gas_natural, suspensao_regime_aduaneiro, suspensao_loja_franca, aliquota_zero_ou_reducao_por_lei_futura, nao_incide_exportacao, nao_incide_energia_telecom, nao_incide_aliquota_reduzida_ec_132}* | Quando diferente de `nenhuma`, o valor ou parte dele é zero, ou o imposto não incide, e o item guarda o motivo. |
-| **Fator_Reduzido_Por_Decreto** | *booleano* | Verdadeiro se o fator usado é o reduzido por decreto (MP, art. 3º, § 3º, e art. 8º, § 3º). O aviso 12 lembra que a redução só vale depois do art. 156-A, § 9º, da Constituição. |
+| **Fator_Reduzido_Por_Decreto** | *booleano* | Verdadeiro se o fator usado é o reduzido por decreto (Lei 15.588/2026, art. 19, § 3º, e art. 24, § 3º). O aviso 12 lembra que a redução só vale depois do art. 156-A, § 9º, da Constituição. |
 | **Dados_Provisorios** | *booleano* | Verdadeiro se alguma linha usada está `provisorio`: o relatório avisa. |
 | **Memoria_Calculo** | *texto* | O texto da conta, para auditoria. |
 
@@ -22230,7 +22529,7 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A receita pr�
 | **Valor_Premiacoes_Pagas** | *número* | As premiações pagas, que saem da base e não sofrem incidência (art. 245, I e parágrafo único). |
 | **Valor_Destinacoes_Obrigatorias** | *número* | As destinações obrigatórias por lei a órgão ou fundo público e a outros beneficiários (art. 245, II). |
 | **Valor_Receita_Propria** | *número* | Arrecadação menos premiações e destinações. Calculado e gravado. |
-| **Aliquota_Is_Percentual** | *número* | A alíquota do Imposto Seletivo: 0,5% (MP, art. 7º). |
+| **Aliquota_Is_Percentual** | *número* | A alíquota do Imposto Seletivo: 0,5% (Lei 15.588/2026, art. 23). |
 | **Valor_Is_Apurado** | *número* | Receita própria × alíquota. |
 | **Local_Aposta_Informado** | *booleano* | Verdadeiro quando o local da aposta consta da obrigação acessória (art. 248). |
 | **Prestado_A_Residente_Exterior** | *booleano* | Verdadeiro quando o serviço virtual foi prestado a residente no exterior: exportado e imune ao IBS e à CBS (art. 250), a conferir quanto ao IS (C328). |
@@ -22244,10 +22543,10 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A receita pr�
 |---|---|
 | Cad_Classe_Sistema (9 domínios novos, 46 valores) | Documento 215: acordo_st_icms 4, metodo_calculo_st_uf 5, perfil_remetente_st 4 e hipotese_nao_aplicacao_st 9; documento 216: condicao_produto_is 5, metodologia_valor_referencia_is 5, tipo_pequeno_produtor_is 5, destinacao_gas_natural_is 3 e modalidade_prognostico_is 6; todos abertos e provisórios |
 | Cad_Classe_Sistema (6 valores novos em tipo_regime_icms) | Documento 215: credenciamento_substituto_atacadista_pecas (AL), dispensa_st_autopecas_regime_especial (MG) e quatro acessórios de obrigação do MS; provisórios |
-| Cad_NCM_Imposto_Seletivo (25 linhas) | Documento 216, Anexo B: 21 do Anexo IV da MP 1.399 (bebidas e fumígenos) e 4 de bens minerais; vigência de 02/02/2027 a 31/12/2027, sem linha para 2028; provisórias (C324 a C334) |
-| Cad_Is_Pequeno_Produtor_Faixa (3 linhas) | Anexo VI da MP 1.399: 40%, 20% e 10%, limite de 250.000 litros de álcool; provisórias |
+| Cad_NCM_Imposto_Seletivo (25 linhas) | Documento 216, Anexo B: 21 do Anexo IV da Lei 15.588/2026 (bebidas e fumígenos) e 4 de bens minerais; vigência de 01/03/2027 (revisão 101; era 02/02/2027) a 31/12/2027, sem linha para 2028; provisórias (C324 a C334) |
+| Cad_Is_Pequeno_Produtor_Faixa (3 linhas) | Anexo VI da Lei 15.588/2026: 40%, 20% e 10%, limite de 250.000 litros de álcool; provisórias |
 | Cad_Is_Valor_Referencia_Regra (4 linhas) | Valor de referência dos fumígenos (15% do preço de varejo; valor líquido da primeira operação) e dos minerais (valor informado); transitórias até 31/12/2027 |
-| Prognósticos | A alíquota de 0,5% (MP 1.399, art. 7º) fica em `Mov_Prognostico_Receita_Periodo.Aliquota_Is_Percentual`; sem linha de cadastro |
+| Prognósticos | A alíquota de 0,5% (Lei 15.588/2026, art. 23) fica em `Mov_Prognostico_Receita_Periodo.Aliquota_Is_Percentual`; sem linha de cadastro |
 | Cad_Motor_Regra (texto: 18 do documento 215 e 17 do documento 216) | Em CSV de leitura; a gravação em `Cad_Motor_Regra` é do carregador do Motor |
 | Avisos do Motor (texto: 18 do documento 215 e 18 do documento 216) | Em CSV de leitura |
 | Sem carga de UF (documento 215) | Percentuais, listas, prazos e critérios de base por UF ficam fora; o Anexo B do documento 215 é só referência (D-N569, Q215-3) |
@@ -22305,18 +22604,18 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A receita pr�
 | R1 | O item tem NCM com linha vigente em `Cad_NCM_Imposto_Seletivo` na data do fato gerador, **de qualquer grupo** | O IS incide. O Ex vence o código, e o código mais longo vence o mais curto. Sem linha, o IS não incide. O Motor não tem lista fixa de grupos nem de NCM | LC 214, art. 409; Anexo XVII; regra de Alberto, 12/11/2026 | sem fim fixado |
 | R2 | O item tem grupo e operação | A linha de `Cad_Is_Hipotese_Base` com grupo vale sobre a linha padrão e dá contribuinte e base | LC 214, arts. 412, 414 e 424 | sem fim fixado |
 | R3 | A base é o valor de venda | Valor da operação menos descontos incondicionais, CBS, IBS e o próprio IS; até 31/12/2032, menos também o ICMS e o ISS | LC 214, art. 417 | ICMS e ISS até 31/12/2032 |
-| R4 | A base é o valor de referência e a regra exige | Aplica `Percentual_Sobre_Base` ao preço de varejo tabelado (15%), ou usa o valor líquido da primeira operação entre partes não relacionadas | MP 1.399, art. 6º, I | até 31/12/2027 |
-| R5 | A linha é de modo fixo | Alíquota ad valorem = `Aliquota_Ad_Valorem` (a coluna Final). Na importação: inicial × conversão × ajuste, com o arredondamento do parâmetro (C256) | MP, arts. 3º e 8º; Anexo IV | conforme a linha |
-| R6 | Bebida alcoólica de pequeno produtor | Redução da faixa do Anexo VI sobre a alíquota ad valorem, só com volume do ano anterior abaixo de 250.000 litros de álcool | MP, art. 6º, IV, e Anexo VI | até 31/12/2027 |
-| R7 | A linha tem valor específico | IS específico = quantidade (litros de álcool puro ou vintenas, com a bonificação) × valor unitário atualizado pelo IPCA; zero nas bebidas e nos fumígenos (exceto cigarro e cigarrilha) até 31/12/2027 | LC 214, arts. 417, § 3º, 422 e 436; MP, art. 6º, II | até 31/12/2027 (zero) |
-| R8 | A linha é mista (cigarro) | IS = parte ad valorem + parte específica | LC 214, art. 422, § 1º; MP, Anexo IV | conforme a linha |
-| R9 | Bem mineral extraído | Alíquota zero em 2027; depois, o teto de 0,25% da linha; base = valor de referência | MP, art. 6º, III, a, 3; LC 214, arts. 414 e 422, § 2º | zero até 31/12/2027 |
+| R4 | A base é o valor de referência e a regra exige | Aplica `Percentual_Sobre_Base` ao preço de varejo tabelado (15%), ou usa o valor líquido da primeira operação entre partes não relacionadas | Lei 15.588/2026, art. 22, I | até 31/12/2027 |
+| R5 | A linha é de modo fixo | Alíquota ad valorem = `Aliquota_Ad_Valorem` (a coluna Final). Na importação: inicial × conversão × ajuste, com o arredondamento do parâmetro (C256) | Lei 15.588/2026, arts. 19 e 24; Anexo IV | conforme a linha |
+| R6 | Bebida alcoólica de pequeno produtor | Redução da faixa do Anexo VI sobre a alíquota ad valorem, só com volume do ano anterior abaixo de 250.000 litros de álcool | Lei 15.588/2026, art. 22, IV, e Anexo VI | até 31/12/2027 |
+| R7 | A linha tem valor específico | IS específico = quantidade (litros de álcool puro ou vintenas, com a bonificação) × valor unitário atualizado pelo IPCA; zero nas bebidas e nos fumígenos (exceto cigarro e cigarrilha) até 31/12/2027 | LC 214, arts. 417, § 3º, 422 e 436; Lei 15.588/2026, art. 22, II | até 31/12/2027 (zero) |
+| R8 | A linha é mista (cigarro) | IS = parte ad valorem + parte específica | LC 214, art. 422, § 1º; Lei 15.588/2026, Anexo IV | conforme a linha |
+| R9 | Bem mineral extraído | Alíquota zero em 2027; depois, o teto de 0,25% da linha; base = valor de referência | Lei 15.588/2026, art. 22, III, a, 3; LC 214, arts. 414 e 422, § 2º | zero até 31/12/2027 |
 | R10 | Gás natural com declaração | Alíquota zero; se o destino efetivo for outro, recolhe pela alíquota do art. 422, § 2º, com multa e juros | LC 214, art. 423 | sem fim fixado |
-| R11 | Concurso de prognóstico | Base = arrecadação menos premiações e destinações obrigatórias; alíquota 0,5% | LC 214, arts. 245 e 414, V; MP, art. 7º | conforme a MP |
+| R11 | Concurso de prognóstico | Base = arrecadação menos premiações e destinações obrigatórias; alíquota 0,5% | LC 214, arts. 245 e 414, V; Lei 15.588/2026, art. 23 | conforme a lei |
 | R12 | Operação com energia, telecomunicações ou bem com alíquota reduzida pela EC 132, ou exportação | O IS não incide; o item grava o motivo | LC 214, arts. 413, 426 e 427 | sem fim fixado |
-| R13 | Importação | Base = valor aduaneiro + II (fumígeno: a maior com o valor de referência); fator de ajuste cumulativo; pago no registro da declaração; suspensão em regime aduaneiro e loja franca | LC 214, art. 434; MP, art. 8º | conforme a MP |
-| R14 | Fator reduzido por decreto | Mínimo 1,00 e só depois do art. 156-A, § 9º, da Constituição | MP, art. 3º, §§ 3º, 6º e 7º; art. 8º, § 3º | sem fim fixado |
-| R15 | Há IS apurado no mês | Apuração mensal consolidando os estabelecimentos; pagamento, *split payment*, abatimento de devolução e compensação | LC 214, arts. 418 e 430 a 433; MP, art. 14 | sem fim fixado |
+| R13 | Importação | Base = valor aduaneiro + II (fumígeno: a maior com o valor de referência); fator de ajuste cumulativo; pago no registro da declaração; suspensão em regime aduaneiro e loja franca | LC 214, art. 434; Lei 15.588/2026, art. 24 | conforme a lei |
+| R14 | Fator reduzido por decreto | Mínimo 1,00 e só depois do art. 156-A, § 9º, da Constituição | Lei 15.588/2026, art. 19, §§ 3º, 6º e 7º; art. 24, § 3º | sem fim fixado |
+| R15 | Há IS apurado no mês | Apuração mensal consolidando os estabelecimentos; pagamento, *split payment*, abatimento de devolução e compensação | LC 214, arts. 418 e 430 a 433; Lei 15.588/2026, art. 30 | sem fim fixado |
 | R16 | O valor específico venceu um ano | Atualiza pelo IPCA, em nova versão da linha | LC 214, art. 436 | anual |
 | R17 | A linha tem `Exige_Ficha_Produto` | O Motor lê a ficha vigente; sem ficha, calcula com o que tem e avisa | Regra de Alberto, 12/11/2026 | sem fim fixado |
 
@@ -22330,12 +22629,12 @@ Revisão 43 (documento 216, seção 6.2; D-N575: Q216-1 a Q216-6): A receita pr�
 | 4 | Ficha contradiz o Ex da Tipi | O teor ou a condição da ficha está fora da faixa da linha que o Ex escolheu (por exemplo, Ex "mais de 14%" com 12%) |
 | 5 | Fora da embalagem primária | `Embalagem_Primaria` falso em bebida alcoólica ou fumígeno: o IS só incide na embalagem primária (art. 409, § 2º) |
 | 6 | Valor de referência não informado | A base é o valor de referência, não há regra aplicável (sem preço tabelado ou primeira operação) e `Valor_Referencia_Informado` está vazio |
-| 7 | Regra transitória do valor de referência | `Ato_Metodologia_Publicado` falso: vale a regra do art. 6º da MP até 31/12/2027 |
-| 8 | Específica zerada pela MP | Bebida ou fumígeno (exceto cigarro e cigarrilha) com específica em zero por força do art. 6º, II |
+| 7 | Regra transitória do valor de referência | `Ato_Metodologia_Publicado` falso: vale a regra do art. 22 da Lei 15.588/2026 até 31/12/2027 |
+| 8 | Específica zerada pela lei | Bebida ou fumígeno (exceto cigarro e cigarrilha) com específica em zero por força do art. 22, II, da Lei 15.588/2026 |
 | 9 | Mineral com alíquota zero transitória | Bem mineral em 2027: alíquota zero; a partir de 2028 depende da lei ordinária e o teto é 0,25% |
 | 10 | Pequeno produtor sem volume do ano anterior | Bebida alcoólica sem `Mov_Is_Pequeno_Produtor_Volume`: o Motor não aplicou a redução |
 | 11 | Critério do volume | O volume foi calculado por `fornecimento_art_6_iv` e o Anexo VI fala em produção (C329) |
-| 12 | Fator reduzido por decreto | `Fator_Reduzido_Por_Decreto` verdadeiro: a redução só vale depois do art. 156-A, § 9º, da Constituição (MP, art. 3º, § 6º) |
+| 12 | Fator reduzido por decreto | `Fator_Reduzido_Por_Decreto` verdadeiro: a redução só vale depois do art. 156-A, § 9º, da Constituição (Lei 15.588/2026, art. 19, § 6º) |
 | 13 | Importação com fator de ajuste | O Motor multiplicou conversão e ajuste (1,45 nas bebidas) ou usou 1,00 por ser fumígeno de base "a maior" |
 | 14 | Gás natural sem declaração | NCM 2711.11.00 ou 2711.21.00 com alíquota zero e sem `Mov_Is_Gas_Natural_Declaracao` |
 | 15 | Destino diverso do gás natural | A declaração tem `Data_Constatacao_Destino_Diverso`: recolher com a alíquota do art. 422, § 2º, multa e juros |
@@ -22585,10 +22884,11 @@ Revisão 44 (documento 218, seção 8.1; D-N581: Q218-1 a Q218-17): O 1391 detal
 | A21 | Dado do Bloco 1 em filial sem habilitação | Existe cadastro, leitura ou C171, mas a filial não tem o módulo ligado; nada sai no arquivo. |
 | A22 | Variação do estoque acima do limite | **Por produto e por dia fechado**, com `Limite_Variacao_Percentual` preenchido: o saldo líquido (estoque físico de fechamento menos escritural, somados os tanques do produto, o campo 8 do Anexo da 884) passa do percentual do estoque físico de fechamento, ou passa sem texto em `Observacao` de algum tanque do produto no dia (seção 14.5). Com a Q218-18 aprovada, o texto do aviso cita a Solução de Consulta Cosit 223/2023 (seção 14.8). |
 | A23 | Habilitação sem a autorização ANP correspondente | `efd_combustivel_lmc_1300` ligado em filial sem autorização vigente de `posto_revendedor`; `efd_combustivel_c165` ligado em filial com autorização de posto ou sem autorização de distribuidor, refinaria ou revendedora; `efd_combustivel_lmc_1300` ligado em filial só com autorização de distribuidor (seção 14.4). |
-| A24 | Posto vende combustível a outro revendedor | Item de saída com código da ANP, emitido por filial com autorização de `posto_revendedor`, para participante com autorização vigente de `posto_revendedor`. A cartilha da ANP veda, "ainda que o outro estabelecimento pertença à mesma pessoa jurídica" (C354). |
-| A25 | Entrada de combustível de emitente sem autorização de fornecedor | Nota de entrada de combustível em filial de posto, cujo emitente não tem autorização vigente de `distribuidor`, `comercializador_etanol`, `produtor_biocombustiveis` ou `transportador_revendedor_retalhista`. A lista é **leitura minha** (C350). |
+| A24 | Posto vende combustível a outro revendedor | Item de saída com código da ANP, emitido por filial com autorização de `posto_revendedor`, para participante com autorização vigente de `posto_revendedor`. A cartilha da ANP veda, "ainda que o outro estabelecimento pertença à mesma pessoa jurídica" (C354). **Revisão 104:** a exceção é a **sucessão**, em que quem compra o posto registra o estoque (Resolução ANP 948/2023, art. 23, § 1º). |
+| A25 | Entrada de combustível de emitente sem autorização de fornecedor | Nota de entrada de combustível em filial de posto, cujo emitente não tem autorização vigente de `distribuidor`, `comercializador_etanol`, `produtor_biocombustiveis` ou `transportador_revendedor_retalhista`. **Revisão 104 (Resolução ANP 948/2023, art. 16):** o distribuidor vende tudo; o produtor, o fornecedor de etanol e o TRR vendem ao posto **só etanol hidratado**. O aviso olha o produto. |
 | A26 | Venda de combustível sem bico | Item de saída com código da ANP, de filial habilitada ao 1300, sem `Combustivel_Numero_Bico`, em qualquer modelo (NFC-e, cupom ou NF-e). Sem bico, o item não entra na leitura sugerida. |
 | A27 | Tanque de combustível sem bico ligado | Tanque em uso, com produto de código da ANP e sem `Cad_Lmc_Bico` vigente. A cartilha da ANP proíbe tanque não interligado a bomba, salvo óleo usado, desativação protocolada e cisterna de água de chuva; o Guia manda informá-lo com número de bico a partir de 990 (seção 7). |
+| A28 | Ponto de abastecimento sem autorização | **Revisão 104:** filial que não é posto, com tanques próprios que somam **15.000 litros ou mais** (parâmetro `anp_ponto_abastecimento_litros`) e sem autorização vigente de `ponto_abastecimento` (Resolução ANP 939/2023, art. 3º). |
 
 
 58\. Anexo --- Documento 222: tabelas do Portal da NF-e, guarda do arquivo transmitido e retenção por fiscalização (entidades novas da revisão 45)
@@ -22880,6 +23180,8 @@ Revisão 54 (documento 243; D-N624 a D-N626: Q243-1 a Q243-3): o percentual apro
 
 *Vigência: sim.*
 
+*Único: (ID_Classificacao_Mercadoria, ID_NBS, ID_Filial, Vigencia_Inicio).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Percentual_Tributos_Aproximados** | *identificador* | --- |
@@ -23044,8 +23346,8 @@ Seção 63.2. **O catálogo de famílias de transmissão** (NF-e, NFS-e, eSocial
 | **ID_Transmissao_Familia_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Transmissao_Familia_Versao). ID_Transmissao_Familia é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **Nome** | *texto (200) (domínio = tipo_transmissao, aberto) --- identidade* | O código da família (`nfe`, `esocial`, `reinf`, `sped`, `remessa_bancaria`…). Domínio aberto: família nova é valor novo, sem mudar estrutura. |
 | **Modulo** | *texto* | O módulo dono da família, com o nome de `Cad_Permissao.Modulo`. |
-| **Entidade_Modulo** | *texto* | A entidade do módulo que guarda o estado do envio (por exemplo `Mov_Esocial_Evento`, `Mov_Escrituracao_Arquivo`, `Mov_Banco_Mensagem`). |
-| **Campo_Hash** | *texto, opcional* | O campo do módulo que já guarda o hash (`Hash_Evento`, `Hash_Xml`, `Hash_Arquivo`…). O motor **confere** o valor do módulo contra o que gravou e alerta se divergir. |
+| **Entidade_Modulo** | *texto, opcional* | A entidade do módulo que guarda o estado do envio (por exemplo `Mov_Esocial_Evento`, `Mov_Escrituracao_Arquivo`, `Mov_Banco_Mensagem`). Revisão 113 (documento 405): vazio quando a família ainda não tem entidade (o DeRE). |
+| **Campo_Hash** | *texto, opcional* | O campo do módulo que já guarda o hash (`Hash_Evento`, `Hash_Xml`, `Hash_Arquivo`…). O motor **confere** o valor do módulo contra o que gravou e alerta se divergir. Revisão 113 (documento 405): nos cinco campos seguintes, quando o dado mora em outra entidade, escreve-se `Entidade.Campo` (`Mov_Documento_Fiscal.Hash_Xml`). |
 | **Campo_Recibo** | *texto, opcional* | O campo do módulo com o recibo ou protocolo. |
 | **Campo_Envio_Anterior** | *texto, opcional* | O campo do módulo que aponta o envio retificado (`ID_Evento_Retificado`, `ID_Declaracao_Anterior`…). |
 | **Campo_Resultado_Local** | *texto, opcional* | O campo do módulo com a situação própria da família (a lista de 6, 7 ou 8 valores de cada módulo). |
@@ -23068,7 +23370,7 @@ Seção 63.2. **A tradução do resultado de cada família para o resultado comu
 | **ID_Transmissao_Resultado_Mapa_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Transmissao_Resultado_Mapa_Versao). ID_Transmissao_Resultado_Mapa é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
 | **ID_Transmissao_Familia** | *referência (Cad_Transmissao_Familia) --- identidade* | A família a que a tradução pertence. |
 | **Valor_Local** | *texto (200) --- identidade* | O valor da situação **como o módulo ou a autoridade o escreve** (`rejeitado`, `processada`, `Autorizado_Com_Alerta`). |
-| **Resultado_Comum** | *enumeração {aguardando_processamento, aceita, aceita_com_ocorrencia, recusada, falha_de_comunicacao, expirada, duplicada}* | O resultado comum para o qual o valor local se traduz. **Nenhuma situação do módulo é trocada ou apagada**: só traduzida. |
+| **Resultado_Comum** | *enumeração {aguardando_processamento, aceita, aceita_com_ocorrencia, recusada, falha_de_comunicacao, expirada, duplicada, sem_resultado}* | O resultado comum para o qual o valor local se traduz. **Nenhuma situação do módulo é trocada ou apagada**: só traduzida. Revisão 113 (documento 405): `sem_resultado`: o valor não é resposta da autoridade (rascunho, substituída por outra, paga). Assim **todo** valor da lista do módulo tem linha, e valor novo sem linha é acusado na instalação. |
 | **Exige_Tratamento** | *booleano* | Verdadeiro quando o resultado precisa de tratamento humano (a recusa fica «pendente» enquanto não houver o evento `tratar_ocorrencia`). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
@@ -23089,3 +23391,3146 @@ Seção 63.2. **A tradução do resultado de cada família para o resultado comu
 | `duplicada` | O destinatário já tinha o mesmo envio (chave de idempotência). | Bancos (documento 250). |
 
 O mapeamento é **provisório**, fechado módulo a módulo; a pergunta «qual o hash do que foi enviado, de onde veio, o que a autoridade respondeu e o que retifiquei» responde igual em qualquer família, **mesmo que o evento do módulo seja apagado ou alterado**.
+
+64\. Anexo --- Documento 322: a regra do emissor das obrigações (revisão 83)
+
+Revisão 83 do dicionário (consolidação de 18/12/2026, depois das D-N885 e D-N886). **Nenhuma entidade e nenhum campo novo.** Os motores de transmissão de obrigações (EFD-Reinf, DCTFWeb, MIT, Simples Nacional, Integra Contador e escriturações) **guardam só a tentativa, o recibo e o retorno**; o estado de negócio mora na entidade da obrigação (por exemplo `Mov_Escrituracao_Arquivo`, «o único dono de versão, status e fechamento»), e **nenhuma regra sai do mensageiro**. Escreve-se a regra que **não achei** escrita antes: quem barra a transmissão de um arquivo com resultado do validador.
+
+64.1. Regra (FO1)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **FO1** | Dono de cada obrigação (Fiscal e Contabilidade) | O motor **só transmite arquivo `fechada`**. **Arquivo `reprovado` pelo validador nunca é transmitido**; **`aprovado_com_avisos` só com o aceite de uma pessoa** pela régua de aprovação (**sem campo novo**, Q322-4). Quem decide se retifica é o módulo; o motor só registra a prova | `Resultado_Validador`, `Mov_Escrituracao_Arquivo.Status` |
+
+**O teto de tentativas** com erro de comunicação (antes do canal manual ou da pausa) é o parâmetro **`transmissao_tentativas_max`** (arquivo 01, anexo 55; valor inicial 3, leitura minha, a confirmar com a TI). **Risco que o desenho assume:** o motor **não barra mais** arquivo reprovado nem com aviso sem aceite; **se o módulo esquecer a regra, o arquivo é transmitido**.
+
+*Revisão 83 --- regra nova FO1 (sem entidade e sem campo); campos alterados (só texto): Resultado_Validador (Mov_Escrituracao_Arquivo) e Situacao (Mov_Simples_Transmissao e Mov_Integra_Contador_Chamada).*
+
+65\. Anexo --- Documento 326: quem libera a transmissão nas obrigações (revisão 85)
+
+Revisão 85 do dicionário (consolidação de 18/12/2026, «consolidar» de Alberto, depois das D-N891 a D-N894). **Nenhuma entidade e nenhum campo novo neste arquivo; 1 valor de enumeração novo** (`validada` em `Mov_Simples_Declaracao_Anual.Status`). O documento 326 leu os documentos de desenho das obrigações (Reinf, MIT, DCTFWeb, eSocial, Integra Contador e escriturações) pelo princípio da D-N878 (**a regra fica no emissor e nunca no mensageiro**). **Nenhuma regra de negócio estava dentro do mensageiro**; o que **não achei escrito** foi **quem libera a transmissão** nos motores que não são de escrituração: a FO1 (revisão 83) só vale para `Mov_Escrituracao_Arquivo`. Entram **FO3** (Reinf), **FO4** (declarações pelo Integra Contador, Simples, MIT e DCTFWeb) e **FO5** (relatório de conferência), e a regra **AS1** do assinador (Q326-4 e Q326-5), com **1 entidade nova** (`Mov_Assinatura_Restricao_Procuracao`, arquivo 21, anexo 22) e **1 valor de enumeração novo** (`validada` em `Mov_Simples_Declaracao_Anual.Status`). **Catálogo de Serviços do Integra Contador:** não pôde ser lido (site da Serpro bloqueia a leitura automática); a P46-05 continua aberta.
+
+65.1. Regras (FO3, FO4 e FO5)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **FO3** | Fiscal (Reinf) | **Evento da Reinf só entra em lote por ato do Fiscal**: `pendente` passa a significar «**liberado pelo Fiscal**» (**sem campo novo**). Os fatos são montados e **conferidos no módulo**; o motor só pega o evento `pendente` com esquema válido. O **fechamento** (R-2098, R-2099, R-4099) é **ato de uma pessoa** do Fiscal, depois da conciliação do período; o motor só sequencia (lote separado, depois do processamento) | `Mov_Reinf_Evento.Status`, seção 21.6; FO1 (mesma ideia) |
+| **FO4** | Dono de cada declaração (Fiscal e Contabilidade) | **O motor só faz chamada que declara (transmitir declaração, encerrar apuração, enviar DEFIS e DASN-SIMEI) com a obrigação liberada pelo dono: `validada` no PGDAS-D e na declaração anual, `arquivo_gerado` no MIT, e a DCTFWeb montada e conferida.** Quem **libera** é **uma pessoa**, pela **régua de aprovação** (a mesma da FO1; **sem campo novo**); **consulta e leitura não precisam de liberação**. Quem decide retificar é o módulo | `Mov_Simples_Apuracao.Status`, `Mov_Mit_Apuracao.Status`, `Mov_Dctfweb_Declaracao.Status`, FO1 |
+| **FO5** | Dono da obrigação | O **relatório de conferência** (antes do envio) e o **relatório de digitação** (na falha do canal) são **montados pelo módulo dono**; o motor **anexa** à tentativa | MO-11 (D-N103), `ID_Documento_Envio` |
+
+**Já estavam certos e foram confirmados:** a trava `transmissao_tentativas_max` e o `aguardando_manual` (canal); a procuração do Integra Contador só **avisa** (`Exige_Procuracao`: quem valida é o e-CAC); a importação das tabelas do eSocial barra no módulo que importa; a FO1 (escriturações) e a FO2 (eventos da folha). **Os eventos do trabalhador do eSocial (S-2xxx) foram desenhados nas revisões 90 a 92**, e valem a FO2 e esta seção (nota da revisão 117). **Risco que o desenho assume** (o mesmo da FO1): o motor **não barra mais** declaração sem liberação; **se o módulo esquecer a regra, a obrigação sai**.
+
+*Revisão 85 --- regras novas FO3, FO4 e FO5 (sem entidade e sem campo); valor de enumeração novo: `validada` em Mov_Simples_Declaracao_Anual.Status; campos alterados (só texto): Status (Mov_Reinf_Evento, Mov_Simples_Apuracao, Mov_Simples_Declaracao_Anual, Mov_Mit_Apuracao e Mov_Dctfweb_Declaracao), Situacao e ID_Documento_Envio (Mov_Integra_Contador_Chamada).*
+
+
+66\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+66.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Entidade_Ligada_Reinf.ID_Participante` | entra na **identidade** (F1) |
+| `Cad_Subvencao_Investimento.Numero_Ato_Concessivo` | entra na **identidade** (F1) |
+| `Cad_Mover_Ato_Registro.Numero_Ato` | entra na **identidade** (F1) |
+| `Cad_Iss_Fixo_Tabela.ID_Servico_Municipal` | entra na **identidade** (F1) |
+| `Cad_Iss_Fixo_Tabela.Faixa_Receita_Inicial` | entra na **identidade** (F1) |
+| `Cad_Iss_Fixo_Tabela.Faixa_Profissionais_Inicial` | entra na **identidade** (F1) |
+| `Mov_Bilhete_Passagem_Municipio.ID_Bilhete_Passagem_Consolidado` | entra na **identidade** (F1) |
+| `Mov_Bilhete_Passagem_Municipio.ID_Reducao_Z` | entra na **identidade** (F1) |
+| `Cad_Duimp_Tributo_Parametro.ID_Empresa` | entra na **identidade** (F1) |
+| `Cad_Nfse_Parametro_Alvo.ID_Servico_Tributacao` | entra na **identidade** (F1) |
+| `Cad_Nfse_Parametro_Alvo.Documento_Contribuinte` | entra na **identidade** (F1) |
+| `Cad_Simples_Limite.ID_Estado` | entra na **identidade** (F1) |
+| `Cad_Cbs_Ajuste_Efeito_Regra.ID_Tipo_Ajuste` | entra na **identidade** (F1) |
+| `Cad_Nfse_Aliquota_Servico_Regime_Especial.Documento_Contribuinte` | entra na **identidade** (F1) |
+| `Cad_Calendario_Transicao.ID_Parametro` | entra na **identidade** (F1) |
+| `Cad_Calendario_Transicao.Ano` | entra na **identidade** (F1) |
+| `Mov_Mit_Debito.ID_Origem` | passa a **opcional** (F3) |
+| `Mov_Permuta_Imovel.Valor_Redutor_Recebido` | passa a **opcional** (F3) |
+| `Mov_Efd_Origem_Contabil.Destino_Tipo` | sai o valor `receita_deducao_setorial` (Q332-8); texto |
+| `Cad_Conta_Contabil_Papel_Efd.Papel_Efd` | sai o valor `receita_deducao_setorial` (Q332-8); texto |
+| `Cad_Plano_Referencial_Conta.Vigencia_Fim` | texto: não fica vazia (F13) |
+| `Mov_Titulo_Retencao.Tipo` | texto (F13) |
+| `Cad_Regra_Imobiliaria_Composicao` | único: (ID_Regra_Imobiliaria, ID_Imposto, Tipo_Linha, Condicao_Opcao_Ibs_Cbs, Vigencia_Inicio) |
+| `Cad_Empreendimento_Parceiro` | único: (ID_Empreendimento, ID_Participante, Vigencia_Inicio) |
+| `Cad_Presuncao_Acrescimo_Periodo` | único: (ID_Presuncao_Acrescimo, ID_Periodicidade) |
+| `Mov_Lalur_Parte_B_Saldo` | único: (ID_Lalur_Conta_Parte_B, Competencia) |
+| `Cad_Locacao_Opcao_Imovel` | único: (ID_Locacao_Opcao, ID_Imovel) |
+| `Cad_Imovel_Redutor_Ajuste` | único: (ID_Imovel) |
+| `Mov_Reinf_Espetaculo_Boletim` | único: (ID_Espetaculo, Numero_Boletim) |
+| `Cad_Nfcom_Assinante_Terminal` | único: (ID_Nfcom_Assinante, Numero_Terminal) |
+| `Mov_Nfeabi_Parte` | único: (ID_Nfeabi, Papel_Parte, Numero_Ordem) |
+| `Mov_Nfeabi_Tributacao` | único: (ID_Nfeabi) quando preenchido |
+| `Cad_Ponto_Servico_Utilidade` | único: (ID_Participante_Fornecedor, Tipo_Servico, Codigo_Cliente, Identificador_Ponto) |
+| `Mov_Pedido_Utilizacao_Credito` | único: (ID_Empresa, ID_Tributo, Ano_Referencia, Trimestre_Referencia) quando Situacao diferente de cancelado |
+| `Mov_Credito_Fiscal_Parcela` | único: (ID_Credito, Numero_Parcela) |
+| `Mov_Ecf_Incentivo_Ano` | único: (ID_Incentivo_Fiscal_Ir, Ano_Calendario) |
+| `Mov_Saldo_Contabil_Base` | único: (ID_Saldo_Contabil, ID_Saldo_Contabil_Dimensao, Base_Mensuracao) |
+| `Mov_Arrendamento_Parcela` | único: (ID_Arrendamento_Mercantil, Tipo_Pagamento, Numero_Parcela) |
+| `Mov_Mover_Credito_Autorizacao_Ano` | único: (ID_Mover_Projeto, Ano_Calendario) |
+| `Mov_Mover_Dispendio_Minimo_Ano` | único: (ID_Mover_Habilitacao, Ano_Calendario) |
+| `Mov_Autopecas_Contrapartida` | único: (ID_Habilitacao, Competencia_Desembaraco) |
+| `Cad_Desif_Conta_Tarifa.Valor_Unitario`, `Mov_Nfcom_Item_Processo.Valor_Unitario`, `Mov_Valor_Mercado_Apuracao.Valor_Mercado_Unitario`, `Mov_Valor_Mercado_Comparavel.Valor_Unitario`, `Mov_Icms_St_Complemento_Entrada.Valor_Unitario_Convertido`, `Mov_Icms_St_Complemento_Devolucao_Saida.Valor_Unitario_Convertido_Saida`, `Mov_Icms_St_Complemento_Saida.Valor_Unitario_Convertido`, `Mov_Icms_St_Complemento_Saida_Entrada.Valor_Unitario_Convertido_Entrada`, `Mov_Is_Produto_Apuracao.Valor_Especifico_Unitario` | tamanho **21,10** (F10) |
+| 131 campos de `Mov_Duimp_Versao` (8), `Mov_Duimp_Carga_Referenciada` (4), `Mov_Duimp_Tributo_Total` (8), `Mov_Duimp_Processo_Tributo` (7), `Mov_Duimp_Item` (6), `Mov_Duimp_Item_Valor` (8), `Mov_Duimp_Item_Acrescimo_Deducao` (2), `Mov_Duimp_Item_Certificado_Mercosul` (1), `Mov_Duimp_Item_Declaracao_Vinculada` (5), `Mov_Duimp_Item_Cambio` (1), `Mov_Duimp_Item_Tributo` (7), `Mov_Duimp_Item_Tributo_Memoria` (15), `Mov_Duimp_Item_Utilizacao_Processo` (1), `Mov_Duimp_Item_Utilizacao_Tributo` (14), `Mov_Duimp_Item_Acrescimo_Base_Cbs_Ibs` (1), `Mov_Duimp_Despesa_Rateio` (1), `Mov_Duimp_Despesa_Rateio_Item` (2), `Mov_Pcce_Debito` (2), `Mov_Pcce_Icms_Solicitacao` (9), `Mov_Pcce_Icms_Guia` (6), `Mov_Nfgas_Entrada_Item_Tarifa` (1), `Mov_Nfgas_Entrada_Medidor` (2), `Mov_Nfgas_Entrada_Item_Medicao` (1), `Mov_Nfgas_Entrada_Volume_Contratado` (1), `Mov_Nf3e_Entrada_Item_Tarifa` (2), `Mov_Nf3e_Entrada_Item_Bandeira` (2), `Mov_Nf3e_Entrada_Grandeza_Contratada` (1), `Mov_Nf3e_Entrada_Item_Medicao` (6), `Mov_Nf3e_Entrada_Scee_Geradora` (3), `Mov_Nf3e_Entrada_Scee_Saldo` (4) | tamanho do leiaute corrigido: soma de inteiros e decimais (F5) |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).
+
+
+67\. Anexo --- Documento 334: chave das entidades com vigência (revisão 89)
+
+Revisão 89 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N909 a D-N911; documento 334).
+
+67.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Cclasstrib_Documento.ID_Cclasstrib_Documento` | **campo novo**: chave primária própria (Q334-1) |
+| `Cad_Cclasstrib_Documento.ID_Cclasstrib` | deixa de ser chave primária; vira referência comum (Q334-1) |
+| `Cad_Plano_Referencial.Codigo_Plano` | **campo novo** |
+| `Cad_Cclasstrib_Documento` | único: (ID_Cclasstrib, ID_Tipo_Documento_Fiscal, Vigencia_Inicio) |
+| `Cad_Conta_Contabil_Cod_Trib_Dere` | único: (ID_Conta_Contabil, Vigencia_Inicio) |
+| `Cad_Conta_Contabil_Intercompany` | único: (ID_Conta_Contabil, ID_Empresa, Vigencia_Inicio) |
+| `Cad_Filial_Beneficio_Fiscal` | único: (ID_Filial, ID_Beneficio_Fiscal_Icms, Vigencia_Inicio) |
+| `Cad_Percentual_Presuncao` | único: (ID_Atividade_Presuncao, Vigencia_Inicio) |
+| `Cad_Redutor_Social_Imobiliario` | único: (ID_Tipo_Redutor_Social, Vigencia_Inicio) |
+| `Cad_Natureza_Rendimento_Tipo_Permitido` | único: (ID_Natureza_Rendimento, Categoria, Codigo_Tipo, Vigencia_Inicio) |
+| `Cad_Servico_Tributacao_Nacional_Correlacao` | único: (ID_Servico_Tributacao, ID_NBS, ID_Cclasstrib, ID_Indicador_Operacao, ID_Atividade_Simples, Vigencia_Inicio) |
+| `Cad_Participante_Regime_Ibs_Cbs` | único: (ID_Participante, Vigencia_Inicio) quando Data_Cancelamento vazio |
+| `Cad_Participante_Regime_Especifico` | único: (ID_Participante, Tipo_Regime_Especifico, Vigencia_Inicio); (ID_Participante, Vigencia_Inicio) quando Papel igual a principal |
+| `Cad_Redutor_Base_Dere` | único: (Tipo_Regime_Especifico, ID_Cod_Trib, Vigencia_Inicio) |
+| `Cad_Plano_Referencial` | único: (Codigo_Plano, Vigencia_Inicio) |
+| `Cad_Conta_Contabil_Referencial` | único: (ID_Conta_Contabil, ID_Empresa, ID_Valor_Centro_Custo, Vigencia_Inicio) |
+| `Cad_Obrigacao_Acessoria` | único: (Codigo, Vigencia_Inicio) |
+| `Cad_Filial_Regime_Icms` | único: (ID_Filial, ID_Estado, ID_Tipo_Regime_Icms, Numero_Ato, Vigencia_Inicio) |
+| `Cad_Natureza_Receita_Pis_Cofins_Classificacao` | único: (ID_Natureza_Receita, ID_Classificacao, ID_Ex_Tipi, Vigencia_Inicio) |
+| `Cad_Regra_Imobiliaria` | único: (ID_Tipo_Regime_Imobiliario, Vigencia_Inicio) |
+| `Cad_Natureza_Rendimento_Codigo_Receita` | único: (ID_Natureza_Rendimento, Evento_Reinf, Tributo, Residencia_Fiscal_Exterior, Aplica_Classificacao_85, Vigencia_Inicio) |
+| `Cad_Tipo_Credito_Pis_Cofins_Utilizacao` | único: (ID_Tipo_Credito, Forma_Utilizacao, Vigencia_Inicio) |
+| `Cad_Regra_Utilizacao_Credito_Transicao` | único: (ID_Natureza_Saldo, ID_Imposto_Destino, Forma_Utilizacao, Vigencia_Inicio) |
+| `Cad_Regra_Transicao_Contribuicoes` | único: (Situacao_Transicao, Vigencia_Inicio) |
+| `Cad_Regra_Ressarcimento_Cbs` | único: (Vigencia_Inicio) |
+| `Cad_Participante_Vinculacao` | único: (ID_Empresa, ID_Participante, Vigencia_Inicio) |
+| `Cad_Natureza_Operacao_Sugestao` | único: (ID_Empresa, Origem_Tipo_Titulo, Tipo_Exterior, Prefixo_CFOP, Prefixo_NBS, Vigencia_Inicio) |
+| `Cad_Ecf_Linha_Mapeamento` | único: (ID_Empresa, ID_Tabela_Linha, Tipo_Origem, ID_Conta_Contabil, ID_Codigo_Referencial, Vigencia_Inicio) |
+| `Cad_Incentivo_Fiscal_Ir` | único: (ID_Filial, Tipo_Beneficio, Orgao_Concedente, Tipo_Projeto, Ato_Concessorio, ID_Classificacao_NCM, Vigencia_Inicio) |
+| `Cad_Atividade_Presuncao_Mapa` | único: (ID_Empresa, Prefixo_Cnae_Principal, Prefixo_NBS, Prefixo_CFOP, Vigencia_Inicio) |
+| `Cad_Empresa_Programa_Conformidade` | único: (ID_Empresa, ID_Programa, Esfera, ID_Estado, ID_Municipio, Vigencia_Inicio) |
+| `Cad_Parametro_Bonus_Adimplencia` | único: (Vigencia_Inicio) |
+| `Cad_Regra_Conversao_Cambial_Base` | único: (Aplica_Em, Vigencia_Inicio) |
+| `Cad_Acrescimo_Legal_Cbs` | único: (Vigencia_Inicio) |
+| `Cad_Produtor_Rural_Parametro_Cbs` | único: (Vigencia_Inicio) |
+| `Cad_Percentual_Tributos_Aproximados` | único: (ID_Classificacao_Mercadoria, ID_NBS, ID_Filial, Vigencia_Inicio) |
+
+A convenção da linha «Único» com período está no arquivo 01, seção 2.2; as regras EB1 a EB6, no anexo 61 dele.
+
+68\. Anexo --- Documento 349: Dirbi, a declaração mensal de benefícios fiscais (revisão 93)
+
+Revisão 93 do dicionário (documento 349).
+
+68.1. Entidades novas
+
+Cad_Dirbi_Beneficio
+
+Cada benefício do Anexo Único da IN RFB 2.198/2024. A lista muda por instrução: versão nova, nunca código.
+
+*Vigência: sim.*
+
+*Único: (Numero_Item, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Dirbi_Beneficio** | *identificador* | --- |
+| **Numero_Item** | *número --- identidade* | O número no Anexo Único (1 a 211 na IN 2.353/2026). |
+| **Codigo_Api** | *código (10), opcional* | O código do serviço de consulta da Receita (/declaracao/beneficio). Vazio até a primeira consulta. |
+| **Nome** | *texto* | --- |
+| **Descricao** | *texto* | --- |
+| **Dispositivos_Normativos** | *texto* | --- |
+| **Forma_Calculo** | *enumeração {recalculo_do_imposto, aliquota_da_receita, tributo_suspenso, credito_apurado, patronal_menos_cprb, valor_informado}* | Como o ERP acha a diferença entre o imposto sem e com o benefício (DB3). |
+| **ID_Tipo_Regime_Especial** | *referência (Cad_Classe_Sistema, domínio = tipo_regime_especial_federal), opcional* | Quando o benefício é um regime com habilitação (REIDI, Reporto). |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | Entra provisório até o contador validar. |
+| **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | Quem validou. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Dirbi_Beneficio_Tributo
+
+Os tributos de cada benefício e os meses em que ele é declarado. É daqui que o PIS e a Cofins saem em 12/2026 e a CBS entra em 01/2027.
+
+*Vigência: não.*
+
+*Único: (ID_Dirbi_Beneficio, ID_Imposto, Incide_Na_Importacao, Periodo_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Dirbi_Beneficio_Tributo** | *identificador* | --- |
+| **ID_Dirbi_Beneficio** | *referência (Cad_Dirbi_Beneficio)* | --- |
+| **ID_Imposto** | *referência (Cad_Imposto)* | --- |
+| **Incide_Na_Importacao** | *booleano* | Verdadeiro no PIS, na Cofins e no IPI da importação. |
+| **Codigo_Api** | *código (10), opcional* | O código do tributo no serviço da Receita. |
+| **Periodo_Inicio** | *competência* | Primeiro período de apuração declarado. |
+| **Periodo_Fim** | *competência, opcional* | Último período. Vazio: sem fim. |
+
+Cad_Dirbi_Beneficio_Origem
+
+De onde o ERP tira o valor do benefício.
+
+*Vigência: sim.*
+
+*Único: (ID_Dirbi_Beneficio, ID_Empresa, Tipo_Origem, ID_Ecf_Linha, ID_Conta_Contabil, ID_Natureza_Receita, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Beneficio_Origem** | *identificador* | --- |
+| **ID_Dirbi_Beneficio** | *referência (Cad_Dirbi_Beneficio)* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: vale para todas. Preenchido quando a conta é só daquela empresa. |
+| **Tipo_Origem** | *enumeração {linha_ecf, conta_contabil, natureza_receita, habilitacao, apuracao_cprb, informado}* | --- |
+| **ID_Ecf_Linha** | *referência (Cad_Ecf_Tabela_Dinamica_Linha), opcional* | A linha da exclusão ou da dedução (M300, M350, N630). |
+| **ID_Conta_Contabil** | *referência (Cad_Conta_Contabil), opcional* | A conta da despesa, por exemplo a do plano de saúde. |
+| **ID_Natureza_Receita** | *referência (Cad_Natureza_Receita_Pis_Cofins), opcional* | A receita com alíquota zero. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Empresa_Dirbi_Beneficio
+
+Quais benefícios cada empresa usa. O ERP sugere pelos fatos; o contador confirma.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Dirbi_Beneficio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Empresa_Beneficio** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A matriz declara por todas as filiais. |
+| **ID_Dirbi_Beneficio** | *referência (Cad_Dirbi_Beneficio)* | --- |
+| **Situacao** | *enumeração {sugerido, usa, nao_usa}* | Só «usa» entra na declaração. «sugerido» gera aviso. |
+| **Motivo_Sugestao** | *texto, opcional* | O fato que o ERP viu, por exemplo «lucro real com plano de saúde». |
+| **ID_Habilitacao** | *referência (Cad_Habilitacao_Regime_Especial), opcional* | O ato, nos regimes com habilitação. |
+| **ID_Usuario_Confirmacao** | *referência (Cad_Usuario), opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Dirbi_Declaracao
+
+A declaração de um mês. Retificar cria outra linha, com todos os benefícios do mês. A Dirbi não se cancela: retifica-se com zero.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Entidade_Ligada, Competencia, Numero_Retificacao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Dirbi_Declaracao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Entidade_Ligada** | *referência (Cad_Entidade_Ligada_Reinf), opcional* | A sociedade em conta de participação com Dirbi própria (IN 2.198, art. 2º, § 1º). |
+| **Competencia** | *competência* | O período de apuração. |
+| **Numero_Retificacao** | *número* | 0 na original. |
+| **ID_Declaracao_Anterior** | *referência (Mov_Dirbi_Declaracao), opcional* | A declaração que esta retifica. |
+| **Data_Limite** | *data* | Dia 20 do segundo mês seguinte. |
+| **Situacao** | *enumeração {em_preparo, conferida, liberada, transmitida, recusada, substituida, sem_beneficio}* | «sem_beneficio»: não há o que entregar no mês. Só «liberada» por uma pessoa pode sair. |
+| **Valor_Total** | *número* | Soma dos itens. |
+| **ID_Usuario_Liberacao** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Hora_Liberacao** | *data/hora, opcional* | --- |
+| **Numero_Declaracao** | *código (29), opcional* | O número que a Receita devolve. |
+| **Data_Hora_Transmissao** | *data/hora, opcional* | --- |
+| **Canal** | *enumeração {api, portal}, opcional* | portal: digitada à mão no site da Receita. |
+| **ID_Documento_Comunicado** | *referência (Cad_Documento), opcional* | O comunicado em PDF que a Receita devolve. |
+
+Mov_Dirbi_Item
+
+O valor de um benefício num tributo.
+
+*Vigência: não.*
+
+*Único: (ID_Dirbi_Declaracao, ID_Dirbi_Beneficio_Tributo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Dirbi_Item** | *identificador* | --- |
+| **ID_Dirbi_Declaracao** | *referência (Mov_Dirbi_Declaracao)* | --- |
+| **ID_Dirbi_Beneficio_Tributo** | *referência (Cad_Dirbi_Beneficio_Tributo)* | --- |
+| **Valor_Sem_Beneficio** | *número, opcional* | O imposto, ou o crédito acumulado, que haveria sem o benefício. |
+| **Valor_Com_Beneficio** | *número, opcional* | O que há com ele. |
+| **Valor_Calculado** | *número* | A diferença. Zero ou menos: o item não vai na declaração. |
+| **Valor_Declarado** | *número* | O que foi declarado. Nasce igual ao calculado. |
+| **Justificativa** | *texto, opcional* | Obrigatória quando o declarado é diferente do calculado. |
+| **Memoria_Calculo** | *texto, opcional* | As contas, para quem confere. |
+
+68.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **DB1** | A lista de benefícios é cadastro com vigência. Instrução nova é carga nova, sem mexer no sistema |
+| **DB2** | O ERP **sugere** os benefícios de cada empresa pelo que vê: plano de saúde, PAT, CPRB, REIDI, alíquota zero. O contador confirma, e só o confirmado entra |
+| **DB3** | Calcula a diferença com e sem o benefício e guarda a conta |
+| **DB4** | IRPJ e CSLL entram no mês que fecha o trimestre, ou em dezembro. O resto é mensal |
+| **DB5** | PIS e Cofins param em 12/2026 e a CBS começa em 01/2027, pelas datas da lista |
+| **DB6** | Quem corrige o valor escreve o motivo |
+| **DB7** | Só sai com a liberação de uma pessoa. O Fiscal é o dono; o motor de envio só transmite |
+| **DB8** | Se a apuração do mês mudar depois do envio, avisa que é preciso retificar |
+| **DB9** | Avisa quando a certidão negativa vence: sem ela, a empresa **perde o benefício** |
+| **DB10** | Mostra a multa estimada quando a entrega atrasa |
+| **DB11** | O prazo é o dia 20 do segundo mês seguinte. Se cair em dia não útil, o ERP **antecipa**, porque a instrução não diz que prorroga |
+| **DB12** | O envio usa o serviço da Receita, com até 300 declarações por lote em XML assinado. A digitação no portal fica como reserva |
+| **DB13** | Sem imposto a pagar, compara o crédito acumulado com e sem o benefício. No prejuízo fiscal, o plano de saúde não entra. O gasto do plano conta sem a parte descontada do empregado (leituras minhas: C408) |
+
+68.3. Carga (`Carga93`; provisória)
+
+| **Entidade** | **O que entra** |
+|---|---|
+| `Cad_Obrigacao_Acessoria` (1 linha) | `DIRBI`: início em 01/01/2024 (IN RFB 2.198/2024) |
+| `Cad_Obrigacao_Prazo_Entrega` (5 linhas) | Já antecipadas para o dia útil: 11/2026, 20/01/2027; 12/2026, 19/02/2027; 01/2027, 19/03/2027; 02/2027, 20/04/2027; 03/2027, 20/05/2027. As outras saem da regra DB11 |
+| `Cad_Dirbi_Beneficio` (211 linhas) e `Cad_Dirbi_Beneficio_Tributo` (597 linhas) | O Anexo Único da IN RFB 2.353/2026. O arquivo está no pacote do banco, pasta `carga_dirbi` |
+| `Cad_Empresa_Dirbi_Beneficio` | Vazia até voltar a planilha dos benefícios de cada empresa |
+
+Os parâmetros da multa estão no arquivo 01, anexo 65.
+
+
+69\. Anexo --- Documentos 345, 347 e 348: IBS, CBS, Imposto Seletivo e retenções (revisão 93)
+
+Revisão 93 do dicionário (documentos 345, 347 e 348).
+
+69.1. Entidade nova
+
+Cad_Participante_Condicao_Retencao
+
+A condição do participante que muda uma retenção, com a declaração que a prova.
+
+*Vigência: sim.*
+
+*Único: (ID_Participante, Condicao, ID_Empresa, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Condicao_Retencao** | *identificador* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | Quem recebe o pagamento. |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | A empresa a quem a declaração foi entregue. Vazio: vale para todas. |
+| **Condicao** | *enumeração {entidade_isenta, optante_simples, atacadista_varejista_autopecas, clube_futebol_profissional}* | As três primeiras **dispensam** a retenção. clube_futebol_profissional **obriga** a de 5% do INSS (RT4): é a associação ou o clube-empresa que mantém time profissional. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | A declaração assinada. Obrigatória nas condições que dispensam: sem ela, o ERP retém. |
+| **Data_Declaracao** | *data, opcional* | --- |
+| **Servicos_Fora_Da_Dispensa** | *texto, opcional* | Na entidade isenta: os serviços que concorrem com empresas. Neles, o ERP retém. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+69.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **IB1** | A CBS de 2027 tem referência de 10,5% e sai na nota a **10,4%**: o 0,1 ponto vem de `reducao_cbs_transicao`. O redutor da compra pública é de 39,7%, aplicado nos dois tributos (leitura minha) |
+| **IB2** | Combustível em 2027 e 2028: além da CBS por litro, IBS de 0,05% do Estado e 0,05% do Município sobre o valor da operação, em `Percentual`, `Valor`, `Percentual_Municipio` e `Valor_Municipio` da linha `monofasia`. Quem paga deduz esse IBS da CBS, com origem `ibs_combustivel_deduzido` |
+| **IB3** | Adiantamento: a nota sai em 5 dias, e no máximo até o dia 3 do mês seguinte. Se a entrega sai em até 5 dias, basta a nota da entrega |
+| **IB4** | A data da entrega de bem material segue três passos: previsão, saída, emissão. A previsão vai no máximo a 90 dias da emissão |
+| **IB5** | Curva DI: taxa do dia útil anterior. No empate, a menor na cessão, no desconto e no factoring; a maior na antecipação de cartão |
+| **IB6** | Se o contrato já inclui os tributos, a base do crédito é dividida por 1 mais as alíquotas. Sem saber, o ERP não calcula |
+| **IB7** | Arrendamento financeiro: os encargos numa alíquota e o resto na da venda do bem |
+| **IB8** | SAF: crédito de CBS **e de IBS** na compra de direitos desportivos. O adiantamento recebido é tributado no recebimento, nos cinco tributos (provisório) |
+| **IB9** | Hotel: lavanderia e estacionamento cobrados à parte vão ao regime geral (leitura minha) |
+| **IB10** | Plano de saúde: o reembolso só é deduzido com documento fiscal idôneo |
+| **IB11** | Compra do Simples: o crédito é o da alíquota informada na nota |
+| **IS1** | O Imposto Seletivo segue a Lei 15.588/2026, arts. 17 a 34, desde **01/03/2027** (revisão 101; era 02/02/2027). A alíquota por unidade é **zero** até 31/12/2027 nas bebidas alcoólicas e nos fumígenos, menos cigarros e cigarrilhas. O cigarro sem tabaco paga só a parte sobre o valor |
+| **RT1** | Presumido por caixa: a receita do adiantamento entra no que vier primeiro, nota, entrega ou fim do serviço. A troca de critério só vale em 1º de janeiro |
+| **RT2** | Aluguel pago a pessoa física: retém pela tabela mensal, por dono do imóvel, na proporção da parte dele |
+| **RT3** | Autopeças: o fabricante retém 0,1% de PIS e 0,5% de Cofins na compra, sobre o valor sem o IPI, até **28/02/2027** (revisão 101; era 31/12/2026; leitura minha). Simples, atacadista e varejista ficam fora com a declaração. O frete e a soma com a outra retenção são provisórios (C278) |
+| **RT4** | Patrocínio, publicidade, marca e transmissão pagos a quem tem `clube_futebol_profissional`: retém 5% de INSS e gera o R-2040. **A SAF não sofre a retenção**: o ERP a reconhece por `Tipo_Regime_Especifico` = `sociedade_anonima_futebol`. Se já reteve, avisa que ela pode pedir a devolução |
+| **RT5** | Entidade isenta que recebe de órgão público: com a declaração, não retém. No serviço que concorre com empresas, retém |
+
+69.3. Carga (`Carga93`; provisória)
+
+| **Entidade** | **O que entra** |
+|---|---|
+| `Cad_Aliquota` (6 linhas) | CBS, referência, 10,5 (Resolução do Senado 61/2026, lida em site de terceiro; com a redução de 0,1 da transição, a nota leva **10,4**). IBS estadual 0,05 e IBS municipal 0,05 (LC 214, art. 344). **Revisão 101 (documento 369):** cada uma com duas linhas: **teste** de 01/01/2027 a 28/02/2027 e **efetiva** de 01/03/2027 a 31/12/2027 (CBS) ou 31/12/2028 (IBS) |
+| `Cad_Calendario_Transicao` (1 linha) | `redutor_compras_governamentais`, 2027, 39,7 |
+| `Cad_Parametro_Legal_Ibs_Cbs` (3 linhas) | `prazo_documento_adiantamento_dias` = 5 dias_corridos (Decreto 12.955, art. 11, § 5º-B); `limite_documento_adiantamento_dia` = 3 dia_do_mes (o mesmo); `prazo_maximo_previsao_entrega_dias` = 90 dias_corridos (art. 11, § 10). Os 5 dias são corridos (CTN, art. 210; leitura minha, revisão 95) |
+| `Cad_Adiantamento_Regra_Tributacao` | versão nova: irpj e csll em `primeiro_entre_nota_entrega_e_conclusao`; cbs e ibs com prazo 5 |
+| `Cad_Regime_Tef_Parametro` (7 linhas) | versão nova dos tributos federais de 2027 a 2033, com `Incide_Adiantamento_Recebido` verdadeiro |
+| `Cad_Retencao_Federal_Parametro` (2 linhas) | autopeças: 3770 (PIS 0,1) e 3746 (Cofins 0,5), `fabricante_veiculos_autopecas`, natureza 05 na EFD, sem IPI na base, dispensas do Simples, do atacadista e do varejista; **fim em 28/02/2027** (revisão 101; era 31/12/2026). Os códigos vieram de tabela de terceiro |
+
+69.4. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Participante_Condicao_Retencao` | **entidade nova** |
+| `Mov_Antecipacao_Recebivel` e `Mov_Antecipacao_Recebivel_Item` | **campos novos** `Tributos_Inclusos` e `Data_Taxa_Di` |
+| `Mov_Credito_Servico_Regime_Especifico` | **campos novos** `Parte_Parcela` e `Divisor_Tributos` |
+| `Mov_Locacao_Pagamento` | **campos novos** `Percentual_Participacao` e `Valor_Base_Irrf`; uma linha por dono do imóvel |
+| `Cad_Retencao_Federal_Parametro` | **campos novos** `Dispensa_Entidade_Isenta`, `Dispensa_Atacadista_Varejista` e `Exclui_Ipi_Da_Base`; pagador novo `fabricante_veiculos_autopecas` |
+| `Cad_Adiantamento_Regra_Tributacao`, `Cad_Parametro_Legal_Ibs_Cbs` e `Mov_Credito_Fiscal` | um valor novo de enumeração em cada |
+| Imposto Seletivo | as citações da MP 1.399 passam para a Lei 15.588/2026. Os artigos são os da medida provisória mais 16, e os anexos são os mesmos |
+
+
+70\. Anexo --- Documento 351: NT 2025.002 v1.61 e eventos da NT 2026.011 (revisão 94)
+
+Revisão 94 do dicionário (documento 351).
+
+70.1. Entidades novas
+
+Mov_Nota_Fiscal_Item_Identificacao
+
+O número que identifica a unidade vendida ou comprada (grupo identProd da NF-e): RENAVAM, IMEI, número de série. Um registro por número, até 500 por item.
+
+*Vigência: não.*
+
+*Único: (ID_Item, ID_Item_Entrada, Codigo_Identificacao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Item_Identificacao** | *identificador* | --- |
+| **ID_Item** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | Item da nota emitida; exatamente um entre ID_Item e ID_Item_Entrada. |
+| **ID_Item_Entrada** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | Item da nota recebida. |
+| **Tipo_Identificacao** | *enumeração {renavam, embarcacao, aeronave, imei, numero_serie, rastreamento_reconhecido, outra_comprovacao, sem_controle}* | tpIdentProd: 01 a 05, 90, 91 e 99. Celular (NCM 8517.13.00) usa imei. |
+| **Codigo_Identificacao** | *código (50), opcional* | cIdentProd. Vazio só em outra_comprovacao e sem_controle. |
+| **Veiculo_Automotor** | *booleano, opcional* | indAutomotor: exigido nos dez NCM que a nota técnica lista. |
+
+Mov_Dfe_Evento_Item_Tributo
+
+O tributo recalculado de um item, nos eventos de mercadoria que não entrou na área incentivada (112124 e 211170). Um registro por tributo.
+
+*Vigência: não.*
+
+*Único: (ID_Dfe_Evento_Item, Tributo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Evento_Item_Tributo** | *identificador* | --- |
+| **ID_Dfe_Evento_Item** | *referência (Mov_Dfe_Evento_Item)* | --- |
+| **Tributo** | *enumeração {ibs_uf, ibs_municipio, cbs}* | --- |
+| **ID_Cst** | *referência (Cad_Cst)* | CSTReg ou CST. |
+| **ID_Cclasstrib** | *referência (Cad_Cclasstrib)* | cClassTribReg ou cClassTrib. |
+| **Base_Calculo** | *número, opcional* | vBC: só no 211170. |
+| **Aliquota_Efetiva** | *número* | No 211170, já com os 70% do art. 446. |
+| **Valor_Tributo** | *número* | --- |
+
+70.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **NF1** | O adiantamento vai no **item** da nota. O cabeçalho não é mais usado: os dois juntos são recusados a partir de 22/03/2027, e só o cabeçalho, a partir de 26/04/2027 |
+| **NF2** | Perda em estoque: nota de débito 07, com `Data_Perda` entre 01/01/2027 e o dia de hoje, as notas de compra referenciadas e o tributo a estornar de cada uma. Quando o estoque registra um movimento com `Perda_Com_Estorno_Credito`, o ERP monta a nota com as compras mais recentes do produto, e o Fiscal confere e libera. O ERP não emite sozinho |
+| **NF3** | Recusa parcial na entrega: quem recebeu emite a nota de débito 09, ou quem vendeu emite a de crédito 06. O ERP avisa se já existir a outra |
+| **NF4** | Venda de bem do imobilizado usado: mais de 12 meses no ativo e compra com documento idôneo. CBS: compra até 31/12/2026 com PIS e Cofins de alíquota positiva; paga só sobre o que passar do valor líquido da compra. IBS: vendas a partir de 2029, compra até 2032 com ICMS de alíquota positiva, valor líquido vezes `fator_bem_usado_ibs`. Na revenda (art. 407), a redução é a que veio na nota de compra |
+| **NF5** | Operação com `Tributo_Exigido_Aplicado` = `pis_cofins`: a nota leva indTransicao408 = 1, CBS zero e os grupos de PIS e Cofins. Só em nota normal ou complementar |
+| **NF6** | Fora da NF5, a nota emitida de **01/03/2027** em diante (revisão 101; era 01/01/2027) sai **sem** os grupos de PIS e Cofins |
+| **NF7** | Contranota de fixação, simples ou de complementação exige a nota do produtor referenciada, e o emitente dela é o destinatário da contranota |
+| **NF8** | `Numero_Dpi` exige o grupo do Imposto de Importação e tem o dígito verificador conferido (módulo 11). Não vale na NFC-e |
+| **NF9** | `Declaracao_Pagamento_Fornecedor` só é marcada com o título do fornecedor quitado e a confirmação de uma pessoa. O texto da nota é o literal oficial |
+| **NF10** | O ERP não emite as notas de débito 03 (notas não processadas) e 08 (saída do Simples), bloqueadas desde 14/12/2026 |
+
+**Identificação do produto.** A nota técnica pede o IMEI na venda de celular, mas ainda não há regra que recuse a nota sem ele: o ERP só avisa.
+
+**Sem campo na nota**, porque o ERP tira de outro cadastro: o CPF ou CNPJ adicional do emitente e do destinatário (`Cad_Participante_Inscricao`) e a obra do destinatário (`Cad_Local_Operacao`, pelo CNO ou pelo CIB).
+
+70.3. Carga (`Carga94`; provisória; arquivos no pacote do banco, pasta `carga_nfe`)
+
+| **Entidade** | **O que entra** |
+|---|---|
+| `Cad_Dfe_Evento_Tipo` (14 linhas) | Os eventos novos da NT 2026.011: 211122, 211134, 412150 e 412154 desde 18/01/2027; 112124, 112160, 211114, 211118, 211144, 211154, 211158, 211170, 211180 e 211190 desde 05/04/2027. O ERP só recebe o 412150 e o 412154, e não emite o 211180, que é do consórcio público |
+| `Cad_Dfe_Codigo_Retorno` | As rejeições 1289 a 1346, uma linha por modelo a que a regra se aplica |
+| `Cad_Dfe_Parametro_Regra` | Correção: `vItem` e `vNFTot` obrigatórios e a soma do `vNFTot` valem desde 29/03/2027 no teste e **26/04/2027** em produção (a carga dizia 01/01/2027); a soma do `vItem` sai, porque não tem data; o CST 61 entra nos aceitos para não contribuinte, e o CST 02, na exceção por Estado. Novas: data mínima da perda, máximo de adiantamentos por item, notas de débito bloqueadas, NCM do IMEI e do veículo automotor, `cClassTrib` por tipo de nota, CFOP de devolução do MEI e fim da exigência de PIS e Cofins |
+| `Cad_Calendario_Transicao` (5 linhas) | `fator_bem_usado_ibs` |
+
+70.4. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Nota_Fiscal_Item_Identificacao` e `Mov_Dfe_Evento_Item_Tributo` | **entidades novas** |
+| `Mov_Nota_Fiscal_Saida_Item_Referencia` | **campos novos** `Tipo_Referencia` e `Tributo_Estornado` |
+| `Mov_Bem_Usado_Aquisicao` | **campos novos** `Valor_Icms_Sem_Credito`, `Aquisicao_Com_Icms_Aliquota_Positiva` e `Valor_Base_Beneficiada_Anterior_Ibs` |
+| `Mov_Bem_Usado_Venda` | **campos novos** `Fator_Reducao_Ibs` e `Valor_Reducao_Base_Ibs` |
+
+
+71\. Anexo --- Documento 353: Decreto 13.194/2026 e Resolução CGIBS 23/2026 (revisão 95)
+
+Revisão 95 do dicionário (documento 353).
+
+71.1. Entidade nova
+
+Mov_Empreendimento_Redutor_Recalculo
+
+O recálculo da CBS e do IBS quando o redutor de ajuste usou valor estimado (Decreto 12.955 e Resolução CGIBS 6, art. 375-A). Um no fim da obra e, se o terreno é pago com percentual das vendas, um por ano. **Revisão 106:** a conta é a do Ato Conjunto 21/2026 (AC18). O ERP avisa as datas e guarda o que o contador informar.
+
+*Vigência: não.*
+
+*Único: (ID_Empreendimento, Tipo_Recalculo, Ano, Origem_Estimativa).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Redutor_Recalculo** | *identificador* | --- |
+| **ID_Empreendimento** | *referência (Cad_Empreendimento_Imobiliario)* | --- |
+| **Tipo_Recalculo** | *enumeração {conclusao_obra, anual}* | conclusao_obra: até o último dia útil do mês seguinte ao da conclusão. anual: até o último dia útil de dezembro, a partir do ano seguinte. |
+| **Origem_Estimativa** | *enumeração {contrapartida, valor_terreno}* | contrapartida só entra no recálculo do fim da obra. |
+| **Ano** | *número* | O ano do recálculo. |
+| **Data_Limite_Recalculo** | *data* | Calculada. |
+| **Data_Recalculo** | *data, opcional* | Quando foi feito. |
+| **Valor_Estimado_Atualizado** | *número, opcional* | A estimativa corrigida pelo IPCA até o mês anterior ao recálculo. |
+| **Valor_Efetivo_Atualizado** | *número, opcional* | O valor real, com a mesma correção. |
+| **Valor_Cbs_Diferenca** | *número, opcional* | Sempre positivo; o sentido está em Resultado. |
+| **Valor_Ibs_Diferenca** | *número, opcional* | Idem. |
+| **Resultado** | *enumeração {a_recolher, pago_a_maior, sem_diferenca}, opcional* | a_recolher: a estimativa foi maior que o real. |
+| **Data_Vencimento_Diferenca** | *data, opcional* | Fim da obra: último dia útil do mês seguinte ao recálculo. Anual: último dia útil de janeiro. |
+| **Destino_Valor_Maior** | *enumeração {credito, restituicao}, opcional* | Só em pago_a_maior. |
+| **Encargo_Comprovado** | *booleano, opcional* | A empresa provou que assumiu o encargo (art. 38, II). Sem isso, o ERP não usa o valor pago a maior. |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | O título da diferença a recolher. |
+| **ID_Credito_Fiscal** | *referência (Mov_Credito_Fiscal), opcional* | O crédito do valor pago a maior. |
+| **Situacao** | *enumeração {pendente, calculado, confirmado}* | --- |
+| **Memoria_Calculo** | *texto, opcional* | --- |
+
+71.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **RG1** | (**Revisão 106:** de março a outubro de 2027 vale a AC1; esta regra volta em 01/11/2027.) IBS e CBS vencem no último dia útil do mês seguinte ao da apuração, pelo calendário da cidade da matriz: feriado nacional, estadual, municipal e dia sem expediente bancário (Decreto 12.955 e Resolução CGIBS 6, art. 45). Nos arranjos de pagamento valem as datas do art. 312-A |
+| **RG2** | A nota do adiantamento pode sair antes do pagamento (art. 11, § 5º-E) |
+| **RG3** | Se tudo o que foi adiantado é imune ou isento, basta a nota da entrega (art. 115, § 5º) |
+| **RG4** | Se só uma parte foi entregue em 5 dias, o adiantamento do resto leva nota e é débito do mês do pagamento (art. 11, § 5º-D) |
+| **RG5** | Os 5 dias são corridos (CTN, art. 210; leitura minha) |
+| **RG6** | A previsão de entrega só muda antes de vencer, pelo evento 112150, e nunca passa de 90 dias da emissão da nota (art. 11, § 10) |
+| **RG7** | Material vendido sem o serviço, ou que não se incorpora ao imóvel, segue a regra geral, e não a da construção civil (art. 360, §§ 13 a 15) |
+| **RG8** | Débito vencido pago em parte por split payment ou pelo comprador: o crédito do comprador é o valor inteiro recolhido (art. 26, § 4º, II) |
+| **RG9** | A memória de cálculo do crédito do estoque de abertura, item por item, fica guardada 5 anos, contados do primeiro uso (Decreto 12.955, art. 606, §§ 3º e 4º) |
+| **RG10** | Securitização: quem cede os créditos se credita do imposto que a securitizadora pagou (arts. 287, § 8º, III, e 290, § 3º) |
+| **RG11** | O documento usado como dedução da base não dá crédito (arts. 279, 334 e 351) |
+
+**Fora do ERP, por decisão de Alberto (Q353-5):** a venda de produto agropecuário *in natura* com o imposto suspenso para a indústria exportadora (art. 99; mínimo de exportação de 30%) e o programa de pontos vendidos (arts. 315 a 315-D). Entram quando um cliente precisar.
+
+71.3. Carga (`Carga95`; provisória; arquivos no pacote do banco, pasta `carga_vencimento`)
+
+| **Entidade** | **O que entra** |
+|---|---|
+| `Cad_Regra_Vencimento` (8 linhas) | a regra geral do IBS e da CBS, as seis dos arranjos de pagamento e o prazo da opção da cooperativa (30/11) |
+| `Cad_Parametro_Legal_Ibs_Cbs` (2 linhas) | `prazo_guarda_memoria_estoque_abertura_anos` = 5; `prazo_desembaraco_area_incentivada_dias` = 60, desde 01/01/2029 (Resolução CGIBS 6, art. 535) |
+| `Cad_Regra_Credito_Tomador` (1 linha nova e 1 alterada) | `cred_securitizacao_cedente`, com `valor_pago_pelo_fornecedor`; na regra da antecipação de cartão, `Aplica_Proporcao_Extincao` passa a verdadeiro |
+| `Cad_Regra_Operacao_Equiparada_Cbs` (1 linha alterada) | doação: `Veda_Credito_Recebedor` verdadeiro |
+| `Cad_Regime_Geral_Imobiliario` (1 linha alterada) | incorporação e parcelamento: `Criterio_Data_Aliquota` = `data_alienacao` |
+
+71.4. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Empreendimento_Redutor_Recalculo` | **entidade nova** |
+| `Cad_Regime_Geral_Imobiliario`, `Mov_Operacao_Imobiliaria_Pagamento`, `Mov_Permuta_Imovel`, `Cad_Imovel_Redutor_Ajuste`, `Mov_Imovel_Redutor_Componente` e `Cad_Empreendimento_Imobiliario` | **10 campos novos**: data da alíquota, natureza do pagamento, torna em bens e serviços, valor estimado e conclusão da obra |
+| `Cad_Regra_Operacao_Equiparada_Cbs` | **campo novo** `Veda_Credito_Recebedor` |
+| `Mov_Zfm_Alc_Importacao_Suspensao` | **campos novos** `Motivo_Declaracao` e `ID_Credito_Fiscal`; `Motivo_Excecao_Saida` com oito valores |
+| `Cad_Habilitacao_Automotiva` | **campo novo** `Abrange_Partes_Pecas_Combustao` |
+| `Mov_Dere_Deducao_Documento` | **campo novo** `ID_Periodo_Emissao` |
+| `Mov_Cooperativa_Listagem_Envio` | a opção vai até 30/11 |
+
+72\. Anexo --- Documento 369: a virada de março de 2027 (revisão 101)
+
+72.1. Compensação de tributos federais
+
+Cad_Regra_Compensacao_Federal
+
+Que crédito pode pagar que débito, em cada época (Lei 9.430/1996, art. 74; Constituição, art. 166, § 21, V, da EC 143/2026; LC 200/2023, art. 6º-F).
+
+*Vigência: sim.*
+
+*Único: (Grupo_Credito, Grupo_Debito, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Regra_Compensacao** | *identificador* | --- |
+| **Grupo_Credito** | *enumeração {irpj, csll, irrf, ipi, iof, cide, pis, cofins, contribuicao_previdenciaria, retencao_previdenciaria, outro_federal}* | --- |
+| **Grupo_Debito** | *enumeração {irpj, csll, irrf, ipi, iof, cide, pis, cofins, cbs, imposto_seletivo, contribuicao_previdenciaria, outro_federal}* | --- |
+| **Resultado** | *enumeração {permitida, por_pedido, vedada, em_discussao}* | por_pedido: o crédito de PIS e Cofins paga a CBS, mas depois de deferido (PUC). em_discussao: a lei admite duas leituras, e o ERP avisa. |
+| **Percentual_Maximo** | *número, opcional* | Se o governo limitar por percentual (LC 200/2023, art. 6º-F, § 1º). |
+| **Mensagem** | *texto (500)* | O que a pessoa lê na tela. |
+| **Fundamento_Legal** | *texto (255)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+72.2. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **VM1** | O que decide é a **data** da operação, e não o ano. O calendário por ano só informa |
+| **VM2** | Até 28/02/2027, apura PIS, Cofins, IPI e IOF de seguros como em 2026 |
+| **VM3** | CBS e IBS de teste vão na nota, mas não geram título, lançamento nem guia |
+| **VM4** | Simples sem opção pelo regime regular: destaque só a partir de 01/03 |
+| **VM5** | Depois da virada, só a receita que ainda segue a regra antiga leva PIS e Cofins na nota |
+| **VM6** | Retenção de PIS e Cofins na fonte continua até 28/02 |
+| **VM7** | O ERP guarda duas contagens de estoque, de 31/12 e de 28/02, e só usa a que a Receita confirmar |
+| **VM8** | As datas ficam provisórias até o plenário do STF votar. Se mudar, entra versão nova |
+| **VM9** | Acréscimo de 20%: IRPJ e Imposto de Importação em 01/01, os demais em 01/03 |
+| **VM10** | Acréscimo que muda no meio do trimestre: proporcional à receita dos meses. O ERP mostra também a conta do trimestre inteiro |
+| **VM11** | Toda compensação consulta a tabela antes de registrar. «Em discussão» avisa e pede justificativa |
+| **VM12** | A compensação já transmitida guarda a regra do dia. Regra nova não a altera |
+| **VM13** | O imposto na fonte dos títulos isentos olha a data de **emissão** do título |
+| **VM14** | Folha pública: cada verba paga fica pronta para publicar por pessoa, à espera do formato do portal nacional |
+
+72.3. Cargas (`Carga101`; provisórias; pasta `carga_virada`)
+
+| **Tabela** | **O que entra** |
+|---|---|
+| `Cad_Calendario_Transicao` | 3 datas mudam e 4 entram (seção do calendário) |
+| `Cad_Aliquota` | CBS e IBS com linha de teste até 28/02/2027 e linha efetiva desde 01/03/2027. CSLL do segmento `bancos_lc105_i`: **25** desde 01/04/2027 (Lei 15.588/2026) |
+| `Cad_Regra_Compensacao_Federal` (101 linhas) | Desde 01/01/2027. **Em discussão** quando o débito é de Cofins, CSLL, contribuição previdenciária ou CBS e o crédito é de outro tributo. PIS e Cofins pagam a CBS **por pedido**, desde 01/03/2027. Par sem linha: vale o que já valia |
+| `Cad_Presuncao_Acrescimo` (2 linhas) | IRPJ 20 desde 01/01/2027; CSLL 20 desde 01/03/2027, proporcional à receita |
+| `Cad_Reducao_Beneficio_Federal` | Versão nova com 20 e 80 |
+| `Cad_NCM_Imposto_Seletivo` (25) e `Cad_Is_Veiculo_Ajuste` (124) | Só a data: 01/03/2027 no Imposto Seletivo e 28/02/2027 no fim do IPI |
+| `Cad_Regra_Vencimento` (7) | Vencimentos do IBS e da CBS desde 01/03/2027 |
+
+**Ficam como estavam, à espera de norma:** o inventário de 31/12/2026, a base do estoque em 01/01/2027, o limite de 30/06/2027 para usar o crédito, os créditos automotivos, a compra de imobilizado usado (NF4), a data da perda na nota de débito (NF2), a Dirbi e as regras do Simples.
+
+73\. Anexo --- Documento 370: normas contábeis, Simples híbrido e serviços intelectuais (revisão 101)
+
+73.1. Norma contábil e medidas de desempenho
+
+Cad_Empresa_Norma_Contabil
+
+Qual conjunto de normas contábeis a empresa segue em cada época. Decide o modelo da DRE, as notas e os comparativos.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Empresa_Norma_Contabil** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Conjunto_Norma** | *enumeração {cpc_completo, cpc_52_reduzido, pme_1000, pequena_1001, micro_1002, cosif, setor_publico, outro}* | --- |
+| **Companhia_Aberta** | *booleano* | Verdadeiro liga também as regras da CVM. |
+| **Atividade_Principal_Financeira** | *enumeração {nenhuma, investe_em_ativos, financia_clientes, ambas}* | Muda a categoria de juros e rendimentos na DRE (CPC 51, itens 49 a 51 e 65). |
+| **Agrupa_Despesa** | *enumeração {natureza, funcao, misto}* | Função ou misto obriga a nota dos cinco valores (item 83). |
+| **Politica_Ibs_Cbs_Teste** | *texto (500), opcional* | O que a nota explicativa diz sobre CBS e IBS no período de teste (OT CFC 1/2026). |
+| **Fundamento** | *texto (300), opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Medida_Desempenho
+
+Uma medida que a administração divulga fora do balanço, como o EBITDA ajustado, e que por isso precisa de nota com conciliação (CPC 51, itens 117 a 125).
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Nome, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Medida_Desempenho** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Nome** | *texto (120)* | --- |
+| **Descricao_Calculo** | *texto (1000)* | --- |
+| **Motivo_Utilidade** | *texto (1000)* | Por que a administração acha a medida útil. |
+| **Subtotal_Comparavel** | *enumeração {lucro_bruto, lucro_operacional, lucro_antes_depreciacao_perdas, lucro_antes_financiamento_tributos, lucro_antes_tributos, lucro_operacoes_continuadas, lucro_liquido}* | O subtotal oficial de onde parte a conciliação. |
+| **Exige_Nota** | *booleano* | Falso quando a medida só é usada dentro da empresa, ou a presunção foi afastada com motivo. |
+| **Motivo_Sem_Nota** | *texto (500), opcional* | Obrigatório quando Exige_Nota é falso. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Medida_Desempenho
+
+O valor da medida num período.
+
+*Vigência: não.*
+
+*Único: (ID_Medida_Desempenho, Periodo_Inicio, Periodo_Fim).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Medida_Desempenho_Valor** | *identificador* | --- |
+| **ID_Medida_Desempenho** | *referência (Cad_Medida_Desempenho)* | --- |
+| **Periodo_Inicio** | *data* | --- |
+| **Periodo_Fim** | *data* | --- |
+| **Valor_Subtotal** | *número* | O subtotal oficial do período. |
+| **Valor_Medida** | *número* | Igual ao subtotal mais a soma dos ajustes (regra CP7). |
+| **Status** | *enumeração {rascunho, conferida, divulgada}* | --- |
+
+Mov_Medida_Desempenho_Ajuste
+
+Cada ajuste entre o subtotal oficial e a medida.
+
+*Vigência: não.*
+
+*Único: (ID_Medida_Desempenho_Valor, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ajuste_Medida** | *identificador* | --- |
+| **ID_Medida_Desempenho_Valor** | *referência (Mov_Medida_Desempenho)* | --- |
+| **Sequencia** | *número* | --- |
+| **Descricao** | *texto (300)* | --- |
+| **ID_Linha** | *referência (Cad_Estrutura_Demonstrativo_Linha)* | A linha da DRE de onde sai o valor. |
+| **Valor** | *número* | Com sinal. |
+| **Efeito_Tributo_Lucro** | *número* | O efeito no IRPJ e na CSLL (item 123, d). |
+| **Efeito_Nao_Controladores** | *número* | Zero quando não há. |
+
+73.2. Simples Nacional
+
+Cad_Simples_Janela_Opcao
+
+Os prazos para optar e para cancelar o regime regular de IBS e CBS no Simples, por semestre (LC 123, art. 13, § 10). As datas são parâmetro porque o Comitê Gestor pode mudá-las.
+
+*Vigência: sim.*
+
+*Único: (Semestre_Referencia, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Janela_Opcao** | *identificador* | --- |
+| **Semestre_Referencia** | *código (7)* | AAAA-S1 ou AAAA-S2. |
+| **Data_Inicio_Opcao** | *data* | --- |
+| **Data_Fim_Opcao** | *data* | --- |
+| **Data_Inicio_Cancelamento** | *data, opcional* | --- |
+| **Data_Fim_Cancelamento** | *data, opcional* | Depois dela, a opção vale o semestre inteiro. |
+| **Fundamento** | *texto (300)* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+73.3. Serviços intelectuais com alíquota reduzida
+
+Cad_Profissao_Reducao_Ibs_Cbs
+
+As 18 profissões do art. 127 da LC 214 e o percentual da redução da alíquota.
+
+*Vigência: sim.*
+
+*Único: (Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Profissao_Reducao** | *identificador* | --- |
+| **Codigo** | *código (10)* | O inciso do art. 127. |
+| **Descricao** | *texto (120)* | --- |
+| **Percentual_Reducao** | *número* | 30. Reduz a alíquota, e não a base. |
+| **ID_Cclasstrib** | *referência (Cad_Cclasstrib)* | 200052. |
+| **Dispensa_Requisito_Sociedade** | *booleano* | Verdadeiro só em educação física (§ 3º). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Empresa_Enquadramento_Intelectual
+
+Se a empresa pode usar a alíquota reduzida, com cada requisito da lei respondido (LC 214, art. 127, § 1º, II).
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Enquadramento_Intelectual** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Socios_Habilitados** | *booleano* | Todos os sócios têm habilitação ligada ao objeto e estão sob conselho. |
+| **Sem_Socio_Pessoa_Juridica** | *booleano* | O ERP confere em Cad_Empresa_Socio. |
+| **Nao_Socia_Outra_Empresa** | *booleano* | O ERP confere em Cad_Participacao_Societaria. |
+| **Sem_Atividade_Diversa** | *booleano* | --- |
+| **Servico_Prestado_Por_Socios** | *booleano* | Auxiliares e colaboradores são admitidos. |
+| **Situacao** | *enumeração {em_analise, cumpre, nao_cumpre}* | Só cumpre com os cinco requisitos verdadeiros, ou na dispensa da educação física (regra SI2). |
+| **ID_Documento_Prova** | *referência (Cad_Documento), opcional* | --- |
+| **Observacao** | *texto (500), opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+73.4. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **CP1** | A norma da empresa, na data, escolhe o modelo da DRE. PME não vê as categorias |
+| **CP2** | No CPC completo, toda linha da DRE de 2027 tem categoria. Sem ela, o ERP não fecha o demonstrativo |
+| **CP3** | Variação cambial vai para a categoria do item que a gerou. Uma conta com origens misturadas gera aviso |
+| **CP4** | Juros de aplicação vão para investimento; os de empréstimo, fornecedor e arrendamento, para financiamento |
+| **CP5** | O ERP refaz 2026 no modelo novo e monta a conciliação por linha |
+| **CP6** | O SPED e a contabilidade gerencial continuam com os modelos próprios |
+| **CP7** | Medida = subtotal oficial + ajustes. Se não fechar, não divulga |
+| **CP8** | Ao fechar o período, IBS e CBS não podem ter saldo em conta de resultado, salvo crédito perdido ou brinde |
+| **CP9** | O crédito que depende de evento fica em conta própria até a apropriação |
+| **SH1** | No híbrido, o DAS sai sem IBS e CBS. As demais partes, com a CPP, não mudam |
+| **SH2** | O ERP avisa antes de cada prazo abrir e fechar. A antecedência é parâmetro |
+| **SH3** | O ERP mostra a conta dos dois regimes, com e sem cliente que se credita. Quem decide é a empresa |
+| **SI1** | A redução entra na alíquota. A base não muda |
+| **SI2** | Só usa o código 200052 a empresa que cumpre os cinco requisitos na data, ou a dispensada |
+| **SI3** | Mudou sócio, participação ou CNAE: o enquadramento volta para análise |
+| **SI4** | Na compra, o crédito é o destacado na nota, e não 10,4% cheios |
+
+73.5. Cargas (`Carga101`; pasta `carga_virada`)
+
+| **Tabela** | **Linhas** | **Situação** |
+|---|---|---|
+| `Cad_Profissao_Reducao_Ibs_Cbs` | 18, desde 01/03/2027 | validada: LC 214, art. 127, I a XVIII. O código 200052 é provisório: veio de dois sites, e não da tabela oficial |
+| `Cad_Simples_Janela_Opcao` | 2: 2027-S1 e 2027-S2 | 2027-S1 validada (manual da Receita, 07/10/2026). Em 2027-S2, o prazo de cancelar é provisório |
+
+**Sem carga:** a norma de cada empresa, as medidas de desempenho e o modelo da DRE do CPC 51, que são de cada cliente.
+
+74\. Anexo --- Documento 373: arrendamento, perda esperada e imposto diferido (revisão 102)
+
+74.1. Arrendamento na contabilidade do arrendatário
+
+Cad_Arrendamento_Contabil
+
+Como cada contrato de arrendamento ou de aluguel entra no balanço de quem aluga (CPC 06 R2; Resolução BCB 178). O contrato em si continua onde está.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Arrendamento_Contabil** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **ID_Arrendamento_Mercantil** | *referência (Cad_Arrendamento_Mercantil), opcional* | Quando é leasing. Um dos dois contratos é obrigatório. |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato), opcional* | Quando é aluguel ou outro contrato com direito de usar um bem. |
+| **Tratamento** | *enumeração {direito_uso, isento_curto_prazo, isento_baixo_valor, fora_do_escopo}* | Isento vira despesa mês a mês (itens 5 a 8). |
+| **ID_Ativo_Classe** | *referência (Cad_Ativo_Imobilizado_Classe)* | A dispensa de curto prazo vale para a classe toda (item 8). |
+| **Data_Inicio** | *data* | --- |
+| **Prazo_Meses** | *número* | Com a renovação que é quase certa (item 18). |
+| **Renovacao_Quase_Certa** | *booleano* | --- |
+| **Compra_Quase_Certa** | *booleano* | Verdadeiro muda a depreciação para a vida útil do bem (item 32). |
+| **Separa_Servico** | *booleano* | Condomínio, manutenção e outros serviços fora do arrendamento (itens 12 a 15). |
+| **Dia_Pagamento** | *enumeração {inicio_mes, fim_mes}* | --- |
+| **Ligado_A_Producao** | *booleano* | Sem isso, a dedução do aluguel no lucro real não vale (Lei 12.973, art. 47). |
+| **Status** | *enumeração {rascunho, ativo, encerrado}* | --- |
+| **Abaixo_Do_Mercado** | *booleano, opcional* | Revisão 103 (documento 375): só no setor público: aluguel simbólico ou com desconto. A diferença é subsídio. |
+| **Valor_Presente_Mercado** | *número, opcional* | Revisão 103 (documento 375): o direito de uso a preço de mercado, no uso atual do bem. Vazio: não deu para apurar, com nota explicativa. |
+
+Mov_Arrendamento_Mensuracao
+
+A conta inicial e cada recálculo do contrato. Uma linha por evento, nunca editada.
+
+*Vigência: não.*
+
+*Único: (ID_Arrendamento_Contabil, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mensuracao** | *identificador* | --- |
+| **ID_Arrendamento_Contabil** | *referência (Cad_Arrendamento_Contabil)* | --- |
+| **Sequencia** | *número* | --- |
+| **Data_Evento** | *data* | --- |
+| **Tipo_Evento** | *enumeração {inicial, reajuste_indice, taxa_flutuante, mudanca_prazo, opcao_compra, garantia_residual, modificacao, baixa}* | --- |
+| **Taxa_Desconto_Anual** | *número* | Percentual. A do contrato; sem ela, a que a empresa pagaria num empréstimo parecido (item 26). |
+| **Origem_Taxa** | *enumeração {implicita, incremental, original_mantida}* | Reajuste por índice mantém a taxa original; mudança de prazo pede taxa nova (itens 40 a 43). |
+| **Valor_Parcela** | *número* | Sem IBS e CBS recuperáveis (leitura minha da OT CFC 1/2026). |
+| **Numero_Parcelas_Restantes** | *número* | --- |
+| **Valor_Passivo_Antes** | *número* | --- |
+| **Valor_Passivo_Depois** | *número* | --- |
+| **Custos_Iniciais** | *número* | Custos diretos, adiantamentos e desmontagem, menos incentivos (item 24). |
+| **Ajuste_Direito_Uso** | *número* | Com sinal. |
+| **Ganho_Perda** | *número* | O que passa de zero no ativo, ou a parte encerrada (itens 39 e 46). |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+Mov_Arrendamento_Mes
+
+O mês a mês: juros, pagamento, saldo e depreciação.
+
+*Vigência: não.*
+
+*Único: (ID_Arrendamento_Contabil, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Arrendamento_Mes** | *identificador* | --- |
+| **ID_Arrendamento_Contabil** | *referência (Cad_Arrendamento_Contabil)* | --- |
+| **ID_Mensuracao** | *referência (Mov_Arrendamento_Mensuracao)* | A conta que valia no mês. |
+| **Competencia** | *competência* | --- |
+| **Passivo_Inicial** | *número* | --- |
+| **Valor_Juros** | *número* | --- |
+| **Valor_Pago** | *número* | --- |
+| **Passivo_Final** | *número* | --- |
+| **Passivo_Circulante** | *número* | A parte que vence em 12 meses. |
+| **Valor_Depreciacao** | *número* | --- |
+| **Direito_Uso_Final** | *número* | --- |
+| **Pagamento_Variavel** | *número* | Fora da dívida: vai direto ao resultado (item 38). |
+| **Valor_Dedutivel** | *número* | O aluguel pago ou vencido, que o lucro real aceita (IN RFB 1.753, Anexo V). |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+74.2. Perda esperada
+
+Cad_Perda_Esperada_Regra
+
+O método que cada empresa usa. Sem linha, vale o saldo cheio do título marcado como duvidoso.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Carteira, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Regra_Perda** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Carteira** | *texto (60)* | Clientes, cartões, partes relacionadas e outras. |
+| **Metodo** | *enumeração {saldo_cheio, matriz, estagios, bcb_simplificado, bcb_completo}* | matriz: percentual por faixa de atraso (CPC 48, item 5.5.15). estagios: três níveis de risco. Os dois do Banco Central: Resolução BCB 352. |
+| **Dias_Aumento_Risco** | *número* | 30, em regra (item 5.5.11; Resolução BCB 352, art. 38, § 7º). |
+| **Dias_Inadimplencia** | *número* | 90, em regra (Resolução BCB 352, art. 3º). |
+| **Meses_Historico** | *número* | Quantos meses de recebimento entram no cálculo do percentual. |
+| **Arrasta_Devedor** | *booleano* | Um título problemático leva os outros do mesmo devedor (Resolução BCB 352, art. 37, § 5º). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Perda_Esperada_Faixa
+
+Os percentuais de cada faixa de atraso.
+
+*Vigência: sim.*
+
+*Único: (ID_Regra_Perda, Grupo_Risco, Dias_Inicio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Faixa_Perda** | *identificador* | --- |
+| **ID_Regra_Perda** | *referência (Cad_Perda_Esperada_Regra)* | --- |
+| **Grupo_Risco** | *código (30)* | Tipo de cliente, região ou carteira C1 a C5. |
+| **Dias_Inicio** | *número* | Negativo para título a vencer. |
+| **Dias_Fim** | *número, opcional* | --- |
+| **Percentual_Historico** | *número* | O que o histórico mostrou. |
+| **Ajuste_Futuro** | *número* | O que se espera mudar na economia. Pode ser negativo. |
+| **Percentual_Aplicado** | *número* | Entre 0 e 100. |
+| **Fundamento** | *texto (300)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Perda_Esperada
+
+O cálculo de um fechamento.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Regra_Perda, Data_Base).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Perda_Esperada** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Regra_Perda** | *referência (Cad_Perda_Esperada_Regra)* | --- |
+| **Data_Base** | *data* | --- |
+| **Valor_Carteira** | *número* | --- |
+| **Valor_Provisao_Anterior** | *número* | --- |
+| **Valor_Provisao** | *número* | --- |
+| **Valor_Resultado** | *número* | A diferença, que vai ao resultado. |
+| **Status** | *enumeração {rascunho, conferido, contabilizado}* | --- |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+Mov_Perda_Esperada_Titulo
+
+O cálculo de cada título, guardado para a auditoria.
+
+*Vigência: não.*
+
+*Único: (ID_Perda_Esperada, ID_Titulo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Perda_Titulo** | *identificador* | --- |
+| **ID_Perda_Esperada** | *referência (Mov_Perda_Esperada)* | --- |
+| **ID_Titulo** | *referência (Mov_Titulo)* | --- |
+| **Dias_Atraso** | *número* | --- |
+| **Estagio** | *enumeração {um, dois, tres}, opcional* | --- |
+| **ID_Faixa_Perda** | *referência (Cad_Perda_Esperada_Faixa), opcional* | --- |
+| **Valor_Base** | *número* | --- |
+| **Percentual** | *número* | --- |
+| **Valor_Perda** | *número* | --- |
+| **Valor_Dedutivel** | *número* | A perda que o lucro real já aceita. |
+| **Condicao_Dedutivel** | *enumeração {nenhuma, insolvencia, sem_garantia_menor, sem_garantia_media, sem_garantia_maior, com_garantia, falencia_recuperacao}* | Lei 9.430, art. 9º, § 7º. |
+
+74.3. Imposto diferido
+
+Cad_Diferenca_Temporaria
+
+Cada assunto em que a contabilidade e o imposto andam em tempos diferentes.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Diferenca_Temporaria** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (200)* | --- |
+| **Origem** | *enumeração {perda_esperada, arrendamento, processo, depreciacao, variacao_cambial, perda_ativo, valor_justo, prejuizo_fiscal, base_negativa_csll, outra, desmobilizacao, hedge, concessao, juros_obra, pos_emprego, pagamento_em_acoes, receita_imobiliaria, obra_publica, garantia_produto}* | Revisão 107 (documento 384): quatro origens novas. Revisão 108 (documento 386): mais duas origens. Revisão 110 (documento 393): receita_imobiliaria: a contabilidade segue a obra, e o imposto segue o recebido (Decreto-Lei 1.598, art. 29). obra_publica: lucro adiado até o governo pagar (art. 10, § 3º). |
+| **Contrapartida** | *enumeração {resultado, resultado_abrangente, patrimonio, agio}* | O imposto segue o item que o gerou (CPC 32, item 61A). |
+| **ID_Lalur_Conta_Parte_B** | *referência (Cad_Lalur_Conta_Parte_B), opcional* | De onde sai o saldo, quando há. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Imposto_Diferido
+
+O saldo de cada diferença num fechamento, por imposto.
+
+*Vigência: não.*
+
+*Único: (ID_Diferenca_Temporaria, Imposto, Data_Base).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Imposto_Diferido** | *identificador* | --- |
+| **ID_Diferenca_Temporaria** | *referência (Cad_Diferenca_Temporaria)* | --- |
+| **Imposto** | *enumeração {irpj, csll}* | --- |
+| **Data_Base** | *data* | --- |
+| **Valor_Contabil** | *número* | --- |
+| **Valor_Fiscal** | *número* | --- |
+| **Valor_Diferenca** | *número* | Com sinal. Positivo gera ativo; negativo, passivo. |
+| **Valor_Diferido** | *número* | A soma dos anos em Mov_Imposto_Diferido_Ano. |
+| **Valor_Nao_Reconhecido** | *número* | O que não tem lucro futuro provável. Só vai para a nota. |
+| **Status** | *enumeração {rascunho, conferido, contabilizado}* | --- |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+Mov_Imposto_Diferido_Ano
+
+Em que ano a diferença volta, com a alíquota daquele ano.
+
+*Vigência: não.*
+
+*Único: (ID_Imposto_Diferido, Ano).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Diferido_Ano** | *identificador* | --- |
+| **ID_Imposto_Diferido** | *referência (Mov_Imposto_Diferido)* | --- |
+| **Ano** | *número* | --- |
+| **Valor_Diferenca** | *número* | --- |
+| **Aliquota** | *número* | A lei já publicada para aquele ano (CPC 32, item 47; Resolução BCB 15, art. 10). |
+| **Valor_Imposto** | *número* | --- |
+| **Valor_Realizado** | *número, opcional* | Preenchido depois. Menos da metade do previsto em dois períodos seguidos obriga a baixa, na instituição de pagamento. |
+
+Mov_Imposto_Diferido_Estudo
+
+O estudo que sustenta o ativo: haverá lucro para usar o crédito?
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Data_Base).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Estudo_Diferido** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Data_Base** | *data* | --- |
+| **Horizonte_Anos** | *número* | Até 10 na instituição de pagamento (Resolução BCB 15, art. 4º). |
+| **Anos_Com_Lucro** | *número* | Nos últimos cinco. O Banco Central pede três. |
+| **Lucro_Futuro_Previsto** | *número* | --- |
+| **Valor_Presente** | *número, opcional* | Só para a nota: o diferido não é descontado (CPC 32, item 53). |
+| **Conclusao** | *enumeração {reconhece, reconhece_parte, nao_reconhece}* | --- |
+| **Data_Aprovacao** | *data, opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+74.4. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **AR1** | A norma da empresa decide se o arrendamento entra no balanço |
+| **AR2** | O prazo inclui a renovação quase certa, com o motivo escrito |
+| **AR3** | Reajuste por índice mantém a taxa. Mudança de prazo ou de opção de compra pede taxa nova |
+| **AR4** | A parcela entra sem IBS e CBS que dão crédito (leitura minha) |
+| **AR5** | O ERP leva os juros e a depreciação para adição, e o aluguel para exclusão, na apuração do lucro real |
+| **AR6** | Contrato em Gestão de Contratos com direito de usar um bem gera aviso para classificar |
+| **PE1** | Sem método cadastrado, vale o saldo cheio |
+| **PE2** | O percentual sai do histórico de recebimento, mais um ajuste para o futuro. O ERP sugere; a pessoa aprova |
+| **PE3** | O resultado recebe só a diferença entre a provisão nova e a anterior |
+| **PE4** | O ERP separa a parte dedutível pela Lei 9.430, título a título |
+| **PE5** | No método do Banco Central, mais de 30 dias de atraso aumenta o risco, e mais de 90 torna o título problemático |
+| **DI1** | A alíquota do diferido é a da lei publicada para o ano em que a diferença volta |
+| **DI2** | Mudou a lei, o ERP refaz todos os saldos no mesmo dia |
+| **DI3** | O diferido não é trazido a valor presente. O valor presente só vai para a nota |
+| **DI4** | Sem estudo aprovado, o crédito fica fora do balanço e aparece na nota |
+| **DI5** | O ERP monta a conciliação entre o lucro contábil e o imposto |
+
+**Sem carga:** os percentuais de perda são de cada empresa; os da Resolução BCB 352 esperam os anexos oficiais. Os limites da Lei 9.430 são parâmetros (arquivo 01, anexo 74).
+
+75\. Anexo --- Documento 378: Mover por trimestre, ST pelo comprador e mudança de regime (revisão 104)
+
+75.1. Mover
+
+Mov_Mover_Receita_Segmento
+
+A receita automotiva do mês, por segmento. É o registro mensal que a Portaria GM/MDIC 68/2026 (Anexo I) manda manter.
+
+*Vigência: não.*
+
+*Único: (ID_Mover_Habilitacao, Competencia, Segmento_Empresa).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mover_Receita_Segmento** | *identificador* | --- |
+| **ID_Mover_Habilitacao** | *referência (Cad_Mover_Habilitacao)* | --- |
+| **Competencia** | *competência* | --- |
+| **Segmento_Empresa** | *enumeração {automoveis_comerciais_leves, caminhoes_onibus, maquinas_implementos, autopecas_sistemas}* | --- |
+| **Receita_Bruta** | *número* | Produtos automotivos, sistemas e soluções, sem os tributos sobre a venda, as devoluções e as vendas canceladas. |
+
+Mov_Mover_Solicitacao
+
+O pedido de crédito de pesquisa e desenvolvimento de um trimestre, a seleção do MDIC e o relatório (Portaria GM/MDIC 68/2026, arts. 22 a 29-A, com a 368/2026).
+
+*Vigência: não.*
+
+*Único: (ID_Mover_Habilitacao, Ano, Trimestre, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mover_Solicitacao** | *identificador* | --- |
+| **ID_Mover_Habilitacao** | *referência (Cad_Mover_Habilitacao)* | --- |
+| **Ano** | *número* | --- |
+| **Trimestre** | *número* | 1 a 4. |
+| **Sequencia** | *número* | 1 na janela normal. As complementares seguem a conta. |
+| **Tipo_Janela** | *enumeração {normal, complementar}* | A complementar é de 1 a 15 de novembro, ou outra que o MDIC abrir. |
+| **Data_Inicio_Janela** | *data* | --- |
+| **Data_Limite_Pedido** | *data* | Dia 15 do mês anterior ao trimestre. No 1º de 2027, 15/01/2027. |
+| **Data_Envio** | *data, opcional* | Vazia: não enviado. |
+| **Numero_Protocolo** | *código (40), opcional* | --- |
+| **Coeficiente_Demais** | *número, opcional* | O coeficiente do MDIC para os projetos comuns. No máximo 1. |
+| **Coeficiente_Avancada** | *número, opcional* | O coeficiente das tecnologias avançadas. No máximo 1. |
+| **Coeficiente_Adicional** | *número, opcional* | O dos pontos adicionais, quando sobra limite (art. 24-B). |
+| **Valor_Autorizado_Basico** | *número, opcional* | --- |
+| **Valor_Autorizado_Adicional** | *número, opcional* | --- |
+| **Situacao** | *enumeração {rascunho, enviada, autorizada, autorizada_parcial, negada, desistencia}* | --- |
+| **Data_Limite_Relatorio** | *data* | Último dia do mês seguinte ao trimestre. Relatório atrasado impede o pedido seguinte. |
+| **Data_Entrega_Relatorio** | *data, opcional* | --- |
+| **ID_Documento_Autorizacao** | *referência (Cad_Documento), opcional* | --- |
+| **ID_Documento_Relatorio** | *referência (Cad_Documento), opcional* | --- |
+
+Mov_Mover_Solicitacao_Item
+
+Cada projeto em cada mês do pedido: o previsto, o escolhido e o gasto.
+
+*Vigência: não.*
+
+*Único: (ID_Mover_Solicitacao, ID_Mover_Projeto, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mover_Solicitacao_Item** | *identificador* | --- |
+| **ID_Mover_Solicitacao** | *referência (Mov_Mover_Solicitacao)* | --- |
+| **ID_Mover_Projeto** | *referência (Cad_Mover_Projeto)* | --- |
+| **Competencia** | *competência* | --- |
+| **Tecnologia_Avancada** | *booleano* | Projeto do Anexo IV, item 2, da Portaria 68. |
+| **Dispendio_Previsto** | *número* | --- |
+| **Dispendio_Selecionado** | *número, opcional* | O previsto com direito a crédito vezes o coeficiente. |
+| **Dispendio_Realizado** | *número, opcional* | Soma de `Mov_Mover_Dispendio` do projeto no mês. |
+| **Dispendio_Abrangido** | *número, opcional* | A parte do realizado que a autorização cobre. |
+| **Credito_Basico** | *número, opcional* | --- |
+| **Credito_Adicional** | *número, opcional* | --- |
+
+75.2. Substituição tributária por Estado
+
+Cad_Icms_St_Uf_Adicional_Condicao
+
+A condição que faz o contribuinte credenciado pagar um adicional sobre a diferença. Hoje, só Alagoas (Decreto 99.605/2024, art. 4º, §§ 4º e 6º).
+
+*Vigência: sim.*
+
+*Único: (ID_Icms_St_Acordo_Regra, Condicao, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Icms_St_Adicional_Condicao** | *identificador* | --- |
+| **ID_Icms_St_Acordo_Regra** | *referência (Cad_Icms_St_Acordo_Regra)* | --- |
+| **Condicao** | *enumeração {concentracao_mesma_empresa, saidas_contribuinte_abaixo, produtos_programa_abaixo, transferencias_acima}* | --- |
+| **Percentual_Limite** | *número* | Do total das saídas do mês. |
+| **Percentual_Adicional** | *número* | Sobre o valor que passa do limite, ou que falta para chegar a ele. Sem crédito. |
+| **Fundamento_Legal** | *texto (300)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Icms_St_Mudanca_Regime
+
+O estoque do dia em que mercadorias entram ou saem da ST de um Estado, e o imposto que ele gera.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, ID_Estado, Sentido, Data_Vigencia, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Icms_St_Mudanca_Regime** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **ID_Estado** | *referência (Cad_Estado)* | --- |
+| **Sentido** | *enumeração {saida_da_st, entrada_na_st}* | Na saída, crédito. Na entrada, débito. |
+| **Data_Vigencia** | *data* | O primeiro dia do regime novo. |
+| **Sequencia** | *número* | Mais de um ato no mesmo dia. |
+| **Fundamento_Legal** | *texto (300)* | O ato do Estado. |
+| **ID_Inventario** | *referência (Mov_Inventario), opcional* | O inventário do fim do dia anterior. |
+| **Aproveita_Credito** | *booleano* | Falso quando a empresa abre mão do crédito e fica dispensada do procedimento. |
+| **Forma** | *enumeração {apuracao_icms, simples_nacional, guia_especial}* | --- |
+| **ID_Codigo_Ajuste** | *referência (Cad_Icms_Codigo_Ajuste), opcional* | Em São Paulo, SP020750 no crédito e SP000227 no débito. |
+| **Numero_Parcelas** | *número* | 1 quando de uma vez. São Paulo, 12. |
+| **Primeira_Competencia** | *competência* | --- |
+| **Valor_Total** | *número* | Soma dos itens. |
+| **Situacao** | *enumeração {rascunho, conferida, em_parcelas, encerrada, cancelada}* | --- |
+| **ID_Documento_Relatorio** | *referência (Cad_Documento), opcional* | O relatório por mercadoria que o Estado pede. |
+
+Mov_Icms_St_Mudanca_Regime_Item
+
+Cada mercadoria do estoque, com a nota de entrada que prova o imposto.
+
+*Vigência: não.*
+
+*Único: (ID_Icms_St_Mudanca_Regime, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mudanca_Regime_Item** | *identificador* | --- |
+| **ID_Icms_St_Mudanca_Regime** | *referência (Mov_Icms_St_Mudanca_Regime)* | --- |
+| **Sequencia** | *número* | --- |
+| **Origem** | *enumeração {estoque, devolucao_posterior}* | devolucao_posterior: venda de antes da mudança que voltou depois. Em São Paulo, o crédito é de uma vez (Resposta 40268/2026). |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Item_Entrada** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | A entrada mais recente que cobre o estoque. |
+| **Chave_Nota_Complementar** | *código (até 50), opcional* | A nota que corrigiu a base da ST que faltava. |
+| **Quantidade** | *número* | --- |
+| **Valor_Mercadoria** | *número* | --- |
+| **Base_St** | *número* | Zero quando a nota não a informa: em São Paulo, o crédito do item é zero. |
+| **Aliquota_Interna** | *número* | Com o fundo de pobreza, quando houver. |
+| **Percentual_Reducao_Base** | *número, opcional* | --- |
+| **Valor_Imposto** | *número* | A fórmula é do Estado. |
+
+75.3. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **MV1** | O Mover tem dois percentuais. O **compromisso** do ano (tabela 75.4) diz se a empresa cumpriu. A **parte sem crédito** (0,6% ou 0,3%) sai do gasto de cada mês |
+| **MV2** | Empresa com mais de um segmento: cada percentual é ponderado pela receita automotiva do segmento no período (`Mov_Mover_Receita_Segmento`) |
+| **MV3** | Crédito do mês = (gasto aprovado menos a parte sem crédito) x 50%, até 5% da receita **total** do segundo mês anterior. Os pontos adicionais somam aos 50% e trocam o limite |
+| **MV4** | Só gasto coberto pela autorização do trimestre dá crédito. O que ficar sem autorização até 31/12 não dá mais crédito |
+| **MV5** | O ERP avisa 30, 10 e 3 dias antes do pedido (dia 15 do mês anterior ao trimestre), do relatório do trimestre (fim do mês seguinte) e do relatório do ano (31 de julho) |
+| **MV6** | Máquinas e implementos têm compromisso, mas a lei não fixa a parte sem crédito. O ERP pede o percentual ao contador (leitura minha) |
+| **SX1** | Na margem da ST, a linha com perfil de quem compra vale mais que a linha sem ele. Estado que usa o perfil e comprador sem perfil: o ERP avisa e usa `demais` |
+| **SX2** | Mercadoria que entra ou sai da ST: o ERP abre `Mov_Icms_St_Mudanca_Regime` com o estoque do dia anterior, para cada filial do Estado |
+| **SX3** | Item sem base da ST na nota: imposto zero até chegar a nota complementar, uma para cada nota de origem (São Paulo) |
+| **SX4** | O total é dividido em parcelas iguais. O centavo que sobra vai na última |
+| **SX5** | Adicional de Alagoas: um cálculo por condição, sobre a diferença em reais, até o dia 9 do mês seguinte |
+| **SX6** | «Uso automotivo» é por Estado. No Paraná vale a finalidade para a qual a peça foi feita, e o ramo do comprador não muda nada. Em Alagoas basta a peça passar por comércio de veículo ou de máquina agrícola |
+| **SX7** | São Paulo não tem mais ST de autopeças desde 01/10/2026. A linha do Estado termina em 30/09/2026 |
+| **FB1** | Limite de 0,6% do livro de combustível: por produto, por dia, para perda **e** para sobra |
+| **FB2** | Distribuidor: o ERP avisa o I-Simp até o dia 15, mesmo sem venda, e os anexos do SCANC no prazo de cada Estado |
+| **EC1** | No regime cumulativo, os juros que o cliente paga por atraso entram na base do PIS e da Cofins (Cosit 134/2018). No não cumulativo seguem como receita financeira. A multa segue como está, até o contador responder (C37) |
+| **EC2** | Retenção agregada de 4,65%: CSLL 1%, Cofins 3% e PIS 0,65% (Lei 10.833, art. 31). Prestador isento de uma delas: só as outras |
+| **EC3** | O Bloco P e o registro 0145 não são gerados a partir de 01/2025 |
+
+75.4. Cargas (`Carga104`)
+
+Na pasta `carga_estados_mover` do pacote. Tudo **provisório** até o contador validar.
+
+`Cad_Mover_Parametro`, código `dispendio_compromisso_percentual` (24 linhas; Portaria GM/MDIC 68/2026, Anexo I):
+
+| **Segmento** | **2024** | **2025** | **2026** | **2027** | **2028** | **2029** |
+|---|---|---|---|---|---|---|
+| automoveis_comerciais_leves | 1,00 | 1,20 | 1,50 | 1,50 | 1,80 | 1,80 |
+| caminhoes_onibus | 0,60 | 0,75 | 0,90 | 0,90 | 1,00 | 1,00 |
+| maquinas_implementos | 0,60 | 0,75 | 0,90 | 0,90 | 1,00 | 1,00 |
+| autopecas_sistemas | 0,30 | 0,45 | 0,60 | 0,75 | 0,90 | 1,00 |
+
+| **Carga** | **Conteúdo** |
+|---|---|
+| `Cad_Icms_St_Acordo_Regra` (30 linhas) | Os 15 Estados de destino do Protocolo 41/2008 e os 15 do 97/2010, como estão hoje no CONFAZ |
+| `Cad_Icms_St_Uf_Mva` (6 linhas) | Mato Grosso: 50,39% (crédito outorgado e Simples), 65,29% (demais) e 25,195% (atacadista credenciado). Paraná: 71,78% e 36,56%. No Mato Grosso, os CEST 01.092.00 a 01.095.00 têm percentual próprio, a conferir |
+| `Cad_Icms_St_Uf_Adicional_Condicao` (4 linhas) | Alagoas, desde 01/04/2026: 5,39% |
+| `Cad_Obrigacao_Acessoria` (2 linhas) | `ANP_ISIMP` e `ICMS_SCANC` |
+
+76\. Anexo --- Documento 380: terceira rodada das perguntas do contador (revisão 105)
+
+Revisão 105 do dicionário (D-N986 a D-N988). **Nenhuma entidade nova.**
+
+76.1. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **TC1** | Bar e restaurante: a nota que tem item do regime e item fora dele precisa separar os dois. Se não separar, **o valor todo** vai ao regime geral (Decreto 12.955, art. 398). O ERP avisa antes de emitir |
+| **TC2** | Presumido por caixa: a ECF usa os **recebimentos** do trimestre, com a nota de cada um (IN RFB 1.700, art. 223, § 1º). Nota paga em parte entra na proporção do que foi pago, item a item. O contador pode ajustar, com motivo |
+| **TC3** | Adiantamento: no caixa, a receita nasce na nota de faturamento, na entrega ou no fim do serviço, o que vier primeiro. Na competência, só na entrega ou no fim do serviço. No Simples, vale a regra do caixa, mesmo para quem usa competência (Cosit 102/2026) |
+| **TC4** | Imposto de exportação: paga o exportador, na saída do país, sobre o preço normal (Decreto-Lei 1.578/1977, arts. 1º, 2º e 5º). O ERP usa a linha vigente no dia. Sem linha, não há imposto |
+| **TC5** | Arrendamento operacional: a **depreciação** do bem entra em `ao_despesa_arrendamento` e é dedutível. Quem a deduz perde o crédito da CBS e do IBS na compra do bem (Decreto 12.955, art. 295, § 3º). O ERP não deixa marcar os dois |
+| **TC6** | Aluguel abaixo do mercado: valor do mês = valor de referência x percentual que a **empresa** escolhe dentro da faixa, com justificativa. Fora da faixa, o ERP não confirma. Sem valor de referência, usa a estimativa do Ato Conjunto 11/2026 |
+| **TC7** | Saída do Refis: vale do mês seguinte à ciência. O ERP **não mantém o presumido sozinho**. Se a empresa só podia usá-lo por causa do Refis, ele avisa e o contador decide |
+| **TC8** | Bônus da CSLL: com selo e pagamento em dia esperado, a despesa do período nasce **menor**. A CSLL a recolher continua cheia, e a diferença fica numa conta redutora dela. Se o pagamento atrasar, a diferença volta para a despesa |
+| **TC9** | Troca de sistema no meio do ano: permitida. O sistema antigo entrega a ECD até o corte, e o ERP, o resto do ano. O saldo final de um tem de ser igual ao inicial do outro, conta a conta. A ECF do ano é uma só e recupera os dois arquivos |
+| **TC10** | Zona Franca: projeto aprovado antes da lei e ainda não adequado continua válido. O ERP não bloqueia nada por causa disso |
+
+**Exemplo da TC8**, com CSLL de 100.000,00 e bônus esperado de 1%:
+
+| **Momento** | **Débito** | **Crédito** | **Valor** |
+|---|---|---|---|
+| Fim do período | Despesa de CSLL | CSLL a recolher | 99.000,00 |
+| Fim do período | Bônus esperado (redutora) | CSLL a recolher | 1.000,00 |
+| Pagou em dia | CSLL a recolher | Banco | 99.000,00 |
+| Pagou em dia | CSLL a recolher | Bônus esperado (redutora) | 1.000,00 |
+| Pagou com atraso | Despesa de CSLL | Bônus esperado (redutora) | 1.000,00 |
+
+76.2. Direito real temporário (Ato Conjunto 25/2026, art. 5º, §§ 2º e 3º)
+
+Superfície, uso, usufruto e habitação **com prazo**: valor do ano = 80% a 100% do aluguel anual da faixa. Os anos são trazidos a valor presente pela taxa real (Selic menos IPCA) do dia. O percentual da tabela é o **teto**. O ato não diz se o 80% a 100% é sobre o mês ou sobre o ano, e o resultado é o mesmo (leitura minha). O desconto é no fim de cada ano (leitura minha).
+
+76.3. Cargas (`Carga105`)
+
+Na pasta `carga_contador_380` do pacote. Tudo **provisório** até o contador validar.
+
+`Cad_Valor_Mercado_Locacao_Parametro` (16 linhas; Ato Conjunto RFB/CGIBS 25, de 22/12/2026):
+
+| **Locação** | **Mínimo ao mês** | **Máximo ao mês** |
+|---|---|---|
+| Residencial | 0,35% | 0,80% |
+| Não residencial | 0,45% | 1,00% |
+| Rural (arrendamento ou parceria) | 0,30% | 0,65% |
+
+| **Direito real** | **Percentual do valor de referência** |
+|---|---|
+| Superfície e concessão de uso | 50% |
+| Usufruto temporário | 33% |
+| Usufruto vitalício | 50% até 40 anos, 40% de 41 a 65, 33% acima de 65 |
+| Laje | 40% sem construção, 85% construída, 100% com matrícula própria |
+| Nua propriedade | 100% menos o usufruto |
+| Domínio útil | 83% do terreno, mais 100% das benfeitorias |
+| Domínio direto | 17% do terreno |
+| Os demais | 40% |
+
+| **Carga** | **Conteúdo** |
+|---|---|
+| `Cad_Adiantamento_Regra_Tributacao` (6 linhas) | pis e cofins no caixa: versão nova, `primeiro_entre_nota_entrega_e_conclusao`, igual ao IRPJ. pis, cofins, irpj e csll na competência: `entrega_ou_conclusao` |
+| `Cad_Destda_Parametro_Uf` (1 linha) | Paraíba: exigida, dia 28, também sem movimento |
+
+77\. Anexo --- Documento 382: atos conjuntos da Receita e do Comitê Gestor (revisão 106)
+
+77.1. Pagamento da CBS e do IBS
+
+Mov_Ibs_Cbs_Recolhimento
+
+O pagamento mensal da CBS ou do IBS: a estimativa, o acerto e os títulos. Serve também depois de outubro de 2027, só com o acerto.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Imposto, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ibs_Cbs_Recolhimento** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Imposto** | *referência (Cad_Imposto)* | CBS ou IBS. |
+| **Competencia** | *competência* | --- |
+| **Forma** | *enumeração {estimativa_e_acerto, integral_no_mes_seguinte, regra_geral}* | Copiada do perfil da empresa. regra_geral: no IBS de março e de novembro de 2027 em diante. |
+| **Valor_Debitos** | *número* | Débitos do mês, com os ajustes a débito. |
+| **Valor_Debitos_Extintos** | *número* | Débitos já pagos de outro modo (split payment, pagamento pelo comprador). Não entram na estimativa (art. 4º, § 3º). |
+| **Valor_Creditos_Aquisicao** | *número* | Créditos das compras do mês, com o presumido e os ajustes a crédito. |
+| **Valor_Outros_Creditos** | *número* | Só na CBS: os demais créditos que podem pagar a CBS. |
+| **Saldo_Estimado** | *número* | Débitos, menos os extintos, menos os créditos. Nunca menor que zero. |
+| **Saldo_Estimado_Oficial** | *número, opcional* | O valor da apuração assistida. Quando existe, é ele que se paga. |
+| **Data_Vencimento_Estimativa** | *data, opcional* | --- |
+| **ID_Titulo_Estimativa** | *referência (Mov_Titulo), opcional* | --- |
+| **Saldo_Apurado** | *número, opcional* | O saldo de verdade do mês. |
+| **Valor_Acerto** | *número, opcional* | Saldo apurado menos a estimativa paga. Nunca menor que zero. |
+| **Valor_Estimado_A_Maior** | *número, opcional* | Quando a estimativa paga passou do saldo. A parte que o split payment também pagou volta em três dias úteis (Decreto 12.955, art. 27, § 1º). O resto espera o contador (C413). |
+| **Data_Vencimento_Acerto** | *data* | --- |
+| **ID_Titulo_Acerto** | *referência (Mov_Titulo), opcional* | --- |
+| **Situacao** | *enumeração {aberto, estimado, apurado, quitado}* | --- |
+
+77.2. Créditos por obra
+
+Mov_Empreendimento_Credito_Alocacao
+
+A distribuição mensal dos créditos da CBS e do IBS entre as obras. Vira a NF-e ABI de alocação de créditos (Ato Conjunto 20/2026, art. 4º).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Competencia, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Credito_Alocacao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Competencia** | *competência* | --- |
+| **Sequencia** | *número* | 1 na normal. As outras são correções. |
+| **Custo_Direto_Total** | *número* | Custo direto de todas as atividades no mês. É a base do rateio. |
+| **Credito_Cbs_Total** | *número* | Dos documentos de compra do mês. |
+| **Credito_Ibs_Total** | *número* | --- |
+| **ID_Documento_Fiscal** | *referência (Mov_Documento_Fiscal), opcional* | A nota emitida. |
+| **Situacao** | *enumeração {rascunho, conferida, emitida, cancelada}* | --- |
+
+Mov_Empreendimento_Credito_Alocacao_Item
+
+A parte de cada centro de custo.
+
+*Vigência: não.*
+
+*Único: (ID_Credito_Alocacao, Numero_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Credito_Alocacao_Item** | *identificador* | --- |
+| **ID_Credito_Alocacao** | *referência (Mov_Empreendimento_Credito_Alocacao)* | --- |
+| **Numero_Item** | *número* | --- |
+| **ID_Empreendimento** | *referência (Cad_Empreendimento_Imobiliario), opcional* | Vazio: o centro único de tudo o que não é obra. Só um por mês. |
+| **Tipo_Identificacao_Obra** | *enumeração {cib_obra, cno}, opcional* | O CNO vale até o CIB-Obra funcionar (art. 3º, § 2º). |
+| **Codigo_Identificacao_Obra** | *código (até 60), opcional* | --- |
+| **Custo_Direto** | *número* | --- |
+| **Credito_Direto_Cbs** | *número* | --- |
+| **Credito_Direto_Ibs** | *número* | --- |
+| **Credito_Indireto_Cbs** | *número* | O custo direto da obra sobre o total, vezes o crédito indireto do mês. |
+| **Credito_Indireto_Ibs** | *número* | --- |
+| **Credito_Vedado_Cbs** | *número* | Das contrapartidas que já entraram no redutor. Não paga imposto (art. 5º). |
+| **Credito_Vedado_Ibs** | *número* | --- |
+
+77.3. Consignação no exterior
+
+Mov_Exportacao_Consignacao
+
+O item exportado em consignação e o prazo para voltar sem imposto (Ato Conjunto 16/2026).
+
+*Vigência: não.*
+
+*Único: (ID_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Exportacao_Consignacao** | *identificador* | --- |
+| **ID_Item** | *referência (Mov_Nota_Fiscal_Saida_Item)* | --- |
+| **ID_Exportacao_Declaracao** | *referência (Mov_Exportacao_Declaracao), opcional* | --- |
+| **Data_Desembaraco** | *data* | O prazo conta daqui. |
+| **Prazo_Dias** | *número* | 360. Pedras e joias (NCM 71.02, 71.03, 71.13, 71.14 e 71.16), 720. |
+| **Data_Limite_Retorno** | *data* | Calculada. |
+| **Prorrogada** | *booleano* | Só pedras e joias. |
+| **Quantidade_Exportada** | *número* | --- |
+| **Quantidade_Vendida** | *número* | --- |
+| **Quantidade_Retornada** | *número* | --- |
+| **ID_Duimp** | *referência (Mov_Duimp), opcional* | A importação do retorno. |
+| **Situacao** | *enumeração {em_aberto, encerrada, vencida}* | encerrada: tudo foi vendido ou voltou. |
+
+77.4. Regras: pagamento
+
+| **Nº** | **Regra** |
+|---|---|
+| **AC1** | De março a outubro de 2027, a CBS e o IBS têm **estimativa** (último dia útil do mês seguinte) e **acerto** (um mês depois; de junho a outubro, dia 15 do segundo mês). O IBS de março vence todo em 30/04, sem estimativa (Ato Conjunto 15/2026, arts. 2º a 4º) |
+| **AC2** | A empresa escolhe entre estimativa e acerto ou pagar tudo no mês seguinte. A tela mostra os dois valores. Quem paga tudo no prazo não faz a estimativa |
+| **AC3** | Se a apuração assistida trouxer a estimativa, vale a dela, e o ERP mostra a diferença |
+| **AC4** | Fica fora a importação de bens. Os cartões seguem as datas do art. 312-A. Dia não útil antecipa |
+
+77.5. Regras: notas (Ato Conjunto 12/2026)
+
+| **Nº** | **Regra** |
+|---|---|
+| **AC5** | O ERP **barra** a NFC-e: de R$ 200.000,00 para cima; para outro Estado; para o exterior; na importação; na venda de veículo, papel imune e arma que exige identificação; e para o governo, salvo compra presencial. Vale também a regra do Estado, se for mais apertada |
+| **AC6** | A NFC-e pede CPF ou CNPJ a partir de R$ 10.000,00, quando o cliente quer e em toda venda não presencial, com o endereço. Só dá crédito se tiver o **CNPJ** |
+| **AC7** | A competência da NFS-e é a data do fato: cada pagamento no aluguel de imóvel; a entrega no aluguel de bem móvel; a cobrança ou o pagamento, o que vier primeiro, no serviço contínuo; o fim do serviço nos demais |
+| **AC8** | Saem pelo emissor nacional, mesmo onde a prefeitura tem o dela: Simples, MEI, operação sem ISS e nota de ajuste. Correção de NFS-e é por substituição |
+| **AC9** | Nota de crédito de cancelamento é barrada se o cliente já confirmou a operação. A que reduz imposto aproveitado por ele só vale com o evento de aceite |
+| **AC10** | CT-e errado: o tomador contesta em 45 dias, e o transportador substitui em 60, contados da autorização. Uma vez só |
+| **AC11** | Saída isenta ou imune que não mantém crédito: nota de débito 02 até o último dia útil do mês seguinte. Perda de bem do imobilizado: devolve o crédito na proporção da vida útil que restava |
+| **AC12** | Os prazos de cancelamento da carga valem por data. Até 31/12/2027, valem os do Estado e do município nos documentos marcados com 2028 |
+| **AC13** | Nota com imposto inscrito em dívida ativa não se cancela, não se substitui e não se complementa |
+| **AC14** | Produtor rural não contribuinte: onde o Estado já dispensava ou já aceitava a nota única do mês em 31/10/2026, continua (dispensa até 31/12/2028; nota única até 31/12/2027, emitida até o dia 5). O cadastro do Estado diz qual caso vale |
+
+77.6. Regras: imóveis
+
+| **Nº** | **Regra** |
+|---|---|
+| **AC15** | A NF-e ABI sai até o dia 5 do mês seguinte ao da venda. Cada parcela paga é um evento, até o dia 5 do mês seguinte ao do pagamento |
+| **AC16** | Cada obra é um centro de custo. O crédito indireto é dividido na proporção do **custo direto**. A soma das partes nunca passa do total das compras |
+| **AC17** | Crédito de gasto que entrou no redutor como contrapartida é vedado. Se já foi usado, o ERP estorna |
+| **AC18** | Recálculo no fim da obra: compara o estimado com o real, os dois corrigidos pelo IPCA até o mês anterior. Estimado maior: paga a diferença até o último dia útil do mês seguinte. Estimado menor: crédito ou restituição. Só na entrega final, e não no habite-se parcial. O recálculo anual do terreno pago com percentual das vendas é até o último dia útil de dezembro, com a diferença paga até o fim de janeiro |
+| **AC19** | Estimativa do valor de 31/12/2026: só para imóvel que a empresa já tinha nessa data, no regime regular, sem valor de referência publicado. A escolha é feita na primeira venda. O ERP avisa quando a estimativa passar em mais de 20% do valor de referência |
+
+77.7. Regras: comércio exterior, financeiro e cadastro
+
+| **Nº** | **Regra** |
+|---|---|
+| **AC20** | Consignação no exterior: o ERP avisa 60, 30 e 10 dias antes do prazo. Fora dele, o retorno é importação tributada |
+| **AC21** | Drawback suspensão: até 30/06/2027 basta o ato concessório dentro da validade. Depois, precisa de habilitação |
+| **AC22** | Venda com suspensão para comercial exportadora ou central petroquímica: só com a habilitação vigente no dia, e o número dela vai na nota. De 01/01 a 31/03/2027, a comercial exportadora com selo OEA está habilitada pelo próprio Ato Conjunto 24/2026 |
+| **AC23** | Bem comprado com o Reporto: vender antes de cinco anos exige pagar antes a CBS e o IBS suspensos, com multa e juros, ou autorização para outro beneficiário |
+| **AC24** | DeRE: os prazos da carga não mudam quando caem em dia não útil. Só a queda do sistema, reconhecida pela Receita, adia |
+| **AC25** | Seguradora: o rendimento do ativo entra na proporção dos meses em que ele garantiu a provisão, contados desde 01/01/2027 |
+| **AC26** | PNCT: em 2027 toda empresa entra sozinha. O ERP guarda a dúvida explicada por escrito e o aviso recebido, com o prazo de resposta |
+| **AC27** | Até 31/12/2028, o ERP não cobra CNPJ do nanoempreendedor, do produtor rural pessoa física e do transportador autônomo que não optaram pelo regime regular. O nanoempreendedor também não emite nota |
+| **AC28** | IPCA atrasado: o ERP usa a média das 12 últimas variações. Quando o oficial sai, a diferença vira nota de débito ou de crédito em até 30 dias, com a chave da nota original |
+| **AC29** | Serviço financeiro do exterior: a base é o valor pago vezes a parte tributada da carga |
+
+77.8. Cargas (`Carga106`)
+
+Na pasta `carga_atos_conjuntos` do pacote. Tudo **provisório** até o contador validar.
+
+| **Carga** | **Conteúdo** |
+|---|---|
+| `Cad_Regra_Vencimento` (21 linhas) | 8 do pagamento da CBS e do IBS e 13 da DeRE. A regra geral da revisão 95 termina e volta em 01/11/2027 |
+| `Cad_Dfe_Parametro_Regra` (25 linhas) | Prazos de cancelamento, limites da NFC-e, contestação e substituição do CT-e |
+| `Cad_Calendario_Transicao` (15 linhas) | Desde quando cada nota é obrigatória e o fim da dispensa do CNPJ |
+| `Cad_Parametro_Legal_Ibs_Cbs` (9 linhas) | Parte tributada do serviço financeiro importado, prazos da consignação e os 270 dias |
+
+| **Serviço financeiro do exterior** | **Parte tributada** |
+|---|---|
+| Crédito, títulos e valores mobiliários | 15% |
+| Previdência e vida com cobertura por sobrevivência | 21% |
+| Capitalização | 37% |
+| Securitização e faturização | 40% |
+| Seguros | 42% |
+| Arrendamento mercantil financeiro | 65% |
+
+78\. Anexo --- Documento 384: desmobilização, hedge, intangível, concessão, mina e juros da obra (revisão 107)
+
+78.1. Dívida a valor presente: desmobilização, outorga e manutenção
+
+Cad_Passivo_Valor_Presente
+
+A obrigação de longo prazo que entra no balanço a valor de hoje: fechar a mina, desfazer a barragem, recuperar a área, pagar a outorga, investir ou manter o que é da concessão. O arrendamento tem o seu cadastro (anexo 74).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Passivo_Valor_Presente** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (200)* | --- |
+| **Tipo** | *enumeração {fechamento_mina, barragem, area_degradada, retirada_instalacao, devolucao_imovel, outorga, investimento_obrigatorio, manutencao_concessao, outro}* | --- |
+| **Contrapartida** | *enumeração {ativo, resultado}* | Para onde vai a mudança da conta. ativo: desmobilização de bem em uso, outorga e investimento. resultado: manutenção da concessão e bem que já acabou. |
+| **ID_Ativo** | *referência (Cad_Ativo_Imobilizado), opcional* | O bem que recebe a contrapartida. Obrigatório quando ela é ativo. |
+| **ID_Concessao** | *referência (Cad_Concessao), opcional* | --- |
+| **ID_Mina_Area** | *referência (Cad_Mina_Area), opcional* | --- |
+| **Data_Obrigacao** | *data* | O dia em que a obrigação nasceu. |
+| **Fundamento** | *enumeração {lei, contrato, compromisso_publico}* | compromisso_publico: a empresa prometeu, e as pessoas contam com isso (CPC 25, item 14). |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O plano de fechamento, o contrato ou a promessa. |
+| **Situacao** | *enumeração {ativa, cumprida, cancelada}* | --- |
+
+Mov_Passivo_Valor_Presente_Mensuracao
+
+A conta inicial e cada revisão. Uma linha por evento, nunca editada.
+
+*Vigência: não.*
+
+*Único: (ID_Passivo_Valor_Presente, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mensuracao_Passivo** | *identificador* | --- |
+| **ID_Passivo_Valor_Presente** | *referência (Cad_Passivo_Valor_Presente)* | --- |
+| **Sequencia** | *número* | --- |
+| **Data_Base** | *data* | --- |
+| **Tipo_Evento** | *enumeração {inicial, revisao_anual, mudanca_valor, mudanca_prazo, mudanca_taxa, encerramento}* | --- |
+| **Taxa_Desconto_Anual** | *número* | Percentual, antes do imposto, com o risco desta dívida (CPC 25, item 47). |
+| **Origem_Taxa** | *texto (300)* | De onde veio a taxa. |
+| **Valor_Passivo_Antes** | *número* | --- |
+| **Valor_Passivo_Depois** | *número* | A soma do valor presente dos fluxos. |
+| **Ajuste_Ativo** | *número* | Com sinal. |
+| **Ajuste_Resultado** | *número* | A sobra, quando a redução passa do valor do ativo, e tudo, quando a contrapartida é resultado. |
+| **ID_Ajuste_Valor** | *referência (Mov_Ativo_Ajuste_Valor), opcional* | O ajuste gerado no bem. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O laudo ou o orçamento. |
+| **Motivo** | *texto (500)* | --- |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+Mov_Passivo_Valor_Presente_Fluxo
+
+Quanto se espera gastar em cada data.
+
+*Vigência: não.*
+
+*Único: (ID_Mensuracao_Passivo, Numero_Fluxo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fluxo_Passivo** | *identificador* | --- |
+| **ID_Mensuracao_Passivo** | *referência (Mov_Passivo_Valor_Presente_Mensuracao)* | --- |
+| **Numero_Fluxo** | *número* | --- |
+| **Data_Prevista** | *data* | --- |
+| **Valor_Previsto** | *número* | No preço da época, se a taxa inclui a inflação. No preço de hoje, se a taxa não a inclui. |
+| **Valor_Presente** | *número* | --- |
+
+Mov_Passivo_Valor_Presente_Mes
+
+O mês a mês da dívida.
+
+*Vigência: não.*
+
+*Único: (ID_Passivo_Valor_Presente, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Passivo_Mes** | *identificador* | --- |
+| **ID_Passivo_Valor_Presente** | *referência (Cad_Passivo_Valor_Presente)* | --- |
+| **ID_Mensuracao_Passivo** | *referência (Mov_Passivo_Valor_Presente_Mensuracao)* | A conta que valia no mês. |
+| **Competencia** | *competência* | --- |
+| **Passivo_Inicial** | *número* | --- |
+| **Valor_Juros** | *número* | Despesa financeira. |
+| **Ajuste_Mensuracao** | *número* | Das revisões do mês, com sinal. |
+| **Valor_Gasto** | *número* | O que foi pago ou feito no mês. Na desmobilização, é a parte que o lucro real aceita. |
+| **Passivo_Final** | *número* | --- |
+| **Passivo_Circulante** | *número* | O que vence em 12 meses. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+78.2. Derivativos e hedge
+
+Cad_Derivativo
+
+O contrato de proteção, ou a dívida em moeda estrangeira usada como proteção.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Derivativo** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (40)* | --- |
+| **Tipo** | *enumeração {termo, futuro, swap, opcao_compra, opcao_venda, divida_nao_derivativa}* | --- |
+| **Local_Negociacao** | *enumeração {bolsa, balcao_organizado, balcao, exterior, nao_se_aplica}* | Decide o PIS e a Cofins (VL11). |
+| **Posicao** | *enumeração {comprada, vendida}, opcional* | --- |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | O banco ou a corretora. |
+| **ID_Emprestimo** | *referência (Mov_Emprestimo), opcional* | Só na dívida usada como proteção. |
+| **Objeto** | *texto (200)* | Dólar, CDI contra dólar, minério de ferro. |
+| **ID_Moeda** | *referência (Cad_Moeda), opcional* | --- |
+| **Valor_Nocional** | *número* | --- |
+| **Taxa_Ou_Preco_Contratado** | *número, opcional* | --- |
+| **Data_Contratacao** | *data* | --- |
+| **Data_Vencimento** | *data* | --- |
+| **Finalidade** | *enumeração {protecao, especulacao}* | protecao: ligado à atividade e a direito ou obrigação da empresa (Lei 8.981, art. 77, § 1º). |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+| **Situacao** | *enumeração {aberto, liquidado, encerrado_antes}* | --- |
+| **Data_Encerramento** | *data, opcional* | --- |
+| **Resultado_Liquidacao** | *número, opcional* | Com sinal. É ele que o imposto de renda enxerga. |
+
+Mov_Derivativo_Valor_Justo
+
+O valor justo em cada data, **como informado** pelo banco ou pela tesouraria (Q384-2). O ERP não calcula.
+
+*Vigência: não.*
+
+*Único: (ID_Derivativo, Data_Base).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Derivativo_Valor_Justo** | *identificador* | --- |
+| **ID_Derivativo** | *referência (Cad_Derivativo)* | --- |
+| **Data_Base** | *data* | --- |
+| **Valor_Justo** | *número* | Positivo é ativo; negativo, passivo. |
+| **Nivel** | *enumeração {um, dois, tres}* | CPC 46: preço de mercado, dado observável ou modelo próprio. |
+| **Origem** | *enumeração {banco, bolsa, tesouraria, avaliador}* | --- |
+| **Ajuste_Diario_Acumulado** | *número, opcional* | No futuro: o que já foi pago ou recebido. Não é liquidação para o imposto. |
+| **Variacao_Periodo** | *número* | --- |
+| **ID_Item_Subconta** | *referência (Mov_Item_Subconta), opcional* | A subconta da Lei 12.973, arts. 13 e 14. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+Cad_Hedge_Relacao
+
+A ligação entre o contrato e o que ele protege.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Hedge_Relacao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (40)* | --- |
+| **Tipo** | *enumeração {valor_justo, fluxo_caixa, investimento_exterior}* | --- |
+| **ID_Derivativo** | *referência (Cad_Derivativo)* | --- |
+| **Percentual_Derivativo** | *número* | A parte do contrato usada nesta relação. A soma das relações nunca passa de 100. |
+| **Risco_Protegido** | *enumeração {cambio, juros, preco, credito}* | --- |
+| **Tipo_Item_Protegido** | *enumeração {titulo, emprestimo, estoque, compromisso_firme, venda_prevista, compra_prevista, investida}* | --- |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | --- |
+| **ID_Emprestimo** | *referência (Mov_Emprestimo), opcional* | --- |
+| **ID_Investida** | *referência (Cad_Investida), opcional* | --- |
+| **Descricao_Item** | *texto (500)* | Obrigatória no compromisso e na venda ou compra prevista: volume, moeda e mês. |
+| **Altamente_Provavel** | *booleano, opcional* | Obrigatório na venda ou compra prevista. Falso barra o hedge. |
+| **Indice_Hedge** | *número* | Quantidade do contrato para cada unidade protegida. |
+| **Objetivo** | *texto (1000)* | O risco, a estratégia, como medir a efetividade e de onde pode vir a parte que não protege (CPC 48, item 6.4.1). |
+| **ID_Documento** | *referência (Cad_Documento)* | O documento assinado. Sem ele, não há hedge. |
+| **Data_Designacao** | *data* | Nunca antes da assinatura do documento. |
+| **Data_Descontinuacao** | *data, opcional* | --- |
+| **Motivo_Descontinuacao** | *enumeração {vencimento, venda, exercicio, deixou_de_qualificar, item_nao_ocorrera}, opcional* | A empresa não pode desistir por vontade própria (item 6.5.6). |
+| **Situacao** | *enumeração {rascunho, ativa, descontinuada, encerrada}* | --- |
+
+Mov_Hedge_Medicao
+
+O teste e a divisão do resultado em cada balanço.
+
+*Vigência: não.*
+
+*Único: (ID_Hedge_Relacao, Data_Base).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Hedge_Medicao** | *identificador* | --- |
+| **ID_Hedge_Relacao** | *referência (Cad_Hedge_Relacao)* | --- |
+| **Data_Base** | *data* | --- |
+| **Relacao_Economica** | *booleano* | Falso descontinua a relação. |
+| **Credito_Domina** | *booleano* | Verdadeiro descontinua: o calote do banco pesa mais do que a proteção. |
+| **Indice_Hedge** | *número* | Muda no reequilíbrio (item 6.5.5). |
+| **Variacao_Instrumento** | *número* | Acumulada desde o início, com sinal. |
+| **Variacao_Item** | *número* | Acumulada, com sinal. Informada. |
+| **Parcela_Efetiva** | *número* | No fluxo de caixa e no investimento: o menor dos dois, em valor absoluto, com o sinal do contrato. Zero se os dois andam para o mesmo lado. |
+| **Parcela_Inefetiva** | *número* | Vai ao resultado. |
+| **Reserva_Anterior** | *número* | --- |
+| **Movimento_Reserva** | *número* | Entra no patrimônio (outros resultados abrangentes). |
+| **Valor_Reclassificado_Resultado** | *número* | Quando a venda, a compra ou o juro protegido chega ao resultado. |
+| **Valor_Transferido_Ativo** | *número* | Quando a compra protegida vira estoque ou imobilizado. |
+| **Reserva_Final** | *número* | --- |
+| **Ajuste_Item_Protegido** | *número* | Só no hedge de valor justo. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+78.3. Intangível desenvolvido em casa
+
+Mov_Intangivel_Avaliacao
+
+A conferência das seis condições que deixam o desenvolvimento virar ativo (CPC 04, item 57).
+
+*Vigência: não.*
+
+*Único: (ID_Entregavel, Data_Avaliacao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Intangivel_Avaliacao** | *identificador* | --- |
+| **ID_Entregavel** | *referência (Mov_Ordem_Producao_Entregavel)* | O entregável do projeto. |
+| **Data_Avaliacao** | *data* | --- |
+| **Fase** | *enumeração {pesquisa, desenvolvimento}* | Pesquisa é sempre despesa. |
+| **Viabilidade_Tecnica** | *booleano* | Dá para terminar. |
+| **Intencao_Concluir** | *booleano* | --- |
+| **Capacidade_Usar_Vender** | *booleano* | --- |
+| **Beneficio_Futuro** | *booleano* | Há mercado ou uso interno. |
+| **Recursos_Disponiveis** | *booleano* | --- |
+| **Gasto_Mensuravel** | *booleano* | --- |
+| **Conclusao** | *enumeração {ativo, despesa}* | ativo só com as seis verdadeiras, e só para o gasto **a partir** desta data. |
+| **ID_Usuario_Aprovador** | *referência (Cad_Usuario), opcional* | --- |
+| **Justificativa** | *texto (1000)* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+78.4. Concessão
+
+Cad_Concessao
+
+O contrato em que a empresa constrói ou opera um bem que volta ao governo no fim (ICPC 01).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Concessao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (200)* | --- |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato), opcional* | --- |
+| **ID_Participante_Concedente** | *referência (Cad_Participante)* | O governo ou a agência. |
+| **Modelo** | *enumeração {intangivel, financeiro, misto, fora_icpc_01}* | intangivel: cobra do usuário. financeiro: o governo garante o valor. misto: separa. **Revisão 108 (documento 386): ** fora_icpc_01: o contrato não entra na ICPC 01, e o bem fica no imobilizado, com a vida limitada ao fim do contrato. É o caso de ferrovia com contrato antigo (OCPC 05, item 55, citada no manual da ANTT). |
+| **Percentual_Financeiro** | *número* | 0 no intangível, 100 no financeiro. |
+| **Taxa_Efetiva_Anual** | *número, opcional* | Obrigatória quando há parte financeira. |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data* | A prorrogação muda esta data e refaz a amortização dali em diante. |
+| **Servico_Publico** | *booleano* | Verdadeiro liga as regras de PIS e Cofins da construção (VL18). |
+| **Situacao** | *enumeração {ativa, encerrada}* | --- |
+
+Mov_Concessao_Mes
+
+A construção e a parte financeira do mês.
+
+*Vigência: não.*
+
+*Único: (ID_Concessao, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Concessao_Mes** | *identificador* | --- |
+| **ID_Concessao** | *referência (Cad_Concessao)* | --- |
+| **Competencia** | *competência* | --- |
+| **Custo_Construcao** | *número* | --- |
+| **Percentual_Margem** | *número* | --- |
+| **Receita_Construcao** | *número* | Custo mais margem. |
+| **Adicao_Intangivel** | *número* | --- |
+| **Adicao_Ativo_Financeiro** | *número* | --- |
+| **Ativo_Financeiro_Inicial** | *número* | --- |
+| **Receita_Financeira** | *número* | --- |
+| **Valor_Recebido** | *número* | Do governo. |
+| **Ativo_Financeiro_Final** | *número* | --- |
+| **Lucro_Construcao_Diferido** | *número* | Fica fora do lucro real até realizar (Lei 12.973, arts. 35 e 36). |
+| **Lucro_Construcao_Realizado** | *número* | A parte que a amortização ou o recebimento do mês realizou. |
+| **Credito_Pis_Cofins_Diferido** | *número* | Créditos da construção que esperam (Lei 10.833, art. 3º, § 29). |
+| **Credito_Pis_Cofins_Liberado** | *número* | --- |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+78.5. Mina
+
+Cad_Mina_Area
+
+A mina e, dentro dela, cada área que se explora em separado.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mina_Area** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (200)* | --- |
+| **ID_Mina_Area_Superior** | *referência (Cad_Mina_Area), opcional* | Vazio: é a mina inteira. |
+| **Numero_Processo_Anm** | *código (20), opcional* | O direito de lavra na Agência Nacional de Mineração. |
+| **ID_Municipio** | *referência (Cad_Municipio)* | Onde o minério sai. É para ele que vai a maior parte da CFEM. |
+| **Substancia** | *código (60)* | A `Chave` do parâmetro `cfem_aliquota`: ferro, ouro, bauxita. |
+| **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida)* | --- |
+| **Fase** | *enumeração {pesquisa, desenvolvimento, producao, encerrada}* | --- |
+| **Exaustao_Fiscal** | *enumeração {producao, prazo_concessao, nao_admite}* | A escolha do art. 336 do Regulamento do IR. nao_admite: água mineral e jazida inesgotável. |
+
+Mov_Mina_Reserva
+
+A reserva de cada estudo. O novo vale dali para a frente.
+
+*Vigência: não.*
+
+*Único: (ID_Mina_Area, Data_Base).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mina_Reserva** | *identificador* | --- |
+| **ID_Mina_Area** | *referência (Cad_Mina_Area)* | --- |
+| **Data_Base** | *data* | --- |
+| **Quantidade_Provada** | *número* | --- |
+| **Quantidade_Provavel** | *número* | --- |
+| **Quantidade_Exaustao** | *número* | O que a empresa usa na conta da exaustão. |
+| **Teor_Medio** | *número, opcional* | Percentual. |
+| **Razao_Esteril_Prevista** | *número, opcional* | Unidades de estéril por unidade de minério, na vida toda da área. |
+| **ID_Documento** | *referência (Cad_Documento)* | O laudo. |
+
+Mov_Mina_Producao
+
+A produção do mês e a divisão do estéril (ICPC 18).
+
+*Vigência: não.*
+
+*Único: (ID_Mina_Area, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Mina_Producao** | *identificador* | --- |
+| **ID_Mina_Area** | *referência (Cad_Mina_Area)* | --- |
+| **Competencia** | *competência* | --- |
+| **Quantidade_Minerio** | *número* | --- |
+| **Quantidade_Esteril** | *número* | --- |
+| **Custo_Retirada_Esteril** | *número* | O gasto do mês com a retirada, sem operações laterais. |
+| **Quantidade_Esteril_Prevista** | *número* | Minério do mês vezes a razão prevista. |
+| **Quantidade_Esteril_Excedente** | *número* | Nunca menor que zero. |
+| **Valor_Esteril_Estoque** | *número* | --- |
+| **Valor_Esteril_Ativo** | *número* | --- |
+| **ID_Ativo_Esteril** | *referência (Cad_Ativo_Imobilizado), opcional* | O ativo da área que recebeu o excedente. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+Mov_Cfem_Apuracao
+
+A CFEM do mês, por área e por tipo de operação.
+
+*Vigência: não.*
+
+*Único: (ID_Mina_Area, Competencia, Tipo_Fato).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Cfem_Apuracao** | *identificador* | --- |
+| **ID_Mina_Area** | *referência (Cad_Mina_Area)* | --- |
+| **Competencia** | *competência* | --- |
+| **Tipo_Fato** | *enumeração {venda, consumo, exportacao, transferencia_grupo, hasta_publica, compra_garimpo}* | Lei 8.001, art. 2º, I a V e § 8º. |
+| **Quantidade** | *número* | --- |
+| **Receita_Bruta** | *número* | No consumo e na exportação, a receita calculada. |
+| **Tributos_Deduzidos** | *número* | Só os tributos sobre a venda. Zero no consumo. |
+| **Preco_Minimo** | *número, opcional* | O preço parâmetro, o de mercado ou o valor de referência, por unidade. |
+| **Origem_Preco_Minimo** | *enumeração {preco_parametro, preco_corrente, valor_referencia}, opcional* | --- |
+| **Base_Calculo** | *número* | --- |
+| **Aliquota** | *número* | Percentual, do parâmetro `cfem_aliquota` na competência. |
+| **Valor_Cfem** | *número* | --- |
+| **Data_Vencimento** | *data* | Último dia útil do segundo mês seguinte (Lei 7.990, art. 8º). |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | --- |
+| **Data_Limite_Dief** | *data* | A declaração mensal da CFEM (DIEF): dia 26 do segundo mês seguinte. |
+| **Numero_Recibo_Dief** | *código (40), opcional* | --- |
+| **Situacao** | *enumeração {aberta, conferida, declarada, paga}* | A declaração reconhece a dívida (Lei 8.001, art. 2º-A, § 5º). |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+78.6. Juros da obra
+
+Mov_Juros_Obra
+
+Os juros do mês que entram no custo da obra (CPC 20).
+
+*Vigência: não.*
+
+*Único: (ID_Entregavel, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Juros_Obra** | *identificador* | --- |
+| **ID_Entregavel** | *referência (Mov_Ordem_Producao_Entregavel)* | --- |
+| **Competencia** | *competência* | --- |
+| **Situacao_Obra** | *enumeração {em_andamento, suspensa, pronta}* | Só em_andamento soma juros. |
+| **Motivo_Suspensao** | *texto (300), opcional* | --- |
+| **Gasto_Medio** | *número* | A média do que já foi gasto na obra, com os juros já somados. |
+| **Juros_Emprestimo_Especifico** | *número* | --- |
+| **Rendimento_Aplicacao** | *número* | O que o dinheiro parado do empréstimo rendeu. |
+| **Gasto_Com_Divida_Geral** | *número* | O gasto médio menos o empréstimo da obra. |
+| **Taxa_Media** | *número, opcional* | Percentual do mês, das dívidas gerais. Vai para a nota explicativa. |
+| **Juros_Divida_Geral** | *número* | --- |
+| **Limite_Juros_Incorridos** | *número* | Os juros de verdade do mês. O total das obras nunca passa disso. |
+| **Valor_Capitalizado** | *número* | --- |
+| **ID_Ajuste_Valor** | *referência (Mov_Ativo_Ajuste_Valor), opcional* | Preenchido na conclusão, quando nasce o bem. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+78.7. Regras: dívida a valor presente
+
+| **Nº** | **Regra** |
+|---|---|
+| **VL1** | Cada tema se liga por empresa, em `modulo_fiscal_opcional`, e nasce **desligado**: `desmobilizacao`, `hedge`, `intangivel`, `concessao`, `mina` (com a CFEM) e `juros_obra`. O ERP só deixa ligar com `cpc_completo`, `cpc_52_reduzido` ou `cosif` em `Cad_Empresa_Norma_Contabil`. A CFEM pode ser ligada em qualquer norma, porque é cobrança, e não contabilidade |
+| **VL2** | A dívida entra no dia da obrigação, pelo valor presente dos gastos previstos. A contrapartida soma ao ativo |
+| **VL3** | O ERP pede a revisão em todo balanço anual e quando mudar o gasto, o prazo ou a taxa (CPC 25, item 59) |
+| **VL4** | Mudança com o bem em uso: ajusta o ativo, e a depreciação nova vale dali em diante. A redução não passa do valor contábil do bem: a sobra vai ao resultado. O aumento gera aviso para testar a perda de valor (ICPC 12, itens 5 e 7) |
+| **VL5** | Bem que já acabou: toda mudança vai ao resultado. Os juros da dívida são sempre despesa financeira e nunca entram no custo de obra (ICPC 12, item 8) |
+| **VL6** | Lucro real: o ERP soma de volta os juros, as mudanças e a parte da depreciação que vem da desmobilização, e exclui o que foi **gasto** no mês (Lei 12.973, art. 45). PIS e Cofins: sem crédito sobre essa parte (Lei 10.833, art. 3º, § 27, II) |
+| **VL7** | Outorga e investimento obrigatório: a mudança ajusta o intangível da concessão. Manutenção obrigatória: vai ao resultado |
+
+78.8. Regras: hedge
+
+| **Nº** | **Regra** |
+|---|---|
+| **VL8** | Sem documento assinado, sem relação econômica ou com item previsto que não seja altamente provável, o ERP **não ativa** a relação. O contrato segue no resultado, pelo valor justo |
+| **VL9** | Fluxo de caixa e investimento no exterior: vai ao patrimônio o **menor**, em valor absoluto, entre a variação acumulada do contrato e a do item. O resto vai ao resultado. Se o contrato variou menos do que o item, nada sobra para o resultado (CPC 48, item 6.5.11) |
+| **VL10** | Relação encerrada: se a venda prevista ainda vai ocorrer, a reserva espera por ela. Se não vai mais, vai ao resultado no mesmo dia (item 6.5.12) |
+| **VL11** | PIS e Cofins no não cumulativo: zero quando a finalidade é proteção e o local é bolsa ou balcão organizado (Decreto 8.426, art. 1º, § 4º). Nos outros casos, a alíquota da receita financeira. Vale enquanto existirem PIS e Cofins |
+| **VL12** | Imposto de renda: conta o resultado da **liquidação**, da cessão ou do encerramento (Lei 11.051, art. 32). A variação do valor justo fica em subconta. Sem a subconta, o ganho é tributado e a perda não é dedutível. Fora da proteção, a perda só abate até o ganho do mesmo tipo de operação (Lei 8.981, art. 76, § 4º). CBS e IBS: só o contrato fora do preço de mercado que esconde o valor de uma operação (LC 214, art. 12, § 6º) |
+
+78.9. Regras: intangível e concessão
+
+| **Nº** | **Regra** |
+|---|---|
+| **VL13** | Gasto com pesquisa é despesa. Desenvolvimento vira ativo a partir do dia em que as seis condições estão marcadas, e o gasto anterior não volta. Marca, lista de clientes e fundo de comércio criados em casa nunca viram ativo (CPC 04, itens 48 e 63) |
+| **VL14** | A amortização começa quando o bem fica pronto para uso, com residual zero, e termina na data menor entre a vida útil e `Data_Fim_Direito`. Prazo indefinido: não amortiza, e o ERP avisa do teste de perda todo ano |
+| **VL15** | Lucro real: a amortização do intangível ligado à atividade é dedutível (Lei 12.973, art. 41). O gasto com inovação pode ser excluído no ano e volta com a amortização (art. 42) |
+| **VL16** | (**Corrigida na revisão 108.**) Concessão dentro da ICPC 01: o bem que volta ao governo é intangível ou conta a receber. Fora dela (`Modelo` = fora_icpc_01), fica no imobilizado, com a vida limitada ao fim do contrato. O bem que é da empresa é sempre imobilizado. Quem decide o modelo é o contador, contrato por contrato |
+| **VL17** | O ERP separa a construção pelo `Percentual_Financeiro`. A parte financeira rende pela taxa efetiva |
+| **VL18** | Imposto de renda: o lucro da construção espera a amortização ou o recebimento (Lei 12.973, arts. 35 e 36). No presumido, a receita de construção paga com intangível não entra na base (art. 44). PIS e Cofins no não cumulativo, em serviço público: a receita paga com intangível fica fora (Lei 10.833, art. 1º, § 3º, X), e o crédito da construção é liberado com a amortização ou o recebimento, menos o do bem do imobilizado (art. 3º, § 29) |
+| **VL19** | Prorrogação da concessão: a data nova refaz a amortização dali em diante. A outorga nova entra como dívida a valor presente |
+
+78.10. Regras: mina
+
+| **Nº** | **Regra** |
+|---|---|
+| **VL20** | Exaustão do mês = saldo x produção do mês / o que faltava produzir no início do mês. O que falta é a reserva do último laudo menos a produção desde a data dele |
+| **VL21** | Estéril: até a razão prevista da área, vai ao custo do estoque. O excedente vira ativo **daquela área** e se gasta com a produção dela. Só vale na fase de produção e com a área e a razão cadastradas. Antes da produção, o gasto é custo da mina (ICPC 18, itens 9, 13 e 15) |
+| **VL22** | Exaustão no imposto: sobre o custo de compra ou de pesquisa do minério, pela produção ou pelo prazo da concessão (Regulamento do IR, art. 336). Água mineral e jazida inesgotável não têm. O excedente de estéril segue a contabilidade até o contador responder (C414) |
+| **VL28** | CFEM, base (Lei 8.001, art. 2º): na venda, a receita sem os tributos dela, e o frete e o seguro **não** saem. No consumo, o preço corrente ou o valor de referência. Na exportação, no mínimo o preço parâmetro. Na venda para empresa do grupo, no mínimo o preço de mercado. Remessa entre estabelecimentos não paga: espera a venda ou o consumo. Beneficiar em estabelecimento de terceiro é consumo. Doação a ente público fica fora |
+| **VL29** | CFEM, prazos: pagamento até o último dia útil do segundo mês seguinte. A declaração (DIEF-CFEM) vai até o dia 26 do segundo mês seguinte, por processo minerário, mesmo sem movimento, e passa para o dia útil seguinte. O ERP avisa os dois |
+| **VL30** | Nota fiscal de bem mineral: o ERP inclui sozinho o CNPJ da Agência Nacional de Mineração entre os autorizados a baixar o XML, também na remessa e na transferência |
+
+78.11. Regras: juros da obra
+
+| **Nº** | **Regra** |
+|---|---|
+| **VL23** | Os juros entram no custo quando há gasto, juros e obra em andamento. Param na suspensão longa e quando a parte fica pronta, mesmo que o resto continue (CPC 20, itens 17 a 25) |
+| **VL24** | Empréstimo da obra: juros menos o rendimento do dinheiro parado. O resto do gasto usa a taxa média das dívidas gerais, sem os empréstimos de obras ainda não prontas (itens 12 a 14) |
+| **VL25** | A soma de todas as obras nunca passa dos juros do período. Se passar, o ERP reduz cada uma na proporção |
+| **VL26** | O bem nasce com o custo sem juros em `Valor_Aquisicao`, e os juros entram como `juros_capitalizados` em `Mov_Ativo_Ajuste_Valor` |
+| **VL27** | Imposto de renda: a empresa escolhe por obra. `custo`: a depreciação fiscal também conta os juros. `exclusao_imediata`: exclui os juros no mês e soma de volta a depreciação deles (Decreto-Lei 1.598, art. 17, §§ 1º e 3º). PIS e Cofins: **sem crédito** sobre os juros nos dois casos (Lei 10.833, art. 3º, § 27, I) |
+
+78.12. Cargas (`Carga107`)
+
+Na pasta `carga_vale` do pacote: 11 alíquotas da CFEM em `Cad_Parametro_Vigente` (parâmetro `cfem_aliquota`), 2 prazos (`cfem_pagamento_meses` e `cfem_dief_dia`) e dois tipos de depreciação, `EXAUSTAO_GERENCIAL` e `EXAUSTAO_FISCAL`. Tudo **provisório** até o contador validar. O CNPJ da agência não foi lido na fonte e fica para a implantação.
+
+79\. Anexo --- Documento 386: pós-emprego, ações a empregados, segmentos, partes relacionadas, lucro por ação e ANTT (revisão 108)
+
+79.1. Pós-emprego
+
+Cad_Plano_Beneficio
+
+O plano de pensão, de saúde ou de outro benefício que a empresa paga depois que o empregado sai, ou no longo prazo (CPC 33).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Plano_Beneficio** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Nome** | *texto (200)* | --- |
+| **Tipo** | *enumeração {contribuicao_definida, beneficio_definido}* | contribuicao_definida: a empresa paga e acabou. beneficio_definido: a empresa corre o risco. |
+| **Natureza** | *enumeração {previdencia, saude, seguro_vida, premio_tempo_servico, outro}* | --- |
+| **Categoria** | *enumeração {pos_emprego, longo_prazo}* | longo_prazo: pago ainda no emprego. Nele, tudo vai ao resultado. |
+| **Compartilhado** | *enumeração {nao, varias_empresas, mesmo_grupo}* | Com várias empresas e sem dado suficiente, o plano é tratado como contribuição definida, com nota (itens 34 a 36). |
+| **ID_Participante_Administradora** | *referência (Cad_Participante), opcional* | O fundo de pensão ou a operadora. |
+| **Situacao** | *enumeração {ativo, fechado_novos, encerrado}* | --- |
+
+Mov_Plano_Beneficio_Avaliacao
+
+O laudo do atuário, **como recebido** (Q386-1). O ERP não calcula.
+
+*Vigência: não.*
+
+*Único: (ID_Plano_Beneficio, Data_Base).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Avaliacao_Beneficio** | *identificador* | --- |
+| **ID_Plano_Beneficio** | *referência (Cad_Plano_Beneficio)* | --- |
+| **Data_Base** | *data* | --- |
+| **Valor_Obrigacao** | *número* | Valor presente. |
+| **Valor_Ativos** | *número* | Valor justo dos ativos do plano. |
+| **Valor_Teto_Ativo** | *número, opcional* | Só quando sobra: o que a empresa pode receber de volta ou pagar a menos (item 64). |
+| **Passivo_Liquido** | *número* | Obrigação menos ativos. Negativo é ativo, limitado ao teto. |
+| **Taxa_Desconto_Anual** | *número* | Percentual. |
+| **Inflacao_Anual** | *número, opcional* | --- |
+| **Crescimento_Salarial_Anual** | *número, opcional* | --- |
+| **Crescimento_Custo_Saude_Anual** | *número, opcional* | --- |
+| **Tabua_Mortalidade** | *texto (100), opcional* | --- |
+| **Prazo_Medio_Anos** | *número, opcional* | --- |
+| **Obrigacao_Taxa_Mais** | *número, opcional* | A obrigação se a taxa subir. Para a nota. |
+| **Obrigacao_Taxa_Menos** | *número, opcional* | --- |
+| **Variacao_Taxa_Teste** | *número, opcional* | Pontos percentuais usados nas duas linhas acima. |
+| **Quantidade_Ativos** | *número, opcional* | Pessoas trabalhando. |
+| **Quantidade_Assistidos** | *número, opcional* | Pessoas recebendo. |
+| **ID_Participante_Atuario** | *referência (Cad_Participante), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento)* | O laudo. |
+
+Mov_Plano_Beneficio_Mes
+
+O mês a mês do plano e a divisão entre resultado e patrimônio.
+
+*Vigência: não.*
+
+*Único: (ID_Plano_Beneficio, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Beneficio_Mes** | *identificador* | --- |
+| **ID_Plano_Beneficio** | *referência (Cad_Plano_Beneficio)* | --- |
+| **Competencia** | *competência* | --- |
+| **ID_Avaliacao_Beneficio** | *referência (Mov_Plano_Beneficio_Avaliacao), opcional* | O laudo que entrou no mês. |
+| **Passivo_Inicial** | *número* | --- |
+| **Custo_Servico_Corrente** | *número* | Resultado. |
+| **Custo_Servico_Passado** | *número* | Mudança do plano. Resultado, no dia da mudança. |
+| **Juros_Liquidos** | *número* | Juros da obrigação menos os do ativo e do teto. Resultado. |
+| **Perda_Atuarial_Obrigacao** | *número* | Patrimônio. Ganho é negativo. |
+| **Perda_Retorno_Ativos** | *número* | Patrimônio. |
+| **Mudanca_Teto** | *número* | Patrimônio. |
+| **Contribuicao_Empresa** | *número* | --- |
+| **Beneficio_Pago_Direto** | *número* | O que a empresa pagou sem passar pelo plano. |
+| **Passivo_Final** | *número* | --- |
+| **Valor_Dedutivel** | *número* | A contribuição ou o pagamento que o lucro real aceita no mês. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+79.2. Ações a empregados
+
+Cad_Programa_Acao
+
+O programa que promete ações, ou o valor delas, a empregados e diretores (CPC 10).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Acao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Nome** | *texto (200)* | --- |
+| **Tipo** | *enumeração {opcao, acao_restrita, acao_desempenho, valorizacao_acao, compra_com_desconto}* | --- |
+| **Liquidacao** | *enumeração {acoes, dinheiro, escolha_empregado, escolha_empresa}* | Decide se vai ao patrimônio ou vira dívida. |
+| **ID_Acao_Classe** | *referência (Cad_Acao_Classe), opcional* | --- |
+| **ID_Ato_Societario** | *referência (Mov_Ato_Societario), opcional* | A assembleia que aprovou. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+| **Situacao** | *enumeração {ativo, encerrado}* | --- |
+
+Mov_Programa_Acao_Outorga
+
+A promessa feita a cada pessoa.
+
+*Vigência: não.*
+
+*Único: (ID_Programa_Acao, ID_Participante, Data_Outorga).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Outorga** | *identificador* | --- |
+| **ID_Programa_Acao** | *referência (Cad_Programa_Acao)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **Data_Outorga** | *data* | --- |
+| **Data_Fim_Aquisicao** | *data* | O dia em que a pessoa ganha o direito. |
+| **Data_Vencimento** | *data, opcional* | Último dia para exercer. |
+| **Quantidade** | *número* | --- |
+| **Preco_Exercicio** | *número* | Zero na ação restrita. |
+| **Valor_Justo_Unitario** | *número* | O do dia da promessa, informado. No pagamento em ações, não muda mais. |
+| **Metodo_Valor_Justo** | *texto (200), opcional* | Preço de mercado ou modelo. |
+| **Condicao_Mercado** | *booleano* | Verdadeiro: a condição já está no valor justo, e a despesa não volta se ela falhar. |
+| **Situacao** | *enumeração {em_aquisicao, adquirida, exercida, perdida, cancelada, vencida}* | --- |
+| **Data_Entrega** | *data, opcional* | A entrega das ações ou o pagamento. Libera a dedução. |
+
+Mov_Programa_Acao_Mes
+
+A despesa do mês de cada promessa.
+
+*Vigência: não.*
+
+*Único: (ID_Outorga, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Programa_Acao_Mes** | *identificador* | --- |
+| **ID_Outorga** | *referência (Mov_Programa_Acao_Outorga)* | --- |
+| **Competencia** | *competência* | --- |
+| **Quantidade_Esperada** | *número* | A promessa menos as desistências previstas. |
+| **Valor_Unitario** | *número* | Fixo nas ações. Refeito em cada balanço no dinheiro. |
+| **Valor_Acumulado** | *número* | Quantidade esperada, vezes o valor, vezes a parte do prazo que já passou. |
+| **Despesa_Mes** | *número* | A diferença para o mês anterior. Pode ser negativa. |
+| **Valor_Dedutivel** | *número* | Só depois da entrega ou do pagamento. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+79.3. Segmentos
+
+Cad_Segmento_Operacional
+
+O negócio que a diretoria acompanha em separado (CPC 22).
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Segmento_Operacional** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | A empresa que publica o balanço. |
+| **Codigo** | *código (30)* | --- |
+| **Nome** | *texto (200)* | --- |
+| **Descricao** | *texto (1000), opcional* | Produtos e serviços, para a nota. |
+| **Medida_Resultado** | *texto (100)* | O nome da medida que a diretoria usa, como EBITDA ajustado. |
+| **ID_Medida_Desempenho** | *referência (Cad_Medida_Desempenho), opcional* | --- |
+| **Agregado_De** | *texto (500), opcional* | Os segmentos parecidos que foram somados neste, e por quê (item 12). |
+| **Divulga** | *enumeração {automatico, sempre, nunca}* | automatico: decide pelos limites de 10% e 75%. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Segmento_Regra
+
+O que vai para cada segmento. Usa as dimensões contábeis que já existem (Q386-3).
+
+*Vigência: não.*
+
+*Único: (ID_Segmento_Operacional, Numero_Regra).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Segmento_Regra** | *identificador* | --- |
+| **ID_Segmento_Operacional** | *referência (Cad_Segmento_Operacional)* | --- |
+| **Numero_Regra** | *número* | --- |
+| **ID_Dimensao_Contabil_Valor** | *referência (Cad_Dimensao_Contabil_Valor), opcional* | Unidade de negócio, centro de custo. Um dos três campos é obrigatório. |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | --- |
+| **ID_Investida** | *referência (Cad_Investida), opcional* | No balanço do grupo. |
+| **Percentual** | *número* | 100, ou a parte de um custo dividido. |
+
+Mov_Segmento_Resultado
+
+O retrato publicado: cada medida de cada segmento e a conciliação com o total.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Data_Base, Meses_Acumulados, Linha, ID_Segmento_Operacional, Medida).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Segmento_Resultado** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Data_Base** | *data* | --- |
+| **Meses_Acumulados** | *número* | 3 no trimestre, 12 no ano. |
+| **Linha** | *enumeração {segmento, outros, eliminacao, nao_alocado, total}* | --- |
+| **ID_Segmento_Operacional** | *referência (Cad_Segmento_Operacional), opcional* | Obrigatório na linha segmento. |
+| **Medida** | *enumeração {receita_externa, receita_entre_segmentos, resultado, receita_financeira, despesa_financeira, depreciacao, imposto, equivalencia, ativo, passivo, investimento}* | --- |
+| **Valor** | *número* | --- |
+| **Explicacao** | *texto (500), opcional* | Obrigatória em nao_alocado. |
+| **Reapresentado** | *booleano* | Verdadeiro quando o ano foi refeito por mudança da estrutura (item 29). |
+
+79.4. Partes relacionadas
+
+Mov_Parte_Relacionada_Transacao
+
+O contrato ou a operação com parte relacionada, antes e depois da assinatura.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Parte_Relacionada_Transacao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **ID_Transacao_Principal** | *referência (Mov_Parte_Relacionada_Transacao), opcional* | Liga as operações correlatas, que são somadas. |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato), opcional* | --- |
+| **Natureza** | *enumeração {compra, venda, servico, arrendamento, emprestimo, garantia, licenca, capital, outra}* | --- |
+| **Objeto** | *texto (1000)* | --- |
+| **Data_Assinatura** | *data, opcional* | Vazia: ainda em análise. |
+| **Data_Inicio** | *data, opcional* | --- |
+| **Data_Fim** | *data, opcional* | --- |
+| **Valor_Total** | *número* | --- |
+| **Valor_Correlatas** | *número* | A soma com as operações ligadas. |
+| **Limite_Comunicacao** | *número, opcional* | O menor entre R$ 50 milhões e 1% do ativo do último balanço divulgado. |
+| **Exige_Comunicacao** | *enumeração {sim, nao, dispensada}* | dispensada: controladas, em regra, e salário de administrador (Anexo F, art. 3º). |
+| **Data_Limite_Comunicacao** | *data, opcional* | Sete dias úteis depois da assinatura. |
+| **Data_Comunicacao** | *data, opcional* | --- |
+| **Protocolo_Cvm** | *código (40), opcional* | --- |
+| **Justificativa_Comutativa** | *texto (4000), opcional* | Por que o preço e as condições são de mercado. Obrigatória quando exige comunicação. |
+| **ID_Documento_Aprovacao** | *referência (Cad_Documento), opcional* | --- |
+
+Mov_Parte_Relacionada_Saldo
+
+O retrato da nota: valores e saldos de cada parte na data do balanço.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Data_Base, ID_Participante, Natureza).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Parte_Relacionada_Saldo** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Data_Base** | *data* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **Natureza** | *enumeração {compra, venda, servico, arrendamento, emprestimo, garantia, licenca, capital, outra}* | --- |
+| **Categoria_Cpc05** | *enumeração {controladora, controle_conjunto_ou_influencia, controlada, coligada, empreendimento_conjunto, pessoal_chave, outra}* | Copiada do vínculo naquela data. |
+| **Valor_Receita** | *número* | --- |
+| **Valor_Custo_Despesa** | *número* | --- |
+| **Saldo_A_Receber** | *número* | --- |
+| **Saldo_A_Pagar** | *número* | --- |
+| **Garantias** | *número* | Dadas ou recebidas. |
+| **Perda_Esperada** | *número* | --- |
+| **Condicoes** | *texto (1000), opcional* | Prazo, taxa e garantia. |
+
+Mov_Administrador_Remuneracao
+
+A remuneração do pessoal-chave, no total e por categoria (CPC 05, item 17).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Competencia, Orgao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Administrador_Remuneracao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Competencia** | *competência* | --- |
+| **Orgao** | *enumeração {conselho_administracao, diretoria, conselho_fiscal, comite, outro}* | --- |
+| **Quantidade_Membros** | *número* | --- |
+| **Curto_Prazo** | *número* | Salário, bônus, férias e encargos. |
+| **Pos_Emprego** | *número* | --- |
+| **Longo_Prazo** | *número* | --- |
+| **Rescisao** | *número* | --- |
+| **Pagamento_Em_Acoes** | *número* | Da Mov_Programa_Acao_Mes. |
+
+79.5. Lucro por ação
+
+Cad_Acao_Classe
+
+Cada espécie e classe de ação da empresa.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acao_Classe** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (12)* | ON, PNA, ou o código de negociação. |
+| **Especie** | *enumeração {ordinaria, preferencial}* | --- |
+| **Negociada** | *booleano* | A preferencial negociada tem lucro por ação próprio (CPC 41, item 3A). |
+| **Dividendo_Prioritario** | *número, opcional* | Por ação e por ano. |
+| **Dividendo_Cumulativo** | *booleano* | Cumulativo sai do lucro mesmo sem ter sido declarado (item 14). |
+| **Participa_Lucro_Restante** | *booleano* | --- |
+| **Percentual_Adicional** | *número, opcional* | Os 10% a mais da preferencial, quando houver (Lei 6.404, art. 17). |
+
+Mov_Acao_Evento
+
+Cada fato que muda a quantidade de ações.
+
+*Vigência: não.*
+
+*Único: (ID_Acao_Classe, Data_Evento, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acao_Evento** | *identificador* | --- |
+| **ID_Acao_Classe** | *referência (Cad_Acao_Classe)* | --- |
+| **Data_Evento** | *data* | Na emissão, o dia em que o dinheiro é devido. |
+| **Sequencia** | *número* | --- |
+| **Tipo** | *enumeração {saldo_inicial, emissao, conversao, exercicio_opcao, recompra, venda_tesouraria, cancelamento_tesouraria, bonificacao, desdobramento, grupamento}* | --- |
+| **Quantidade** | *número* | Com sinal, nas ações em circulação. No cancelamento de tesouraria, zero. |
+| **Quantidade_Tesouraria** | *número* | Com sinal, no saldo em tesouraria. |
+| **Fator** | *número, opcional* | Na bonificação, no desdobramento e no grupamento: ações depois divididas por ações antes. Refaz todos os períodos mostrados. |
+| **ID_Ato_Societario** | *referência (Mov_Ato_Societario), opcional* | --- |
+
+Mov_Lucro_Por_Acao
+
+A conta publicada, por classe e por período.
+
+*Vigência: não.*
+
+*Único: (ID_Acao_Classe, Data_Base, Meses_Acumulados, Parte_Resultado).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lucro_Por_Acao** | *identificador* | --- |
+| **ID_Acao_Classe** | *referência (Cad_Acao_Classe)* | --- |
+| **Data_Base** | *data* | --- |
+| **Meses_Acumulados** | *número* | --- |
+| **Parte_Resultado** | *enumeração {total, continuadas, descontinuadas}* | --- |
+| **Lucro_Atribuido** | *número* | Depois da parte das outras classes. |
+| **Media_Acoes_Basico** | *número* | Média pelos dias, sem tesouraria. |
+| **Lucro_Basico** | *número (19,8)* | --- |
+| **Ajuste_Lucro_Diluido** | *número* | O juro ou o dividendo que deixaria de existir, sem o imposto. |
+| **Media_Acoes_Diluido** | *número* | --- |
+| **Lucro_Diluido** | *número (19,8)* | Igual ao básico quando nada dilui, e no prejuízo. |
+
+Mov_Lucro_Por_Acao_Diluidor
+
+Cada opção, dívida ou preferencial que pode virar ação.
+
+*Vigência: não.*
+
+*Único: (ID_Lucro_Por_Acao, Ordem).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Diluidor** | *identificador* | --- |
+| **ID_Lucro_Por_Acao** | *referência (Mov_Lucro_Por_Acao)* | --- |
+| **Ordem** | *número* | Da que mais dilui para a que menos dilui (item 44). |
+| **Tipo** | *enumeração {opcao, bonus_subscricao, divida_conversivel, preferencial_conversivel, acao_sob_condicao}* | --- |
+| **ID_Programa_Acao** | *referência (Cad_Programa_Acao), opcional* | --- |
+| **ID_Emprestimo** | *referência (Mov_Emprestimo), opcional* | --- |
+| **Quantidade_Potencial** | *número* | --- |
+| **Preco_Exercicio** | *número, opcional* | Com o valor do serviço ainda por prestar (item 47A). |
+| **Preco_Medio_Mercado** | *número, opcional* | --- |
+| **Acoes_Adicionais** | *número* | --- |
+| **Efeito_Lucro** | *número* | --- |
+| **Entra_Na_Conta** | *booleano* | Falso quando aumentaria o lucro por ação (itens 41 a 43). |
+
+79.6. ANTT
+
+Cad_Livro_Regulatorio
+
+O livro da ferrovia no plano da ANTT.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Livro_Regulatorio** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | EFVM, EFC. |
+| **ID_Concessao** | *referência (Cad_Concessao), opcional* | --- |
+| **ID_Plano_de_Contas** | *referência (Cad_Plano_de_Contas)* | O Plano de Contas Padronizado (`Finalidade` = regulatorio). |
+| **Forma** | *enumeração {plano_unico, livro_proprio}* | plano_unico: a empresa é só a ferrovia, e este é o plano dela. livro_proprio: a ferrovia fica dentro de outra empresa e tem contas como se fosse uma empresa separada. |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data, opcional* | --- |
+
+Mov_Lancamento_Regulatorio
+
+O lançamento no livro da ferrovia, gravado **no mesmo momento** do lançamento da empresa, pela regra do fato (Q386-7). Nunca nasce de saldo convertido.
+
+*Vigência: não.*
+
+*Único: (ID_Livro_Regulatorio, Competencia, Numero_Registro).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lancamento_Regulatorio** | *identificador* | --- |
+| **ID_Livro_Regulatorio** | *referência (Cad_Livro_Regulatorio)* | --- |
+| **Competencia** | *competência* | --- |
+| **Numero_Registro** | *número* | Em sequência, sem buraco. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | O lançamento da empresa do mesmo fato. Vazio só no que existe apenas no livro da ferrovia, com motivo. |
+| **ID_Conta_Regulatoria** | *referência (Cad_Conta_Contabil)* | Conta do plano da ANTT, de 3º ou 4º grau. |
+| **ID_Regra** | *referência (Cad_Motor_Regra), opcional* | A regra que escolheu a conta. |
+| **Operador_DC** | *enumeração {D, C}* | --- |
+| **Valor** | *número* | --- |
+| **Motivo** | *texto (500), opcional* | --- |
+| **ID_Estorno_De** | *referência (Mov_Lancamento_Regulatorio), opcional* | Conta, data e valor não mudam depois de gravados: corrige-se com estorno. |
+
+Mov_Receita_Alternativa
+
+A receita da ferrovia que não é transporte e a parte recolhida ao governo.
+
+*Vigência: não.*
+
+*Único: (ID_Livro_Regulatorio, ID_Contrato, Numero_Parcela).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Receita_Alternativa** | *identificador* | --- |
+| **ID_Livro_Regulatorio** | *referência (Cad_Livro_Regulatorio)* | --- |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato)* | --- |
+| **Numero_Parcela** | *número* | --- |
+| **Competencia** | *competência* | O mês da receita, recebida ou não. |
+| **Numero_Ato_Antt** | *código (40), opcional* | A autorização. Sem ela, o ERP avisa. |
+| **ID_Documento_Fiscal** | *referência (Mov_Documento_Fiscal), opcional* | --- |
+| **Valor_Bruto** | *número* | --- |
+| **Valor_Tributos** | *número* | PIS e Cofins. O modelo da ANTT ainda não fala em CBS e IBS. |
+| **Receita_Liquida** | *número* | --- |
+| **Percentual_Recolhimento** | *número* | O do ato. |
+| **Valor_Recolher** | *número* | --- |
+| **Valor_Antt** | *número* | 5%, no modelo do manual. |
+| **Valor_Tesouro** | *número* | 95%. |
+| **Data_Vencimento** | *data* | Fim do mês seguinte ao da receita. |
+| **ID_Titulo_Antt** | *referência (Mov_Titulo), opcional* | --- |
+| **ID_Titulo_Tesouro** | *referência (Mov_Titulo), opcional* | --- |
+
+Mov_Antt_Envio
+
+Cada relatório enviado à ANTT pelo SIREF.
+
+*Vigência: não.*
+
+*Único: (ID_Livro_Regulatorio, Tipo_Relatorio, Data_Base, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Antt_Envio** | *identificador* | --- |
+| **ID_Livro_Regulatorio** | *referência (Cad_Livro_Regulatorio)* | --- |
+| **Tipo_Relatorio** | *enumeração {balancete_mensal, balancete_encerramento, demonstracoes_anuais, composicao_ativo, receitas_alternativas, conciliacao, custo_pessoal, imobilizado_andamento}* | --- |
+| **Data_Base** | *data* | --- |
+| **Sequencia** | *número* | 1 no primeiro envio. As outras são retificações. |
+| **Data_Limite** | *data* | --- |
+| **Data_Envio** | *data, opcional* | --- |
+| **Protocolo** | *código (40), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O arquivo enviado. |
+| **Situacao** | *enumeração {pendente, gerado, enviado, retificado}* | --- |
+
+79.7. Regras: pós-emprego e ações
+
+| **Nº** | **Regra** |
+|---|---|
+| **ET1** | Cada tema se liga por empresa, em `modulo_fiscal_opcional`, e nasce **desligado**: `pos_emprego`, `pagamento_em_acoes`, `segmentos`, `partes_relacionadas`, `lucro_por_acao` e `antt_ferrovia`. Com `Companhia_Aberta` verdadeiro, o ERP avisa se segmentos, partes relacionadas ou lucro por ação estiverem desligados |
+| **ET2** | Contribuição definida: a despesa é a contribuição do mês, sem laudo |
+| **ET3** | Benefício definido: custo do serviço e juros líquidos vão ao **resultado**. Perda ou ganho do laudo, retorno do dinheiro do plano e teto vão ao **patrimônio** e não voltam ao resultado (CPC 33, itens 120 a 122, lidos por resumo) |
+| **ET4** | Juros líquidos = passivo do início do ano x taxa do último laudo, ajustados pelas contribuições e pelos pagamentos |
+| **ET5** | Benefício de longo prazo, pago ainda no emprego: tudo vai ao resultado |
+| **ET6** | Sem laudo com menos de 12 meses no balanço anual, o ERP avisa e o bloco não fecha sem justificativa |
+| **ET7** | Lucro real: a previdência privada é dedutível até 20% dos salários de quem participa do plano (Lei 9.532, art. 11, §§ 2º e 3º). A provisão é somada de volta, e a dedução vem com a contribuição ou o pagamento (leitura minha para a saúde) |
+| **ET8** | Ações: a despesa acumulada é a quantidade esperada x o valor x a parte do prazo que já passou. O mês recebe a diferença. Quem sai antes faz a despesa voltar, salvo condição de mercado |
+| **ET9** | Pago em ações: o valor é o do dia da promessa e a contrapartida é o patrimônio. Pago em dinheiro: vira dívida, com o valor refeito em cada balanço até o pagamento. Cancelar o programa antecipa a despesa que falta |
+| **ET10** | Lucro real: soma de volta a despesa das ações. Exclui o valor pago, ou o que foi ao patrimônio, só no dia da entrega definitiva (Lei 12.973, art. 33) |
+
+79.8. Regras: segmentos e partes relacionadas
+
+| **Nº** | **Regra** |
+|---|---|
+| **ET11** | O ERP monta o segmento pelas regras de dimensão, filial ou investida. Lançamento sem regra vai para `nao_alocado`, com explicação. A soma das linhas tem de dar o total da demonstração |
+| **ET12** | Com `Divulga` automático, entra o segmento que chega a 10% da receita (de fora e entre segmentos), do lucro ou do ativo. Se os que entram somarem menos de 75% da receita de fora, o ERP inclui o maior dos que faltam, até passar. Acima de dez, avisa (CPC 22, itens 13 a 19) |
+| **ET13** | O teste do lucro usa o maior valor, sem sinal, entre a soma dos segmentos com lucro e a soma dos que tiveram prejuízo |
+| **ET14** | Mesmo com um segmento só, saem a receita por produto, por país e cada cliente com 10% ou mais (itens 31 a 34) |
+| **ET15** | Mudou a estrutura: o ERP refaz os períodos anteriores mostrados e marca `Reapresentado` |
+| **ET16** | A categoria do CPC 05 fica no cadastro de vínculos. Só o contador a altera. Vínculo com administrador ou familiar gera aviso quando a pessoa é cliente, fornecedor ou contratada |
+| **ET17** | A nota sai por categoria, com valor, saldo, condições, garantia e perda. A controladora aparece mesmo sem operação (CPC 05, itens 13, 18 e 19) |
+| **ET18** | Companhia aberta: se a operação, somada às correlatas, passar do menor entre R$ 50 milhões e 1% do ativo, o ERP avisa **antes** da assinatura e conta sete dias úteis depois dela (Resolução CVM 80, art. 33, XXXII, e Anexo F). Os dois limites são parâmetros |
+| **ET19** | Ficam dispensadas as operações com controladas e entre elas, salvo se o controlador, o administrador ou pessoa ligada a eles for sócio da controlada, e a remuneração dos administradores (Anexo F, art. 3º) |
+| **ET20** | Estatal: o ERP avisa a revisão anual da política de partes relacionadas (Decreto 8.945, art. 13, VII) |
+
+79.9. Regras: lucro por ação
+
+| **Nº** | **Regra** |
+|---|---|
+| **ET21** | Básico = lucro da classe / média das ações pelos dias em circulação, sem as de tesouraria (CPC 41, itens 10, 19 e 20) |
+| **ET22** | Bonificação, desdobramento e grupamento valem como se tivessem ocorrido no começo do período mais antigo mostrado (itens 26 a 28) |
+| **ET23** | Diluído: opção entra só com as ações que o dinheiro do exercício **não** compraria pelo preço médio. Dívida e preferencial conversível somam as ações e devolvem o juro ou o dividendo ao lucro. O ERP inclui da que mais dilui para a que menos dilui e para quando o resultado aumentaria |
+| **ET24** | Com prejuízo nas operações continuadas, o diluído é igual ao básico |
+
+79.10. Regras: ANTT
+
+O manual lido é a 3ª edição, revisão 02 (Resolução ANTT 5.915/2020). As seções 5.3, 6 (introdução) e 7 foram lidas no texto.
+
+| **Nº** | **Regra** |
+|---|---|
+| **ET25** | O manual proíbe registro feito a partir de outro plano, balancete por migração de saldos e uso de múltiplos planos (itens 5.3.1 e 5.3.2). Por isso: empresa que é só ferrovia usa o plano da ANTT como **único**; ferrovia dentro de outra empresa tem **livro próprio**, com contas como as de uma empresa separada |
+| **ET26** | No livro próprio, a conta da ANTT sai da regra do **fato**, no mesmo momento do lançamento da empresa, e nunca da conta da empresa nem de saldo. Fato sem regra não grava nos dois livros. O livro guarda a origem nos dois sentidos |
+| **ET27** | Conta, data e valor não mudam depois de gravados: corrige-se com estorno. O livro fecha débito e crédito sozinho. As contas de 4º grau são livres; as de 1º a 3º não mudam |
+| **ET28** | Depreciação da ferrovia: usa a taxa da Resolução ANTT 4.540/2014, em um tipo de depreciação próprio. Taxa diferente só com ato da ANTT, gravado no parâmetro do bem |
+| **ET29** | Prazos: balancetes do trimestre e custo de pessoal em 45 dias (os do 4º trimestre, até 15 de maio); demonstrações, balancete de encerramento e os outros quatro relatórios até 15 de maio (Resolução 2.495/2007, art. 1º; manual, capítulo 7). O envio é pelo SIREF. O ERP gera a planilha no modelo do manual |
+| **ET30** | Composição do ativo: soma igual ao saldo de cada conta de 3º grau. Obras em andamento: soma igual à conta 1.2.3.05.01.001. Custo de pessoal: rateio pelas horas de cada pessoa nos centros C1 a C8 |
+| **ET31** | Receita alternativa: exige autorização da ANTT, entra na competência e é recolhida até o fim do mês seguinte, no percentual do ato |
+
+79.11. Cargas (`Carga108`)
+
+Na pasta `carga_etapa4` do pacote: 7 parâmetros (limites de 10%, 75%, R$ 50 milhões, 1%, 20% e os dois prazos da ANTT), 9 obrigações com prazo e o tipo de depreciação `REGULATORIA_ANTT`. Tudo **provisório**. Faltam o plano de contas da ANTT em planilha (o manual traz mais de mil contas) e as taxas da Resolução 4.540/2014.
+
+80\. Anexo --- Documento 408: ECF ligada à ECD e notas explicativas (revisão 114)
+
+80.1. ECF ligada à ECD
+
+
+Mov_Ecf_Ecd_Base
+
+As ECD que a ECF recuperou. É a ligação entre as duas entregas: se a ECD mudar, o ERP sabe qual ECF refazer.
+
+*Vigência: não.*
+
+*Único: (ID_Ecf_Periodo, ID_Arquivo_Ecd).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ecf_Ecd_Base** | *identificador* | --- |
+| **ID_Ecf_Periodo** | *referência (Mov_Ecf_Periodo)* | --- |
+| **ID_Arquivo_Ecd** | *referência (Mov_Escrituracao_Arquivo)* | Uma linha por arquivo da ECD do ano. Com troca de plano são dois ou mais. |
+| **Hash_Ecd** | *código (64), opcional* | O hash da ECD na hora da ligação. Cópia, para provar qual versão foi usada. |
+| **Data_Hora_Ligacao** | *data e hora* | --- |
+
+Mov_Ecf_Ajuste_Saldo
+
+A diferença entre o saldo recuperado da ECD e o que vai na ECF, com o motivo. É o K915 (contas do balanço) e o K935 (contas de resultado). Sem a justificativa, o programa da Receita recusa; com ela, o erro vira aviso.
+
+*Vigência: não.*
+
+*Único: (ID_Ecf_Periodo, Tipo_Saldo, Data_Fim_Apuracao, ID_Conta, ID_Valor_Centro_Custo, Regra_Descumprida).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ecf_Ajuste_Saldo** | *identificador* | --- |
+| **ID_Ecf_Periodo** | *referência (Mov_Ecf_Periodo)* | --- |
+| **Tipo_Saldo** | *enumeração {patrimonial, resultado}* | `patrimonial`: K155 contra E155, no K915. `resultado`: K355 contra E355, no K935. |
+| **Data_Fim_Apuracao** | *data* | O fim do trimestre, do mês ou do ano. Dá o `PER_APUR` (A00 a A12, T01 a T04). |
+| **ID_Conta** | *referência (Cad_Conta_Contabil)* | --- |
+| **ID_Valor_Centro_Custo** | *referência (Cad_Dimensao_Contabil_Valor), opcional* | --- |
+| **Regra_Descumprida** | *enumeração {valor_diferente, conta_ausente_na_ecf}* | `valor_diferente`: REGRA_COMPATIBILIDADE_K155_E155 ou K355_E355. `conta_ausente_na_ecf`: a ECD tem a conta e a ECF não. |
+| **Saldo_Inicial_Ecd** | *número, opcional* | Com sinal: positivo é devedor. Vazio no resultado. |
+| **Debitos_Ecd** | *número, opcional* | Só no balanço. |
+| **Creditos_Ecd** | *número, opcional* | Só no balanço. |
+| **Saldo_Final_Ecd** | *número, opcional* | Vazio quando a conta não veio da ECD. |
+| **Saldo_Inicial_Ecf** | *número, opcional* | --- |
+| **Debitos_Ecf** | *número, opcional* | --- |
+| **Creditos_Ecf** | *número, opcional* | --- |
+| **Saldo_Final_Ecf** | *número, opcional* | --- |
+| **Justificativa** | *texto (500), opcional* | De 20 a 500 caracteres. O programa da Receita recria o K915 e o K935 na verificação; o ERP guarda o texto para copiar. |
+
+Mov_Ecf_Livro_Caixa
+
+O livro caixa que vai na ECF (bloco Q, registro Q100). Só para o presumido que escolheu livro caixa no lugar da contabilidade. Tem de trazer toda a movimentação financeira, inclusive a bancária (Lei 8.981/1995, art. 45, parágrafo único).
+
+*Vigência: não.*
+
+*Único: (ID_Ecf_Periodo, Ordem).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ecf_Livro_Caixa** | *identificador* | --- |
+| **ID_Ecf_Periodo** | *referência (Mov_Ecf_Periodo)* | --- |
+| **Ordem** | *número* | De 1 em diante, na ordem das datas, sem pular. |
+| **Origem** | *enumeração {saldo_anterior, extrato_bancario, contabilidade, digitado}* | `saldo_anterior` só na linha 1. |
+| **ID_Linha_Extrato** | *referência (Mov_Extrato_Bancario), opcional* | A linha do extrato de onde veio. |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | O lançamento de onde veio, no dinheiro em espécie. |
+| **Data_Movimento** | *data* | DATA. |
+| **Numero_Documento** | *texto (60), opcional* | NUM_DOC. |
+| **Historico** | *texto (500)* | HIST. Na linha 1, «SALDO ANTERIOR». |
+| **Valor_Entrada** | *número, opcional* | VL_ENTRADA. |
+| **Valor_Saida** | *número, opcional* | VL_SAIDA. Só um dos dois tem valor. |
+| **Saldo_Final** | *número* | SLD_FIN: o saldo da linha anterior mais a entrada menos a saída. Aceita negativo. |
+
+| **Nº** | **Regra** |
+|---|---|
+| **LE1** | No lucro real, a ECF sempre recupera a ECD. No presumido e nas imunes e isentas, recupera quando a escrituração é contábil (manual da ECF, item 1.3) |
+| **LE2** | O ERP liga sozinho as ECD aceitas do ano. A ECF só é gerada como pronta quando elas cobrem o período inteiro |
+| **LE3** | **ECD substituída com mudança de conta ou de saldo obriga a retificar a ECF** (item 1.14). O ERP marca a ECF e avisa; quem decide é o contador |
+| **LE4** | A ECF usa os saldos da ECD. Diferença só com ajuste registrado e justificado |
+| **LE5** | Mês reaberto depois da ECD aceita gera aviso: o saldo do ERP não é mais o que a Receita tem |
+| **LE6** | Lançamento extemporâneo que muda a base de um ano já declarado pede ECF retificadora daquele ano, mesmo sem trocar a ECD (item 1.14) |
+| **LE7** | No arquivo, o extemporâneo só sai como X quando o fato é **anterior ao início do livro**. De um mês fechado do mesmo livro, sai como N: o validador recusa o X (ECD, registro I200) |
+| **LE8** | ECF e ECD cobrem o ano inteiro. Não existe inatividade de alguns meses: mês sem movimento vai com saldo zero (ECF, item 1.30) |
+| **LE9** | Período sem ECD, com o prazo de substituir vencido: vai uma ECD **original** só do que falta, sem situação especial e com número de livro novo (ECD, item 1.39) |
+| **LE10** | Na troca de plano, toda conta usada no livro anterior entra na tabela de troca, mesmo zerada. Conta que manteve o código não entra (ECD, itens 1.36 e 1.44) |
+| **LE11** | A ECF encerra o resultado no período do imposto: por trimestre no presumido e no real trimestral. O ERP gera o encerramento contábil no fim de cada trimestre. Se o livro só encerra em dezembro, a diferença vai com justificativa (ECF, item 1.7) |
+| **LE12** | Presumido, imune e isenta escolhem contábil (C) ou livro caixa (L). **Receita por competência obriga C** (registro 0010, campo 13) |
+| **LE13** | Com livro caixa, os blocos C, E, J e K vão vazios. O bloco Q é obrigatório quando a receita passa de R$ 100 mil vezes os meses do período |
+| **LE14** | Quem distribui lucro sem imposto acima da base presumida, já sem os tributos, perde a dispensa da ECD (IN RFB 2.003/2021, art. 3º, § 3º). O ERP avisa e marca C |
+| **LE15** | No real trimestral, cada trimestre é definitivo. O prejuízo de um só abate o lucro dos seguintes, até 30% de cada um (fora a atividade rural). O IRPJ adicional conta R$ 20 mil por mês do trimestre |
+| **LE16** | O presumido vale para o ano todo. Com lucro, rendimento ou ganho de capital do exterior, passa ao **real trimestral** desde o trimestre do fato (registro 0010, campo 4). O caminho de volta não existe no mesmo ano |
+| **LE17** | Saldo negativo de um trimestre: **durante o ano**, o pedido de compensação não espera a ECF. Depois do fim do ano, só com a ECF entregue (ECF, item 1.25) |
+
+80.2. Notas explicativas: os modelos
+
+
+Cad_Nota_Explicativa_Modelo
+
+Cada assunto de nota: estoques, imobilizado, partes relacionadas. O texto do modelo é só ponto de partida.
+
+*Vigência: não.*
+
+*Único: (Codigo, ID_Empresa).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Modelo** | *identificador* | --- |
+| **Codigo** | *código (20)* | Ex.: `ESTOQUES`. |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: vale para todas. Preenchido: nota própria da empresa. |
+| **Titulo** | *texto (150)* | --- |
+| **Ordem** | *número* | A ordem de saída sugerida. O número da nota nasce dela. |
+| **Origem_Quadro** | *enumeração {sem_quadro, saldo_de_contas, movimento_de_contas, imobilizado, intangivel, estoque, emprestimos, arrendamento, processos_judiciais, partes_relacionadas, tributos, tributos_diferidos, participacoes, capital_social, receita_por_categoria, despesa_por_natureza, medida_desempenho}* | De onde o ERP tira os valores do quadro. |
+| **Texto_Modelo** | *texto, opcional* | Com campos entre chaves, que o ERP preenche. |
+| **Ativo** | *booleano* | --- |
+
+Cad_Nota_Explicativa_Norma
+
+O que cada norma pede de cada nota. A mesma nota pode ser exigida numa norma e só recomendada noutra.
+
+*Vigência: não.*
+
+*Único: (ID_Nota_Modelo, Conjunto_Norma, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Norma** | *identificador* | --- |
+| **ID_Nota_Modelo** | *referência (Cad_Nota_Explicativa_Modelo)* | --- |
+| **Conjunto_Norma** | *enumeração {cpc_completo, cpc_52_reduzido, pme_1000, pequena_1001, micro_1002, cosif, setor_publico, outro}* | O mesmo de `Cad_Empresa_Norma_Contabil`. |
+| **Exigencia** | *enumeração {sempre, quando_existe, recomendada}* | `sempre`: a nota tem de sair. `quando_existe`: só se a empresa tem o fato. `recomendada`: a norma sugere. |
+| **Itens_Norma** | *texto (200)* | Ex.: `13.10`. |
+| **O_Que_Divulgar** | *texto (2000)* | A lista de conferência que a pessoa vê ao escrever. |
+| **Situacao_Dado** | *enumeração {validado, provisorio}* | `provisorio`: item ainda não lido no texto da norma. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Nota_Explicativa_Linha
+
+As linhas do quadro de uma nota.
+
+*Vigência: não.*
+
+*Único: (ID_Nota_Modelo, Ordem).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Linha** | *identificador* | --- |
+| **ID_Nota_Modelo** | *referência (Cad_Nota_Explicativa_Modelo)* | --- |
+| **Ordem** | *número* | --- |
+| **Descricao** | *texto (200)* | Ex.: `Matéria-prima`. |
+| **Tipo_Linha** | *enumeração {detalhe, total}* | --- |
+
+Cad_Nota_Explicativa_Linha_Conta
+
+As contas que somam em cada linha do quadro.
+
+*Vigência: não.*
+
+*Único: (ID_Nota_Linha, ID_Conta_Contabil).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Linha_Conta** | *identificador* | --- |
+| **ID_Nota_Linha** | *referência (Cad_Nota_Explicativa_Linha)* | --- |
+| **ID_Conta_Contabil** | *referência (Cad_Conta_Contabil)* | --- |
+| **Sinal** | *enumeração {soma, subtrai}* | --- |
+
+80.3. Demonstrações e notas de cada período
+
+
+Mov_Demonstracao_Contabil
+
+O conjunto das demonstrações de um período: balanço, resultado, notas e o resto. Depois de emitido, não muda.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Grupo_Societario, Tipo, Periodo_Inicio, Periodo_Fim, Numero_Versao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Demonstracao_Contabil** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Preenchida na demonstração individual. |
+| **ID_Grupo_Societario** | *referência (Cad_Grupo_Societario), opcional* | Preenchido na consolidada. Um dos dois é obrigatório. |
+| **Tipo** | *enumeração {anual, intermediaria, especial}* | --- |
+| **Periodo_Inicio** | *data* | --- |
+| **Periodo_Fim** | *data* | --- |
+| **Numero_Versao** | *número* | A correção é versão nova. |
+| **Conjunto_Norma** | *enumeração {cpc_completo, cpc_52_reduzido, pme_1000, pequena_1001, micro_1002, cosif, setor_publico, outro}* | Cópia da norma da empresa no fim do período. É a declaração de conformidade. |
+| **Situacao** | *enumeração {rascunho, em_revisao, aprovada, emitida, substituida}* | --- |
+| **Continuidade** | *enumeração {normal, incerteza_relevante, sem_continuidade}* | O que a administração concluiu. Fora de `normal`, a nota é obrigatória. |
+| **Data_Emissao** | *data, opcional* | A data em que a emissão foi autorizada. Vai na nota (NBC TG 1001, item 32.6). |
+| **Permite_Alteracao_Apos_Emissao** | *booleano* | Se os sócios podem mudar depois da emissão. A norma manda dizer. |
+| **ID_Demonstracao_Comparativa** | *referência (Mov_Demonstracao_Contabil), opcional* | O período anterior, que sai ao lado. |
+| **ID_Demonstracao_Substituida** | *referência (Mov_Demonstracao_Contabil), opcional* | --- |
+| **Motivo_Substituicao** | *texto (500), opcional* | Obrigatório com o campo anterior. |
+| **ID_Arquivo_Ecd** | *referência (Mov_Escrituracao_Arquivo), opcional* | O livro em que estas demonstrações foram. |
+| **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | Quem aprovou, pela régua da Fase 0. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O arquivo final. |
+
+Mov_Demonstracao_Contabil_Valor
+
+Cada valor impresso, para a demonstração antiga não mudar quando o plano mudar.
+
+*Vigência: não.*
+
+*Único: (ID_Demonstracao_Contabil, ID_Linha).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Demonstracao_Valor** | *identificador* | --- |
+| **ID_Demonstracao_Contabil** | *referência (Mov_Demonstracao_Contabil)* | --- |
+| **ID_Linha** | *referência (Cad_Estrutura_Demonstrativo_Linha)* | --- |
+| **Valor** | *número* | Com sinal: positivo é devedor. |
+| **Valor_Comparativo** | *número, opcional* | O do período anterior. Vazio na primeira vez. |
+| **Comparativo_Reapresentado** | *booleano* | Verdadeiro quando o valor do ano anterior foi mudado. |
+| **Motivo_Reapresentacao** | *texto (500), opcional* | Obrigatório quando reapresentado. Alimenta a nota de mudança de política ou de erro. |
+
+Mov_Nota_Explicativa
+
+Uma nota de um período. Nasce do modelo, com o texto do ano anterior como rascunho.
+
+*Vigência: não.*
+
+*Único: (ID_Demonstracao_Contabil, ID_Nota_Modelo, Titulo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Explicativa** | *identificador* | --- |
+| **ID_Demonstracao_Contabil** | *referência (Mov_Demonstracao_Contabil)* | --- |
+| **ID_Nota_Modelo** | *referência (Cad_Nota_Explicativa_Modelo), opcional* | Vazio na nota escrita do zero. |
+| **Numero_Nota** | *número, opcional* | O ERP numera só as que saem. |
+| **Titulo** | *texto (150)* | --- |
+| **Aplicacao** | *enumeração {aplicavel, nao_existe, nao_relevante}* | `nao_existe`: a empresa não tem o fato. `nao_relevante`: tem, mas não muda a decisão de ninguém. |
+| **Motivo_Nao_Aplicacao** | *texto (500), opcional* | Vazio com a nota fora, o ERP avisa. |
+| **Texto** | *texto, opcional* | --- |
+| **Situacao** | *enumeração {a_escrever, escrita, conferida}* | Só `conferida` entra no arquivo. |
+| **ID_Nota_Anterior** | *referência (Mov_Nota_Explicativa), opcional* | A do período anterior. |
+| **ID_Usuario_Conferencia** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Hora_Conferencia** | *data e hora, opcional* | --- |
+
+Mov_Nota_Explicativa_Valor
+
+Os valores do quadro da nota.
+
+*Vigência: não.*
+
+*Único: (ID_Nota_Explicativa, Ordem, Coluna).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Valor** | *identificador* | --- |
+| **ID_Nota_Explicativa** | *referência (Mov_Nota_Explicativa)* | --- |
+| **ID_Nota_Linha** | *referência (Cad_Nota_Explicativa_Linha), opcional* | --- |
+| **Ordem** | *número* | --- |
+| **Descricao** | *texto (200)* | Cópia, para a nota antiga não mudar. |
+| **Tipo_Linha** | *enumeração {detalhe, total}* | --- |
+| **Coluna** | *enumeração {saldo_final, saldo_inicial, adicoes, baixas, transferencias, depreciacao_amortizacao, perda_recuperavel, ate_1_ano, de_1_a_5_anos, acima_5_anos, outros}* | --- |
+| **Valor_Calculado** | *número, opcional* | O que saiu do ERP. |
+| **Valor_Publicado** | *número* | --- |
+| **Valor_Comparativo** | *número, opcional* | --- |
+| **Justificativa_Ajuste** | *texto (500), opcional* | Obrigatória quando o publicado difere do calculado. |
+
+Mov_Nota_Explicativa_Referencia
+
+A que linhas do balanço ou do resultado a nota se refere. Gera o NOTA_EXP_REF da ECD.
+
+*Vigência: não.*
+
+*Único: (ID_Nota_Explicativa, ID_Linha).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Referencia** | *identificador* | --- |
+| **ID_Nota_Explicativa** | *referência (Mov_Nota_Explicativa)* | --- |
+| **ID_Linha** | *referência (Cad_Estrutura_Demonstrativo_Linha)* | --- |
+
+| **Nº** | **Regra** |
+|---|---|
+| **DN1** | Ao abrir as demonstrações, o ERP cria uma nota para cada modelo que a norma da empresa pede e traz o texto do ano anterior |
+| **DN2** | O quadro sai dos dados do ERP. Valor mudado à mão pede justificativa |
+| **DN3** | A soma do quadro tem de bater com as linhas do balanço ou do resultado a que a nota se refere |
+| **DN4** | Nota que não sai pede o motivo: não existe ou não é relevante. **Falta de tempo não é motivo** |
+| **DN5** | O ERP não escreve julgamento, estimativa nem opinião. Ele sugere o texto e traz os números; quem escreve e assina é o contador |
+| **DN6** | Demonstração emitida não muda. Correção é versão nova, com o motivo |
+| **DN7** | O arquivo RTF, de até 30 MB, é gerado das notas conferidas e vai no **J800 da ECD**, tipo 010. O Y800 da ECF é para laudo e memória de cálculo, e não para as notas |
+| **DN8** | Microentidade não é obrigada a fazer notas (NBC TG 1002, item 3.7). O ERP cobra só a declaração de conformidade e a atividade da empresa (item 3.2), e oferece as recomendadas |
+| **DN9** | Processo com perda possível entra na nota com o `Valor_Divulgado` do Jurídico. Detalhe que prejudique a defesa pode ser omitido, com a natureza geral e o motivo (NBC TG 1001, item 21.12) |
+| **DN10** | Troca da ECD com mudança de saldo reabre as demonstrações como versão nova |
+| **DN11** | Número de nota no balanço ou no resultado exige o arquivo anexado. Sem ele, o validador da ECD recusa o livro |
+
+80.4. Domínios e parâmetros da revisão 114
+
+| **Domínio** | **Valores novos** |
+|---|---|
+| `tipo_documento_ecf` | 001 memória de cálculo de incorporação; 002 laudo de avaliação a valor justo; 003 outros (Y800, leiaute 12) |
+| `plano_referencial_ecd` | 11 tributação específica do futebol (visto no C040 da ECF, leiaute 12; o manual da ECD de janeiro de 2026 ainda vai até o 10) |
+| `parametro_vigente` | `ecf_exclusoes_valor` (decimal), `ecf_exclusoes_percentual` (decimal), `presumido_limite_mes` (decimal), `ecf_livro_caixa_mes` (decimal) |
+
+81\. Anexo --- Documento 412: faturamento direto de veículo (revisão 115)
+
+
+Cad_Faturamento_Direto_Percentual
+
+A parte do preço que é base do ICMS da montadora, quando ela vende direto e a concessionária entrega (Convênio ICMS 51/00).
+
+*Vigência: sim.*
+
+*Único: (Grupo_Veiculo, Regiao_Operacao, Aliquota_Ipi, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Faturamento_Direto_Percentual** | *identificador* | --- |
+| **Grupo_Veiculo** | *enumeração {anexo_xxiv, anexo_xxv}* | O anexo do Convênio ICMS 142/2018. O XXV é o das motos. |
+| **Regiao_Operacao** | *enumeração {sul_sudeste_para_demais, demais_origens, interestadual_4}* | Os incisos I, II e III. |
+| **Aliquota_Ipi** | *número, opcional* | Vazio no anexo XXIV, que não depende do IPI. Alíquota fora da tabela: a média das duas vizinhas (§ 4º). |
+| **Percentual_Base** | *número* | --- |
+| **Fundamento** | *texto (200)* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+82\. Anexo --- Documento 413: prazo de retorno da industrialização por Estado (revisão 115)
+
+
+Cad_Icms_Industrializacao_Prazo
+
+Quanto tempo a mercadoria pode ficar no industrializador sem pagar ICMS. Cada Estado tem o seu.
+
+*Vigência: sim.*
+
+*Único: (ID_Estado, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Industrializacao_Prazo** | *identificador* | --- |
+| **ID_Estado** | *referência (Cad_Estado)* | O Estado de quem manda. |
+| **Prazo_Dias** | *número* | --- |
+| **Prorrogacao_Dias** | *número, opcional* | --- |
+| **Numero_Prorrogacoes** | *número, opcional* | --- |
+| **Fundamento** | *texto (200)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+83\. Anexo --- Documento 414: prazo da consignação, por parâmetro (revisão 115)
+
+
+Cad_Consignacao_Prazo
+
+O parâmetro do prazo: em quantos dias a mercadoria consignada tem de ser vendida ou devolvida. Cada empresa define o seu (CG15).
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Estado, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consignacao_Prazo** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: a linha vale para todas as empresas. É a carga inicial, com o prazo da lei. |
+| **ID_Estado** | *referência (Cad_Estado), opcional* | O Estado do consignante. Vazio: vale para todos os Estados. |
+| **Prazo_Dias** | *número, opcional* | Vazio: sem prazo. |
+| **Prorrogacao_Dias** | *número, opcional* | --- |
+| **Pedido_Antes_Do_Vencimento** | *booleano* | Verdadeiro: a prorrogação só vale se pedida antes. |
+| **Consequencia** | *texto (300), opcional* | O que a norma diz para quem passa do prazo. |
+| **Fundamento** | *texto (200)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+84\. Anexo --- Documento 420: provisão de garantia e apropriação mensal (revisão 117)
+
+
+Mov_Garantia_Provisao
+
+A provisão de cada safra de venda, no fechamento do mês.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, ID_Garantia_Classe, Safra, Competencia, ID_Recall).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Provisao** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **ID_Garantia_Classe** | *referência (Cad_Garantia_Classe), opcional* | Vazia só no recall. |
+| **ID_Recall** | *referência (Mov_Recall), opcional* | O recall é uma obrigação só, com conta própria (CPC 25, item 40). |
+| **Safra** | *competência* | O mês da venda. No recall, o mês da decisão. |
+| **Competencia** | *competência* | --- |
+| **Saldo_Inicial** | *número* | --- |
+| **Constituicao** | *número* | Das vendas do mês. |
+| **Juros** | *número* | --- |
+| **Uso** | *número* | O que os consertos gastaram. |
+| **Gasto_Alem_Da_Provisao** | *número* | Foi direto ao resultado. |
+| **Complemento** | *número* | A conta nova deu mais. |
+| **Reversao** | *número* | A conta nova deu menos, ou a garantia acabou. |
+| **Saldo_Final** | *número* | --- |
+| **Saldo_Circulante** | *número* | O que se espera gastar em 12 meses. |
+| **ID_Lote** | *referência (Mov_Lote_Lancamento), opcional* | --- |
+
+Mov_Garantia_Reembolso
+
+O que o fornecedor da peça paga de volta.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Reembolso** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Numero** | *código (20)* | --- |
+| **ID_Participante_Fornecedor** | *referência (Cad_Participante)* | --- |
+| **ID_OS** | *referência (Mov_Ordem_Servico), opcional* | --- |
+| **ID_Nao_Conformidade** | *referência (Mov_Nao_Conformidade), opcional* | Revisão 119 (documento 425): quando a cobrança é do retrabalho ou do refugo causado pelo fornecedor (QL21). |
+| **ID_Garantia_Classe** | *referência (Cad_Garantia_Classe), opcional* | --- |
+| **Data_Pedido** | *data* | --- |
+| **Valor_Pedido** | *número* | --- |
+| **Praticamente_Certo** | *booleano* | Só então vira ativo (GA15). |
+| **Valor_Reconhecido** | *número* | --- |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | Quando ele aceita e paga em dinheiro. |
+| **ID_Devolucao_Compra** | *referência (Mov_Devolucao_Compra), opcional* | Quando ele aceita a peça de volta. |
+| **Situacao** | *enumeração {pedido, aceito, recusado, recebido}* | --- |
+
+Cad_Apropriacao_Mensal
+
+Valor recebido ou pago de uma vez, que pertence a vários meses: garantia vendida, seguro, assinatura, imposto anual.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Apropriacao_Mensal** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (200)* | --- |
+| **Natureza** | *enumeração {receita_a_apropriar, despesa_antecipada}* | --- |
+| **Origem_Tipo** | *enumeração {nota_fiscal_saida_item, nota_fiscal_entrada_item, titulo, contrato, manual}* | --- |
+| **ID_Origem** | *referência genérica, opcional* | --- |
+| **Valor_Total** | *número* | --- |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data* | --- |
+| **Forma** | *enumeração {meses_iguais, por_dia, informada}* | --- |
+| **ID_Conta_Patrimonial** | *referência (Cad_Conta_Contabil)* | --- |
+| **ID_Conta_Resultado** | *referência (Cad_Conta_Contabil)* | --- |
+| **ID_Valor_Centro_Custo** | *referência (Cad_Dimensao_Contabil_Valor), opcional* | --- |
+| **Situacao** | *enumeração {ativa, concluida, cancelada}* | --- |
+
+Mov_Apropriacao_Mensal
+
+A parte de cada mês.
+
+*Vigência: não.*
+
+*Único: (ID_Apropriacao_Mensal, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Apropriacao_Mes** | *identificador* | --- |
+| **ID_Apropriacao_Mensal** | *referência (Cad_Apropriacao_Mensal)* | --- |
+| **Competencia** | *competência* | --- |
+| **Valor** | *número* | O último mês fecha o centavo. |
+| **Saldo_A_Apropriar** | *número* | --- |
+| **ID_Lote** | *referência (Mov_Lote_Lancamento), opcional* | --- |
+
+85\. Anexo --- Documento 421: receita em trânsito (revisão 117)
+
+
+Mov_Receita_Em_Transito
+
+Venda com nota no mês e mercadoria ainda a caminho no último dia. Sai do resultado e volta no mês da entrega.
+
+*Vigência: não.*
+
+*Único: (ID_Nota_Fiscal_Saida_Item, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Receita_Transito** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **ID_Nota_Fiscal_Saida_Item** | *referência (Mov_Nota_Fiscal_Saida_Item)* | --- |
+| **Competencia** | *competência* | --- |
+| **Valor_Receita** | *número* | --- |
+| **Valor_Tributos** | *número* | --- |
+| **Valor_Custo** | *número* | A mercadoria volta para o estoque em trânsito. |
+| **Data_Entrega** | *data, opcional* | --- |
+| **ID_Lote** | *referência (Mov_Lote_Lancamento), opcional* | --- |
+| **ID_Lote_Volta** | *referência (Mov_Lote_Lancamento), opcional* | --- |
+
+86\. Anexo --- Documento 423: conteúdo de importação e FCI (revisão 118)
+
+
+Cad_Fci_Parte_Importada
+
+Quanto de cada origem conta como importado, e sobre que valor.
+
+*Vigência: sim.*
+
+*Único: (ID_Origem_Mercadoria, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fci_Parte_Importada** | *identificador* | --- |
+| **ID_Origem_Mercadoria** | *referência (Cad_Classe_Sistema, domínio = origem_mercadoria)* | --- |
+| **Percentual_Importado** | *número (5,2)* | 0, 50 ou 100 (FI2). |
+| **Base_Importacao_Propria** | *enumeração {valor_aduaneiro, valor_nota}* | --- |
+| **Fundamento** | *texto (300)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Fci_Exigencia_Uf
+
+Onde a ficha vale também na venda dentro do Estado.
+
+*Vigência: sim.*
+
+*Único: (ID_Estado, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fci_Exigencia_Uf** | *identificador* | --- |
+| **ID_Estado** | *referência (Cad_Estado)* | --- |
+| **Exige_Operacao_Interna** | *booleano* | O número da ficha vai também na nota interna (FI10). |
+| **Reaproveita_Ficha_Antiga** | *booleano* | Se o Estado diz que a ficha antiga continua valendo (FI8). |
+| **Fundamento** | *texto (300)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Fci_Arquivo
+
+Um arquivo enviado à Fazenda. Leva muitas fichas e volta com um número para cada.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Data_Hora_Geracao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fci_Arquivo** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | Vai um arquivo por CNPJ. |
+| **Data_Hora_Geracao** | *data/hora* | --- |
+| **Nome_Arquivo** | *código (40)* | CNPJ, data e hora, no padrão do manual. |
+| **Versao_Leiaute** | *código (4)* | `1.0`. |
+| **Quantidade_Fichas** | *inteiro* | Até 100.000. |
+| **Protocolo_Recepcao** | *código (36), opcional* | É do arquivo. **Não** vai na nota. |
+| **Data_Hora_Envio** | *data/hora, opcional* | --- |
+| **Data_Hora_Recepcao** | *data/hora, opcional* | Do arquivo de retorno. |
+| **Data_Hora_Validacao** | *data/hora, opcional* | Do arquivo de retorno. |
+| **Codigo_Hash** | *código (47), opcional* | Do arquivo de retorno. |
+| **Indicador_Validacao** | *código (20), opcional* | Do arquivo de retorno. |
+| **ID_Transmissao** | *referência (Mov_Transmissao_Registro), opcional* | O envio, com a assinatura e o conteúdo guardado. |
+| **ID_Documento_Retorno** | *referência (Cad_Documento), opcional* | --- |
+| **Situacao** | *enumeração {gerado, enviado, processado, recusado}* | --- |
+
+Mov_Fci
+
+A conta do conteúdo de importação de um produto feito numa filial, e a ficha que saiu dela.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, ID_Produto_Servico, Competencia, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fci** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | Quem fabrica. A mesma peça feita em duas filiais tem duas contas. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Competencia** | *competência* | O mês em que a ficha passa a valer. |
+| **Sequencia** | *número* | --- |
+| **Parcela_Exata** | *número (18,6)* | Por unidade de estoque. Soma de `Mov_Fci_Insumo`. |
+| **Saida_Exata** | *número (18,6)* | Por unidade de estoque, sem ICMS e sem IPI. |
+| **Fator_Unidade** | *inteiro* | 1, ou 10, 100, 1.000 quando os centavos mudariam a faixa (FI18). |
+| **Valor_Parcela_Importada** | *número (15,2)* | O que vai na ficha: a exata vezes o fator, com dois decimais. |
+| **Valor_Saida** | *número (15,2)* | O que vai na ficha. |
+| **Fonte_Saida** | *enumeração {interestadual, interna, mes_anterior, preco_de_venda}* | De onde veio o valor da venda (FI5). |
+| **Mes_Saida** | *competência, opcional* | Vazio no preço de venda. |
+| **Conteudo_Importacao** | *número (6,2)* | Em porcentagem, calculada com os dois valores **da ficha**. Pode passar de 100. |
+| **Faixa** | *enumeração {zero, ate_40, de_40_a_70, acima_de_70}* | --- |
+| **ID_Origem_Mercadoria** | *referência (Cad_Classe_Sistema, domínio = origem_mercadoria)* | 0, 5, 3 ou 8, conforme a faixa (FI6). |
+| **ID_NCM** | *referência (Cad_Classificacao_Mercadoria)* | Como foi na ficha. |
+| **Codigo_Produto** | *código (50)* | Como foi na ficha. |
+| **Descricao** | *texto (255)* | Como foi na ficha. |
+| **Codigo_Unidade** | *código (6)* | A abreviatura do manual, ou 99. |
+| **Gtin** | *código (14), opcional* | --- |
+| **Decisao** | *enumeração {enviar, continua, reaproveita, dispensada, sem_ficha_possivel}* | O que fazer com a conta (FI7). |
+| **ID_Fci_Vigente** | *referência (Mov_Fci), opcional* | Em `continua` e `reaproveita`: a ficha que vale. |
+| **ID_Fci_Arquivo** | *referência (Mov_Fci_Arquivo), opcional* | --- |
+| **Numero_Fci** | *código (36), opcional* | O número que a Fazenda devolveu. É o que vai na nota. |
+| **Indicador_Validacao** | *código (20), opcional* | Do arquivo de retorno. |
+| **Situacao** | *enumeração {calculada, aprovada, enviada, aceita, recusada, descartada}* | --- |
+| **ID_Usuario_Aprovacao** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Hora_Aprovacao** | *data/hora, opcional* | --- |
+
+Mov_Fci_Insumo
+
+Cada insumo comprado que entra no produto, com a parte importada dele.
+
+*Vigência: não.*
+
+*Único: (ID_Fci, ID_Produto_Servico).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fci_Insumo** | *identificador* | --- |
+| **ID_Fci** | *referência (Mov_Fci)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | O comprado. O que nós mesmos fabricamos é aberto até chegar nele (FI4). |
+| **Quantidade_Por_Unidade** | *número (18,6)* | --- |
+| **Fonte_Quantidade** | *enumeração {consumo_real, receita}* | --- |
+| **Mes_Entrada** | *competência* | O penúltimo mês, ou o último antes dele com compra (FI3). |
+| **Quantidade_Entrada** | *número (18,6)* | --- |
+| **Valor_Entrada** | *número (18,2)* | Nacional e importado, sem ICMS e sem IPI. |
+| **Valor_Importado_Entrada** | *número (18,2)* | --- |
+| **Valor_Importado_Por_Unidade** | *número (18,6)* | Quantidade por unidade vezes a média importada. |
+
+Mov_Fci_Insumo_Entrada
+
+As notas que formaram a média. É a prova que a empresa tem de guardar.
+
+*Vigência: não.*
+
+*Único: (ID_Fci_Insumo, ID_Nota_Fiscal_Entrada_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fci_Insumo_Entrada** | *identificador* | --- |
+| **ID_Fci_Insumo** | *referência (Mov_Fci_Insumo)* | --- |
+| **ID_Nota_Fiscal_Entrada_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item)* | --- |
+| **ID_Duimp_Item** | *referência (Mov_Duimp_Item), opcional* | Na importação própria: de onde sai o valor aduaneiro. |
+| **ID_Origem_Mercadoria** | *referência (Cad_Classe_Sistema, domínio = origem_mercadoria)* | A da nota. |
+| **Percentual_Importado** | *número (5,2)* | --- |
+| **Quantidade** | *número (18,6)* | --- |
+| **Valor_Base** | *número (18,2)* | Aduaneiro, ou o da nota sem ICMS e IPI. |
+| **Valor_Importado** | *número (18,2)* | --- |
+| **Numero_Fci_Fornecedor** | *código (36), opcional* | --- |
+
+86.1. Regras FI1 a FI20
+
+| **Nº** | **Regra** |
+|---|---|
+| **FI1** | A parte nasce **desligada**: módulo `conteudo_importacao`, por empresa. Serve a quem **fabrica** com insumo importado. Quem só revende não faz ficha: copia o número |
+| **FI2** | **Quanto conta como importado:** origem 1, 2 e 8, tudo; origem 3, metade; 0, 4, 5, 6 e 7, nada (Convênio ICMS 38/13, cláusula 4ª, §§ 2º a 4º). As origens 6 e 7 são as sem similar nacional. Importação própria entra pelo **valor aduaneiro**; compra no país, pela nota **sem ICMS e sem IPI** |
+| **FI3** | **Período:** média ponderada do penúltimo mês. Ficha de março usa janeiro. Insumo sem compra naquele mês usa o último mês anterior que teve |
+| **FI4** | **Quantidade:** o que as ordens do período gastaram por unidade boa. Sem ordem no período, ou por parâmetro, a da receita. O componente que a filial fabrica é aberto até os insumos comprados. O que veio de outra filial entra com a origem da nota dela |
+| **FI5** | **Valor da venda**, sem ICMS e sem IPI: média interestadual do penúltimo mês; sem ela, a interna do mesmo mês; sem nenhuma, o último mês anterior com venda. Produto novo usa o preço de venda. Transferência não entra na média |
+| **FI6** | **Resultado**, com duas casas, calculado com os valores que vão na ficha, porque o validador refaz a conta: zero, origem 0; até 40%, origem 5; acima de 40 até 70%, origem 3; acima de 70%, origem 8. Só 3 e 8 pagam 4% na venda para outro Estado |
+| **FI7** | **Ficha nova** só quando é a primeira, quando muda a faixa ou quando muda NCM, código ou unidade. Conta igual continua com o número que tem. Conteúdo zero não tem ficha |
+| **FI8** | A Fazenda **não corrige, não troca e não cancela** ficha. Quem errou envia outra e passa a usar o número novo; a errada fica `descartada`. Se a faixa volta, a antiga vale de novo, onde o Estado aceita |
+| **FI9** | O ERP avisa quando a conta fica perto de 40% ou de 70%, porque o dólar ou o preço podem virar a alíquota no mês seguinte |
+| **FI10** | A nota de venda para outro Estado, com origem 3, 5 ou 8, leva o número da ficha. Dentro do Estado, só onde ele exige. Sem número, o ERP pede justificativa e mostra no painel da expedição |
+| **FI11** | **Revenda:** a nota copia a origem e o número da nota de compra. Fornecedor que manda origem 3, 5 ou 8 sem número gera aviso na entrada |
+| **FI12** | **Estoque:** o lote guarda a origem e o número. Sem lote, sai primeiro o que entrou primeiro (cláusula 9ª), e uma venda pode virar dois itens na nota |
+| **FI13** | **Transferência entre filiais:** a alíquota interestadual do limite do crédito é 4% quando a origem é 1, 2, 3 ou 8 |
+| **FI14** | **Sugestão de compra:** quando há fornecedor nacional e importado, o ERP mostra o conteúdo que o produto terá com o fornecedor sugerido. A escolha é da pessoa |
+| **FI15** | A pessoa **aprova** a conta antes de enviar. A origem do produto muda na data em que a ficha é aceita, com nova vigência. A nota já emitida não muda |
+| **FI16** | A memória da conta fica guardada pelo prazo do fisco, com as notas, os valores e os números dos fornecedores (cláusula 8ª) |
+| **FI17** | **Arquivo:** texto em UTF-8, com os registros do Ato COTEPE 61/2012, até 100.000 produtos. O ERP confere antes o que o validador recusa: NCM de oito dígitos que não comece com 00, valores acima de zero, CNPJ, CEP e contagem das linhas. **Quem envia é uma pessoa**, com o e-CNPJ, pelo programa Validador da Fazenda. Não há envio automático |
+| **FI18** | **Produto barato:** a ficha só aceita centavos. Se o arredondamento mudaria a faixa ou zeraria a parte importada, a ficha usa 10, 100 ou 1.000 unidades. Conteúdo que dá 0,00% não tem ficha, porque o validador recusa |
+| **FI19** | **Retorno:** o ERP lê o arquivo baixado na consulta, casa pelo código do produto e confere os valores. Ficha que voltou sem número foi recusada. O **protocolo** é do arquivo e nunca vai na nota |
+| **FI20** | **Número do fornecedor:** 36 posições, com algarismos, letras de A a F e hífens. Fora do formato, avisa. A pessoa confere na consulta pública da Fazenda, que mostra 0%, 50% ou 100% |

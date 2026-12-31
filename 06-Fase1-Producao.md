@@ -4,6 +4,26 @@
 
 *Estrutura de produto, ordem de produção, áreas e drivers de custo, apuração de custo por rateio, terceirização/industrialização por encomenda e assistência técnica sobre máquinas próprias*
 
+*Revisão 28 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): **7 entidades novas**: a garantia do produto, da política à peça com defeito que volta ao fabricante, e o seguro de garantia estendida. A ordem de serviço passa a atender produto de cliente e a ter custo.*
+
+*Revisão 27 --- consolidação da revisão 115 do dicionário (documentos 410 a 416; D-N1035 a D-N1051): **28 entidades novas**: o que faltava para calcular a agenda, o rateio do indireto por driver em unidades com a ociosidade separada, número de série e peças por unidade, plano de produção, e a confecção (corte, pacotes, áreas e facção). Regras AG1 a AG12, CI1 a CI12, MO1 a MO4, PP1 a PP4 e CF1 a CF15.*
+
+*Revisão 26 --- consolidação da revisão 109 do dicionário (documento 390; D-N1003 e D-N1004): nenhuma entidade nova e **1 valor novo** em `Cad_Driver_Custo.Tipo_Captura`. A explicação está no anexo, seção 23.*
+
+*Revisão 25 --- consolidação da revisão 108 do dicionário (documento 386; D-N996 e D-N997): nenhuma entidade nova e **3 campos novos** no entregável do projeto, para a obra de ferrovia. A explicação está no anexo, seção 22.*
+
+*Revisão 24 --- consolidação da revisão 107 do dicionário (documento 384; D-N993 e D-N994): nenhuma entidade nova e **2 campos novos** no entregável do projeto, para os juros da obra. A explicação está no anexo, seção 21.*
+
+*Revisão 23 --- consolidação da revisão 103 do dicionário (documento 376; D-N979 a D-N982): o custo de produção diferido sai do projeto novo. Regras **PJ15 a PJ17**, na seção 20.*
+
+*Revisão 22 --- consolidação da revisão 89 do dicionário (documento 334; D-N909 a D-N911): **4 entidades com vigência ganham chave e trava de período**. A lista está no anexo, seção 19.*
+
+*Revisão 21 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Campo novo: `Mov_Ordem_Servico.ID_Filial`. A lista completa está no anexo, seção 18.*
+
+*Revisão 20 --- consolidação da revisão 84 do dicionário (documento 324; D-N888 a D-N890): **nenhuma entidade nem campo novo**. Entra a **regra PC2** de Produção (anexo, seção 17): a situação de garantia do atendimento que o cliente vê no portal é decidida **aqui**, e **antes da inspeção** aparece como **«garantia a confirmar na inspeção»**, porque `Mau_Uso_Identificado` só se confirma depois.*
+
+*Revisão 19 --- consolidação da revisão 79 do dicionário (documento 304 e D-N846 e D-N848: capacidade e agenda da produção, motor nº 64, aprovado em 09/12/2026): **4 entidades novas** (anexo, seção 16: `Cad_Area_Producao_Turno`, `Cad_Area_Producao_Excecao`, `Cad_Recurso_Equivalente` e `Cad_Area_Producao_Maquina`, 45 campos) e **1 campo novo** em `Mov_Ordem_Producao_Fase_Alocacao` (`ID_Ativo_Imobilizado`, a máquina fixada). A capacidade e a agenda são **cálculo sob demanda, nunca guardadas, e nunca travam** (CP1 a CP13); a máquina é recurso da agenda junto com a produção e a manutenção (CP13). **Três parâmetros** estão no arquivo 01, anexo 51.*
+
 *Revisão 18 --- consolidação da revisão 78 do dicionário (documento 300 e D-N831, D-N834, D-N835 e D-N836: gestão de projetos, motor nº 47): **3 entidades novas** (anexo, seção 15: `Mov_Projeto_Linha_Base`, `Mov_Projeto_Linha_Base_Fase` e `Mov_Ordem_Producao_Fase_Alocacao`) e **9 campos novos em 4 entidades existentes**: `Tipo_Vinculo` e `Defasagem_Horas` nas duas entidades de precedência de fase, `Percentual_Concluido` e `Base_Tempo` em `Mov_Ordem_Producao_Fase`, e `ID_Lote_Conclusao`, `ID_Ativo` e `Valor_Capitalizado` em `Mov_Ordem_Producao_Entregavel`. O cálculo (prazo esperado, folga, caminho crítico, simulação de Monte Carlo) **não é guardado**: são as regras PJ1 a PJ14 da seção 15.*
 
 *Revisão 17 --- consolidação da revisão 57 do dicionário (documento 251, versão 5 (D-N640, D-N661 e D-N662: estoque proativo, com a fila de produção, aprovado por Alberto)): 1 entidades novas (anexo, seção 14); 1 entidades existentes alteradas; a fila de produção (`Mov_Ordem_Producao_Fila`) e 2 campos de substituição de componente em `Mov_Ordem_Producao_Item` (documento 251).*
@@ -81,6 +101,8 @@ O cabeçalho de uma estrutura de produto (BOM) — o QUE compõe um produto fina
 
 *Vigência: sim — nova Versao com sua própria Vigencia_Inicio/Fim quando a estrutura muda; uma ordem de produção sempre referencia a versão vigente no momento em que foi aberta, preservando o histórico do que de fato foi usado.*
 
+*Único: (ID_Produto_Servico, Tipo_Estrutura, Versao) quando versão vigente.*
+
 |                                  |                                    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 |----------------------------------|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo**                        | **Tipo lógico**                    | **Descrição / regra**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
@@ -92,6 +114,10 @@ O cabeçalho de uma estrutura de produto (BOM) — o QUE compõe um produto fina
 | **Quantidade_Base_Receita**      | *número, opcional, default 1*      | NOVO na Revisão 4, a pedido de Alberto — a quantidade de produto final para a qual as linhas de Quantidade_Padrao (Cad_Estrutura_Producao_Item, abaixo) e Quantidade_Padrao_Gerada (Cad_Estrutura_Producao_Subproduto, abaixo) foram escritas; a receita real nem sempre é para 1 unidade — pode ser para 10, 100 etc. Vazio equivale a 1 (caso comum, sem mudança de comportamento das revisões anteriores).                                                                                                                                                                                                                 |
 | **Tamanho_Lote_Producao**        | *número, opcional*                 | NOVO na Revisão 4 — quando este produto só pode ser produzido em lotes fixos (ex.: 0,2 kg por lote), Mov_Ordem_Producao.Quantidade_Planejada (seção 6) só pode ser um múltiplo inteiro deste valor: é o NÚMERO de lotes que precisa ser inteiro, não a quantidade em si, que pode continuar fracionária (ex.: lote de 0,2 kg permite planejar 0,4 / 0,6 / 5 kg...). Fica na receita, não no cadastro do produto (Cad_Produto_Servico_Dados_Producao, seção 2), porque o mesmo produto pode ter mais de uma receita com lotes diferentes; vazio significa sem restrição de lote (validação de camada de aplicação, ver Notas). |
 | **Percentual_Tolerancia_Ajuste** | *número, opcional*                 | Só preenchido quando Tipo_Estrutura=receita: a margem percentual dentro da qual a quantidade real de um componente (Mov_Ordem_Producao_Item.Quantidade_Consumida, seção 6) pode se afastar da Quantidade_Padrao sem que isso seja tratado como desvio — decisão de negócio, não validada estruturalmente por este campo sozinho (fica como regra de camada de aplicação, ver Notas).                                                                                                                                                                                                                                          |
+| **Metodo_Custo_Conjunto** | *enumeração {percentual, valor_venda, quantidade}, opcional* | Revisão 115 (documento 411): como dividir o custo entre coprodutos (CPC 16, item 14). Vazio vale `percentual`, o de hoje (CI9). |
+| **Numero_Serie_Inicial** | *código (50), opcional* | Revisão 115 (documento 412): a partir de que unidade esta versão vale. Preenchido, manda mais do que a data. |
+| **Uso_Quimico** | *enumeração {producao, transformacao, consumo, fabricacao}, opcional* | Revisão 115 (documento 412): em que parte do mapa da Polícia Federal entra o consumo desta receita. |
+| **Reacao_Quimica** | *texto (200), opcional* | Revisão 115 (documento 412): obrigatória na transformação: vai escrita no mapa. |
 | **Vigencia_Inicio**              | *data*                             | Primeiro dia em que esta versão vale.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Vigencia_Fim**                 | *data*                             | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) — convenção da Fase 0, seção 2.                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Motivo_Vigencia**              | *texto, opcional*                  | Por que esta versão foi criada.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
@@ -111,12 +137,16 @@ Uma linha da estrutura — um componente e a quantidade padrão para produzir um
 | **Quantidade_Padrao**             | *número*                                                      | Por Quantidade_Base_Receita unidades do produto final (acima) — a quantidade real de uma ordem específica é sempre Quantidade_Padrao × (Mov_Ordem_Producao.Quantidade_Planejada ÷ Quantidade_Base_Receita), pré-populada mas sobrescrevível linha a linha (seção 6). Antes da Revisão 4, a base era sempre implicitamente 1 unidade. |
 | **ID_Unidade_Medida**             | *referência (Cad_Unidade_Medida, Fase 0, opcional)*           | Vazio herda a unidade de Cad_Produto_Servico_Dados_Produto do componente; preenchido aqui sobrescreve (ex.: componente comprado em KG, consumido em G na estrutura).                                                                                                                                                                 |
 | **ID_Fase**                       | *referência (Cad_Estrutura_Producao_Fase, seção 5, opcional)* | A fase do processo produtivo à qual este componente pertence, quando a estrutura usa fases — vazio para estruturas simples, sem sequenciamento por fase (caso degenerado, mantém o comportamento de liberação única de material já descrito na Revisão 1, ver seção 6).                                                              |
+| **ID_Estrutura_Opcional** | *referência (Cad_Estrutura_Producao_Opcional), opcional* | Revisão 115 (documento 411): o componente só entra na ordem que tem este opcional. |
+| **Baixa_Automatica** | *booleano, opcional* | Revisão 115 (documento 411): verdadeiro: a baixa sai sozinha quando a fase termina, pela quantidade da estrutura. É o parafuso da linha de montagem. |
 
 Cad_Estrutura_Producao_Subproduto
 
 NOVO na Revisão 3, a partir do comentário de Alberto: um subproduto físico incidental previsto para esta estrutura — algo que a ordem também gera, além do produto principal, e que é vendido à parte (ex.: apara na produção de caderno, borra na produção de tinta, vendida para virar zarcão).
 
 *Vigência: sim — acompanha a versão da estrutura pai, mesmo padrão de Cad_Estrutura_Producao_Item.*
+
+*Único: (ID_Estrutura, ID_Produto_Servico_Subproduto, Vigencia_Inicio).*
 
 |                                   |                                       |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |-----------------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -150,7 +180,8 @@ Extensão de Cad_Dimensao_Contabil_Valor (Fase 0, tipicamente dentro da dimensã
 | **ID_Valor**               | *referência (Cad_Dimensao_Contabil_Valor, Fase 0) — chave primária (compartilhada com Cad_Dimensao_Contabil_Valor)* | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | **ID_Filial**              | *referência (Cad_Filial, Fase 0, opcional)*                                                                         | NOVO na Revisão 4 — localiza fisicamente esta área numa filial específica, a pedido de Alberto: o mesmo centro de custo (ID_Valor, acima) pode ser exclusivo de uma filial/galpão ou compartilhado entre várias filiais (e até entre empresas diferentes, na arquitetura multi-empresa da Fase 0) — quando preenchido, também escopa por filial a busca do valor contábil da área (Valor_Custo_Area_Periodo, seção 7, junto com Cad_Area_Producao_Conta e Cad_Area_Producao_Filtro_Dimensao, abaixo); vazio no caso comum de centro de custo já exclusivo de uma filial. |
 | **Tipo_Area**              | *enumeração {produtiva, suporte_producao, apoio_geral, administrativa, vendas}*                                     | Confirma a classificação pedida por Alberto desde o levantamento original. "produtiva" é a área DIRETA — participa do rateio como destino final de custo indireto, nunca como origem. As demais são ÁREAS INDIRETAS — seu custo é distribuído (rateado) para as áreas produtivas via um ou mais drivers (abaixo), nunca fica "solto" nelas.                                                                                                                                                                                                                              |
-| **Permite_Rateio_Parcial** | *booleano, opcional*                                                                                                | Confirma o pedido de Alberto: uma área de apoio geral pode ter parte do seu custo indo para PRODUTO (rateado às áreas produtivas, entrando no custo do item) e parte para DESPESA (não rateado, fica como despesa do período) — quando verdadeiro, a divisão entre as duas partes é decidida pelo driver/proporção configurado em Cad_Area_Producao_Driver (abaixo), não travada aqui num percentual fixo.                                                                                                                                                               |
+| **Permite_Rateio_Parcial** | *booleano, opcional* | Confirma o pedido de Alberto: uma área de apoio geral pode ter parte do seu custo indo para PRODUTO (rateado às áreas produtivas, entrando no custo do item) e parte para DESPESA (não rateado, fica como despesa do período) — quando verdadeiro, a divisão entre as duas partes é decidida pelo driver/proporção configurado em Cad_Area_Producao_Driver (abaixo), não travada aqui num percentual fixo. Revisão 115 (documento 411): a divisão sai das **unidades**: o que for apontado para área administrativa ou de vendas é despesa. |
+| **Ordem_Rateio** | *número, opcional* | Revisão 115 (documento 411): a posição da área na fila do rateio. Uma área só manda custo para outra de número maior (CI3). |
 | **Origem_Custo**           | *enumeração {contabilidade, manual}, opcional, default contabilidade*                                               | NOVO na Revisão 5, a pedido de Alberto — quando a área usa contabilidade externa ao sistema (cliente usa este ERP só para gestão/produção, sem lançar a Contabilidade aqui), Valor_Custo_Area_Periodo (seção 7) passa a vir de um apontamento manual (Mov_Apontamento_Custo_Area, abaixo) em vez de Mov_Lancamento. Vazio equivale a "contabilidade" (caso comum, comportamento das revisões anteriores).                                                                                                                                                                |
 | **ID_Ativo_Imobilizado**   | *referência (Cad_Ativo_Imobilizado, Fase 0, opcional)*                                                              | NOVO na Revisão 6, a pedido de Alberto: preenchido quando esta área corresponde a uma máquina própria específica, rastreada como Ativo Imobilizado (Fase 0, seção 12) — cadastro, contador de uso, plano de manutenção preventiva/corretiva e depreciação. Opcional porque nem toda área é uma máquina única (pode ser um conjunto de máquinas, uma célula, ou uma área administrativa sem ativo rastreado).                                                                                                                                                             |
 
@@ -160,12 +191,16 @@ NOVO na Revisão 4, a pedido de Alberto — restringe quais contas contábeis co
 
 *Vigência: sim — uma área pode incluir/excluir contas ao longo do tempo; Mov_Ordem_Producao_Custo_Rateio_Detalhe (seção 7) sempre referencia a configuração vigente no período apurado.*
 
+*Único: (ID_Valor, ID_Conta_Contabil, Vigencia_Inicio).*
+
 |                       |                                                                |                                                                                                                                                          |
 |-----------------------|----------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo**             | **Tipo lógico**                                                | **Descrição / regra**                                                                                                                                    |
 | **ID_Area_Conta**     | *identificador*                                                | —                                                                                                                                                        |
 | **ID_Valor**          | *referência (Cad_Area_Producao)*                               | —                                                                                                                                                        |
 | **ID_Conta_Contabil** | *referência (Cad_Conta_Contabil, Fase 0)*                      | —                                                                                                                                                        |
+| **ID_Driver** | *referência (Cad_Driver_Custo), opcional* | Revisão 115 (documento 411): por qual driver esta conta é distribuída: o aluguel por m², a energia por kWh. Vazio usa o driver principal da área (CI2). |
+| **Comportamento_Custo** | *enumeração {fixo, variavel}, opcional* | Revisão 115 (documento 411): aluguel é fixo; energia da máquina é variável. Vazio vale fixo (CI4). |
 | **Vigencia_Inicio**   | *data*                                                         | Primeiro dia em que esta versão vale.                                                                                                                    |
 | **Vigencia_Fim**      | *data*                                                         | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) — convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia**   | *texto, opcional*                                              | Por que esta versão foi criada.                                                                                                                          |
@@ -175,6 +210,8 @@ Cad_Area_Producao_Filtro_Dimensao
 NOVO na Revisão 4 — restringe a busca do valor contábil de uma área a dimensões livres ADICIONAIS, combinadas com a própria dimensão em que a área está definida (a estrutura contábil da Fase 0 é de dimensões livres: um lançamento pode carregar Centro de Custo + outras que o cliente configurar, ex.: "Pavilhão"). Não cobre filial — Cad_Filial é um cadastro estruturado à parte, não uma dimensão livre, e tem seu próprio campo em Cad_Area_Producao (ID_Filial, acima).
 
 *Vigência: sim — mesmo padrão de Cad_Area_Producao_Conta, acima.*
+
+*Único: (ID_Valor, ID_Dimensao_Valor_Filtro, Vigencia_Inicio).*
 
 |                              |                                                                |                                                                                                                                                                                            |
 |------------------------------|----------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -192,12 +229,14 @@ Cadastro parametrizável — cada driver que a Mlegate ou seus clientes precisar
 
 *Vigência: não — cadastro de configuração.*
 
+*Único: (Nome).*
+
 |                       |                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |-----------------------|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo**             | **Tipo lógico**                                   | **Descrição / regra**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **ID_Driver**         | *identificador*                                   | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **Nome**              | *texto*                                           | Ex.: "Horas-Máquina", "Quantidade Produzida", "Horas-Homem", "m² Ocupado" — nomes livres.                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| **Tipo_Captura**      | *enumeração {manual, auto_ordem_producao, timer}* | "manual" exige apontamento digitado (Mov_Apontamento_Driver, abaixo). "auto_ordem_producao" confirma o pedido de Alberto de que alguns drivers (ex.: quantidade produzida no período) são alimentados automaticamente a partir dos dados da própria produção, sem digitação — o sistema soma Mov_Ordem_Producao.Quantidade_Produzida das ordens concluídas no período/área. "timer" confirma o cronômetro de início/parada pedido por Alberto para drivers de tempo — o operador liga/desliga (Mov_Apontamento_Tempo, abaixo) em vez de alguém cronometrar manualmente. |
+| **Tipo_Captura** | *enumeração {manual, auto_ordem_producao, timer, cadastro_publico}* | "manual" exige apontamento digitado (Mov_Apontamento_Driver, abaixo). "auto_ordem_producao" confirma o pedido de Alberto de que alguns drivers (ex.: quantidade produzida no período) são alimentados automaticamente a partir dos dados da própria produção, sem digitação — o sistema soma Mov_Ordem_Producao.Quantidade_Produzida das ordens concluídas no período/área. "timer" confirma o cronômetro de início/parada pedido por Alberto para drivers de tempo — o operador liga/desliga (Mov_Apontamento_Tempo, abaixo) em vez de alguém cronometrar manualmente. **Revisão 109 (documento 390): ** cadastro_publico: a quantidade vem de `Mov_Objeto_Custo_Medida` (alunos, servidores, metros quadrados). É a base de rateio do setor público (arquivo 22, seção 15). |
 | **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida, Fase 0)*         | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
 Cad_Area_Producao_Driver
@@ -206,13 +245,15 @@ Associa uma área (indireta) ao(s) driver(s) usados para distribuir o custo dela
 
 *Vigência: sim — uma área pode trocar de driver, ou mudar a proporção entre produto/despesa, ao longo do tempo, sem apagar o rateio já apurado em períodos anteriores (Mov_Ordem_Producao_Custo_Rateio_Detalhe, seção 6, sempre referencia o driver vigente no período apurado).*
 
+*Único: (ID_Valor, ID_Driver, Vigencia_Inicio).*
+
 |                             |                                                                |                                                                                                                                                                                                                                                              |
 |-----------------------------|----------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo**                   | **Tipo lógico**                                                | **Descrição / regra**                                                                                                                                                                                                                                        |
 | **ID_Area_Producao_Driver** | *identificador*                                                | Adicionado na revisão 12 (chave primária declarada). Único por (ID_Valor, ID_Driver, Vigencia_Inicio).                                                                                                                                                       |
 | **ID_Valor**                | *referência (Cad_Area_Producao)*                               | —                                                                                                                                                                                                                                                            |
 | **ID_Driver**               | *referência (Cad_Driver_Custo)*                                | —                                                                                                                                                                                                                                                            |
-| **Destino_Rateio**          | *enumeração {produto, despesa}*                                | Para onde a fatia de custo distribuída por ESTE driver vai — "despesa" só é válido quando a área permite rateio parcial (acima); quando a área não permite (Permite_Rateio_Parcial=falso/vazio), todas as suas linhas aqui devem ser Destino_Rateio=produto. |
+| **Eh_Principal** | *booleano* | Revisão 115 (documento 411): o driver das contas que não escolheram outro, e do custo que a área recebe. Um por área (CI2). |
 | **Vigencia_Inicio**         | *data*                                                         | Primeiro dia em que esta versão vale.                                                                                                                                                                                                                        |
 | **Vigencia_Fim**            | *data*                                                         | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) — convenção da Fase 0, seção 2.                                                                                                     |
 | **Motivo_Vigencia**         | *texto, opcional*                                              | Por que esta versão foi criada.                                                                                                                                                                                                                              |
@@ -231,7 +272,10 @@ O valor de um driver, numa área, num período — a métrica real usada para ra
 | **ID_Driver**      | *referência (Cad_Driver_Custo)*                                | —                                                                                                                                                                                                                                |
 | **ID_Filial**      | *referência (Cad_Filial)*                                      | O rateio acontece por filial, mesma granularidade já usada no custo médio de Estoque.                                                                                                                                            |
 | **Periodo**        | *competência*                                                  | —                                                                                                                                                                                                                                |
-| **Valor_Apontado** | *número*                                                       | A quantidade do driver naquela área/filial/período — ex.: 480 horas-máquina em setembro/2026, área "Produção — Planta 2".                                                                                                        |
+| **ID_OP** | *referência (Mov_Ordem_Producao), opcional* | Revisão 115 (documento 411): a ordem que consumiu estas unidades. Cada apontamento tem uma ordem **ou** uma área de destino. |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase), opcional* | Revisão 115 (documento 411): a fase, quando se sabe. |
+| **ID_Area_Destino** | *referência (Cad_Area_Producao), opcional* | Revisão 115 (documento 411): a área que consumiu estas unidades: os m² que ela ocupa, as horas que a manutenção deu a ela. Área administrativa ou de vendas: o custo é despesa. |
+| **Valor_Apontado** | *número* | A quantidade do driver naquela área/filial/período — ex.: 480 horas-máquina em setembro/2026, área "Produção — Planta 2". Revisão 115 (documento 411): sempre em **unidades** do driver, nunca em percentual. O ERP soma as unidades do mês e calcula a parte de cada destino (CI1). |
 | **Origem**         | *enumeração {manual, auto_ordem_producao, timer}*              | Espelha Cad_Driver_Custo.Tipo_Captura no momento deste apontamento específico.                                                                                                                                                   |
 | **ID_Origem**      | *identificador do registro de origem, opcional*                | Referência genérica, mesmo padrão já usado em todo o dicionário — vazio quando Origem=manual; aponta para a Mov_Ordem_Producao de origem quando auto_ordem_producao; aponta para o Mov_Apontamento_Tempo de origem quando timer. |
 
@@ -248,6 +292,8 @@ NOVO na Revisão 5, a pedido de Alberto — o valor do custo de uma área, infor
 | **ID_Valor**             | *referência (Cad_Area_Producao)*                               | —                                                                                                                                                                                                           |
 | **ID_Filial**            | *referência (Cad_Filial, Fase 0, opcional)*                    | Mesma granularidade de Valor_Custo_Area_Periodo (seção 7) — preenchido quando a área não está amarrada a uma única filial (Cad_Area_Producao.ID_Filial vazio) e o valor precisa ser informado por filial.   |
 | **Periodo**              | *competência*                                                  | Mesma granularidade mensal já usada no rateio (seção 7).                                                                                                                                                    |
+| **ID_Driver** | *referência (Cad_Driver_Custo), opcional* | Revisão 115 (documento 411): o mesmo papel do driver na conta, para a área com custo digitado. Uma linha por driver. Vazio usa o principal. |
+| **Comportamento_Custo** | *enumeração {fixo, variavel}, opcional* | Revisão 115 (documento 411): vazio vale fixo. |
 | **Valor_Informado**      | *número*                                                       | O valor de custo da área naquele período, informado manualmente — substitui integralmente a soma de Mov_Lancamento para esta área/período; os dois não coexistem (ver comportamento de aplicação, seção 7). |
 
 Mov_Apontamento_Tempo
@@ -306,6 +352,8 @@ Uma fase padrão do processo produtivo de uma estrutura — o passo (ex.: "Corte
 | **Nome_Fase**       | *texto*                                        | —                                                                                                                                                                                                                                                                                                        |
 | **Descricao_Fase**  | *texto, opcional*                              | NOVO na Revisão 3, a pedido de Alberto — orientação/instrução de trabalho para quem executa a fase (cuidados, sequência de operações, ponto de verificação), mais detalhada que o Nome_Fase curto.                                                                                                       |
 | **Ordem_Sequencia** | *número*                                       | A posição da fase no caso simples e linear (1, 2, 3...) — funciona como sugestão de exibição/default quando a fase não tem nenhuma precedência declarada em Cad_Estrutura_Producao_Fase_Precedencia (abaixo); quando o processo ramifica ou converge, quem manda é o grafo, não este número (ver Notas). |
+| **Terceirizacao** | *enumeração {nao, pode, sempre}, opcional* | Revisão 115 (documento 410): se a fase pode ser feita fora. Vazio vale `nao` (AG4). |
+| **Prazo_Terceiro_Dias** | *número, opcional* | Revisão 115 (documento 410): dias corridos entre mandar e receber de volta. |
 | **Vigencia_Inicio** | *data*                                         | Primeiro dia em que esta versão vale.                                                                                                                                                                                                                                                                    |
 | **Vigencia_Fim**    | *data*                                         | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) — convenção da Fase 0, seção 2.                                                                                                                                                 |
 | **Motivo_Vigencia** | *texto, opcional*                              | Por que esta versão foi criada.                                                                                                                                                                                                                                                                          |
@@ -324,12 +372,18 @@ O "conjunto de recursos" pedido por Alberto — associa a uma fase uma ou mais �
 | **ID_Valor**                 | *referência (Cad_Area_Producao, seção 4)*                               | O recurso (área) necessário — mesmo cadastro de área usado no restante do módulo; uma fase pode ter mais de uma linha aqui quando precisa de mais de um recurso ao mesmo tempo.                                                                                                                                                                                                                                     |
 | **Capacidade_Maxima_Lote**   | *número, opcional*                                                      | NOVO na Revisão 4, a pedido de Alberto — a quantidade máxima que este recurso processa de uma vez, no mesmo tempo fixo (ex.: um reator com capacidade de 5.000 kg por passada). Preenchido só quando o recurso tem essa limitação; vazio significa sem limite relevante (caso comum, duração linear/direta, ver comportamento de aplicação abaixo).                                                                 |
 | **Tempo_Fixo_Processamento** | *número, opcional, em horas*                                            | NOVO na Revisão 4 — o tempo de uma passada dentro da capacidade acima, independente da quantidade (cozinhar 100 kg leva o mesmo tempo que cozinhar 5.000 kg). Quando a quantidade de uma ordem ultrapassa Capacidade_Maxima_Lote, o número de passadas necessárias é ARREDONDAR PARA CIMA(quantidade ÷ Capacidade_Maxima_Lote), e o tempo total multiplica por esse número (ver comportamento de aplicação abaixo). |
+| **Quantidade_Por_Hora** | *número, opcional* | Revisão 115 (documento 410): quanto sai por hora, na unidade do produto da ordem, na velocidade 1. Não se usa junto com a passada (AG1). |
+| **Tempo_Preparacao** | *número, opcional* | Revisão 115 (documento 410): horas de preparo antes de começar (acerto, troca de cor, limpeza). |
+| **Grupo_Preparacao** | *código (30), opcional* | Revisão 115 (documento 410): o que torna o preparo menor quando se repete: mesma cor, mesmo papel, mesmo molde (AG2). |
+| **Tempo_Preparacao_Mesmo_Grupo** | *número, opcional* | Revisão 115 (documento 410): horas de preparo quando a fase anterior na máquina é do mesmo grupo. Vazio vale o preparo cheio. |
 
 Cad_Estrutura_Producao_Fase_Precedencia
 
 NOVO na Revisão 3 — o grafo de precedência entre fases: cada linha diz "esta fase só pode começar depois daquela outra terminar". Uma fase com mais de uma linha aqui como sucessora exige TODAS as predecessoras concluídas (convergência); uma fase que aparece como predecessora em mais de uma linha libera vários caminhos ao mesmo tempo (paralelismo) — cobre exatamente o cenário de caminhos paralelos que se fundem que Alberto descreveu.
 
 *Vigência: sim — acompanha a versão da estrutura pai, mesmo padrão das demais entidades desta seção.*
+
+*Único: (ID_Fase_Predecessora, ID_Fase_Sucessora, Tipo_Vinculo, Vigencia_Inicio).*
 
 |                          |                                            |                                                                                                                                                                      |
 |--------------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -355,15 +409,21 @@ O cabeçalho de uma ordem de produção.
 
 *Vigência: não — evento de produção; uma correção relevante depois de concluída é tratada como nova ordem (ex.: reprocesso), não como edição retroativa desta.*
 
+*Único: (ID_Filial, Numero).*
+
 |                                                        |                                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |--------------------------------------------------------|----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_OP** | *identificador* | — |
 | **ID_Filial** | *referência (Cad_Filial)* | — |
+| **Numero** | *código (20)* | Revisão 117 (documento 421): o número que a pessoa vê, sem buraco e por filial. Sai de `Cad_Numerador`. O identificador do banco é um só para todas as empresas e não serve para isso (NR1). |
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | O produto final a ser produzido nesta ordem. |
 | **Tipo_Producao** | *enumeração {estrutura_padrao, personalizada, receita}* | Confirmado/sobrescrito no momento de abrir a ordem — Cad_Produto_Servico_Dados_Producao.Tipo_Producao_Padrao (seção 2) é só a sugestão de pré-preenchimento. |
 | **ID_Estrutura** | *referência (Cad_Estrutura_Producao, opcional)* | A versão vigente da estrutura usada como ponto de partida — vazio quando Tipo_Producao=personalizada, já que não existe cabeçalho de estrutura nesse caso (seção 3). |
+| **ID_OP_Pai** | *referência (Mov_Ordem_Producao), opcional* | Revisão 115 (documento 411): a ordem que pediu esta. O motor do carro tem a ordem dele, filha da ordem do carro. |
+| **ID_Plano_Producao_Item** | *referência (Mov_Plano_Producao_Item), opcional* | Revisão 115 (documento 411): a linha do plano que gerou a ordem. |
+| **ID_Ordem_Corte** | *referência (Mov_Ordem_Corte), opcional* | Revisão 115 (documento 413): o corte que juntou esta ordem com as das outras cores e tamanhos. |
 | **Quantidade_Planejada** | *número* | NOVO na Revisão 4: quando a estrutura usada (ID_Estrutura, acima) tem Tamanho_Lote_Producao preenchido (seção 3), este valor precisa resultar num número inteiro de lotes (Quantidade_Planejada ÷ Tamanho_Lote_Producao) — o lote em si pode ser fracionário, é a contagem de lotes que precisa ser inteira; validação de camada de aplicação, ver Notas. |
 | **Quantidade_Produzida** | *número, opcional* | Preenchida na conclusão — pode divergir da planejada (sobra, quebra, ou ajuste de receita). |
 | **Data_Abertura** | *data/hora* | — |
@@ -422,6 +482,11 @@ A instância real de uma fase dentro de uma ordem específica — quando começo
 | **Status**                      | *enumeração {planejada, em_andamento, concluida, cancelada}*   | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **Percentual_Concluido**        | *número, opcional*                                             | Revisão 78 (documento 300; Q300-5): de 0 a 100, digitado pelo responsável. Fase `concluida` vale 100. O avanço da ordem e do entregável é **derivado** dele (PJ7). |
 | **Base_Tempo**                  | *enumeração {corrido, util}, opcional*                         | Revisão 78 (documento 300; Q300-1 e Q300-10, D-N834 e D-N836): **corrido** = tempo, as horas correm no relógio, 24 horas por dia, sem fim de semana nem feriado; **util** = período, as horas correm só no expediente, nos dias úteis e descontando os feriados da filial (PJ2). Vazio vale `util` quando a ordem é projeto (`Eh_Projeto`) e `corrido` quando não é. |
+| **Executada_Por_Terceiro** | *booleano, opcional* | Revisão 115 (documento 410): verdadeiro: a fase é feita fora e não ocupa máquina. O material continua em `Mov_Ordem_Producao_Item.Terceirizado`. |
+| **ID_Participante_Terceiro** | *referência (Cad_Participante), opcional* | Revisão 115 (documento 410): quem faz. |
+| **Prazo_Terceiro_Dias** | *número, opcional* | Revisão 115 (documento 410): copiado da estrutura, e a pessoa pode mudar. |
+| **Data_Hora_Confirmacao_Programacao** | *data/hora, opcional* | Revisão 115 (documento 410): quando alguém aceitou as datas sugeridas. Só então `Data_Inicio_Planejada` e `Data_Fim_Planejada` são gravadas (AG8). |
+| **ID_Usuario_Confirmacao_Programacao** | *referência (Cad_Usuario), opcional* | Revisão 115 (documento 410): quem aceitou. |
 
 Mov_Ordem_Producao_Entregavel
 
@@ -443,12 +508,19 @@ NOVO na Revisão 9 — o entregável de um projeto: um resultado do projeto mape
 | **ID_Lote_Conclusao**     | *referência (Mov_Lote_Lancamento), opcional*      | Revisão 78 (documento 300; Q300-7): o lote contábil da transferência do custo do entregável. Só é preenchido depois que o contador responder a C385 (PJ10). |
 | **ID_Ativo**              | *referência (Cad_Ativo_Imobilizado), opcional*    | Revisão 78 (documento 300; Q300-7): o ativo criado na conclusão, quando a rota da destinação é imobilizado (PJ10). |
 | **Valor_Capitalizado**    | *número (19,4), opcional*                         | Revisão 78 (documento 300; Q300-7): o custo do entregável **na conclusão**, retrato imutável (PJ9 e PJ10). |
+| **Capitaliza_Juros** | *booleano, opcional* | Revisão 107 (documento 384): verdadeiro na obra demorada: os juros do período entram no custo (VL23). |
+| **Tratamento_Fiscal_Juros** | *enumeração {custo, exclusao_imediata}, opcional* | Revisão 107 (documento 384): (Q384-7) escolha da empresa, por obra: os juros ficam no custo também para o imposto de renda, ou são deduzidos já e somados de volta com a depreciação. Obrigatório quando `Capitaliza_Juros` é verdadeiro. |
+| **Numero_Ato_Antt** | *código (40), opcional* | Revisão 108 (documento 386): obra de ferrovia: o ato da ANTT que a autorizou. |
+| **Valor_Autorizado_Antt** | *número, opcional* | Revisão 108 (documento 386): o valor do ato. Sem ato, o orçado. |
+| **Local_Obra** | *texto (200), opcional* | Revisão 108 (documento 386): município e trecho da ferrovia. |
 
 Mov_Ordem_Producao_Fase_Precedencia
 
 NOVO na Revisão 3 — o grafo de precedência real desta ordem, espelhando Cad_Estrutura_Producao_Fase_Precedencia (seção 5) quando a estrutura usa fases, ou digitado diretamente quando a ordem é personalizada (sem estrutura cadastrada de origem) — mesmo padrão de copiar-ou-digitar já usado no resto deste módulo.
 
 *Vigência: não — evento por ordem.*
+
+*Único: (ID_Fase_OP_Predecessora, ID_Fase_OP_Sucessora).*
 
 |                             |                                        |                       |
 |-----------------------------|----------------------------------------|-----------------------|
@@ -558,7 +630,8 @@ O detalhe auditável de como uma fatia de custo indireto foi calculada E o gatil
 | **Valor_Custo_Area_Periodo**  | *número*                                                       | O custo REAL daquela área, no período. Quando Cad_Area_Producao.Origem_Custo=contabilidade (caso comum): Mov_Lancamento somado por Cad_Dimensao_Contabil_Valor (Fase 0) e, quando configurados, também filtrado por Cad_Area_Producao_Conta (só as contas contábeis configuradas, seção 4), por Cad_Area_Producao_Filtro_Dimensao (dimensões livres adicionais combinadas, seção 4) e por Cad_Area_Producao.ID_Filial (seção 4) — sem nenhum desses filtros configurados, soma tudo o que está lançado naquele centro de custo. NOVO na Revisão 5: quando Origem_Custo=manual, este valor vem inteiramente de Mov_Apontamento_Custo_Area (seção 4), nunca de Mov_Lancamento — cobre o caso de contabilidade externa ao sistema. Nunca uma taxa presumida, em nenhum dos dois casos. |
 | **Quantidade_Driver_Periodo** | *número*                                                       | O total apontado do driver, naquela área/filial/período, somando TODAS as ordens (Mov_Apontamento_Driver, seção 4) — exceto para um driver do tipo "número de passadas" de um recurso com capacidade limitada (Capacidade_Maxima_Lote, seção 5, NOVO na Revisão 4), que nunca gera apontamento: nesse caso, este total é somado diretamente das ordens do período (ARREDONDAR PARA CIMA(Quantidade_Planejada ÷ Capacidade_Maxima_Lote) de cada uma), sempre derivado, nunca armazenado (ver comportamento de aplicação, seção 5).                                                                                                                                                                                                                                                   |
 | **Quantidade_Driver_Esta_Op** | *número*                                                       | Quanto desta ordem específica consumiu do driver, neste período.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Valor_Rateado**             | *número*                                                       | Resultado: Valor_Custo_Area_Periodo × (Quantidade_Driver_Esta_Op ÷ Quantidade_Driver_Periodo) — a fórmula clássica de rateio por driver, sempre calculada a partir de dados reais dos dois lados, nunca de uma taxa-hora fixa cadastrada.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Valor_Rateado** | *número* | Resultado: Valor_Custo_Area_Periodo × (Quantidade_Driver_Esta_Op ÷ Quantidade_Driver_Periodo) — a fórmula clássica de rateio por driver, sempre calculada a partir de dados reais dos dois lados, nunca de uma taxa-hora fixa cadastrada. Revisão 115 (documento 411): na parte fixa, a divisão é pela maior das duas: as unidades do mês ou a capacidade normal (CI5). |
+| **Valor_Rateado_Fixo** | *número, opcional* | Revisão 115 (documento 411): a parte fixa do valor rateado, já sem a ociosidade. |
 | **ID_Lote**                   | *referência (Mov_Lote_Lancamento, Fase 0)*                     | Novo nesta revisão (11) — o lote de transferência gerado por este rateio (Origem_Tipo=producao_custo_indireto): débito na conta de Estoque em Elaboração — Custos Indiretos (Motor de Regras, critério Natureza_Custo=custo_indireto) e crédito na conta de resultado da própria área rateada (ID_Valor, acima) — o valor não é novo, é uma TRANSFERÊNCIA do que já estava lançado como custo daquela área para dentro do WIP, nunca um lançamento de valor original.                                                                                                                                                                                                                                                                                                               |
 
 Mov_Ordem_Producao_Custo_Mao_Obra_Direta_Detalhe
@@ -617,6 +690,8 @@ Uma unidade específica de máquina vendida, rastreada por número de série —
 
 *Vigência: sim — ID_Participante_Cliente pode mudar (revenda da máquina usada) ao longo do tempo, sem perder o histórico de OS já abertas sob o dono anterior.*
 
+*Único: (ID_Produto_Servico, Numero_Serie) quando versão vigente.*
+
 |                                     |                                                                                     |                                                                                                                                                                                                                                                                                                                                           |
 |-------------------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo**                           | **Tipo lógico**                                                                     | **Descrição / regra**                                                                                                                                                                                                                                                                                                                     |
@@ -640,11 +715,26 @@ O cabeçalho de uma ordem de serviço técnica sobre um equipamento vendido.
 
 *Vigência: não — evento de assistência técnica.*
 
+*Único: (ID_Filial, Numero).*
+
 |                             |                                                          |                                                                                                                                                                            |
 |-----------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Campo**                   | **Tipo lógico**                                          | **Descrição / regra**                                                                                                                                                      |
 | **ID_OS**                   | *identificador*                                          | —                                                                                                                                                                          |
-| **ID_Equipamento**          | *referência (Cad_Equipamento)*                           | —                                                                                                                                                                          |
+| **ID_Filial** | *referência (Cad_Filial)* | Revisão 88 (documento 332; D-N907: Q332-6): a filial que atende, de cujo estoque sai a peça e que fatura o que for cobrado. |
+| **Numero** | *código (20)* | Revisão 117 (documento 421): o número que a pessoa vê, sem buraco e por filial. Sai de `Cad_Numerador`. O identificador do banco é um só para todas as empresas e não serve para isso (NR1). |
+| **ID_Equipamento** | *referência (Cad_Equipamento), opcional* | Revisão 117 (documento 420): passa a opcional. Antes, só máquina própria com número de série tinha assistência (GA4). |
+| **ID_Garantia_Cobertura** | *referência (Mov_Garantia_Cobertura), opcional* | Revisão 117 (documento 420): a garantia usada. Vazio: fora da garantia. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | Revisão 117 (documento 420): o que voltou com defeito, quando não há equipamento. |
+| **Quantidade** | *número, opcional* | Revisão 117 (documento 420): quantas unidades. |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | Revisão 117 (documento 420): o lote, para achar outros iguais. |
+| **ID_Participante_Cliente** | *referência (Cad_Participante), opcional* | Revisão 117 (documento 420): quem reclamou. Com equipamento, é o dono dele. |
+| **ID_Chamado** | *referência (Mov_Portal_Chamado), opcional* | Revisão 117 (documento 420): quando o cliente abriu pelo portal. |
+| **ID_Recall** | *referência (Mov_Recall), opcional* | Revisão 117 (documento 420): quando o conserto é do recall. |
+| **Data_Limite_Conserto** | *data, opcional* | Revisão 117 (documento 420): da abertura, mais o prazo da política (GA5). |
+| **Valor_Contador** | *número, opcional* | Revisão 117 (documento 420): km ou horas na abertura. A garantia pode acabar por uso. |
+| **Causa** | *enumeração {fabricacao, componente, montagem, transporte, desgaste, mau_uso, outra}, opcional* | Revisão 117 (documento 420): por que quebrou. |
+| **Solucao** | *enumeração {conserto, troca_peca, troca_produto, devolucao_dinheiro, abatimento, recusada}, opcional* | Revisão 117 (documento 420): como terminou (Código de Defesa do Consumidor, art. 18, § 1º). |
 | **Tipo**                    | *enumeração {manutencao, reparo, instalacao}*            | —                                                                                                                                                                          |
 | **Data_Abertura**           | *data/hora*                                              | —                                                                                                                                                                          |
 | **Data_Conclusao**          | *data/hora, opcional*                                    | —                                                                                                                                                                          |
@@ -665,6 +755,14 @@ Um material ou uma linha de mão de obra aplicado na OS — a peça trocada, a h
 | **ID_OS**                           | *referência (Mov_Ordem_Servico)*                                      | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | **ID_Produto_Servico**              | *referência (Cad_Produto_Servico)*                                    | A peça (Tipo_Item=produto) ou o serviço de mão de obra técnica (Tipo_Item=servico) aplicado.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Quantidade**                      | *número*                                                              | —                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Tipo_Custo** | *enumeração {peca, mao_obra, deslocamento, servico_terceiro, produto_novo, dinheiro}, opcional* | Revisão 117 (documento 420): o que foi gasto. |
+| **Horas** | *número, opcional* | Revisão 117 (documento 420): só em `mao_obra`. |
+| **Custo_Unitario** | *número, opcional* | Revisão 117 (documento 420): a peça pelo custo médio; a hora pelo custo da área. |
+| **Custo_Total** | *número, opcional* | Revisão 117 (documento 420): é o que baixa a provisão (GA9). |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque), opcional* | Revisão 117 (documento 420): de onde sai a peça. |
+| **Data_Necessidade** | *data, opcional* | Revisão 117 (documento 420): quando a peça precisa estar na mão. |
+| **Vai_Ao_Cliente** | *booleano, opcional* | Revisão 117 (documento 420): verdadeiro: a peça ou o produto novo sai para o cliente ou para a oficina, e entra na rota. Falso: é usado aqui mesmo (GA14). |
+| **ID_Nota_Fiscal_Entrada_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | Revisão 117 (documento 420): a cobrança da oficina ou da concessionária. |
 | **Faturavel**                       | *booleano*                                                            | Confirma o cenário de Alberto: nem todo material aplicado é cobrado — um parafuso usado no reparo pode não ser faturado, mesmo fora da garantia, por decisão do técnico/comercial; uma peça nova fabricada para substituir uma quebrada normalmente é. Sugerido por padrão ("dentro da garantia" — Cad_Equipamento.Com_Garantia=verdadeiro E hoje ≤ Data_Fim_Garantia — E Mau_Uso_Identificado≠verdadeiro → falso; fora dessa condição OU Mau_Uso_Identificado=verdadeiro → verdadeiro; atualizado nesta revisão (7) para considerar Com_Garantia, além da data), sempre sobrescrevível linha a linha — mesmo padrão de sugestão-nunca-obrigação já usado em todo o dicionário. |
 | **ID_Movimento_Estoque_Item_Saida** | *referência (Mov_Estoque_Movimento_Item, Fase 1 — Estoque, opcional)* | Preenchido quando o item é material físico aplicado (não para linhas de mão de obra pura) — a saída física correspondente, mesmo padrão de origem genérica já usado no resto do dicionário (Estoque, Origem_Tipo=requisicao_interna ou ordem_producao, conforme o material vier de estoque geral ou de sobra de uma ordem de produção).                                                                                                                                                                                                                                                                                                                                         |
 
@@ -800,7 +898,7 @@ Apontamento mensal de uma ordem de produção para o Bloco K da EFD ICMS/IPI (K2
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Ordem_Producao_Apontamento** | *identificador* | --- |
-| **ID_OP** | *referência (Mov_Ordem_Producao)* | Ordem de produção apontada (COD_DOC_OP vem de Mov_Ordem_Producao.Codigo_OP_Sped). |
+| **ID_OP** | *referência (Mov_Ordem_Producao)* | Ordem de produção apontada (COD_DOC_OP vem de Mov_Ordem_Producao.Codigo_Op_Sped). |
 | **Competencia** | *competência* | Mês do Bloco K em que o apontamento é escriturado (K100). |
 | **Data_Inicio_Periodo** | *data* | DT_INI do K100; prevalece o período mais curto quando o IPI é decendial. |
 | **Data_Fim_Periodo** | *data* | DT_FIN do K100. |
@@ -948,7 +1046,7 @@ Revisão 78 do dicionário (consolidação de 08/12/2026, «consolidar» de Albe
 | PJ7 | **Avanço.** `Percentual_Concluido` por fase (digitado). Avanço do entregável e da ordem = **média das fases ponderada pela duração esperada** (derivado). Informativo: horas apontadas ÷ duração esperada. |
 | PJ8 | **Carga e conflito de recurso.** A soma de `Horas_Planejadas` por recurso e por dia, **entre todos os projetos e ordens**, acima da capacidade do dia (PJ2) é **relatório de conflito, nunca trava** (é o princípio do 06). Realocar = deslocar fase **não crítica** dentro da folga total, sugestão de tela. |
 | PJ9 | **Custo do entregável (derivado).** Soma, sobre as fases do entregável, de: **materiais** (`Mov_Ordem_Producao_Item.ID_Fase_OP`), **terceiros** e **mão de obra e indiretos** do mês, estes **alocados às fases pelas horas efetivas apontadas na fase** (o apontamento já traz `ID_Fase_OP`) dentro do rateio por driver que já existe. Fase **sem entregável** fica na ordem e segue a regra atual (entrada do produto principal). |
-| PJ10 | **Capitalização e destino.** Conforme `Rota_Operacional` da destinação do entregável: **imobilizado** (transferência mensal para a conta de imobilizado em andamento; na conclusão cria o **`Cad_Ativo_Imobilizado`** com `Valor_Aquisicao = Valor_Capitalizado` e `Data_Inicio_Depreciacao` na entrada em uso), **custo de produção diferido** (conta própria, apropriada à despesa pelo prazo que o contador definir) e **serviço em elaboração** (fica em estoque em elaboração até o **faturamento** do entregável, quando vira custo; o faturamento é o de Gestão de Contratos, que não muda). |
+| PJ10 | **Capitalização e destino.** Conforme `Rota_Operacional` da destinação do entregável: **imobilizado** (transferência mensal para a conta de imobilizado em andamento; na conclusão cria o **`Cad_Ativo_Imobilizado`** com `Valor_Aquisicao = Valor_Capitalizado` e `Data_Inicio_Depreciacao` na entrada em uso), **custo de produção diferido** (**revisão 103, Q376-5: não se usa em projeto novo**; o antigo continua legível) e **serviço em elaboração** (fica em estoque em elaboração até o **faturamento** do entregável, quando vira custo; o faturamento é o de Gestão de Contratos, que não muda). |
 | PJ11 | **Marco.** Fase com as **três estimativas iguais a zero**; sem campo. |
 | PJ12 | **Fechamento de período.** O gate do bloco `producao` (arquivo 06) já alcança as fases e os apontamentos; a transferência mensal de PJ10 usa o mesmo gate. |
 | PJ13 | **Simulação de Monte Carlo do prazo (aprovada, D-N835).** Calculada **no aplicativo, sob demanda**, não guardada (exceto o retrato do PJ6). Passos: (1) para cada fase, sortear a duração numa **distribuição beta-PERT** com as mesmas três estimativas (`O`, `R`, `P`), que tem **média exatamente igual ao PJ1** `(O + 4R + P) ÷ 6`; fase com as três iguais é constante. (2) Em cada iteração, fazer a **ida e a volta do PJ3** com os quatro tipos de vínculo e a defasagem (fixa, ver 4), anotando a **data de fim do projeto** e as fases com **folga total ≤ 0**. (3) Repetir `projeto_simulacao_iteracoes` vezes (inicial **10.000**) com **semente fixa** gravada, para o resultado ser repetível. (4) Saídas **derivadas**: **P50, P80 e P95** do fim do projeto; **probabilidade de cumprir uma data** (fração das iterações com fim até a data); **índice de criticidade** de cada fase (iterações em que ela ficou no caminho crítico ÷ iterações; é a definição do padrão do PMI); **sensibilidade** (correlação de postos de Spearman entre a duração da fase e o fim do projeto), para o gráfico de barras ordenado; **reserva de prazo** = P80 menos o prazo esperado do PJ3 (é a **reserva para contingências** do PMBOK 6ª edição, dentro da linha de base; a **reserva gerencial**, fora da linha de base, **não é modelada**); e o **erro da estimativa** `3σ ÷ √N`, que o relatório mostra. (5) Fase `concluida` entra com a duração real; fase `em_andamento` entra com a duração sorteada **vezes (1 − `Percentual_Concluido` ÷ 100)**, **leitura minha, a confirmar** (ver 4). (6) Datas pela base de cada fase (PJ2). **Escolha da distribuição:** a **triangular**, que dois dos textos usam, tem média `(O + R + P) ÷ 3`, **diferente** do PJ1 (no exemplo A da seção 3.6, 6,0 contra 5,5 dias); usar as duas daria dois prazos esperados para a mesma fase. O PMBOK 6ª edição usa a triangular como fórmula de exemplo e o de 2008 aceita também a média simples dos três pontos; **mantenho a beta-PERT** porque o PJ1 já está aprovado com `(O + 4R + P) ÷ 6`. **A escolha tem efeito medido** (3.6): na rede do exemplo da Verri Veritatis, a triangular dá P80 de 18,7 dias e a beta-PERT, 17,6 dias. **Repetir a simulação periodicamente** (o padrão de risco do PMI, seção 7.3.6): cada nova versão da linha de base (PJ6) roda de novo. |
@@ -961,6 +1059,8 @@ Mov_Projeto_Linha_Base
 Seção 15.2. **Uma versão do plano** de uma ordem de projeto: o que foi prometido naquele momento. A primeira nasce na liberação do projeto; cada replanejamento é uma versão nova (PJ6). Única por ordem e número de versão. O prazo previsto **não é guardado** (é derivado, PJ3); só o retrato da versão e o da simulação (PJ13).
 
 *Vigência: não.*
+
+*Único: (ID_OP, Numero_Versao).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -985,6 +1085,8 @@ Mov_Projeto_Linha_Base_Fase
 Seção 15.2. **O retrato de cada fase** numa versão da linha de base: datas planejadas, duração esperada, variância, folga e se era crítica. Única por versão e fase. É o que permite medir o desvio depois (PJ6).
 
 *Vigência: não.*
+
+*Único: (ID_Linha_Base, ID_Fase_OP).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1015,8 +1117,11 @@ Seção 15.2. **As horas planejadas** de um recurso numa fase: a área **ou** o 
 | **ID_Participante** | *referência (Cad_Participante), opcional* | A pessoa, quando o recurso é uma pessoa. |
 | **Horas_Planejadas** | *número* | As horas planejadas do recurso na fase. |
 | **Custo_Hora_Planejado** | *número (19,4), opcional* | O custo por hora planejado. **Não sei de onde viria** (folha, área, cadastro): fica como valor digitado. |
+| **ID_Ativo_Imobilizado** | *referência (Cad_Ativo_Imobilizado), opcional* | Revisão 79 (documento 304; Q304-10): a **máquina fixada** para a fase. Só vale junto com `ID_Area_Producao`, e a máquina precisa estar em `Cad_Area_Producao_Maquina` para aquela área (CP13). Vazio: o cálculo sugere a máquina e **nada é gravado**. |
 
 *Revisão 78 --- entidade nova: Mov_Ordem_Producao_Fase_Alocacao.*
+
+*Revisão 79 --- campo novo: ID_Ativo_Imobilizado (documento 304; Q304-10).*
 
 15.3. Campos novos em entidades que existem
 
@@ -1029,3 +1134,1056 @@ Seção 15.2. **As horas planejadas** de um recurso numa fase: a área **ou** o 
 | `Mov_Ordem_Producao_Entregavel` | `ID_Lote_Conclusao`, `ID_Ativo`, `Valor_Capitalizado` | Lote contábil da transferência, ativo criado e custo na conclusão (opcionais) |
 
 *Revisão 78 --- campos novos: `Cad_Estrutura_Producao_Fase_Precedencia` (+Tipo_Vinculo, +Defasagem_Horas), `Mov_Ordem_Producao_Fase_Precedencia` (+Tipo_Vinculo, +Defasagem_Horas), `Mov_Ordem_Producao_Fase` (+Percentual_Concluido, +Base_Tempo) e `Mov_Ordem_Producao_Entregavel` (+ID_Lote_Conclusao, +ID_Ativo, +Valor_Capitalizado).* **Não entraram nesta revisão (ficam para a conferência):** a **resposta do contador** (C385 do documento 188) sobre capitalização, entrada em uso, custo diferido, serviço em elaboração e reflexos fiscais: **por leitura minha, a transferência mensal do custo e a criação do ativo só são ligadas, por conta, depois dela**; as duas leituras minhas do PJ2 (a defasagem segue a base da fase sucessora; início ou fim de fase `util` fora do expediente vai para o próximo expediente); o turno por área de produção, que **não existe** no dicionário; a correlação entre fases e os riscos discretos na simulação (o P80 do PJ13 é otimista nesse ponto); a compressão do cronograma e o nivelamento de recursos; e a origem do `Custo_Hora_Planejado`.
+
+16\. Anexo --- Documento 304: capacidade e agenda da produção (revisão 79)
+
+Revisão 79 do dicionário (consolidação de 09/12/2026, «consolidar» de Alberto, depois das D-N846 e D-N848: as onze perguntas do documento 304 aprovadas): o desenho do **motor nº 64, capacidade e agenda da produção (PCP)**, que não constava dos 63 motores do inventário. A capacidade do dia de uma área ou de uma máquina é **derivada** dos turnos, das exceções e da equivalência; a **agenda é cálculo sob demanda, nunca dado guardado, e nunca trava** (decisão do início deste arquivo e do PJ8). Só são dado o turno, a exceção, a equivalência, a máquina da área e a máquina fixada na alocação. **Não entraram:** trava de conflito, programação automática que grave datas sem o usuário confirmar, nivelamento e compressão, calendário por pessoa, tempo de preparação entre produtos, ferramental exigido junto com a máquina e apontamento de tempo por máquina. Os **três parâmetros** estão no arquivo 01, anexo 51.
+
+16.1. Regras (CP1 a CP13)
+
+| **Nº** | **Regra** |
+|---|---|
+| CP1 (capacidade do dia, derivada) | A capacidade de uma área num dia = **horas dos turnos** vigentes para o dia da semana, **menos as paradas**, **mais as horas extras** cadastradas, **vezes a capacidade simultânea** (quantas fases a área roda ao mesmo tempo) **vezes a eficiência** (por cento das horas realmente produtivas). Dia de `Cad_Feriado` da filial **zera**, salvo exceção `feriado_trabalhado`. **Nunca guardada**: calculada na hora. **Com máquinas cadastradas na área (CP13), o cálculo é por máquina e a capacidade da área é a soma das máquinas.** |
+| CP2 (área sem turno) | Área **sem turno cadastrado** usa o expediente padrão dos parâmetros `projeto_*` (o do PJ2), **com aviso «sem turno»**. O PJ8 continua funcionando como está. Parâmetro `capacidade_area_sem_turno` (`usa_expediente` ou `sem_capacidade`; inicial `usa_expediente`). |
+| CP3 (carga) | A carga de uma área num dia = as horas das fases programadas nela: **`Horas_Planejadas`** quando existe alocação; senão a **duração esperada** da fase (PJ1) para cada área do recurso da fase. A programação segue a **prioridade** (venda, produção, demais) e, dentro da produção, a **posição na fila** (D-N661). |
+| CP4 (ocupação e alerta) | Ocupação = carga ÷ capacidade. Acima de `capacidade_alerta_ocupacao_percentual` (inicial 90) a área (e cada máquina) aparece em alerta; **acima de 100%** é **conflito**. **Relatório, nunca trava** (arquivo 06 e PJ8). |
+| CP5 (gargalo) | **Gargalo** da ordem ou do pedido = a área de **maior ocupação** entre as que sustentam o caminho das fases dele no horizonte. Derivado. |
+| CP6 (rota alternativa) | Com ocupação acima de 100% numa área, a tela **sugere** deslocar a fase para uma área **equivalente** (`Cad_Recurso_Equivalente`), com a duração **dividida pelo fator de velocidade** (0,8 = 20% mais lenta). **O usuário decide**; o ERP **nunca troca sozinho**. **Primeiro entre as máquinas da mesma área (CP13), depois entre áreas.** |
+| CP7 (manutenção reconcilia) | A **próxima preventiva** do ativo da área (data do plano, `Cad_Ativo_Imobilizado`) aparece **como parada proposta** na agenda **da máquina** (CP13; da área, se ela não tem máquina cadastrada). O usuário vê o conflito com a produção e **decide nos dois sentidos**: mover a manutenção ou mover a produção (é o que você pediu). A parada confirmada vira uma linha de `Cad_Area_Producao_Excecao` (`parada_manutencao`). **Corretiva** é imediata: o usuário registra `parada_corretiva` com fim estimado e o ERP **recalcula as datas** das fases afetadas. |
+| CP8 (primeira data viável) | Para o item de pedido ou de cotação com produção, o ERP percorre a fila na ordem, **aloca as fases na capacidade livre** (à frente, só para esta estimativa) e **sugere** a data de término. A sugestão aparece na tela do pedido; **só vira dado quando o usuário confirma**, gravada no **campo de data da entrega programada que já existe**. **Sem entidade nova.** |
+| CP9 (hora extra prevista) | A carga que passa da capacidade normal e cabe numa exceção `hora_extra` cadastrada é **hora extra prevista**; a que passa e **não tem** exceção aparece como **«necessária e não autorizada»**. O custo estimado usa `Custo_Hora_Planejado` (opcional, digitado). **Informativo**: não cria apontamento nem lançamento na folha. |
+| CP10 (terceirizar e comprar antes) | Quando a área está acima de 100% no horizonte, a tela **sugere** terceirizar a fase (se a estrutura admite) ou **adiantar a requisição de material**. **Só sugestão**; a ligação com a sugestão de reposição do estoque (`Mov_Estoque_Sugestao`) é a **Q304-8**. |
+| CP11 (nada guardado, nada trava) | A agenda **não é gravada**: o que é dado é o **turno**, a **exceção** e a **equivalência**. A agenda sai do cálculo. A única gravação é a data confirmada no CP8. |
+| CP12 (horizonte) | O cálculo vai até `capacidade_horizonte_dias` (inicial 90) a partir de hoje; fase além do horizonte aparece como «fora do horizonte». |
+| CP13 (máquina na agenda, nova na versão 2) | **(a) A máquina é recurso da agenda.** Cada máquina cadastrada em `Cad_Area_Producao_Maquina` (área × ativo, com vigência) tem a **sua própria agenda de dias**: horas dos turnos **da máquina** (se não tiver turno próprio, os da área), menos as paradas **da máquina**, mais as extras, vezes a simultaneidade e a eficiência da máquina. A **capacidade da área** é a **soma das máquinas ativas**. Área **sem máquina cadastrada** continua sendo a unidade, como nas regras CP1 a CP12. **(b) Produção e manutenção na mesma grade.** A fase **ocupa a máquina** no mesmo eixo de tempo em que ficam a **preventiva** do plano do ativo (bloco proposto), a **corretiva** (bloco imediato) e as demais paradas: o conflito aparece na **mesma tela**, e o usuário decide nos dois sentidos (CP7). **(c) Qual máquina faz a fase.** Se a alocação da fase tem a máquina **fixada** (campo novo opcional), vale essa. Senão o cálculo **escolhe**, entre as máquinas ativas da área, a que **termina a fase mais cedo**, com a duração **dividida pelo `Fator_Velocidade`** da máquina; é **sugestão de tela**, nada gravado; o usuário pode **fixar** outra, e só a fixação é gravada. **(d) Máquina compartilhada** por mais de uma área tem **uma agenda só**: a hora que uma área usa **sai** da outra (uma hora de máquina não conta duas vezes). **(e) Equivalência.** As máquinas da **mesma área** já são alternativas entre si (pelo fator de velocidade); `Cad_Recurso_Equivalente` continua só para **áreas diferentes**. **(f) Capacidade nominal** (quantidade por período, como no seu exemplo: 250 unidades por dia) é **informação do cadastro da máquina** e entra no desempate do gargalo; **não calcula a duração da fase** (Q304-11). **(g) Nunca trava, nada guardado** além da fixação da máquina e dos cadastros. |
+
+16.2. Entidades novas
+
+Cad_Area_Producao_Turno
+
+Seção 16.2. **O turno** de uma área **ou de uma máquina**, por dia da semana. Um recurso de dois turnos tem **duas linhas** por dia. Sustenta a capacidade do dia (CP1) e a agenda da máquina (CP13). Área **sem turno** usa o expediente padrão do projeto, com aviso (CP2).
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Turno** | *identificador* | --- |
+| **ID_Turno_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Area_Producao_Turno_Versao). ID_Turno é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao) --- identidade* | A área. |
+| **ID_Ativo_Imobilizado** | *referência (Cad_Ativo_Imobilizado), opcional --- identidade* | A **máquina** do turno; vazio = turno da **área** (vale para as máquinas que não têm turno próprio). |
+| **Dia_Semana** | *enumeração {segunda, terca, quarta, quinta, sexta, sabado, domingo} --- identidade* | O dia da semana. |
+| **Hora_Inicio** | *código (5) --- identidade* | No formato `HH:MM`. Início do turno. |
+| **Hora_Fim** | *código (5)* | No formato `HH:MM`. Fim do turno; se for menor que o início, o turno **passa da meia-noite** (leitura minha, documento 304, seção 6). |
+| **Capacidade_Simultanea** | *número* | Quantas fases a área roda ao mesmo tempo (padrão 1). **Só vale para área sem máquina cadastrada**; com máquinas, vale a de cada máquina (`Cad_Area_Producao_Maquina`). |
+| **Eficiencia_Percentual** | *número* | Por cento das horas realmente produtivas (padrão 100; setup, parada pequena). Também só vale para área sem máquina cadastrada. |
+| **Descricao** | *texto, opcional* | Por exemplo «Turno da manhã». |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 79 --- entidade nova: Cad_Area_Producao_Turno.*
+
+Cad_Area_Producao_Excecao
+
+Seção 16.2. **Parada ou capacidade extra** num intervalo, de uma área ou de uma máquina: parada programada, de manutenção ou corretiva, hora extra, dia extra e feriado trabalhado. A parada confirmada da preventiva (CP7) e a corretiva (CP7 e CP13) são linhas desta entidade. A agenda não é gravada (CP11); só a exceção é dado.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Excecao** | *identificador* | --- |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao)* | A área. |
+| **Tipo_Excecao** | *enumeração {parada_programada, parada_manutencao, parada_corretiva, hora_extra, dia_extra, feriado_trabalhado}* | `parada_*` tira capacidade; os outros acrescentam. |
+| **Data_Hora_Inicio** | *data/hora* | Início do intervalo. |
+| **Data_Hora_Fim** | *data/hora* | Fim do intervalo. Na corretiva, o **fim estimado**, que o usuário atualiza. |
+| **Capacidade_Simultanea** | *número, opcional* | Nas exceções que acrescentam, quantas fases a mais. |
+| **ID_Ativo** | *referência (Cad_Ativo_Imobilizado), opcional* | A **máquina**: preenchido, a parada ou a capacidade extra vale **só para ela**; vazio, vale para a **área toda**. |
+| **Motivo** | *texto, opcional* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | Quem registrou. |
+| **Data_Hora_Registro** | *data/hora* | Quando foi registrada. |
+
+*Revisão 79 --- entidade nova: Cad_Area_Producao_Excecao.*
+
+Cad_Recurso_Equivalente
+
+Seção 16.2. **A equivalência entre áreas**: a área que pode fazer o mesmo que outra, com um fator de velocidade. Sustenta a rota alternativa (CP6), que o usuário decide. As máquinas **da mesma área** já são alternativas entre si pelo fator de velocidade de `Cad_Area_Producao_Maquina` (CP13); esta entidade é só para **áreas diferentes**.
+
+*Vigência: não.*
+
+*Único: (ID_Area_Producao, ID_Area_Alternativa).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Recurso_Equivalente** | *identificador* | --- |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao)* | A área que a fase pede. |
+| **ID_Area_Alternativa** | *referência (Cad_Area_Producao)* | A que pode fazer o mesmo. |
+| **Fator_Velocidade** | *número* | 1 = igual; 0,8 = 20% mais lenta; 1,25 = 25% mais rápida. |
+| **Prioridade** | *número* | Ordem de preferência quando há mais de uma alternativa. |
+| **Ativa** | *booleano* | --- |
+| **Observacao** | *texto, opcional* | --- |
+
+*Revisão 79 --- entidade nova: Cad_Recurso_Equivalente.*
+
+Cad_Area_Producao_Maquina
+
+Seção 16.2. **A máquina** (um ativo) que trabalha numa área: o vínculo **N:N** que a revisão 6 deste arquivo previa como extensão futura (uma área com várias máquinas e uma máquina que atende mais de uma área). **`Cad_Area_Producao.ID_Ativo_Imobilizado` não muda** (continua valendo para o custeio); este cadastro serve à **agenda**: cada máquina tem a sua agenda de dias, com a produção, a manutenção preventiva e a corretiva no mesmo eixo de tempo (CP13). Máquina compartilhada por mais de uma área tem **uma agenda só**.
+
+*Vigência: sim.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Area_Maquina** | *identificador* | --- |
+| **ID_Area_Maquina_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Area_Producao_Maquina_Versao). ID_Area_Maquina é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao) --- identidade* | A área. |
+| **ID_Ativo_Imobilizado** | *referência (Cad_Ativo_Imobilizado) --- identidade* | A máquina. |
+| **Fator_Velocidade** | *número* | 1 = padrão da área; 0,8 = 20% mais lenta. A duração da fase naquela máquina é a duração esperada **dividida** por este fator. |
+| **Capacidade_Simultanea** | *número* | Quantas fases a máquina roda ao mesmo tempo (padrão 1; um forno de lote pode rodar mais). |
+| **Eficiencia_Percentual** | *número, opcional* | Por cento das horas realmente produtivas; vazio vale 100. |
+| **Capacidade_Nominal** | *número, opcional* | **Informativa** (Q304-11): por exemplo 250 unidades por dia ou 10 toneladas. **Não calcula a duração da fase**; entra no desempate do gargalo (CP13, item f). |
+| **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida), opcional* | A unidade da capacidade nominal. |
+| **Periodo_Capacidade** | *enumeração {hora, turno, dia}, opcional* | O período da capacidade nominal. |
+| **Ativa** | *booleano* | --- |
+| **Observacao** | *texto, opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+*Revisão 79 --- entidade nova: Cad_Area_Producao_Maquina.*
+
+16.3. Campo novo em entidade que existe
+
+| **Entidade** | **Campo** | **O que é** |
+|---|---|---|
+| `Mov_Ordem_Producao_Fase_Alocacao` | `ID_Ativo_Imobilizado` | A máquina fixada para a fase (opcional; CP13) |
+
+*Revisão 79 --- campo novo: `Mov_Ordem_Producao_Fase_Alocacao` (+ID_Ativo_Imobilizado).* **Não entraram nesta revisão:** a leitura da Expedição para ver se ela tem agenda de saída que concorra com esta; o vencimento do plano de manutenção por horas de uso projetado em data; o campo que marca a terceirização da fase; a ligação da sugestão de reposição do estoque (`Mov_Estoque_Sugestao`) à data programada da fase (Q304-8: só depois de conferir).
+
+17\. Anexo --- Documento 324: a regra de Produção para a garantia que o cliente vê no portal (revisão 84)
+
+Revisão 84 do dicionário (consolidação de 18/12/2026, depois das D-N888 e D-N889). **Nenhuma entidade e nenhum campo novo.** O documento 324 leu o **Open Finance**, a **Celcoin como agregador** (R114) e o **Portal do Cliente** pelo princípio da D-N878 (**a regra fica no emissor e nunca no mensageiro**). **Celcoin e Open Finance:** nada sai do canal (os nove itens da R114 são do canal; a devolução já está na BE5 e o saldo da conta BaaS, na CX10). **Portal:** duas regras de emissor estavam escritas **dentro do portal** (PC1 e PC2).
+
+17.1. Regra (PC2)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **PC2** | Contas a Receber e Produção | O portal **mostra, nunca calcula**: o **saldo em aberto** vem do Contas a Receber e a **situação de garantia** vem de **Produção**, que decide o texto antes da inspeção (**«garantia a confirmar na inspeção»**, porque `Mau_Uso_Identificado` só se confirma depois) | Seções 5 e 7.1 do arquivo 13, `Mov_Ordem_Servico` |
+
+**Não achei** esta regra escrita neste módulo antes da revisão: o arquivo 13 (seção 7.1) dizia que o portal mostra «dentro ou fora da garantia» **derivada** de `Com_Garantia`, `Data_Fim_Garantia` e `Mau_Uso_Identificado`. **Risco que o desenho assume:** **se Produção esquecer o «a confirmar», o cliente lê «dentro da garantia» antes da inspeção**.
+
+*Revisão 84 --- regra nova PC2 (sem entidade e sem campo).*
+
+
+18\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+18.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Ordem_Servico.ID_Filial` | **campo novo** |
+| `Cad_Area_Producao_Driver` | único: (ID_Valor, ID_Driver, Vigencia_Inicio) |
+| `Mov_Projeto_Linha_Base` | único: (ID_OP, Numero_Versao) |
+| `Mov_Projeto_Linha_Base_Fase` | único: (ID_Linha_Base, ID_Fase_OP) |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).
+
+
+19\. Anexo --- Documento 334: chave das entidades com vigência (revisão 89)
+
+Revisão 89 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N909 a D-N911; documento 334).
+
+19.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Estrutura_Producao_Subproduto` | único: (ID_Estrutura, ID_Produto_Servico_Subproduto, Vigencia_Inicio) |
+| `Cad_Area_Producao_Conta` | único: (ID_Valor, ID_Conta_Contabil, Vigencia_Inicio) |
+| `Cad_Area_Producao_Filtro_Dimensao` | único: (ID_Valor, ID_Dimensao_Valor_Filtro, Vigencia_Inicio) |
+| `Cad_Estrutura_Producao_Fase_Precedencia` | único: (ID_Fase_Predecessora, ID_Fase_Sucessora, Tipo_Vinculo, Vigencia_Inicio) |
+
+A convenção da linha «Único» com período está no arquivo 01, seção 2.2; as regras EB1 a EB6, no anexo 61 dele.
+
+20\. Anexo --- Documento 376: destino do custo do projeto (revisão 103)
+
+Revisão 103 do dicionário (D-N980 a D-N982). **Nenhuma entidade e nenhum campo novo.** O ativo diferido acabou em 2008 (Lei 6.404, art. 299-A).
+
+20.1. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **PJ15** | Entregável de projeto novo vai para estoque, imobilizado ou intangível. O que não couber em nenhum é despesa do mês |
+| **PJ16** | No imobilizado entram material, serviço, mão de obra direta, frete, instalação e teste. Custo administrativo, desperdício anormal e lucro interno não entram (CPC 27, itens 16 a 22) |
+| **PJ17** | A depreciação começa quando o bem fica disponível para uso (CPC 27, item 55) |
+
+21\. Anexo --- Documento 384: intangível e juros da obra (revisão 107)
+
+`Mov_Ordem_Producao_Entregavel` ganha `Capitaliza_Juros` e `Tratamento_Fiscal_Juros`. O entregável que termina em intangível (PJ15) agora tem onde nascer: `Cad_Ativo_Imobilizado`, com `Natureza_Ativo` = intangivel, depois da avaliação das seis condições. Os juros entram pela `Mov_Juros_Obra`. As regras são as VL13, VL14 e VL23 a VL27 (arquivo 10, anexo 78).
+
+22\. Anexo --- Documento 386: obra de ferrovia (revisão 108)
+
+`Mov_Ordem_Producao_Entregavel` ganha `Numero_Ato_Antt`, `Valor_Autorizado_Antt` e `Local_Obra`, para o relatório de imobilizado em andamento da ANTT (arquivo 10, anexo 79, ET30).
+
+23\. Anexo --- Documento 390: a base de rateio serve ao setor público (revisão 109)
+
+`Cad_Driver_Custo` passa a guardar também as bases de rateio do Guia de Custos. A apuração do setor público fica no arquivo 22, seção 15, e não usa as áreas de produção.
+
+24\. Anexo --- Documento 410: agenda da produção, o que faltava para calcular (revisão 115)
+
+24.1. Entidades novas
+
+
+Mov_Ordem_Producao_Atendimento
+
+Qual venda a ordem atende. Uma ordem pode juntar várias entregas, e uma entrega pode sair de várias ordens. Sem isto, o ERP não sabe que uma fase atrasada atrasa um cliente.
+
+*Vigência: não.*
+
+*Único: (ID_OP, ID_Entrega_Programada).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Atendimento** | *identificador* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao)* | --- |
+| **ID_Entrega_Programada** | *referência (Mov_Pedido_Venda_Item_Entrega_Programada)* | --- |
+| **Quantidade_Atendida** | *número* | Quanto desta ordem vai para esta entrega. O que sobra é para estoque. |
+
+Cad_Ferramental
+
+A ferramenta que a fase exige além da máquina: faca de corte, clichê, molde, matriz.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ferramental** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (150)* | --- |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | Onde está. Vazio: serve a todas. |
+| **Quantidade_Disponivel** | *número* | Quantas iguais existem. Duas facas iguais atendem duas máquinas ao mesmo tempo. |
+| **ID_Ativo_Imobilizado** | *referência (Cad_Ativo_Imobilizado), opcional* | Quando a ferramenta é um ativo. |
+| **Ativo** | *booleano* | --- |
+
+Cad_Estrutura_Producao_Fase_Ferramental
+
+Que ferramentas cada fase usa.
+
+*Vigência: não.*
+
+*Único: (ID_Fase, ID_Ferramental).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fase_Ferramental** | *identificador* | --- |
+| **ID_Fase** | *referência (Cad_Estrutura_Producao_Fase)* | --- |
+| **ID_Ferramental** | *referência (Cad_Ferramental)* | --- |
+| **Quantidade** | *número* | Quantas a fase usa ao mesmo tempo. |
+
+24.2. Regras AG1 a AG12
+
+| **Nº** | **Regra** |
+|---|---|
+| **AG1** | **Tempo da fase.** Vale o primeiro que existir: as três estimativas da ordem; a passada; ou a quantidade dividida pela quantidade por hora. O preparo soma uma vez. A velocidade da máquina muda o trabalho, e não o preparo. Sem nenhum dos três, a fase fica fora da agenda, com aviso |
+| **AG2** | **Preparo menor.** Vale quando a fase anterior na mesma máquina é do mesmo grupo. A agenda não põe outra fase no meio de duas do mesmo grupo |
+| **AG3** | **Ferramental.** A fase só começa com a máquina **e** a ferramenta livres |
+| **AG4** | **Fase feita fora.** Não ocupa máquina. Dura o prazo do terceiro, em dias corridos. A tela só sugere mandar para fora a fase que a estrutura permite |
+| **AG5** | **Ordem e venda.** A ordem aberta por um pedido já nasce ligada à entrega. A soma do que ela atende não passa da quantidade planejada |
+| **AG6** | **Data sugerida ao cliente.** Fim da produção, mais a separação em dias úteis, mais o transporte em dias corridos, até um dia útil |
+| **AG7** | **Material.** A necessidade é o início programado da fase, menos a folga. O último dia para pedir é a necessidade menos o prazo de reposição. Fase sem data confirmada usa a data calculada |
+| **AG8** | **Confirmar.** A agenda só sugere. Quando a pessoa confirma, o ERP grava as datas e a máquina. Fase confirmada que começa em até `agenda_dias_congelados` não muda de lugar; as outras voltam para o cálculo. Em projeto, vale a linha de base (PJ6) |
+| **AG9** | **Manutenção por uso.** Data provável = última leitura mais o que falta para o ciclo, dividido pela média diária de uso. Sem o contador da última manutenção, ou com uma leitura só, o ERP avisa e não estima |
+| **AG10** | **Expedição não disputa máquina com a produção.** Ela só recebe a data de saída |
+| **AG11** | **Ordem da conta.** Primeiro as confirmadas, depois a fila. Cada fase vai para a máquina que termina antes, nos espaços livres. Uma fase começada só para fora do turno ou na parada |
+| **AG12** | **Limite.** A agenda dá uma sequência possível, e não a melhor de todas. Mudar a fila muda o resultado |
+
+25\. Anexo --- Documento 411: rateio do indireto, montadora, química e safra (revisão 115)
+
+25.1. Entidades do rateio
+
+
+Cad_Area_Producao_Capacidade_Normal
+
+Quanto a área produz num mês comum. Decide o que é custo do produto e o que é ociosidade (CPC 16, item 13).
+
+*Vigência: sim.*
+
+*Único: (ID_Valor, ID_Driver, Mes, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Capacidade_Normal** | *identificador* | --- |
+| **ID_Valor** | *referência (Cad_Area_Producao)* | --- |
+| **ID_Driver** | *referência (Cad_Driver_Custo)* | --- |
+| **Mes** | *número* | Zero: a média do ciclo inteiro, igual em todos os meses. De 1 a 12: um número só para aquele mês, quando a empresa e o auditor escolhem assim. |
+| **Quantidade_Nominal** | *número, opcional* | O que a máquina ou a área faria sem parar, na velocidade do fabricante. |
+| **Quantidade_Sobra_Normal** | *número, opcional* | O que se perde sempre: acerto, reposição de material, velocidade abaixo da nominal, preventiva. **Fica no custo.** |
+| **Quantidade_Normal** | *número* | A nominal menos a sobra normal. É a média esperada em vários períodos. |
+| **Destino_Ociosidade** | *enumeração {despesa, custo}, opcional* | Só desta área. Vazio usa o da empresa. |
+| **Memoria_Calculo** | *texto (2000), opcional* | De onde saiu o número. O auditor pergunta. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Area_Producao_Rateio
+
+O fechamento do custo de cada área no mês, por driver. O percentual de cada destino não é gravado: é a unidade dele sobre a soma.
+
+*Vigência: não.*
+
+*Único: (ID_Valor, ID_Filial, Periodo, ID_Driver).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Area_Rateio** | *identificador* | --- |
+| **ID_Valor** | *referência (Cad_Area_Producao)* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Periodo** | *competência* | --- |
+| **ID_Driver** | *referência (Cad_Driver_Custo)* | --- |
+| **Valor_Custo_Proprio** | *número* | --- |
+| **Valor_Recebido** | *número* | O que veio de outras áreas. Só no driver principal. |
+| **Valor_Fixo** | *número* | Do próprio e do recebido. |
+| **Valor_Variavel** | *número* | --- |
+| **Quantidade_Unidades** | *número* | A soma das unidades apontadas. |
+| **Quantidade_Normal** | *número, opcional* | A capacidade normal do mês, copiada. |
+| **Quantidade_Ociosa** | *número* | A normal menos a apontada, quando falta. A sobra normal não entra aqui. |
+| **Destino_Ociosidade** | *enumeração {despesa, custo}* | O parâmetro que valeu no mês, copiado. |
+| **Valor_Para_Areas** | *número* | --- |
+| **Valor_Para_Ordens** | *número* | --- |
+| **Valor_Para_Despesa** | *número* | O que foi para área administrativa ou de vendas. |
+| **Valor_Ociosidade** | *número* | O fixo das unidades ociosas. Calculado sempre, mesmo quando fica no custo. |
+| **ID_Lote_Ociosidade** | *referência (Mov_Lote_Lancamento), opcional* | Vazio quando o destino é o custo. |
+
+Mov_Area_Producao_Rateio_Etapa
+
+Quanto uma área mandou para outra.
+
+*Vigência: não.*
+
+*Único: (ID_Area_Rateio, ID_Area_Destino).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Rateio_Etapa** | *identificador* | --- |
+| **ID_Area_Rateio** | *referência (Mov_Area_Producao_Rateio)* | A área que manda, no mês e no driver. |
+| **ID_Area_Destino** | *referência (Cad_Area_Producao)* | --- |
+| **Quantidade_Unidades** | *número* | As unidades que esta área consumiu. |
+| **Valor_Fixo** | *número* | --- |
+| **Valor_Variavel** | *número* | --- |
+| **ID_Lote** | *referência (Mov_Lote_Lancamento), opcional* | --- |
+
+Mov_Ordem_Producao_Custo_Complemento
+
+O custo do mês que chegou depois de a ordem já ter dado entrada no estoque.
+
+*Vigência: não.*
+
+*Único: (ID_OP, Periodo, Natureza_Custo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Custo_Complemento** | *identificador* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao)* | --- |
+| **Periodo** | *competência* | --- |
+| **Natureza_Custo** | *enumeração {custo_indireto, mao_obra_direta, terceiro}* | --- |
+| **Valor_Complemento** | *número* | --- |
+| **Quantidade_Saldo** | *número* | O que há em estoque no fechamento. |
+| **Quantidade_Saida** | *número* | O que saiu desde a entrada da ordem. |
+| **Valor_Estoque** | *número* | A parte do que ainda está em estoque. |
+| **Valor_Cmv** | *número* | A parte do que já foi vendido. |
+| **ID_Movimento_Estoque_Item** | *referência (Mov_Estoque_Movimento_Item), opcional* | O movimento só de valor. |
+| **ID_Lote** | *referência (Mov_Lote_Lancamento), opcional* | --- |
+
+Mov_Ordem_Producao_Perda
+
+O que se perdeu na produção, e se foi normal.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Perda** | *identificador* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao)* | --- |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase), opcional* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | O componente ou o próprio produto. |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | --- |
+| **Data_Hora** | *data/hora* | --- |
+| **Quantidade** | *número* | --- |
+| **Motivo** | *enumeração {acerto_maquina, quebra, fora_especificacao, evaporacao, erro_operacao, outro}* | --- |
+| **Eh_Anormal** | *booleano* | Verdadeiro: sai do custo da ordem e vai para o resultado (CPC 16, item 16). |
+| **Valor_Custo** | *número, opcional* | --- |
+| **ID_Lote_Lancamento** | *referência (Mov_Lote_Lancamento), opcional* | --- |
+
+25.2. Entidades da montagem
+
+
+Mov_Producao_Unidade
+
+Cada unidade com número de série, desde a linha. O equipamento (`Cad_Equipamento`) só nascia depois da venda.
+
+*Vigência: não.*
+
+*Único: (ID_Produto_Servico, Numero_Serie).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Producao_Unidade** | *identificador* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Numero_Serie** | *código (50)* | No veículo é o chassi, com 17 posições. |
+| **Numero_Motor** | *código (30), opcional* | Revisão 115 (documento 412): vai na nota e no Renavam. |
+| **Sequencia_Linha** | *número, opcional* | A posição na linha. |
+| **Ano_Fabricacao** | *número, opcional* | --- |
+| **Ano_Modelo** | *número, opcional* | --- |
+| **Data_Hora_Entrada_Linha** | *data/hora, opcional* | --- |
+| **Data_Hora_Conclusao** | *data/hora, opcional* | --- |
+| **Data_Hora_Pre_Cadastro** | *data/hora, opcional* | O pré-cadastro no Renavam, que vem antes do primeiro registro (Resolução Contran 1.027/2026, art. 3º, § 2º). |
+| **Protocolo_Pre_Cadastro** | *código (50), opcional* | --- |
+| **Data_Hora_Saida_Renave** | *data/hora, opcional* | Revisão 115 (documento 412): a saída do estoque no Renave, que abre o primeiro registro do veículo novo (Resolução Contran 1.027/2026, art. 5º). |
+| **Protocolo_Renave** | *código (50), opcional* | Revisão 115 (documento 412): o número devolvido. |
+| **ID_Nota_Fiscal_Saida_Item** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | --- |
+| **ID_Equipamento** | *referência (Cad_Equipamento), opcional* | --- |
+| **Status** | *enumeração {planejada, em_linha, concluida, vendida, sucateada}* | --- |
+
+Mov_Producao_Unidade_Componente
+
+Que peça foi montada em cada unidade. É a resposta ao recall: o lote com defeito está em quais carros.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Unidade_Componente** | *identificador* | --- |
+| **ID_Producao_Unidade** | *referência (Mov_Producao_Unidade)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | A peça. |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | --- |
+| **ID_Producao_Unidade_Filha** | *referência (Mov_Producao_Unidade), opcional* | A peça que também tem número de série próprio, como o motor. |
+| **Numero_Serie_Fornecedor** | *código (50), opcional* | O número da peça comprada. |
+| **Quantidade** | *número* | --- |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase), opcional* | --- |
+| **Data_Hora_Montagem** | *data/hora* | --- |
+| **Data_Hora_Retirada** | *data/hora, opcional* | Peça trocada antes de sair. O histórico fica. |
+
+Mov_Ordem_Producao_Consumo_Lote
+
+Que lotes a ordem consumiu. O item da ordem só aponta para uma saída, e a saída para um lote. Quem usa dois lotes perdia um deles.
+
+*Vigência: não.*
+
+*Único: (ID_Item, ID_Lote).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Consumo_Lote** | *identificador* | --- |
+| **ID_Item** | *referência (Mov_Ordem_Producao_Item)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto)* | --- |
+| **Quantidade** | *número* | --- |
+| **ID_Decisao_Vencido** | *referência (Mov_Lote_Vencido_Decisao), opcional* | Revisão 115 (documento 416): a decisão que autorizou usar o lote vencido (VC4). |
+| **ID_Movimento_Estoque_Item** | *referência (Mov_Estoque_Movimento_Item), opcional* | --- |
+
+Cad_Estrutura_Producao_Opcional
+
+O que o cliente pode escolher num produto: motor, cor, pacote.
+
+*Vigência: não.*
+
+*Único: (ID_Estrutura, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Estrutura_Opcional** | *identificador* | --- |
+| **ID_Estrutura** | *referência (Cad_Estrutura_Producao)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Grupo** | *código (30)* | De cada grupo se escolhe um só: `motor`, `cor`. |
+| **Descricao** | *texto (150)* | --- |
+| **Grupo_Obrigatorio** | *booleano* | Verdadeiro: sem escolher, a ordem não abre. |
+| **Valor_Acrescimo** | *número, opcional* | --- |
+| **Ativo** | *booleano* | --- |
+
+Mov_Ordem_Producao_Opcional
+
+Os opcionais da ordem, copiados do pedido.
+
+*Vigência: não.*
+
+*Único: (ID_OP, ID_Estrutura_Opcional).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_OP_Opcional** | *identificador* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao)* | --- |
+| **ID_Estrutura_Opcional** | *referência (Cad_Estrutura_Producao_Opcional)* | --- |
+
+25.3. Plano de produção
+
+
+Mov_Plano_Producao
+
+Quanto produzir em cada mês, antes de existir pedido.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Codigo, Versao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Plano_Producao** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Versao** | *número* | --- |
+| **ID_Temporada** | *referência (Cad_Temporada), opcional* | --- |
+| **Competencia_Inicio** | *competência* | --- |
+| **Competencia_Fim** | *competência* | --- |
+| **Modo** | *enumeração {nivelado, acompanha_venda}* | `nivelado`: produz parecido todo mês e guarda estoque. `acompanha_venda`: produz no mês em que vende. |
+| **Status** | *enumeração {rascunho, aprovado, substituido}* | Só o aprovado gera ordem e compra. |
+| **ID_Usuario_Aprovacao** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Hora_Aprovacao** | *data/hora, opcional* | --- |
+
+Mov_Plano_Producao_Item
+
+Uma linha por produto e mês.
+
+*Vigência: não.*
+
+*Único: (ID_Plano_Producao, ID_Produto_Servico, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Plano_Producao_Item** | *identificador* | --- |
+| **ID_Plano_Producao** | *referência (Mov_Plano_Producao)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Competencia** | *competência* | --- |
+| **Quantidade_Venda_Prevista** | *número* | Da previsão e dos pedidos já firmes: vale o maior dos dois. |
+| **Quantidade_Produzir** | *número* | --- |
+| **Quantidade_Estoque_Final** | *número* | --- |
+
+25.4. Regras do rateio (CI1 a CI12)
+
+| **Nº** | **Regra** |
+|---|---|
+| **CI1** | **O driver é em unidades.** Horas, m², kWh, peças. Ninguém digita percentual. A parte de cada ordem ou área é a unidade dela dividida pela soma das unidades do mês. O rateio é mensal, por filial, com o custo real |
+| **CI2** | **Mais de um driver na área.** Cada conta contábil diz por qual driver é distribuída. A conta que não diz, e o custo recebido de outra área, vão pelo driver principal. Horas e m² nunca são somados |
+| **CI3** | **Destino.** Cada apontamento diz a ordem ou a área que consumiu. No mesmo driver pode haver os dois. As áreas são fechadas em ordem, e nenhuma manda para trás. O custo recebido entra no custo de quem recebeu |
+| **CI4** | **Fixo e variável.** O que é fixo continua fixo quando passa para outra área |
+| **CI5** | **Ociosidade.** Capacidade normal = nominal menos a sobra normal (acerto, reposição, velocidade abaixo da nominal). **A sobra normal fica sempre no custo.** O que faltar para a normal é ociosidade, e segue o parâmetro da área ou da empresa. `despesa`: o fixo é dividido pela maior das duas, unidades do mês ou capacidade normal, e o resto vai para o resultado. `custo`: o fixo é dividido só pelas unidades do mês. O ERP mostra o valor da ociosidade nos dois casos. Mês sem nenhuma unidade: vai para despesa, porque não há ordem para receber |
+| **CI6** | Acima da capacidade normal, o fixo é dividido pelas unidades reais, e o custo por unidade cai |
+| **CI7** | Área sem capacidade normal rateia tudo, como hoje, e o ERP avisa. Área com custo e sem nenhuma unidade no mês não fecha |
+| **CI8** | **Ordem que atravessa o mês.** O driver de quantidade usa a produção de cada mês (`Mov_Ordem_Producao_Apontamento`), e não só a ordem concluída |
+| **CI9** | **Coproduto.** O custo é dividido pelo percentual, pela quantidade ou pelo valor de venda. A soma dos subprodutos não passa de 100 |
+| **CI10** | **Ordem que terminou antes do rateio.** Com custo médio mensal, o rateio vem antes do fechamento do médio e não há acerto. Com custo médio diário, o complemento é dividido: saldo ÷ (saldo + saídas desde a entrada) fica no estoque, e o resto vai para o custo da venda |
+| **CI11** | Perda anormal sai do custo da ordem pelo custo do material e do trabalho já feito, e vira despesa |
+| **CI12** | A soma do que foi para ordens, áreas, despesa e ociosidade é igual ao custo da área, sem sobrar centavo. O centavo que sobra da divisão vai para a maior fração |
+
+25.5. Regras de montagem, lote e plano
+
+| **Nº** | **Regra** |
+|---|---|
+| **MO1** | Produto com número de série tem uma `Mov_Producao_Unidade` por peça. O número nasce antes da linha |
+| **MO2** | A ordem abre com os componentes comuns e os dos opcionais escolhidos. Um por grupo |
+| **MO3** | Componente que também é fabricado gera ordem filha |
+| **MO4** | **Recall.** A busca parte do lote ou da peça, sobe por todas as ordens e unidades e termina na nota e no cliente |
+| **LQ1** | Lote em quarentena, reprovado ou bloqueado não sai para produção nem para venda |
+| **LQ2** | O lote só é liberado com todos os ensaios obrigatórios aprovados |
+| **LQ3** | Entre quilo e litro vale a densidade do lote. Sem ela, vale o fator do produto |
+| **LQ4** | Quantidade a usar = quantidade da receita × teor padrão ÷ teor do lote, dentro da tolerância da receita |
+| **LQ5** | O lote misturado herda a validade mais curta |
+| **PP1** | **Plano nivelado.** Produz por mês o menor valor constante que nunca deixa faltar, dentro da capacidade. Se a capacidade não alcança, o ERP diz em que mês falta e quanto |
+| **PP2** | **Necessidade de material.** O plano aprovado abre a estrutura até a matéria-prima, desconta o estoque e o que já vem, e volta no tempo o prazo de cada nível |
+| **PP3** | Quando chega um pedido, ele consome a previsão do mês. Os dois não somam |
+| **PP4** | Depois do fim da temporada, a sobra é avaliada pelo destino dela: próxima temporada, liquidação ou destruição |
+
+26\. Anexo --- Documento 412: regras para atender montadora, química e safra (revisão 115)
+
+| **Nº** | **Regra** |
+|---|---|
+| **ED1** | O arquivo do programa é lido na ordem do horário dele. O mais novo substitui o anterior do mesmo item |
+| **ED2** | O programa recebido atualiza as entregas do pedido. Só a parte `congelada` gera ordem firme; o resto entra na previsão |
+| **ED3** | A quantidade acumulada do cliente é comparada com a nossa, até a última nota que ele contou. Diferença vira aviso |
+| **ED4** | Cancelado o programa, o cliente deve o que já foi produzido e comprado até os meses de liberação |
+| **VN1** | O chassi tem 17 posições, sem as letras I, O e Q. A décima é a do ano-modelo (Resolução Contran 968/2022, arts. 3º e 5º) |
+| **VN2** | Veículo sem pré-cadastro aceito não sai da fábrica |
+| **CO1** | Quota do mês = quota do ano ÷ 12. O estoque máximo é um percentual dela |
+| **CO2** | No faturamento direto, a montadora recolhe o ICMS próprio para o Estado dela e o da substituição para o Estado da concessionária |
+| **PQ1** | O mapa sai todo mês, mesmo sem movimento. Quantidade em quilo ou litro, com a densidade e a concentração do lote |
+| **PQ2** | Estoque do mês anterior, mais entradas, menos saídas e usos, tem de bater com o estoque. Se não bate, o arquivo não sai |
+| **RS1** | Resíduo só sai com manifesto. Sem o certificado de destinação, a carga continua em aberto |
+| **TP1** | Temporário: até 180 dias, mais 90, contados todos os dias. Para voltar à mesma empresa, espera 90 dias (Lei 6.019, art. 10) |
+
+27\. Anexo --- Documento 413: confecção (revisão 115)
+
+27.1. Ficha técnica
+
+
+Cad_Produto_Modelo_Material
+
+A ficha técnica do modelo. Um item vale para todas as cores e tamanhos, e só a diferença é escrita.
+
+*Vigência: não.*
+
+*Único: (ID_Produto_Modelo, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Modelo_Material** | *identificador* | --- |
+| **ID_Produto_Modelo** | *referência (Cad_Produto_Modelo)* | --- |
+| **Sequencia** | *número* | --- |
+| **Descricao** | *texto (150)* | Tecido do corpo, botão, linha. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | Vazio quando muda com a cor. |
+| **Quantidade** | *número* | Por peça, no tamanho padrão. |
+| **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida)* | --- |
+| **Vai_Para_O_Corte** | *booleano* | Verdadeiro no tecido. O aviamento vai direto para a costura. |
+| **ID_Fase** | *referência (Cad_Estrutura_Producao_Fase), opcional* | --- |
+
+Cad_Produto_Modelo_Material_Variacao
+
+O que muda por cor, por tamanho ou pelos dois.
+
+*Vigência: não.*
+
+*Único: (ID_Modelo_Material, ID_Cor, ID_Grade_Tamanho_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Modelo_Material_Variacao** | *identificador* | --- |
+| **ID_Modelo_Material** | *referência (Cad_Produto_Modelo_Material)* | --- |
+| **ID_Cor** | *referência (Cad_Cor), opcional* | --- |
+| **ID_Grade_Tamanho_Item** | *referência (Cad_Grade_Tamanho_Item), opcional* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | O tecido desta cor. |
+| **Quantidade** | *número, opcional* | O consumo deste tamanho. |
+
+Cad_Produto_Modelo_Operacao
+
+A sequência de costura, com o tempo de cada operação.
+
+*Vigência: não.*
+
+*Único: (ID_Produto_Modelo, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Modelo_Operacao** | *identificador* | --- |
+| **ID_Produto_Modelo** | *referência (Cad_Produto_Modelo)* | --- |
+| **Sequencia** | *número* | --- |
+| **Descricao** | *texto (150)* | --- |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao)* | Corte, estamparia, costura, acabamento. A área que não está no roteiro do modelo não recebe a peça nem manda custo para ela (CF10). |
+| **ID_Cor** | *referência (Cad_Cor), opcional* | Só nesta cor. A estampa pode existir na camisa branca e não na preta. Vazio vale para todas. |
+| **Modo** | *enumeração {conjunto, peca_a_peca}* | `conjunto`: muitas peças de uma vez, como o corte. `peca_a_peca`: uma por uma, como a costura. |
+| **Minutos_Fixos** | *número, opcional* | De cada execução, seja qual for a quantidade: o preparo e a passada. |
+| **Minutos_Por_Folha** | *número, opcional* | No corte: estender cada folha. |
+| **Minutos_Padrao** | *número, opcional* | De cada peça. É também a unidade do driver de rateio. |
+| **Valor_Faccao** | *número, opcional* | O que se paga por peça quando é feita fora. |
+
+27.2. Corte
+
+
+Mov_Ordem_Corte
+
+Um corte junta várias cores e tamanhos do mesmo modelo.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Ordem_Corte** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **ID_Produto_Modelo** | *referência (Cad_Produto_Modelo)* | --- |
+| **ID_Modelo_Material** | *referência (Cad_Produto_Modelo_Material), opcional* | O tecido cortado. |
+| **Data_Corte** | *data, opcional* | --- |
+| **Status** | *enumeração {planejada, em_corte, cortada, cancelada}* | --- |
+
+Mov_Ordem_Corte_Risco
+
+Cada risco: o desenho dos moldes sobre o tecido.
+
+*Vigência: não.*
+
+*Único: (ID_Ordem_Corte, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Corte_Risco** | *identificador* | --- |
+| **ID_Ordem_Corte** | *referência (Mov_Ordem_Corte)* | --- |
+| **Sequencia** | *número* | --- |
+| **Comprimento** | *número* | Em metros. |
+| **Largura** | *número* | Em metros. O rolo mais estreito não serve. |
+| **Percentual_Aproveitamento** | *número, opcional* | O que o programa de encaixe informou. |
+| **Folhas_Maximas** | *número, opcional* | A altura que a máquina corta neste tecido. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O arquivo do risco. |
+
+Mov_Ordem_Corte_Risco_Tamanho
+
+Quantas vezes cada tamanho aparece no risco.
+
+*Vigência: não.*
+
+*Único: (ID_Corte_Risco, ID_Grade_Tamanho_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Corte_Risco_Tamanho** | *identificador* | --- |
+| **ID_Corte_Risco** | *referência (Mov_Ordem_Corte_Risco)* | --- |
+| **ID_Grade_Tamanho_Item** | *referência (Cad_Grade_Tamanho_Item)* | --- |
+| **Repeticoes** | *número* | Peças deste tamanho por folha. |
+
+Mov_Ordem_Corte_Rolo
+
+Cada rolo estendido na mesa. Folhas × repetições = peças.
+
+*Vigência: não.*
+
+*Único: (ID_Corte_Risco, ID_Lote).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Corte_Rolo** | *identificador* | --- |
+| **ID_Corte_Risco** | *referência (Mov_Ordem_Corte_Risco)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto)* | O rolo. |
+| **ID_Cor** | *referência (Cad_Cor)* | --- |
+| **Folhas** | *número* | --- |
+| **Quantidade_Baixada** | *número* | Metros que saíram do rolo. |
+| **Quantidade_Sobra** | *número* | Metros que voltaram, ou retalho. |
+| **Destino_Sobra** | *enumeração {estoque, retalho, perda}, opcional* | --- |
+| **ID_Movimento_Estoque_Item** | *referência (Mov_Estoque_Movimento_Item), opcional* | Revisão 115 (documento 415): a saída do rolo (LG5). |
+
+Mov_Corte_Pacote
+
+O pacote de peças cortadas que vai para a costura: uma cor, um tamanho, uma tonalidade.
+
+*Vigência: não.*
+
+*Único: (ID_Ordem_Corte, Numero_Pacote).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Corte_Pacote** | *identificador* | --- |
+| **ID_Ordem_Corte** | *referência (Mov_Ordem_Corte)* | --- |
+| **Numero_Pacote** | *número* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao), opcional* | --- |
+| **ID_Cor** | *referência (Cad_Cor)* | --- |
+| **ID_Grade_Tamanho_Item** | *referência (Cad_Grade_Tamanho_Item)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto)* | De que rolo saiu. |
+| **Quantidade** | *número* | --- |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase), opcional* | Onde está agora. |
+
+Mov_Corte_Pacote_Movimento
+
+Por onde o pacote passou: área, pessoa e quantas peças saíram boas. É o que diz onde está cada peça.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pacote_Movimento** | *identificador* | --- |
+| **ID_Corte_Pacote** | *referência (Mov_Corte_Pacote)* | --- |
+| **ID_Modelo_Operacao** | *referência (Cad_Produto_Modelo_Operacao), opcional* | --- |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao)* | --- |
+| **ID_Participante_Operador** | *referência (Cad_Participante), opcional* | Quem fez. |
+| **Data_Hora_Entrada** | *data/hora* | --- |
+| **Data_Hora_Saida** | *data/hora, opcional* | Vazio: ainda está na área. |
+| **Quantidade_Boa** | *número, opcional* | --- |
+| **Quantidade_Segunda** | *número, opcional* | --- |
+| **Quantidade_Refazer** | *número, opcional* | --- |
+| **Quantidade_Perdida** | *número, opcional* | --- |
+
+Mov_Producao_Execucao_Conjunta
+
+Uma passada só que serve a várias ordens: um corte com cinco cores e seis tamanhos são trinta ordens e **um** bloco na agenda.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Execucao_Conjunta** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao)* | --- |
+| **ID_Ativo_Imobilizado** | *referência (Cad_Ativo_Imobilizado), opcional* | A máquina. |
+| **ID_Ordem_Corte** | *referência (Mov_Ordem_Corte), opcional* | --- |
+| **Data_Hora_Inicio** | *data/hora* | --- |
+| **Data_Hora_Fim** | *data/hora, opcional* | --- |
+| **Minutos** | *número, opcional* | O tempo da passada, uma vez só. |
+| **Status** | *enumeração {planejada, em_andamento, concluida, cancelada}* | --- |
+
+Mov_Producao_Execucao_Conjunta_Fase
+
+As ordens que entraram na passada, e a parte de cada uma.
+
+*Vigência: não.*
+
+*Único: (ID_Execucao_Conjunta, ID_Fase_OP).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Execucao_Conjunta_Fase** | *identificador* | --- |
+| **ID_Execucao_Conjunta** | *referência (Mov_Producao_Execucao_Conjunta)* | --- |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase)* | --- |
+| **Quantidade** | *número* | Peças desta ordem. |
+| **Minutos_Rateados** | *número, opcional* | Os minutos da passada na proporção das peças. É a unidade que entra no driver da área. |
+
+27.3. Facção
+
+
+Cad_Faccao
+
+A oficina que costura para a empresa.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Participante, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Faccao** | *identificador* | --- |
+| **ID_Faccao_Versao** | *identificador da versão* | Revisão 115 (documento 416): chave primária da versão (tabela física Cad_Faccao_Versao). ID_Faccao é a identidade, e é ela que as outras tabelas apontam. Sem isto, mudar uma data deixava os registros antigos presos à versão velha. |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **Capacidade_Minutos_Dia** | *número, opcional* | Na mesma unidade das operações. |
+| **Data_Ultima_Visita** | *data, opcional* | --- |
+| **Data_Validade_Habilitacao** | *data* | Sem habilitação válida, não recebe serviço (CF7). |
+| **Situacao** | *enumeração {habilitada, suspensa, recusada}* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O relatório da visita e as certidões. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Faccao_Acerto
+
+A conta de peças e de dinheiro, nos dois sentidos: a facção que contratamos e a facção que fazemos para outra marca.
+
+*Vigência: não.*
+
+*Único: (ID_Fase_OP, Sentido, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Faccao_Acerto** | *identificador* | --- |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase)* | --- |
+| **Sentido** | *enumeração {contratada, prestada}* | `prestada`: as peças são do cliente, e nós cobramos a costura. |
+| **ID_Faccao** | *referência (Cad_Faccao), opcional* | Na contratada. |
+| **ID_Participante_Encomendante** | *referência (Cad_Participante), opcional* | Na prestada: o dono das peças. |
+| **Sequencia** | *número* | --- |
+| **Data_Envio** | *data* | --- |
+| **Data_Limite_Fiscal** | *data, opcional* | O último dia para voltar sem pagar o ICMS. O prazo é de cada Estado. |
+| **Quantidade_Enviada** | *número* | --- |
+| **Data_Retorno** | *data, opcional* | --- |
+| **Quantidade_Primeira** | *número, opcional* | --- |
+| **Quantidade_Segunda** | *número, opcional* | --- |
+| **Quantidade_Refazer** | *número, opcional* | Volta para a facção sem pagar de novo. |
+| **Quantidade_Perdida** | *número, opcional* | --- |
+| **Valor_Unitario** | *número* | --- |
+| **Valor_Desconto** | *número, opcional* | Peça perdida ou estragada. |
+| **Valor_Pagar** | *número, opcional* | --- |
+| **ID_Titulo** | *referência (Mov_Titulo), opcional* | --- |
+
+27.4. Regras CF1 a CF15
+
+| **Nº** | **Regra** |
+|---|---|
+| **CF1** | O modelo gera os produtos: um por cor e tamanho escolhidos. Cada um com o seu código, GTIN, saldo e preço |
+| **CF2** | A ficha é do modelo. O ERP monta a estrutura de cada produto: vale a variação de cor **e** tamanho; depois a de tamanho; depois a de cor; depois o item geral |
+| **CF3** | **Corte.** Peças de cada cor e tamanho = folhas da cor × repetições do tamanho no risco. As folhas não passam da altura máxima, e o rolo não pode ser mais estreito que o risco |
+| **CF4** | **Tonalidade.** Um pacote tem peças de um tingimento só |
+| **CF5** | **Custo do tecido.** O valor baixado, menos a sobra que voltou, é dividido pelas peças em **metros da ficha**: peça de cada tamanho × consumo dela. O GG paga mais tecido que o P |
+| **CF6** | **Facção.** Enviadas = primeira + segunda + refazer + perdidas. Se não fecha, o acerto não é pago |
+| **CF7** | Facção sem habilitação válida não recebe serviço novo |
+| **CF8** | **Etiqueta.** Sem composição somando 100 em cada parte, país e os cinco cuidados, o modelo não é aprovado |
+| **CF9** | **Grade fechada.** O pedido abre um item por produto. Entregar a caixa incompleta exige aceite |
+| **CF10** | **Roteiro.** Cada modelo diz por quais áreas passa. Sem operação de estamparia, a ordem não tem essa fase, e a estamparia não manda custo para ela |
+| **CF11** | **Em conjunto.** Tempo da passada = minutos fixos + minutos por folha × folhas + minutos por peça × peças. É um bloco só na agenda. Os minutos são divididos entre as ordens pela quantidade de peças |
+| **CF12** | **Peça a peça.** Tempo = minutos por peça × peças ÷ pessoas ou máquinas iguais. Cada pacote anda sozinho: a costura começa antes de todo o corte acabar |
+| **CF13** | A soma das peças boas, de segunda, a refazer e perdidas que saem de uma área não passa das que entraram |
+| **CF14** | **Facção que prestamos.** O tecido e as peças são do cliente e não entram no nosso custo nem no nosso saldo. O trabalho e o aviamento nosso ficam em elaboração até a nota de retorno, e então vão para o **custo do serviço prestado** |
+| **CF15** | As duas produções, própria e para terceiros, usam as mesmas áreas. O driver em unidades divide o custo entre as duas |
+
+28\. Anexo --- Documento 420: garantia do produto (revisão 117)
+
+
+Cad_Garantia_Politica
+
+O que a empresa promete: prazo, uso, o que cobre e quando começa.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Politica** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Nome** | *texto (150)* | --- |
+| **Tipo** | *enumeração {legal, contratual, estendida}* | `legal` vale por lei, mesmo sem papel. `contratual` é a do certificado e soma com a legal. `estendida` é vendida (GA2). |
+| **Meses** | *número* | --- |
+| **Limite_Uso** | *número, opcional* | Vale o que acabar primeiro: o tempo ou o uso. |
+| **Unidade_Uso** | *enumeração {km, horas, ciclos}, opcional* | --- |
+| **Garantidor** | *enumeração {propria, seguradora}* | Quem paga o conserto. `seguradora`: a empresa só vende o bilhete e ganha comissão (GS1). |
+| **ID_Participante_Seguradora** | *referência (Cad_Participante), opcional* | Só em `seguradora`. |
+| **Inicio_Contagem** | *enumeração {emissao_nota, entrega, instalacao}* | A lei conta da entrega (Código de Defesa do Consumidor, art. 26, § 1º). |
+| **Cobre_Peca** | *booleano* | --- |
+| **Cobre_Mao_Obra** | *booleano* | --- |
+| **Cobre_Deslocamento** | *booleano* | --- |
+| **Dias_Conserto** | *número, opcional* | Vazio: o parâmetro. A lei aceita combinar de 7 a 180 dias. |
+| **Servico_Alem_Do_Defeito** | *booleano* | Verdadeiro: além de consertar defeito, faz revisão ou atende mau uso. Vira receita própria, como a vendida (CPC 47). |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O termo escrito que vai com o produto (Código de Defesa do Consumidor, art. 50). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Garantia_Classe
+
+Produtos com garantia e defeitos parecidos. A provisão é feita por classe, e não peça por peça (CPC 25, item 24).
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Classe** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Nome** | *texto (150)* | --- |
+| **Metodo** | *enumeração {historico, valor_esperado, percentual_receita}* | GA7. |
+| **Meses_Historico** | *número, opcional* | Só em `historico`: até quantos meses para trás. |
+| **Custo_Unitario_Inicial** | *número, opcional* | Quanto se espera gastar por unidade, enquanto não há história. |
+| **Percentual_Receita** | *número, opcional* | Só em `percentual_receita`. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Garantia_Classe_Faixa
+
+No valor esperado: que parte dos produtos dá cada defeito, e quanto custa.
+
+*Vigência: não.*
+
+*Único: (ID_Garantia_Classe, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Classe_Faixa** | *identificador* | --- |
+| **ID_Garantia_Classe** | *referência (Cad_Garantia_Classe)* | --- |
+| **Sequencia** | *número* | --- |
+| **Descricao** | *texto (150)* | Sem defeito, defeito pequeno, defeito grande. |
+| **Percentual** | *número* | A soma das faixas é 100. |
+| **Custo_Unitario** | *número* | --- |
+
+Cad_Garantia_Politica_Produto
+
+Que garantia cada produto tem, e em que classe ele entra.
+
+*Vigência: sim.*
+
+*Único: (ID_Garantia_Politica, ID_Produto_Servico, ID_Participante_Cliente, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Politica_Produto** | *identificador* | --- |
+| **ID_Garantia_Politica** | *referência (Cad_Garantia_Politica)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Garantia_Classe** | *referência (Cad_Garantia_Classe), opcional* | Obrigatória na garantia que se provisiona. Vazia na vendida. |
+| **ID_Participante_Cliente** | *referência (Cad_Participante), opcional* | Cliente com garantia combinada em contrato. Vazio: vale para todos. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Garantia_Cobertura
+
+A garantia de cada venda. Nasce com a nota.
+
+*Vigência: não.*
+
+*Único: (ID_Nota_Fiscal_Saida_Item, ID_Garantia_Politica, ID_Producao_Unidade).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Cobertura** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **ID_Garantia_Politica** | *referência (Cad_Garantia_Politica)* | --- |
+| **ID_Garantia_Classe** | *referência (Cad_Garantia_Classe), opcional* | --- |
+| **ID_Nota_Fiscal_Saida_Item** | *referência (Mov_Nota_Fiscal_Saida_Item)* | A venda do produto. |
+| **ID_Producao_Unidade** | *referência (Mov_Producao_Unidade), opcional* | Produto com número de série: uma linha por unidade. |
+| **ID_Equipamento** | *referência (Cad_Equipamento), opcional* | --- |
+| **Quantidade** | *número* | --- |
+| **Quantidade_Devolvida** | *número* | Produto devolvido sai da garantia e da provisão. |
+| **Data_Inicio** | *data, opcional* | Vazia até a entrega ou a instalação, quando a política conta delas. |
+| **Data_Fim** | *data, opcional* | --- |
+| **ID_Item_Nota_Garantia** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | Só na vendida: o item da nota que cobrou a garantia. |
+| **ID_Apropriacao_Mensal** | *referência (Cad_Apropriacao_Mensal), opcional* | Só na vendida: a receita, mês a mês (GA11). |
+| **Situacao** | *enumeração {aguardando_inicio, vigente, vencida, cancelada}* | --- |
+
+Mov_Garantia_Seguro
+
+O bilhete de garantia estendida vendido em nome da seguradora. O prêmio não é nosso.
+
+*Vigência: não.*
+
+*Único: (ID_Participante_Seguradora, Numero_Bilhete).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Seguro** | *identificador* | --- |
+| **ID_Garantia_Cobertura** | *referência (Mov_Garantia_Cobertura)* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **ID_Participante_Seguradora** | *referência (Cad_Participante)* | --- |
+| **Numero_Bilhete** | *código (40)* | --- |
+| **Data_Venda** | *data* | --- |
+| **Data_Aceite_Cliente** | *data/hora* | O cliente aceitou o seguro à parte da compra (Resolução CNSP 431, art. 13). |
+| **Valor_Premio** | *número* | Recebido do cliente. Vai para uma conta a repassar. |
+| **Valor_Comissao** | *número* | Esta é a nossa receita. Aparece no bilhete (Resolução CNSP 431, art. 10). |
+| **Data_Limite_Repasse** | *data* | Do contrato com a seguradora. A norma não fixa prazo. |
+| **ID_Titulo_Repasse** | *referência (Mov_Titulo), opcional* | O que devemos à seguradora. |
+| **ID_Titulo_Comissao** | *referência (Mov_Titulo), opcional* | Vazio quando a comissão é descontada do repasse. |
+| **Data_Cancelamento** | *data, opcional* | --- |
+| **Valor_Devolvido** | *número, opcional* | --- |
+| **Situacao** | *enumeração {vendido, repassado, cancelado}* | --- |
+
+Mov_Garantia_Peca_Defeituosa
+
+A peça que saiu do produto do cliente. Fica no local de estoque do tipo `garantia` até voltar ao fabricante.
+
+*Vigência: não.*
+
+*Único: (ID_Ordem_Servico_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Garantia_Peca** | *identificador* | --- |
+| **ID_Ordem_Servico_Item** | *referência (Mov_Ordem_Servico_Item)* | --- |
+| **Quantidade** | *número* | --- |
+| **Valor_Atribuido** | *número* | 10% do preço da peça nova, por parâmetro (GA12). |
+| **ID_Participante_Fabricante** | *referência (Cad_Participante), opcional* | --- |
+| **ID_Nota_Item_Entrada** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | A nota de entrada, que é nossa. Pode ser uma por mês. |
+| **ID_Nota_Item_Remessa** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | A volta ao fabricante. |
+| **Data_Limite_Isencao** | *data, opcional* | Até aqui a remessa sai sem ICMS. |
+| **Situacao** | *enumeração {aguardando_nota, em_estoque, remetida, descartada}* | --- |
+
+28.1. Regras GA1 a GA16 e GS1 a GS5
+
+| **Nº** | **Regra** |
+|---|---|
+| **GA1** | A parte nasce **desligada**: módulo `garantia_produto`, por empresa. A garantia da obra continua na regra OB44, à parte |
+| **GA2** | **Quem consertar defeito não vende nada a mais:** a garantia da lei e a do certificado viram **provisão** (CPC 25). A **vendida**, ou a que faz mais que consertar defeito, é **receita do período de cobertura** (CPC 47) |
+| **GA3** | A cobertura nasce com a nota, pela política do produto. A do contrato do cliente vence a geral. Produto sem política: o ERP avisa e usa só a garantia da lei |
+| **GA4** | Qualquer produto pode ter ordem de serviço, com ou sem número de série. Sem número, a pessoa aponta a nota ou o lote |
+| **GA5** | O prazo do conserto corre desde a abertura. O ERP avisa antes. Passou: o cliente escolhe entre outro produto, o dinheiro ou o desconto |
+| **GA6** | Mau uso ou fim do prazo **não** baixam a provisão: o conserto é cobrado. O texto que o cliente vê segue a regra PC2 |
+| **GA7** | **Três jeitos de estimar**, por classe. `historico`: quanto cada safra de venda gastou em cada mês de vida, por unidade. `valor_esperado`: a chance de cada defeito vezes o custo. `percentual_receita`: uma parte da venda. O ERP mostra o gasto real ao lado, para a pessoa rever |
+| **GA8** | A provisão do fim do mês é o que ainda se espera gastar com o que foi vendido e segue na garantia. O ERP refaz a conta todo mês. A diferença vai ao resultado |
+| **GA9** | O gasto baixa a provisão da safra a que pertence. O que passar dela vai direto ao resultado. **Outro gasto nunca usa esta provisão** (CPC 25, itens 61 e 62) |
+| **GA10** | Parte que vence depois de 12 meses fica no não circulante. O desconto a valor presente só entra se o efeito for relevante, por parâmetro |
+| **GA11** | A garantia vendida começa a virar receita quando a do certificado acaba, em partes iguais por mês, salvo outra forma escolhida |
+| **GA12** | **Peça com defeito:** nota de entrada sem ICMS por 10% do preço da nova, com a ordem de serviço e o certificado. A volta ao fabricante é isenta até 30 dias depois do fim da garantia. Regra por Estado. Veículo segue convênio próprio, que não vale no Paraná |
+| **GA13** | A ordem de serviço **reserva** a peça no estoque. Sem peça, o ERP cria a sugestão de compra ou de produção. A peça com defeito fica em local que não conta no disponível |
+| **GA14** | O produto ou a peça que vai ao cliente entra no **painel da expedição** e na rota; o que ele devolve entra na **coleta** |
+| **GA15** | **Fornecedor que paga a parte dele:** o valor vira ativo separado, só quando é praticamente certo, e nunca maior que a provisão (CPC 25, itens 53 a 58) |
+| **GA16** | **Imposto de renda:** a provisão é somada ao lucro, e o gasto real é excluído quando acontece (Lei 9.249, art. 13, I; Cosit 169/2025). O ERP lança na Parte B sozinho |
+| **GS1** | **Garantia estendida de seguradora:** a loja é representante da seguradora e precisa de contrato com ela (Resolução CNSP 431, art. 18). O conserto é da seguradora: não há provisão nossa |
+| **GS2** | O prêmio recebido **não é receita**. Fica a repassar. A receita é a comissão |
+| **GS3** | O cliente aceita à parte, e o ERP não deixa a compra depender do seguro. Preço do produto e do seguro saem separados (arts. 13 e 17) |
+| **GS4** | O repasse vira título a pagar, com a data do contrato. O ERP avisa quando passa |
+| **GS5** | Cancelou: devolve ao cliente e estorna a comissão, conforme o contrato |

@@ -7,6 +7,14 @@
 quantidade garantida apurada após o período), aditivos com dupla
 aprovação e apuração periódica gerando título a pagar/receber*
 
+*Revisão 13 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): sem entidade nova. Número do contrato por filial.*
+
+*Revisão 12 --- consolidação da revisão 110 do dicionário (documento 393; D-N1006 a D-N1008): nenhuma entidade nova e **12 campos novos**: retenção de garantia no contrato; obra, retenção, adiantamento, desconto e valor a faturar na medição; quantidade contratada, acumulada e preço no item.*
+
+*Revisão 11 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Nenhuma entidade nem campo novo. A lista completa está no anexo, seção 11.*
+
+*Revisão 10 --- consolidação da revisão 84 do dicionário (documento 324; D-N888 a D-N890): **nenhuma entidade nem campo novo**. Entra a **regra PC1** do contrato (anexo, seção 10): o contrato **vigente** do cliente **aparece no Portal do Cliente** por decisão **deste módulo**.*
+
 *Revisão 9 --- consolidação da revisão 42 do dicionário (documentos 210 (dedução de material na base das retenções, IN RFB 2.110 e 1.234) e 207 (alíquota de IPI de 31/12/2025 das posições 8702 a 8704), com as respostas de Alberto de 11/11/2026): 1 entidades novas (anexo, seção 9); 1 entidades existentes alteradas; Cad_Gestao_Contrato com 2 campos novos (Preve_Fornecimento_Material e Planilha_Material_Integra_Contrato; documento 210).*
 
 *Revisão 8 --- consolidação da revisão 31 do dicionário (documentos 150, 157, 170 e 173, com as respostas de Alberto de 04/11/2026): 1 entidades existentes alteradas; Data_Exigibilidade em Mov_Gestao_Contrato_Apuracao, para o fato gerador da execução continuada (documento 157, Q157-1).*
@@ -169,10 +177,13 @@ aditivo mais recente aplicável até a data de referência.
 registradas por Cad_Gestao_Contrato_Aditivo (seção 3), nunca editando
 estes campos diretamente.*
 
+*Único: (ID_Empresa, Numero).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Contrato** | *identificador* | --- |
 | **ID_Empresa** | *referência (Cad_Empresa, Fase 0)* | A empresa do grupo Mlegate parte do contrato. |
+| **Numero** | *código (20)* | Revisão 117 (documento 421): o número que a pessoa vê, sem buraco e por filial. Sai de `Cad_Numerador`. O identificador do banco é um só para todas as empresas e não serve para isso (NR1). |
 | **ID_Participante** | *referência (Cad_Participante, Fase 0)* | O cliente OU o fornecedor do contrato --- mesmo cadastro único de participante usado em todo o dicionário. O papel (cliente ou fornecedor) é dado pela classe já existente do participante (Cad_Participante_Classe.Classe=cliente/fornecedor, Fase 0), nunca por um campo de papel próprio nesta entidade. |
 | **Objeto** | *texto* | Descrição do objeto contratual --- texto livre. |
 | **Data_Inicio** | *data* | --- |
@@ -181,7 +192,7 @@ estes campos diretamente.*
 | **Valor_Fixo** | *número, opcional* | Preenchido quando Modelo_Valor=fixo ou fixo_mais_variavel --- o valor fixo cobrado a cada período. |
 | **Formula_Variavel** | *texto livre, opcional* | Preenchido quando Modelo_Valor=fixo_mais_variavel --- reaproveita o MESMO motor de fórmula livre já usado em Cad_Rh_Verba.Formula (Fase 5 --- Folha & RH, seção 5), em vez de um motor de cálculo próprio deste módulo. Para contrato por hora corrida, a fórmula referencia Mov_Apontamento_Tempo.Horas_Efetivas (Produção, Fase 1, seção 4), somando os apontamentos cujo ID_Contrato aponta para este contrato no período apurado. |
 | **Quantidade_Garantida** | *número, opcional* | Preenchida junto com Valor_Unitario quando Modelo_Valor=quantidade_garantida --- o mínimo de quantidade garantido por período, cobrado mesmo que o uso real fique abaixo dele. |
-| **Valor_Unitario** | *número, opcional* | Preenchido junto com Quantidade_Garantida quando Modelo_Valor=quantidade_garantida --- o valor unitário aplicado tanto ao mínimo garantido quanto à diferença apurada acima dele. |
+| **Valor_Unitario** | *número (21,10), opcional* | Preenchido junto com Quantidade_Garantida quando Modelo_Valor=quantidade_garantida --- o valor unitário aplicado tanto ao mínimo garantido quanto à diferença apurada acima dele. Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **ID_Serie_Cotacao_Reajuste** | *referência (Cad_Serie_Cotacao, Fase 0 seção 15, opcional)* | O índice financeiro de reajuste do contrato, sempre com Cad_Serie_Cotacao.Tipo=indice_financeiro --- reaproveita a série de índices/cotações da Fase 0 em vez de um cadastro de índice próprio deste módulo. Vazio para contrato sem cláusula de reajuste. |
 | **Periodicidade_Reajuste** | *enumeração {mensal, anual}, opcional* | Preenchida junto com ID_Serie_Cotacao_Reajuste --- a periodicidade em que o reajuste pelo índice é aplicado. Enumeração fechada dentro da própria entidade, não domínio aberto: conjunto pequeno e estável, mesmo critério já usado para outras enumerações estruturais deste dicionário (ex.: Periodicidade_Taxa, Contas a Pagar/Receber). |
 | **Status** | *enumeração {rascunho, em_aprovacao, vigente, suspenso, encerrado, cancelado}* | Estrutural --- armazenado, e não puramente derivado de Data_Fim, porque um contrato pode ser encerrado ou cancelado antes do prazo (rescisão, distrato), o que Data_Fim sozinha não capturaria. Harmonizado nesta Revisão 3 com o enum que existia em Compras (Cad_Contrato_Fornecimento, agora aposentado): \"em_aprovacao\" enquanto a instância de ID_Instancia_Aprovacao (abaixo) está pendente; \"suspenso\" cobre paralisação temporária do contrato sem encerrá-lo. |
@@ -198,6 +209,9 @@ estes campos diretamente.*
 | **Clausula_Arbitral** | *booleano* | Adicionado na revisão 7 (Bloco 3). |
 | **Preve_Fornecimento_Material** | *booleano* | Revisão 42 (documento 210, seção 5.3; D-N561): O contrato prevê que a contratada fornece material, equipamento ou gênero alimentício (IN 2.110, arts. 116 a 119; IN 1.234, art. 2º, § 7º, I). Vale mesmo sem a lista de `Cad_Gestao_Contrato_Material` (art. 117: previsão sem valor). Padrão falso. |
 | **Planilha_Material_Integra_Contrato** | *booleano* | Revisão 42 (documento 210, seção 5.3; D-N561): O contrato diz, em cláusula expressa, que a planilha de materiais o integra (IN 2.110, art. 116, § 3º). Padrão falso. |
+| **Percentual_Retencao_Garantia** | *número, opcional* | Revisão 110 (documento 393): quanto se segura de cada medição. Vazio: não há. |
+| **Evento_Devolucao_Retencao** | *enumeração {recebimento_provisorio, recebimento_definitivo, prazo_apos_conclusao}, opcional* | Revisão 110 (documento 393): quando se devolve. |
+| **Prazo_Devolucao_Retencao_Dias** | *número, opcional* | Revisão 110 (documento 393). |
 
 *Revisão 42 --- campos novos: Preve_Fornecimento_Material, Planilha_Material_Integra_Contrato.*
 
@@ -380,18 +394,19 @@ como \"não\".*
                                                       --- mesmo papel do campo equivalente do
                                                       cabeçalho, aplicado a este item.
 
-  **Valor_Unitario**         *número, opcional*       Preenchido junto com
-                                                      Quantidade_Garantida quando
+  **Valor_Unitario**         *número (21,10),         Preenchido junto com
+                             opcional*                Quantidade_Garantida quando
                                                       Modelo_Valor=quantidade_garantida.
+                                                      Revisão 88 (F10): 10 decimais, como na
+                                                      NF-e.
 
   **Vigencia_Inicio**        *data*                   Início da vigência desta linha de valor
                                                       do item. Renomeado na revisão 6 (antes
                                                       Data_Vigencia_Inicio).
 
-  **Vigencia_Fim**           *data*                   Preenchida quando esta linha de vigência
-                                                      do item é encerrada por uma nova ---
-                                                      vazio enquanto a linha é a vigente.
-                                                      Renomeado na revisão 6 (antes
+  **Vigencia_Fim**           *data*                   Recebe a data real quando esta linha de
+                                                      vigência do item é encerrada por uma
+                                                      nova. Renomeado na revisão 6 (antes
                                                       Data_Vigencia_Fim). Sempre preenchida:
                                                       31/12/9999 quando o fim é indefinido
                                                       (versão vigente) --- convenção da Fase
@@ -471,9 +486,11 @@ Data_Aditivo, nunca sobrescrita.*
                                                               mínimo garantido
                                                               (Modelo_Valor=quantidade_garantida).
 
-  **Novo_Valor_Unitario**         *número, opcional*          Preenchido quando o aditivo altera o
+  **Novo_Valor_Unitario**         *número (21,10), opcional*  Preenchido quando o aditivo altera o
                                                               valor unitário
                                                               (Modelo_Valor=quantidade_garantida).
+                                                              Revisão 88 (F10): 10 decimais, como na
+                                                              NF-e.
 
   **ID_Instancia_Aprovacao**      *referência                 A régua de aprovação INTERNA (alçada da
                                   (Mov_Aprovacao_Instancia,   Mlegate) do aditivo --- reaproveita o
@@ -698,73 +715,31 @@ contrato --- substitui Mov_Obra_Medicao, que existia em Cad_Obra (Fase
 e ID_Titulo são preenchidos e atualizados ao longo do fluxo de validação
 e faturamento da medição.*
 
-  ------------------------------ ---------------------------------- ----------------------------------------
-  **Campo**                      **Tipo lógico**                    **Descrição / regra**
-
-  **ID_Medicao**                 *identificador*                    ---
-
-  **ID_Medicao_Versao**          *identificador da versão*          Chave primária da versão (tabela física
-                                                                    Mov_Gestao_Contrato_Medicao_Versao).
-                                                                    ID_Medicao é a identidade, única e
-                                                                    referenciada pelas outras tabelas; cada
-                                                                    versão guarda a sua janela de vigência
-                                                                    --- Fase 0, seção 2.
-
-  **ID_Contrato**                *referência (Cad_Gestao_Contrato)* ---
-
-  **ID_Entregavel**              *referência                        O vínculo que faz uma parcela mensal só
-                                 (Mov_Gestao_Contrato_Entregavel,   ser liberada depois que o entregável
-                                 seção 5.2), opcional*              referenciado está com Status=aceito ---
-                                                                    confirmado por Alberto: \"pode ter
-                                                                    contratos que pago mensalmente só um
-                                                                    grupo de parcelas que seriam pagas
-                                                                    depois de um entregável\". Vazio para
-                                                                    medição puramente periódica, sem
-                                                                    entregável associado.
-
-  **Numero_Medicao**             *número*                           Sequencial por contrato.
-
-  **Data_Medicao**               *data*                             ---
-
-  **Periodo_Inicio**             *data*                             ---
-
-  **Periodo_Fim**                *data*                             ---
-
-  **Percentual_Avanco_Fisico**   *número, opcional*                 ---
-
-  **Valor_Medido**               *número*                           ---
-
-  **Status**                     *enumeração {em_elaboracao,        em_validacao cobre tanto o envio ao
-                                 em_validacao, aprovada, rejeitada, cliente para validação, quando
-                                 faturada}*                         Contratado, quanto a conferência interna
-                                                                    da Mlegate, quando Contratante --- sem
-                                                                    duas palavras diferentes para a mesma
-                                                                    etapa do fluxo.
-
-  **Data_Validacao**             *data, opcional*                   ---
-
-  **ID_Nota_Fiscal_Saida**       *referência                        Quando Contratado, a nota emitida pela
-                                 (Mov_Nota_Fiscal_Saida, CRM &      Mlegate a partir desta medição.
-                                 Vendas --- Fase 1), opcional*      
-
-  **ID_Nota_Fiscal_Entrada**     *referência                        Quando Contratante, a nota do fornecedor
-                                 (Mov_Nota_Fiscal_Entrada, Compras  referente a esta medição.
-                                 --- Fase 1), opcional*             
-
-  **ID_Titulo**                  *referência (Mov_Titulo, Contas a  ---
-                                 Pagar/Receber --- Fase 2),         
-                                 opcional*                          
-
-  **Vigencia_Inicio**            *data*                             Primeiro dia em que esta versão vale.
-
-  **Vigencia_Fim**               *data*                             Último dia em que esta versão vale
-                                                                    (inclusive). Sempre preenchida:
-                                                                    31/12/9999 quando o fim é indefinido
-                                                                    (versão vigente) --- convenção da Fase
-                                                                    0, seção 2.
-
-  **Motivo_Vigencia**            *texto, opcional*                  Por que esta versão foi criada.
-  ------------------------------ ---------------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Medicao** | *identificador* | --- |
+| **ID_Medicao_Versao** | *identificador da versão* | Chave primária da versão (tabela física Mov_Gestao_Contrato_Medicao_Versao). ID_Medicao é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
+| **ID_Contrato** | *referência (Cad_Gestao_Contrato)* | --- |
+| **ID_Entregavel** | *referência (Mov_Gestao_Contrato_Entregavel, seção 5.2), opcional* | O vínculo que faz uma parcela mensal só ser liberada depois que o entregável referenciado está com Status=aceito --- confirmado por Alberto: \"pode ter contratos que pago mensalmente só um grupo de parcelas que seriam pagas depois de um entregável\". Vazio para medição puramente periódica, sem entregável associado. |
+| **Numero_Medicao** | *número* | Sequencial por contrato. |
+| **Data_Medicao** | *data* | --- |
+| **Periodo_Inicio** | *data* | --- |
+| **Periodo_Fim** | *data* | --- |
+| **Percentual_Avanco_Fisico** | *número, opcional* | --- |
+| **Valor_Medido** | *número* | --- |
+| **ID_Obra** | *referência (Cad_Obra), opcional* | Revisão 110 (documento 393). |
+| **Valor_Retencao_Garantia** | *número, opcional* | Revisão 110 (documento 393): Vira título próprio, com vencimento na devolução. |
+| **Valor_Adiantamento_Abatido** | *número, opcional* | Revisão 110 (documento 393). |
+| **Valor_Desconto** | *número, opcional* | Revisão 110 (documento 393): Material fornecido ou multa. |
+| **Valor_A_Faturar** | *número, opcional* | Revisão 110 (documento 393): O medido menos o adiantamento e o desconto. A retenção de garantia não muda a nota. |
+| **Status** | *enumeração {em_elaboracao, em_validacao, aprovada, rejeitada, faturada}* | em_validacao cobre tanto o envio ao cliente para validação, quando Contratado, quanto a conferência interna da Mlegate, quando Contratante --- sem duas palavras diferentes para a mesma etapa do fluxo. |
+| **Data_Validacao** | *data, opcional* | --- |
+| **ID_Nota_Fiscal_Saida** | *referência (Mov_Nota_Fiscal_Saida, CRM & Vendas --- Fase 1), opcional* | Quando Contratado, a nota emitida pela Mlegate a partir desta medição. |
+| **ID_Nota_Fiscal_Entrada** | *referência (Mov_Nota_Fiscal_Entrada, Compras --- Fase 1), opcional* | Quando Contratante, a nota do fornecedor referente a esta medição. |
+| **ID_Titulo** | *referência (Mov_Titulo, Contas a Pagar/Receber --- Fase 2), opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
 
 Mov_Gestao_Contrato_Medicao_Item
 
@@ -776,23 +751,17 @@ aposentada).
 correção gera uma nova medição (e novos itens), nunca uma edição direta
 dos itens já registrados.*
 
-  ----------------------- -------------------------------- ----------------------------------------
-  **Campo**               **Tipo lógico**                  **Descrição / regra**
-
-  **ID_Item_Medicao**     *identificador*                  ---
-
-  **ID_Medicao**          *referência                      ---
-                          (Mov_Gestao_Contrato_Medicao)*   
-
-  **ID_Item**             *referência                      Preenchido quando o item medido
-                          (Cad_Gestao_Contrato_Item, seção corresponde a um item já cadastrado do
-                          2), opcional*                    contrato.
-
-  **Descricao_Item**      *texto, opcional*                Descrição livre, quando não há
-                                                           Cad_Gestao_Contrato_Item correspondente.
-
-  **Quantidade_Medida**   *número*                         ---
-  ----------------------- -------------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Item_Medicao** | *identificador* | --- |
+| **ID_Medicao** | *referência (Mov_Gestao_Contrato_Medicao)* | --- |
+| **ID_Item** | *referência (Cad_Gestao_Contrato_Item, seção 2), opcional* | Preenchido quando o item medido corresponde a um item já cadastrado do contrato. |
+| **Descricao_Item** | *texto, opcional* | Descrição livre, quando não há Cad_Gestao_Contrato_Item correspondente. |
+| **Quantidade_Medida** | *número* | --- |
+| **Quantidade_Contratada** | *número, opcional* | Revisão 110 (documento 393): Cópia do contrato com os aditivos. |
+| **Quantidade_Acumulada** | *número, opcional* | Revisão 110 (documento 393): Com esta medição. Acima da contratada, pede aditivo. |
+| **Valor_Unitario** | *número (21,10), opcional* | Revisão 110 (documento 393). |
+| **Valor_Item** | *número, opcional* | Revisão 110 (documento 393). |
 
 *Comportamento de aplicação --- fechamento de período
 (bloco=gestao_contratos), NOVO na Revisão 5: pelo mesmo motor
@@ -1252,3 +1221,31 @@ Revisão 42 (documento 210, seção 5.2; D-N561: Q210-1 a Q210-12): O que o cont
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando o fim é indefinido (versão vigente) --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+10\. Anexo --- Documento 324: a regra de Gestão de Contratos para o que o cliente vê no portal (revisão 84)
+
+Revisão 84 do dicionário (consolidação de 18/12/2026, depois das D-N888 e D-N889). **Nenhuma entidade e nenhum campo novo.** O documento 324 leu o **Open Finance**, a **Celcoin como agregador** (R114) e o **Portal do Cliente** pelo princípio da D-N878 (**a regra fica no emissor e nunca no mensageiro**). **Celcoin e Open Finance:** nada sai do canal (os nove itens da R114 são do canal; a devolução já está na BE5 e o saldo da conta BaaS, na CX10). **Portal:** duas regras de emissor estavam escritas **dentro do portal** (PC1 e PC2).
+
+10.1. Regra (PC1)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **PC1** | Dono de cada documento (CRM & Vendas, Gestão de Contratos; o portal para o anexo do chamado) | **Quais documentos o cliente vê é decisão do módulo dono**, escrita na própria seção dele (hoje: XML e PDF da nota de saída, o contrato vigente e o anexo do próprio chamado). **O que não estiver escrito não aparece.** Documento de classe com `ID_Categoria_Sensivel` **nunca** aparece. O portal só **filtra pelo cliente logado**, sem lista própria | Seção 6 do arquivo 13, `Cad_Documento_Classe` |
+
+**Aparece no portal, por decisão deste módulo:** o **contrato vigente** do cliente (`Entidade_Relacionada_Tipo` = `Cad_Gestao_Contrato`, quando aplicável). **Não achei** esta regra escrita neste módulo antes da revisão: estava na seção 6 do arquivo 13. **Risco que o desenho assume:** **se este módulo escrever errado o que aparece, o cliente vê**.
+
+*Revisão 84 --- regra nova PC1 (sem entidade e sem campo).*
+
+
+11\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+11.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Gestao_Contrato_Item.Vigencia_Fim` | texto: não fica vazia (F13) |
+| `Cad_Gestao_Contrato_Item.Valor_Unitario`, `Cad_Gestao_Contrato_Aditivo.Novo_Valor_Unitario`, `Cad_Gestao_Contrato.Valor_Unitario` | tamanho **21,10** (F10) |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).

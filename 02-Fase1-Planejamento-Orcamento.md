@@ -5,6 +5,10 @@
 *Ciclo orçamentário, orçamento por conta e dimensão, e o gatilho de
 desvio já previsto na régua de aprovação do Fase 0*
 
+*Revisão 10 --- consolidação da revisão 120 do dicionário (documento 427; D-N1065 e D-N1066): sem entidade nova. A requisição aprovada reserva o orçamento (RQ16).*
+
+*Revisão 9 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): sem entidade nova. A contratação de pessoal passa a consumir o orçamento (regras AD1 a AD3). Únicos declarados onde faltavam.*
+
 *Revisão 8 --- ajuste de texto pelo Bloco 3 (Fase 0, revisão 45):
 referência a Cad_Regua_Aprovador_Escopo trocada por Cad_Usuario_Escopo
 (Fase 0, seção 13), que a substitui.*
@@ -125,6 +129,8 @@ fiscal/regulatório.
 *Vigência: não --- cada exercício é o registro de um ciclo específico já
 definido; um novo ciclo é um novo registro, não uma edição deste.*
 
+*Único: (ID_Empresa, Rotulo).*
+
   ------------------ ----------------- ----------------------------------------
   **Campo**          **Tipo lógico**   **Descrição / regra**
 
@@ -133,7 +139,7 @@ definido; um novo ciclo é um novo registro, não uma edição deste.*
   **ID_Empresa**     *referência       ---
                      (Cad_Empresa)*    
 
-  **Rotulo**         *texto*           Ex.: \"Exercício 2025/2026\", \"Safra
+  **Rotulo**         *texto (100)*     Ex.: \"Exercício 2025/2026\", \"Safra
                                        2025/2026\".
 
   **Data_Inicio**    *data*            ---
@@ -355,6 +361,8 @@ valor muda de mês para mês.
 *Vigência: não --- mesmo raciocínio do cabeçalho: pertence a uma versão
 imutável do orçamento.*
 
+*Único: (ID_Item, ID_Periodo_Referencia).*
+
   --------------------------- --------------------------- ----------------------------------------
   **Campo**                   **Tipo lógico**             **Descrição / regra**
 
@@ -458,6 +466,8 @@ competência, uma projeção de fluxo de caixa.
 *Vigência: não --- mesmo raciocínio dos demais itens: pertence a uma
 versão imutável do orçamento.*
 
+*Único: (ID_Item, ID_Periodo_Referencia).*
+
   --------------------------- --------------------------- ----------------------------------------
   **Campo**                   **Tipo lógico**             **Descrição / regra**
 
@@ -524,7 +534,9 @@ não uma nova vigência.*
                                                             aqui.
 
   **Origem_Tipo**               *texto*                     O tipo da transação de origem.
-                                                            Desmembrado na revisão 7.
+                                                            Desmembrado na revisão 7. Revisão 117
+                                                            (documento 421): `admissao` é a
+                                                            contratação (AD1).
 
   **ID_Origem**                 *referência genérica*       A transação de origem (ex.: item de
                                                             pedido de compra, fora do escopo deste
@@ -764,3 +776,13 @@ Nenhum outro ponto pendente neste módulo no momento.
 (revisão 41). Próximos passos combinados com Alberto: Bloco 2 (fiscal) e
 Bloco 3 (folha e jurídico), cada um com desenho próprio para aprovação
 antes de consolidar.*
+
+9\. Anexo --- Documento 421: a contratação e o orçamento (revisão 117)
+
+| **Nº** | **Regra** |
+|---|---|
+| **AD1** | **A contratação efetivada cria o compromisso** dos meses que faltam no exercício: salário, encargos, benefícios, férias e 13º, na conta e no centro de custo do cargo. Um compromisso por mês, com `Origem_Tipo` = `admissao` e `ID_Origem` = o vínculo. A quantidade comprometida é 1 vaga. (Q307-1) |
+| **AD2** | A folha fechada do mês baixa o compromisso daquele mês pelo valor real. Aumento, mudança de cargo ou de centro de custo refaz os meses seguintes. O desligamento cancela os que sobraram |
+| **AD3** | Contratação sem saldo no orçamento segue a régua de aprovação (`desvio_orcamento`), como qualquer compra |
+
+*Revisão 120 (documento 427; RQ16): `Mov_Compromisso_Orcamentario.Origem_Tipo` aceita `requisicao_compra_item`. A requisição aprovada abre o compromisso pelo estimado. Cada pedido que a atende baixa a parte dele e abre o seu, pelo valor do pedido.*

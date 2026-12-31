@@ -4,6 +4,22 @@
 
 *Conta bancária, extrato, conciliação, remessa/retorno bancário (CNAB, API, Open Finance), painel de gestão de caixa, aging, devedores duvidosos e régua de cobrança*
 
+*Revisão 27 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): sem entidade nova. Únicos declarados onde faltavam.*
+
+*Revisão 26 --- consolidação da revisão 91 do dicionário (documento 339, Q339-5): no óbito, um item de pagamento para cada recebedor. Só texto.*
+
+*Revisão 25 --- consolidação da revisão 89 do dicionário (documento 334; D-N909 a D-N911): **4 entidades com vigência ganham chave e trava de período**. A lista está no anexo, seção 23.*
+
+*Revisão 24 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Nenhuma entidade nem campo novo. A lista completa está no anexo, seção 22.*
+
+*Revisão 23 --- consolidação da revisão 87 do dicionário (documento 330; D-N899 a D-N901): **nenhuma entidade nova** e **1 campo novo** (`Mov_Pgto_Loja_Estorno.Valor_Taxa_Devolvida`); **1 valor de enumeração** (`contestada` em `Mov_Pgto_Loja_Cobranca.Situacao`). Entram **PE5, PE9** e a parte da Tesouraria de PE8 e PE10 (anexo, seção 21).*
+
+*Revisão 22 --- consolidação da revisão 84 do dicionário (documento 324; D-N888 a D-N890): **nenhuma entidade nem campo novo**. Texto novo em `Mov_Remessa_Bancaria_Item.Status_Autorizacao_Api`: o consentimento fica como veio do banco, e **o que acontece com o título é regra do Contas a Pagar e da Cobrança** (OF1, arquivo 08, anexo 21).*
+
+*Revisão 21 --- consolidação da revisão 83 do dicionário (documento 322; D-N885 a D-N887): **nenhuma entidade nem campo novo**. Entra a **regra PE4** da Tesouraria e do Contas a Pagar (anexo, seção 20): conferir o repasse, reconhecer a comissão só no crédito, titularidade por vigência e título a pagar ao cliente. As **PE1 a PE3** estão nos arquivos 05 e 08. A **seção 17** (motor de pagamento de loja) fica só com o que é do canal; cada regra PL tem a nota do lado do emissor.*
+
+*Revisão 20 --- consolidação da revisão 82 do dicionário (documento 320; D-N882 e D-N883): **nenhuma entidade nem campo novo**. Entram as **regras BE3, BE4 e BE6** da **Cobrança** (anexo, seção 19): cobrar Pix Automático só com a autorização aprovada, boleto de proposta com consentimento, protesto só por decisão da régua, e o **envio do boleto por pedido** aos motores de e-mail e de WhatsApp. O **motor de envio bancário** fica só com o que o banco exige (janelas do Banco Central, formatos, tradução de código).*
+
 *Revisão 19 --- consolidação da revisão 80 do dicionário (documento 314; D-N863, «consolidar» de 10/12/2026, com a leitura do manual CNAB 400 de retorno e da API Pagamentos em Lote do Banco do Brasil, documento 313; **nenhuma entidade nova e 7 campos novos**): `Mov_Remessa_Bancaria_Item_Tributo` (+4 campos, `Valor_Desconto_Tributo`, `Valor_Outras_Deducoes_Tributo`, `Valor_Outros_Acrescimos_Tributo` e `Codigo_Identificador_Tributo`, e o valor `gru` em `Tipo_Tributo`), `Mov_Remessa_Bancaria` (+2, `Forma_Debito_Lote` e `Aceita_Tarifa_Float`) e `Mov_Remessa_Bancaria_Item` (+1, `Numero_Documento_Debito`). Os mapas de ocorrências do Santander, do Itaú, do Bradesco e do Banco do Brasil (400) vão na **Carga**, não no dicionário.*
 
 *Revisão 18 --- consolidação da revisão 79 do dicionário (documento 302 e D-N844 e D-N847: gestão de caixa, motor nº 37, aprovado em 09/12/2026): **4 entidades novas** (anexo, seção 18: `Cad_Conta_Aplicacao_Condicao`, `Mov_Caixa_Movimento_Proprio`, `Cad_Caixa_Previsao_Avulsa` e `Mov_Caixa_Projecao_Retrato`, 54 campos), **1 campo novo** em `Cad_Conta_Bancaria` (`Eh_Saldo_Restrito`) e **1 valor de enumeração** em `Mov_Conciliacao_Bancaria.Origem_Tipo` (`mov_caixa_movimento_proprio`). A projeção do caixa é **consulta, nunca dado guardado**; só o retrato diário é gravado, para medir a precisão (CX1 a CX13). **Três valores de enumeração do lote contábil e 17 parâmetros** estão no arquivo 01, anexo 51.*
@@ -270,7 +286,7 @@ Cada título incluído no envio — de cobrança ou de pagamento, conforme Mov_R
 | **Valor_INSS_Retido** | *número, opcional* | Adicionado nesta revisão (3) — só quando Tipo=pagamento — Segmento C. |
 | **Valor_IOF_Pagamento** | *número, opcional* | Adicionado nesta revisão (3) — só quando Tipo=pagamento — Segmento C. O lançamento contábil da retenção em si fica como gancho para a futura Contabilidade & Fiscal, mesmo padrão já usado para PECLD/devedores duvidosos (seção 8). |
 | **ID_Autorizacao_Api** | *texto, opcional* | Adicionado nesta revisão (3) — só quando Canal_Transmissao=open_finance: o identificador de consentimento devolvido pela API, tanto para Tipo=pagamento (a Mlegate autoriza, no próprio banco, uma iniciação de pagamento ao fornecedor) quanto para Tipo=cobranca (o cliente autoriza, no banco dele, um pagamento direto à Mlegate — fluxo "Pay by Bank") — o campo Tipo já indica de qual dos dois fluxos se trata, não precisa de um campo de fluxo separado. |
-| **Status_Autorizacao_Api** | *enumeração {aguardando_autorizacao, autorizado, recusado}, opcional* | Adicionado nesta revisão (3) — só quando Canal_Transmissao=open_finance: o estado do consentimento, do lado do banco/pagador — armazenado como veio, porque é um estado externo, não derivado de eventos internos (diferente da filosofia geral de "status nunca armazenado" deste dicionário). |
+| **Status_Autorizacao_Api** | *enumeração {aguardando_autorizacao, autorizado, recusado}, opcional* | Adicionado nesta revisão (3) — só quando Canal_Transmissao=open_finance: o estado do consentimento, do lado do banco/pagador — armazenado como veio, porque é um estado externo, não derivado de eventos internos (diferente da filosofia geral de "status nunca armazenado" deste dicionário). **Revisão 84 (documento 324; D-N889: Q324-3):** `aguardando_autorizacao`, `recusado` ou consentimento vencido **não contam como pago**: o título **continua aberto** e abre tratamento decidido por pessoa (**OF1**, arquivo 08, anexo 21); o canal só guarda o estado. |
 | **Status_Item** | *enumeração {incluido, enviado, confirmado, rejeitado, pago, devolvido, cancelado}* | Revisão 56 (documento 250; D-N639 a D-N658): {incluido, enviado, confirmado, rejeitado, pago, devolvido, cancelado} |
 | **ID_Codigo_Movimento_Remessa** | *referência (Cad_Classe_Sistema, domínio = tipo_movimento_remessa_bancaria), opcional* | Revisão 56 (documento 250; D-N639 a D-N658): O comando de cobrança (`Cad_Classe_Sistema`, domínio novo `tipo_movimento_remessa_bancaria`: entrada, baixa, alteração de vencimento, protesto etc.) |
 | **Seu_Numero** | *texto, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): Número do documento no sistema do cliente (texto até 25). O banco corta no limite dele: o Itaú aceita **10** e exige o campo quando há protesto; outras fontes falam em 15 a 20. O casamento do retorno usa o nosso número e o `txid`, não este campo (R26) |
@@ -284,7 +300,7 @@ Cada título incluído no envio — de cobrança ou de pagamento, conforme Mov_R
 | **Codigo_Lancamento_Especifico_Banco** | *texto, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): Segmento 5: o código (5 dígitos) que o banco usa para **contabilizar** o pagamento; define a mensagem da primeira linha do extrato (R103) |
 | **Codigo_Mensagem_Segunda_Linha_Extrato** | *texto, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): Segmento 5: o código (5 dígitos) do histórico complementar da segunda linha do extrato |
 | **Codigo_Camara_Ted** | *texto, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): Multipag: a câmara centralizadora da TED e do DOC (018, 700 ou 888, como o banco manda); vem de regra do driver, não de digitação |
-| **Valor_Atualizado_Banco** | *número, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): O valor total que o banco **calculou na consulta antes de pagar**, já com juros, multa e descontos até a data (Santander: `totalValue`; é o `paymentValue` que a confirmação manda de volta). Fica separado do valor do título: a diferença entre os dois é o que o ERP trata antes de confirmar (R87 e R11) |
+| **Valor_Atualizado_Banco** | *número, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): O valor total que o banco **calculou na consulta antes de pagar**, já com juros, multa e descontos até a data (Santander: `totalValue`; é o `paymentValue` que a confirmação manda de volta). Fica separado do valor do título: a diferença entre os dois é o que o ERP trata antes de confirmar (R87 e R11) **Revisão 82 (documento 320):** a consulta é do driver; **comparar com o título, aplicar a tolerância (`pagamento_tolerancia_diferenca_valor`) e decidir** é do **Contas a Pagar** (BE2, arquivo 08, seção 19). |
 | **Tipo_Destino_Ted** | *enumeração {entre_clientes, para_instituicao_financeira}, opcional* | Revisão 56 (documento 250; D-N639 a D-N658): Santander, TED por API: {entre_clientes, para_instituicao_financeira}: os dois destinos do banco, `STR0008` (entre contas de clientes) e `STR0006` (para conta de instituição financeira; a mesma escolha que o CNAB faz pela finalidade). O banco exige o campo (R90) |
 | **Numero_Documento_Debito** | *código (15), opcional* | Revisão 80 (documento 313; D-N863): BB, Pagamentos em Lote: o `numeroDocumentoDebito` do lançamento, que decide como o débito aparece no extrato (`Forma_Debito_Lote` na remessa). Mesmo número em todos os itens ou nenhum: uma linha por lote; um número por item: uma linha por pagamento. |
 
@@ -348,7 +364,7 @@ Cada ocorrência informada pelo banco.
 | **Valor_Juros_Mora_Ocorrencia** | *número, opcional* | Adicionado nesta revisão (3) — os juros de mora efetivamente cobrados, quando informados. |
 | **Valor_IOF_Ocorrencia** | *número, opcional* | Adicionado nesta revisão (3) — o IOF efetivamente cobrado, quando informado. |
 | **Numero_Contrato_Cambio** | *código (40), opcional* | Revisão 25 (D-N371, documento 124, Q107-2, respondida por Alberto em 27/10/2026): só quando o retorno é de uma ordem ao exterior: o contrato de câmbio que o banco informa. Vai para Referencia_Operacao da classificação do Y520 (Q101-8a). |
-| **Taxa_Cambio_Ocorrencia** | *número, opcional (8 casas)* | Revisão 25 (D-N371, documento 124, Q107-2): a taxa efetivamente cobrada, a **do contrato**. A baixa automática a copia para Mov_Titulo_Baixa.Taxa_Cambio; o operador pode corrigi-la, com motivo. Sem a taxa (o banco não devolve), vale a Taxa_Cambio_Contrato_Previo da ordem, se houver; senão o item fica pendente na área de inconsistências até o operador digitar. |
+| **Taxa_Cambio_Ocorrencia** | *número (19,8), opcional* | Revisão 25 (D-N371, documento 124, Q107-2): a taxa efetivamente cobrada, a **do contrato**. A baixa automática a copia para Mov_Titulo_Baixa.Taxa_Cambio; o operador pode corrigi-la, com motivo. Sem a taxa (o banco não devolve), vale a Taxa_Cambio_Contrato_Previo da ordem, se houver; senão o item fica pendente na área de inconsistências até o operador digitar. Revisão 88 (documento 332; D-N907; F4): o tamanho passa a ser escrito no tipo (19 dígitos, 8 decimais). |
 | **Valor_Reais_Ocorrencia** | *número, opcional* | Revisão 25 (D-N371, documento 124, Q107-2, Q107-2a e Q107-2b): o valor **do câmbio** debitado em reais (moeda × taxa), **sem IOF e sem tarifas**. Só **confere** com o extrato: diferença de até R$ 0,04, para mais ou para menos, vai para Mov_Titulo_Baixa.Valor_Arredondamento_Com_Sinal; acima, a baixa não é confirmada. Não vira Valor_Pago_Reais, que é calculado. Se o banco devolver só o total debitado, o operador separa o câmbio na área de inconsistências. |
 | **E2eid** | *texto, opcional* | Adicionado nesta revisão (3) — só quando Canal_Transmissao=api ou open_finance: o identificador técnico da transação no SPI (Sistema de Pagamentos Instantâneos), devolvido pela API quando a cobrança é paga. |
 | **ID_Baixa_Gerada** | *referência (Mov_Titulo_Baixa, opcional)* | Preenchido quando Tipo_Ocorrencia=aceito e o código de ocorrência representa liquidação efetiva: o sistema gera automaticamente uma Mov_Titulo_Baixa (Contas a Pagar/Receber, seção 3) para o título casado, com Origem_Tipo=automatica_cnab (ver Contas a Pagar/Receber, seção 3, patch desta revisão). Vazio para rejeições e para ocorrências informativas que não liquidam nada. |
@@ -406,6 +422,8 @@ Cad_Banda_Aging
 Um degrau de faixa de dias de atraso/antecedência em relação a Data_Vencimento — configurável por empresa, com personalização individual opcional por usuário.
 
 *Vigência: sim — mudanças na configuração de bandas ao longo do tempo seguem o mesmo padrão de vigência já usado no resto do dicionário.*
+
+*Único: (ID_Empresa, ID_Usuario, Ordem, Vigencia_Inicio); (ID_Empresa, ID_Usuario, Dias_Inicio, Vigencia_Inicio).*
 
 |                             |                                      |                                                                                                                                                                                                                                                                  |
 |-----------------------------|--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -502,6 +520,8 @@ O registro de que um título cruzou um degrau da régua e a ação correspondent
 
 *Vigência: não — é o registro de um evento.*
 
+*Único: (ID_Titulo, ID_Faixa).*
+
 |                   |                                         |                                                                                                                     |
 |-------------------|-----------------------------------------|---------------------------------------------------------------------------------------------------------------------|
 | **Campo**         | **Tipo lógico**                         | **Descrição / regra**                                                                                               |
@@ -531,7 +551,7 @@ O degrau final (bloqueio_zeragem) e sua relação com o Limite de Crédito já e
 | **Mov_Conta_Contabil_Evento (rendimento, perda, tarifa)**                                                                                                                                                       | Alvo possível de conciliação bancária (seção 4) quando a linha de extrato é um rendimento/tarifa, não uma baixa de título; também alvo de reclassificação na tela de consistência (seção 6).                                                                                                                                                                           | *Contas a Pagar/Receber, seção 9*                                                                 |
 | **Mov_Lancamento / Mov_Lote_Lancamento**                                                                                                                                                                        | Saldo corrente de conta (seção 7) e conciliação de lançamento manual sem evento estruturado (seção 4).                                                                                                                                                                                                                                                                 | *Fase 0*                                                                                          |
 | **Mov_Titulo (Origem_Tipo=folha_pagamento, Natureza_Titulo_Folha) (Contas a Pagar/Receber)**                                                                                                                    | Adicionado nesta revisão (5): a remessa de pagamento (seção 5) passa a cobrir também a baixa de título gerado pela folha — líquido do colaborador, INSS, FGTS, IRRF retido, entre outros —, cada natureza podendo exigir um tipo de serviço de lote (ID_Tipo_Servico_Lote, seção 5) e uma forma de lançamento (cartao_salario, codigo_barras) diferentes.              | *Contas a Pagar/Receber, revisão 8 — construído nesta consolidação*                               |
-| **Cad_Participante_Dados_Bancarios.Tipo_Conta (conta_salario) / Cad_Vinculo_Emprego / Cad_Rh_Motivo_Desligamento (Fase 0 / Fase 5 — Folha & RH)**                                                               | Tipo_Conta_Favorecido (seção 5) diferencia conta-salário de conta corrente/poupança no item de remessa; em rescisão por óbito, o favorecido do item de pagamento é resolvido a partir de Cad_Vinculo_Emprego.ID_Participante_Beneficiario_Obito, não do colaborador falecido.                                                                                          | *Fase 0, revisão 30; Fase 5, revisão 5 — construídos nesta consolidação*                          |
+| **Cad_Participante_Dados_Bancarios.Tipo_Conta (conta_salario) / Cad_Vinculo_Emprego / Cad_Rh_Motivo_Desligamento (Fase 0 / Fase 5 — Folha & RH)**                                                               | Tipo_Conta_Favorecido (seção 5) diferencia conta-salário de conta corrente/poupança no item de remessa; em rescisão por óbito, há um item de pagamento para cada recebedor (Mov_Rh_Desligamento_Recebedor), não para o colaborador falecido (revisão 91).                                                                                          | *Fase 0, revisão 30; Fase 5, revisão 5 — construídos nesta consolidação*                          |
 | **Cad_Bloco_Fechamento / Cad_Periodo_Fechamento / Cad_Periodo_Fechamento_Filial (Bloco="tesouraria")**                                                                                                          | Adicionado nesta revisão (6): trava a baixa automática (retorno bancário, seção 6) e a baixa manual disparada a partir desta Tesouraria por Filial+competência — o mesmo bloco que trava Mov_Titulo/Mov_Titulo_Baixa em Contas a Pagar/Receber (revisão 9 daquele documento, mesma consolidação), um único bloco de fechamento estendendo-se sobre os dois documentos. | *Fase 0, seção 10, revisão 37; Contas a Pagar/Receber, revisão 9 — construído nesta consolidação* |
 
 12\. Notas e Observações Técnicas
@@ -615,7 +635,7 @@ A ordem de pagamento ao exterior (D-N371; documentos 107 e 124, Q107-1 a Q107-6 
 | **Codigo_Roteamento_Intermediario** | *código (20), opcional* | Idem. |
 | **Conta_Intermediaria** | *código (34), opcional* | A conta do favorecido (ou do banco dele) no intermediário. |
 | **Numero_Contrato_Cambio_Previo** | *código (40), opcional* | O contrato de câmbio **já fechado antes** da ordem, quando houver. Vazio quando o banco abre o contrato ao executar. |
-| **Taxa_Cambio_Contrato_Previo** | *número, opcional (8 casas)* | A taxa do contrato fechado antes (Q107-1a), obrigatória quando Numero_Contrato_Cambio_Previo está preenchido. Serve de **taxa sugerida** na baixa quando o retorno não a traz; quando o retorno traz a taxa, **vale a do retorno**. |
+| **Taxa_Cambio_Contrato_Previo** | *número (19,8), opcional* | A taxa do contrato fechado antes (Q107-1a), obrigatória quando Numero_Contrato_Cambio_Previo está preenchido. Serve de **taxa sugerida** na baixa quando o retorno não a traz; quando o retorno traz a taxa, **vale a do retorno**. Revisão 88 (documento 332; D-N907; F4): o tamanho passa a ser escrito no tipo (19 dígitos, 8 decimais). |
 
 
 
@@ -728,13 +748,15 @@ Revisão 56 (documento 250; D-N639 a D-N658): **A mensagem: o registro de tudo q
 
 *Vigência: não.*
 
+*Único: (ID_Conta_Bancaria_Canal, Chave_Idempotencia) quando Status diferente de duplicada.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Banco_Mensagem** | *identificador* | --- |
 | **ID_Conta_Bancaria_Canal** | *referência (Cad_Conta_Bancaria_Canal)* | O canal usado |
 | **Direcao** | *enumeração {envio, retorno}* | {envio, retorno} |
 | **Tipo_Mensagem** | *enumeração {remessa, retorno_arquivo, registro_titulo, simulacao_titulo, instrucao_titulo, consulta, webhook, pagamento, extrato, dda}* | {remessa, retorno_arquivo, registro_titulo, simulacao_titulo, instrucao_titulo, consulta, webhook, pagamento, extrato, dda} |
-| **Chave_Idempotencia** | *texto* | Código único por intenção (ex.: remessa + item + comando); o mesmo envio repetido não gera segunda linha efetiva. Onde o banco tem cabeçalho de idempotência (o `idempotency-key` do SISPAG do Itaú), é este valor |
+| **Chave_Idempotencia** | *texto (200)* | Código único por intenção (ex.: remessa + item + comando); o mesmo envio repetido não gera segunda linha efetiva. Onde o banco tem cabeçalho de idempotência (o `idempotency-key` do SISPAG do Itaú), é este valor Revisão 88 (documento 332; F6): o banco recusa a chave repetida no mesmo canal; o aviso repetido do banco é gravado com Status = duplicada. |
 | **Id_Correlacao_Banco** | *texto, opcional* | O identificador que o banco devolve ou exige. O Itaú exige o `x-itau-correlationID` em toda chamada e quem o gera é o ERP; o Pix usa `txid` e `E2eid` |
 | **ID_Remessa** | *referência (Mov_Remessa_Bancaria), opcional* | A remessa de origem, quando houver |
 | **ID_Retorno** | *referência (Mov_Retorno_Bancario), opcional* | O retorno gerado, quando houver |
@@ -819,7 +841,7 @@ Revisão 56 (documento 250; D-N639 a D-N658): **As carteiras de cobrança regist
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Conta_Bancaria_Carteira** | *identificador* | --- |
 | **ID_Conta_Bancaria_Carteira_Versao** | *identificador da versão* | Chave primária da versão (tabela física Cad_Conta_Bancaria_Carteira_Versao). ID_Conta_Bancaria_Carteira é a identidade, única e referenciada pelas outras tabelas; cada versão guarda a sua janela de vigência --- Fase 0, seção 2. |
-| **ID_Conta_Bancaria** | *referência (Cad_Conta_Bancaria)* | A conta no banco a que a carteira pertence (o banco vem da conta) |
+| **ID_Conta_Bancaria** | *referência (Cad_Conta_Bancaria) --- identidade* | A conta no banco a que a carteira pertence (o banco vem da conta) Revisão 88 (documento 332; D-N907; F1): passa a fazer parte da identidade. |
 | **Numero_Carteira** | *código (até 10) --- identidade* | O número da carteira como o banco o identifica, escrito pelo usuário; cada banco usa um código e o ERP não os fixa; campo de identidade |
 | **Codigo_Variacao_Carteira** | *código (até 10), opcional* | A variação da carteira, quando o banco a exige (o BB) |
 | **Codigo_Convenio** | *código (até 20), opcional* | O convênio de cobrança desta carteira, quando o banco trabalha por convênio (BB, Caixa, Bradesco e outros); vazio usa o `Convenio_Cobranca` da conta |
@@ -843,12 +865,14 @@ Revisão 56 (documento 250; D-N639 a D-N658): **DDA: o boleto emitido contra a e
 
 *Vigência: não.*
 
+*Único: (ID_Conta_Bancaria, Chave_Titulo).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Dda_Titulo** | *identificador* | --- |
 | **ID_Conta_Bancaria** | *referência (Cad_Conta_Bancaria)* | A conta cujo DDA entregou o boleto |
 | **ID_Banco_Mensagem** | *referência (Mov_Banco_Mensagem), opcional* | A mensagem de origem |
-| **Chave_Titulo** | *texto* | Banco mais o campo livre do código de barras (posições 20 a 44), como na fonte do layout DDA |
+| **Chave_Titulo** | *texto (28)* | Banco mais o campo livre do código de barras (posições 20 a 44), como na fonte do layout DDA |
 | **Codigo_Barras** | *texto, opcional* | Código de barras |
 | **ID_Participante_Beneficiario** | *referência (Cad_Participante), opcional* | O fornecedor, quando o CNPJ já está cadastrado |
 | **Documento_Beneficiario** | *texto* | CPF ou CNPJ do beneficiário |
@@ -930,6 +954,8 @@ Mov_Pix_Recorrencia_Tentativa
 Revisão 56 (documento 250; D-N639 a D-N658): **Pix Automático: cada tentativa de cobrança.** Acréscimo da versão 4 do documento 250, a partir da API completa do Pix Automático do Itaú: a cobrança traz uma **lista de tentativas**, cada uma com tipo, estado, data de liquidação e `endToEndId`. A primeira é a instrução original; a nova tentativa (até 3, em até 7 dias corridos, só com a política `PERMITE_3R_7D`) é um pedido novo sobre a mesma cobrança.
 
 *Vigência: não.*
+
+*Único: (ID_Pix_Agendamento, Numero_Tentativa).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1032,7 +1058,7 @@ Revisão 56 (documento 250; D-N639 a D-N658): **Dados de cobrança do item: prot
 | **Url_Qr_Code_Pix_Banco** | *texto, opcional* | O endereço da imagem do QR Code do Pix (Caixa: `URL_QRCODE`) |
 | **Condicao_Emissao_Boleto** | *enumeração {banco, cliente}, opcional* | Bradesco, CNAB 400 e 240: {banco, cliente}: quem emite e imprime o boleto. Emitido pelo banco, ele imprime no processo autoenvelopável e entrega pelos Correios, sem comprovante de recebimento; emitido pelo cliente, o arquivo só registra o título (R105) |
 | **ID_Carteira_Cobranca** | *referência (Cad_Conta_Bancaria_Carteira), opcional* | D-N655: a carteira registrada no banco em que o título é cobrado (`Cad_Conta_Bancaria_Carteira`, seção 4.20 do documento 250); vazio usa a carteira padrão da conta. Quem cadastrou carteiras escolhe a carteira por aqui; o `Tipo_Carteira_Titulo` segue como o campo que a Caixa pede no registro |
-| **ID_Documento_Boleto_Pdf** | *referência (Cad_Documento), opcional* | D-N655: o **PDF do boleto em A4**, no padrão do banco, guardado como documento (`Cad_Documento`). A Mlegate emite o boleto **sempre em PDF A4**, para todos os bancos, e o envia ao cliente por **e-mail ou WhatsApp**; o PDF é o que o ERP gera no padrão do banco ou o que o banco devolve (Caixa: `Url_Boleto_Banco`), e é o mesmo arquivo que o portal do cliente mostra (R123) |
+| **ID_Documento_Boleto_Pdf** | *referência (Cad_Documento), opcional* | D-N655: o **PDF do boleto em A4**, no padrão do banco, guardado como documento (`Cad_Documento`). A Mlegate emite o boleto **sempre em PDF A4**, para todos os bancos, e o envia ao cliente por **e-mail ou WhatsApp**; o PDF é o que o ERP gera no padrão do banco ou o que o banco devolve (Caixa: `Url_Boleto_Banco`), e é o mesmo arquivo que o portal do cliente mostra (R123) **Revisão 82 (documento 320; D-N883: Q320-1):** o motor bancário **só gera e guarda** o PDF; **quem pede o envio ao cliente é a Cobrança** (BE6), ao motor de e-mail (arquivo 01, anexo 52) ou ao de WhatsApp (seção 45). Isso responde a Q250-57. |
 | **Instrucao_Baixa_Automatica** | *enumeração {sem_instrucao, baixar_apos_dias, baixar_apos_365_dias, padrao_do_banco}, opcional* | {sem_instrucao, baixar_apos_dias, baixar_apos_365_dias, padrao_do_banco}: o que o banco faz com o título vencido e não pago. `baixar_apos_dias` usa `Dias_Decurso_Prazo` (Itaú: código de baixa 1 e prazo de 2 posições; Santander: `writeOffQuantityDays`); `baixar_apos_365_dias` é o código 2 do Itaú; `padrao_do_banco` é o que vale sem instrução (Itaú: **120 dias** depois do vencimento) (R108) |
 
 15.5. Certificados de confiança dos bancos (documento 250)
@@ -1110,6 +1136,10 @@ Revisão 72 do dicionário (consolidação de 07/12/2026, «consolidar» de Albe
 | **PL18 (extrato de comissão; v6, Q288-17 (b))** | A Celcoin **envia um extrato com as operações e os valores da comissão**. **Cada linha do extrato** é ligada à operação da apuração pelo `ID_Operacao_Externo` ou, **na falta dele**, pelo **tipo, data e valor da operação**. **Resultado de cada linha:** valor igual ao previsto → `creditada`; **valor diferente** → `divergente` (o valor do extrato vai para `Valor_Comissao_Creditada` e a diferença fica à vista); **valor menor que o previsto sem outra explicação** → `creditada_parcial`; **linha sem operação correspondente** → **nova linha** de apuração com `Origem_Tipo` = `relatorio_provedor` e `Origem_Valor` = `informado_pelo_provedor` (é o caso de operação de cliente de fora do ERP); **operação prevista sem linha no extrato** segue como `prevista` até o prazo do parâmetro `comissao_prazo_alerta_dias` e depois vira `sem_credito` com alerta (PL14). **Como o extrato chega** (arquivo por e-mail, portal ou API) **fica para quando houver contrato**: o desenho só exige que cada linha traga **operação, tipo e valor**. O extrato recebido é **guardado inteiro no GED** (motor nº 9) como prova da conferência. |
 | **PL10 (fiscal)** | O meio de pagamento da **nota fiscal** (grupo de pagamento da NF-e) sai da cobrança **paga**. **Leitura minha, a conferir** nos documentos 232 e 241 antes de aplicar (Q288-10). |
 
+**Nota da revisão 83 (documento 322; D-N886 e D-N887):** as regras acima **PL2, PL5, PL8, PL10, PL14, PL15, PL16 e PL17** são **do emissor**, e a parte de decisão da **PL4, PL6, PL7 e PL18** também: viraram **PE1** (Venda, arquivo 05, anexo 17), **PE2 e PE3** (Contas a Receber, arquivo 08, anexo 20) e **PE4** (anexo 20 deste arquivo). O motor **continua com PL1, PL3, PL9, PL11, PL12 e PL13** e com a parte de canal da PL4, PL6, PL7 e PL18. O texto acima descreve o que o motor **faz com a decisão do emissor**.
+
+**Nota da revisão 87 (documento 330; D-N901):** os plug-ins obrigam regras que são **do dono**: **PE5 a PE10** (anexo, seção 21, e nos arquivos 05 e 08). A PE5 abre a **exceção da cobrança de teste** da PL13; a PE7 completa a PL12; a PE6 completa a PL6.
+
 17.2. Entidades (documento 288, seção 4.3)
 
 Cad_Pgto_Loja_Canal
@@ -1135,7 +1165,7 @@ Seção 17.2. **O canal de pagamento de loja** da empresa; segue o molde de `Cad
 | **Url_Token_Autenticacao** | *texto, opcional* | Endereço de quem emite o token. |
 | **Url_Webhook_Erp** | *texto, opcional* | O endereço do aviso, **sem parâmetros** (regra do PicPay). |
 | **ID_Conta_Bancaria** | *referência (Cad_Conta_Bancaria), opcional* | A conta onde o repasse cai. |
-| **Expiracao_Minutos** | *inteiro* | A validade da cobrança; o padrão é o parâmetro `pgto_loja_expiracao_minutos` (10). |
+| **Expiracao_Minutos** | *inteiro* | A validade da cobrança; o padrão é o parâmetro `pgto_loja_expiracao_minutos` (10). **Revisão 87 (documento 330; D-N901; PE6):** é o **padrão**, definido por **Vendas** e **usado sempre na venda online**; cada produto (canal) tem o seu (o boleto precisa de padrão próprio, não os 10 minutos do Pix). Na venda com vendedor ele pode informar outra validade; o plug-in recusa o que passar do limite do provedor. |
 | **Situacao** | *enumeração {ativo, suspenso, encerrado}* | Situação do canal. |
 | **Data_Expiracao_Credencial** | *data, opcional* | Alimenta o aviso de vencimento (parâmetro do documento 285). A credencial gira sem parar a loja (PL9). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
@@ -1149,6 +1179,8 @@ Cad_Pgto_Loja_Taxa
 Seção 17.2. **Taxa e comissão por tipo de operação**, com prazo de repasse, **parâmetro e não código** (D-N752). **Os valores são do contrato de cada empresa com cada provedor** (Q288-15: não existe padrão): **o ERP não traz valor inicial**, a carga é vazia e o usuário cadastra o contrato dele, com `Situacao_Valor` `provisorio` até conferir. Na Celcoin a comissão fica numa linha de `Natureza` = `comissao_recebida`, uma por tipo de operação.
 
 *Vigência: sim.*
+
+*Único: (ID_Pgto_Loja_Canal, ID_Tipo_Operacao, Natureza, Parcelas_Maximas, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1172,6 +1204,8 @@ Cad_Comissao_Titularidade
 Seção 17.2. **De quem é a comissão**, por **regra**, **nunca fixo no código** (D-N752; Q288-17). A comissão pode ficar com a Mlegate **ou** com o cliente, e a regra diz, **para cada cliente, tipo de operação e canal**, quem fica com ela. **Precedência:** vence a regra **mais específica**: o cliente pesa mais, depois o tipo de operação, depois o canal; duas regras com a mesma combinação **não podem ter vigências que se cruzam**. **Sem nenhuma regra** vale o parâmetro `comissao_titular_padrao` (valor inicial `empresa`, provisório), que é a **regra de reserva**, não uma trava.
 
 *Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Empresa_Origem, ID_Pgto_Loja_Canal, ID_Tipo_Operacao, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1210,7 +1244,7 @@ Seção 17.2. **A apuração da comissão**, uma linha por operação que gera c
 | **Percentual_Aplicado** | *número (15,8), opcional* | O que valia na data da operação, **copiado da taxa vigente**: o histórico não muda se a tabela mudar. |
 | **Valor_Fixo_Aplicado** | *número (19,4), opcional* | O valor fixo que valia na data da operação, copiado da taxa vigente. |
 | **Valor_Comissao_Prevista** | *número (19,4)* | **Calculado**: base vezes o percentual, mais o valor fixo. |
-| **Situacao** | *enumeração {prevista, creditada, creditada_parcial, divergente, sem_credito, cancelada}* | A situação da comissão. Sem crédito até o parâmetro `comissao_prazo_alerta_dias` (60) vira `sem_credito`, com alerta. |
+| **Situacao** | *enumeração {prevista, creditada, creditada_parcial, divergente, sem_credito, cancelada}* | A situação da comissão. Sem crédito até o parâmetro `comissao_prazo_alerta_dias` (60) vira `sem_credito`, com alerta. **Revisão 83 (documento 322):** classificar a linha do extrato e lançar a comissão é da **Tesouraria** (PE4); o motor só lê o extrato do provedor. |
 | **Valor_Comissao_Creditada** | *número (19,4), opcional* | O que **entrou de fato**. |
 | **Data_Credito** | *data, opcional* | Quando entrou; **a data não tem prazo conhecido** (Q288-12). |
 | **Origem_Valor** | *enumeração {tabela_do_contrato, informado_pelo_provedor}* | Se a previsão veio da tabela cadastrada ou do próprio extrato da Celcoin. |
@@ -1219,7 +1253,7 @@ Seção 17.2. **A apuração da comissão**, uma linha por operação que gera c
 | **Credito_Cai_Em_Aplicado** | *enumeração {empresa, cliente}* | A conta em que o crédito cai (copiada da regra). |
 | **Percentual_Parte_Cliente_Aplicado** | *número (5,2), opcional* | A parte do cliente na data da operação (copiada da regra). |
 | **Valor_Parte_Cliente** | *número (19,4), opcional* | **Calculado:** a parte do cliente, sobre o valor creditado quando houver e sobre o previsto antes disso. **A parte da Mlegate é a diferença** e não é guardada. |
-| **ID_Titulo_Repasse_Cliente** | *referência (Mov_Titulo), opcional* | O **título a pagar** gerado para o cliente quando o crédito cai na conta da Mlegate (PL17); segue a régua de aprovação do Contas a pagar. |
+| **ID_Titulo_Repasse_Cliente** | *referência (Mov_Titulo), opcional* | O **título a pagar** gerado para o cliente quando o crédito cai na conta da Mlegate (PL17); segue a régua de aprovação do Contas a pagar. Revisão 83: gerar o título é do **Contas a Pagar** (PE4). |
 
 *Revisão 72 --- entidade nova: Mov_Comissao_Parceria.*
 
@@ -1234,7 +1268,7 @@ Seção 17.2. **A cobrança de loja.** Nasce de um **pedido de venda confirmado*
 | **ID_Pgto_Loja_Cobranca** | *identificador* | --- |
 | **ID_Empresa** | *referência (Cad_Empresa)* | A empresa que recebe. |
 | **ID_Pgto_Loja_Canal** | *referência (Cad_Pgto_Loja_Canal)* | O canal. |
-| **Origem_Tipo** | *enumeração {pedido_venda, titulo, outro}* | De onde nasceu a cobrança. |
+| **Origem_Tipo** | *enumeração {pedido_venda, titulo, outro}* | De onde nasceu a cobrança. **Revisão 87 (documento 330; D-N901; PE5):** `outro` é a **cobrança de teste de ativação** do canal, por ato da Tesouraria, sem pedido e sem título. |
 | **ID_Origem** | *referência genérica, opcional* | O registro de origem, conforme `Origem_Tipo`. |
 | **ID_Pedido_Venda** | *referência (Mov_Pedido_Venda), opcional* | O pedido de venda. |
 | **ID_Titulo** | *referência (Mov_Titulo), opcional* | O título. |
@@ -1243,20 +1277,20 @@ Seção 17.2. **A cobrança de loja.** Nasce de um **pedido de venda confirmado*
 | **Valor_Cobranca** | *número (19,4)* | O valor cobrado. |
 | **Chave_Idempotencia** | *texto (80) --- identidade* | **Única. É o identificador do lojista** que vai ao provedor (PicPay `merchantChargeId` ou `referenceId`, Celcoin `ClientCode`); o ERP cria a chave, já que o PicPay não documenta idempotência (PL3). |
 | **ID_Cobranca_Externo** | *texto (100), opcional* | O identificador da cobrança no provedor. |
-| **Situacao** | *enumeração {criada, aguardando_pagamento, paga, repassada, expirada, cancelada, estornada_parcial, estornada, falhou}* | `paga` = o provedor confirmou; `repassada` = o dinheiro chegou e baixa o título (PL5). Cobrança expirada não recebe pagamento; o tardio vira análise (PL6). |
+| **Situacao** | *enumeração {criada, aguardando_pagamento, paga, repassada, expirada, cancelada, estornada_parcial, estornada, falhou, contestada}* | `paga` = o provedor confirmou; `repassada` = o dinheiro chegou e baixa o título (PL5). Cobrança expirada não recebe pagamento; o tardio vira análise (PL6). **Revisão 83 (documento 322):** que `paga` **não baixa** o título e que o **repasse** baixa é regra do **Contas a Receber** (PE2, arquivo 08, anexo 20); o motor só guarda a situação. **Revisão 87 (documento 330; D-N901; PE10):** `contestada` é a **contestação do cliente** (chargeback): **não reverte a baixa sozinha**; abre análise de uma pessoa no Contas a Receber e entra nas pendências da Tesouraria. **PE5:** cobrança de canal `sandbox` ou `homologacao` nunca baixa título nem lança. |
 | **Situacao_Provedor** | *texto (60), opcional* | O texto que o provedor devolveu. |
 | **Data_Criacao** | *data/hora* | Quando a cobrança foi criada. |
-| **Data_Expiracao** | *data/hora* | Quando a cobrança expira. |
+| **Data_Expiracao** | *data/hora* | Quando a cobrança expira. **Revisão 87 (documento 330; D-N901; PE6):** informada pela Venda (venda com vendedor) ou calculada pelo **padrão** do canal (venda online, sempre). |
 | **Data_Pagamento** | *data/hora, opcional* | Quando o provedor confirmou o pagamento. |
 | **Valor_Pago** | *número (19,4), opcional* | O que o provedor informou como pago. |
-| **Valor_Taxa** | *número (19,4), opcional* | A taxa informada pelo provedor. |
+| **Valor_Taxa** | *número (19,4), opcional* | A taxa informada pelo provedor. **Revisão 87 (documento 330; D-N901; PE9):** é a taxa **que o provedor reteve**, e é a lançada; a Tesouraria compara com a da `Cad_Pgto_Loja_Taxa` vigente e a diferença vira pendência, sem bloquear a baixa. |
 | **Valor_Liquido** | *número (19,4), opcional* | O líquido informado pelo provedor. |
-| **Valor_Estornado** | *número (19,4), opcional* | O acumulado estornado (o aviso do PicPay traz `refundedAmount`); a soma dos estornos não passa do valor pago (PL7). |
+| **Valor_Estornado** | *número (19,4), opcional* | O acumulado estornado (o aviso do PicPay traz `refundedAmount`); a soma dos estornos não passa do valor pago (PL7). Revisão 83: o limite e a régua do estorno são do **Contas a Receber** (PE3); o que o provedor aceita (parcial, prazo, saldo) fica no plug-in. |
 | **Valor_Comissao** | *número (19,4), opcional* | A comissão recebida (Celcoin; Q288-12): **campo calculado** a partir de `Mov_Comissao_Parceria`. |
 | **End_To_End_Id** | *texto (60), opcional* | O código do Pix (`endToEndId`): é a **chave para conferir o repasse** no extrato do banco (PL8). |
 | **Pix_Copia_Cola** | *texto longo, opcional* | **Devolvido pelo provedor, nunca recalculado.** |
 | **Url_Pagamento** | *texto, opcional* | **Devolvida pelo provedor, nunca recalculada.** |
-| **ID_Titulo_Baixa** | *referência (Mov_Titulo_Baixa), opcional* | A baixa feita no título, **no repasse** (PL5). |
+| **ID_Titulo_Baixa** | *referência (Mov_Titulo_Baixa), opcional* | A baixa feita no título, **no repasse** (PL5). Revisão 83: quem baixa é o **Contas a Receber** (PE2). |
 | **Data_Repasse_Prevista** | *data, opcional* | A prevista, pela taxa vigente (PL8); a cobrança `paga` há mais tempo que o prazo e sem repasse entra na lista de pendências da Tesouraria. |
 | **Data_Repasse** | *data, opcional* | A real. |
 
@@ -1302,14 +1336,17 @@ Seção 17.2. **O estorno**, total ou parcial, **só depois de paga** (PL7). Pas
 | **ID_Usuario_Solicitante** | *referência (Cad_Usuario)* | Quem pediu. |
 | **Codigo_Retorno** | *texto (20), opcional* | O motivo de recusa do provedor, como prazo vencido ou limite. |
 | **ID_Titulo_Baixa_Estorno** | *referência (Mov_Titulo_Baixa), opcional* | A reversão da baixa do título, quando o estorno veio depois do repasse. |
+| **Valor_Taxa_Devolvida** | *número (19,4), opcional* | **Revisão 87 (documento 330; D-N901: Q330-4; PE8):** o que o provedor **devolveu de taxa** no estorno, informado pelo plug-in; **vazio = não devolveu ou não informa** (a Tesouraria confirma pelo extrato). O Contas a Receber reverte a despesa de taxa **só neste valor**. |
 
-*Revisão 72 --- entidade nova: Mov_Pgto_Loja_Estorno.*
+*Revisão 72 --- entidade nova: Mov_Pgto_Loja_Estorno.* *Revisão 87 --- campos novos: Valor_Taxa_Devolvida.*
 
 Cad_Pgto_Loja_Retorno
 
 Seção 17.2. **A tabela de códigos de retorno** que o provedor devolve (cartão por bandeira, Pix, devolução). **A chave é provedor, meio, código e mensagem**, porque o mesmo código repete com outra regra. **Carga provisória a partir das tabelas do provedor**, não valores digitados no código (D-N752). Cartão recusado só tenta de novo se `Permite_Nova_Tentativa` for verdadeiro (PL12).
 
 *Vigência: sim.*
+
+*Único: (ID_Provedor, Meio, Codigo, Mensagem, Vigencia_Inicio).*
 
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
@@ -1319,7 +1356,7 @@ Seção 17.2. **A tabela de códigos de retorno** que o provedor devolve (cartã
 | **Codigo** | *texto (20)* | O código que o provedor devolve. |
 | **Mensagem** | *texto (200)* | A mensagem que o provedor devolve. |
 | **Tipo** | *enumeração {aprovado, recusado, erro, devolucao}* | O que o código quer dizer. |
-| **Permite_Nova_Tentativa** | *booleano, opcional* | Se o cartão recusado com este código pode tentar de novo. |
+| **Permite_Nova_Tentativa** | *booleano, opcional* | Se o cartão recusado com este código pode tentar de novo. **Revisão 87 (documento 330; D-N901; PE7):** diz só se o provedor **permite**; **quem decide tentar de novo e quantas vezes é a Venda** (parâmetro `pgto_loja_cartao_tentativas_max`). |
 | **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
 | **Vigencia_Fim** | *data* | Último dia em que esta versão vale (inclusive). Sempre preenchida: 31/12/9999 quando aberta --- convenção da Fase 0, seção 2. |
 | **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
@@ -1456,3 +1493,85 @@ Seção 18.2. **O retrato diário da projeção** (camadas 1 e 2), para medir de
 | `Mov_Conciliacao_Bancaria.Origem_Tipo` | valor `mov_caixa_movimento_proprio` | A conciliação casa as duas linhas do extrato com o mesmo movimento |
 
 *Revisão 79 --- campo novo: `Cad_Conta_Bancaria` (+Eh_Saldo_Restrito); valores de enumeração novos: `Mov_Conciliacao_Bancaria.Origem_Tipo` (+mov_caixa_movimento_proprio).*
+
+19\. Anexo --- Documento 320: as regras da Cobrança que estavam no motor bancário (revisão 82)
+
+Revisão 82 do dicionário (consolidação de 18/12/2026, depois das D-N882 e D-N883). **Nenhuma entidade e nenhum campo novo.** O motor de envio bancário (documento 250, motor nº 35) **continua com 152 das 174 regras** (leiaute, campo, autenticação, webhook, certificado, horário e prazo **do banco**, tradução de código); as **22** que tinham decisão de negócio ou legal passam aos emissores: **BE1, BE2 e BE5** no arquivo 08 (seção 19), **BE3, BE4 e BE6** aqui e **BE7** no arquivo 11 (seção 38).
+
+19.1. Regras da Cobrança (BE3, BE4 e BE6)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **BE3** | Contas a Receber e Cobrança | **Só cobrar** Pix Automático com a autorização **aprovada**; **escolhe** a política de nova tentativa; **não insiste** por 30 dias depois de rejeição | R17, R30, R34, R79 a R82, R130 |
+| **BE4** | Cobrança | **Boleto de proposta só com consentimento** do pagador; protesto e negativação **só por decisão da régua** (o prazo de 3 dias úteis é do banco e fica no driver) | R77, R42 |
+| **BE6** | Cobrança | O boleto vai ao cliente por **pedido ao motor de e-mail ou de WhatsApp**, com a **base do envio** da Cobrança (`pedido_do_titular` ou execução do contrato; **leitura minha, base legal ao jurídico**, Fase 8). O motor bancário **só gera e guarda o PDF** | R123 |
+
+**Ficam no driver (leitura minha, a confirmar):** as janelas do Banco Central do Pix Automático (2 a 10 dias, 00h às 08h, 22h do dia anterior), o prazo de 3 dias úteis do protesto, o texto «BOLETO DE PROPOSTA» do leiaute da Caixa, o nosso número (R25) e os códigos de cheque de cada banco. **A base legal do envio do boleto (BE6) vai ao jurídico** (arquivo 21, junto com a dos e-mails do documento 317). **Risco que o desenho assume:** o motor **não barra mais** cobrança sem autorização aprovada; **se a Cobrança esquecer a regra, a cobrança sai**.
+
+*Revisão 82 --- regras novas BE3, BE4 e BE6 (sem entidade e sem campo); campos alterados (só texto): ID_Documento_Boleto_Pdf e Valor_Atualizado_Banco.*
+
+20\. Anexo --- Documento 322: as regras da Tesouraria e do Contas a Pagar para o pagamento de loja (revisão 83)
+
+Revisão 83 do dicionário (consolidação de 18/12/2026, depois das D-N885 e D-N886). **Nenhuma entidade e nenhum campo novo.** As regras PE1 a PE4 saem do desenho do motor de pagamento de loja (nº 63, documento 288, seção 4.4, regras PL1 a PL18). **Ficam no motor** PL1, PL3, PL9, PL11, PL12 e PL13 e a parte de canal da PL4, PL6, PL7 e PL18 (aviso, consulta, expiração, o que o provedor aceita no estorno, leitura do extrato).
+
+20.1. Regra (PE4)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **PE4** | Tesouraria e Contas a Pagar | **Conferir o repasse** contra o extrato e listar a cobrança paga sem repasse; **comissão** reconhecida só no crédito (caixa), titularidade por vigência, título a pagar ao cliente quando a parte é dele, extrato lido linha a linha; **incentivar o uso é decisão comercial** | PL8, PL14 a PL18 |
+
+**Não achei** esta regra escrita neste módulo antes da revisão: estava nas PL8 e PL14 a PL18 do documento 288. **Risco que o desenho assume:** o motor **não barra mais** o reconhecimento da comissão nem confere o repasse sozinho; **se a Tesouraria esquecer a regra, a comissão é lançada antes do crédito**.
+
+*Revisão 83 --- regra nova PE4 (sem entidade e sem campo); campos alterados (só texto): Situacao e ID_Titulo_Baixa e Valor_Estornado (Mov_Pgto_Loja_Cobranca), Situacao (Mov_Comissao_Parceria) e ID_Titulo_Repasse_Cliente.*
+
+21\. Anexo --- Documento 330: as regras do pagamento de loja que os plug-ins pediam ao dono (revisão 87)
+
+Revisão 87 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N899 a D-N901; documento 330). **Nenhuma entidade nova; 1 campo novo; 1 valor de enumeração novo; 1 parâmetro novo** (`pgto_loja_cartao_tentativas_max`, arquivo 01, anexo 59). O que os plug-ins fazem com o provedor **continua no canal**; o que passa a ser regra do dono:
+
+21.1. Regras (PE5 a PE10)
+
+| **Nº** | **Emissor** | **Regra** | **Vem de** |
+|---|---|---|---|
+| **PE5** | Venda, Contas a Receber e Tesouraria | **Cobrança de teste de ativação** do canal (a Carteira do PicPay, que não tem sandbox): nasce **por ato da Tesouraria** (`Origem_Tipo = outro`), com **valor mínimo**, **sem pedido e sem título**, como **exceção escrita à PE1**; o estorno dela não tem baixa a reverter, e a taxa que o provedor cobrar é despesa avulsa da Tesouraria. **Cobrança de canal em `sandbox` ou `homologacao` nunca baixa título, nunca lança taxa nem comissão e nunca alimenta o meio de pagamento da nota** | PL13, PE1 |
+| **PE6** | Venda | **Vendas define a validade da cobrança.** Na venda **com vendedor**, ele pode informar a validade ou o vencimento (`Data_Expiracao`); sem informar, vale o padrão. Na venda **online** vale **sempre o padrão** do canal (`Expiracao_Minutos`), sem intervenção. **Cada produto é um canal e tem o seu padrão** (o boleto não usa os 10 minutos do Pix). O plug-in **recusa** o que passar do limite do provedor | PL6; D-N900 |
+| **PE7** | Venda | **A Venda decide a nova tentativa de cartão**: até o teto do parâmetro `pgto_loja_cartao_tentativas_max` por cobrança, e só se o provedor permitir (PL12); esgotado o teto, ou sem permissão, **oferece outro meio** (nova cobrança). Na venda online o ERP aplica a regra sozinho | PL12 |
+| **PE8** | Contas a Receber | **Taxa no estorno:** o plug-in informa o que o provedor devolveu (`Mov_Pgto_Loja_Estorno.Valor_Taxa_Devolvida`); o Contas a Receber **reverte a despesa só nesse valor** e o resto **fica como despesa**. Quando o provedor não informa, a **Tesouraria confirma pelo extrato** | PL5, PL7 (PE2, PE3) |
+| **PE9** | Tesouraria | **Lança-se a taxa que o provedor reteve.** A Tesouraria **compara** com a taxa da `Cad_Pgto_Loja_Taxa` vigente e a **diferença vira pendência**, **sem bloquear a baixa** | PL5, PL14 (PE2, PE4) |
+| **PE10** | Contas a Receber | **A contestação (`contestada`) não reverte a baixa sozinha:** abre **análise de uma pessoa** (reabrir o título, aceitar a perda ou defender), pela régua de aprovação quando houver reversão, e entra nas **pendências da Tesouraria** | Textos do PicPay e do Asaas |
+
+A **PE6** e a **PE7** estão também no arquivo 05 (anexo 19); a **PE5**, a **PE8** e a **PE10**, no arquivo 08 (anexo 22). **Risco que o desenho assume:** o motor **não barra** o que o dono deve barrar; **se o módulo esquecer a regra, a cobrança ou o lançamento sai**.
+
+*Revisão 87 --- regras novas PE5 a PE10; campo novo: Valor_Taxa_Devolvida (Mov_Pgto_Loja_Estorno); valor de enumeração novo: Mov_Pgto_Loja_Cobranca.Situacao (+contestada); campos alterados (só texto): Expiracao_Minutos, Origem_Tipo, Data_Expiracao, Valor_Taxa e Permite_Nova_Tentativa.*
+
+
+22\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+22.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Conta_Bancaria_Carteira.ID_Conta_Bancaria` | entra na **identidade** (F1) |
+| `Mov_Retorno_Bancario_Item.Taxa_Cambio_Ocorrencia` | tamanho **19,8** (F4) |
+| `Mov_Remessa_Bancaria_Item_Exterior.Taxa_Cambio_Contrato_Previo` | tamanho **19,8** (F4) |
+| `Mov_Banco_Mensagem` | único: (ID_Conta_Bancaria_Canal, Chave_Idempotencia) quando Status diferente de duplicada |
+| `Mov_Banco_Mensagem.Chave_Idempotencia` | tamanho 200 |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).
+
+
+23\. Anexo --- Documento 334: chave das entidades com vigência (revisão 89)
+
+Revisão 89 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N909 a D-N911; documento 334).
+
+23.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Cad_Banda_Aging` | único: (ID_Empresa, ID_Usuario, Ordem, Vigencia_Inicio); (ID_Empresa, ID_Usuario, Dias_Inicio, Vigencia_Inicio) |
+| `Cad_Pgto_Loja_Taxa` | único: (ID_Pgto_Loja_Canal, ID_Tipo_Operacao, Natureza, Parcelas_Maximas, Vigencia_Inicio) |
+| `Cad_Comissao_Titularidade` | único: (ID_Empresa, ID_Empresa_Origem, ID_Pgto_Loja_Canal, ID_Tipo_Operacao, Vigencia_Inicio) |
+| `Cad_Pgto_Loja_Retorno` | único: (ID_Provedor, Meio, Codigo, Mensagem, Vigencia_Inicio) |
+
+A convenção da linha «Único» com período está no arquivo 01, seção 2.2; as regras EB1 a EB6, no anexo 61 dele.

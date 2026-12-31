@@ -5,6 +5,26 @@
 *Locais de estoque, tipos de movimento parametrizáveis, movimentação,
 posição física, custo médio (diário/mensal) e inventário*
 
+*Revisão 30 --- consolidação da revisão 120 do dicionário (documento 427; D-N1065 e D-N1066): sem entidade nova. O que falta no almoxarifado aponta para a requisição de compra.*
+
+*Revisão 29 --- consolidação da revisão 119 do dicionário (documento 425; D-N1062 e D-N1064): **13 entidades novas**: plano de inspeção, inspeção, não conformidade, concessão, ação corretiva e instrumentos. Correção: cada rejeição conta à parte no estoque. Regras QL1 a QL21.*
+
+*Revisão 28 --- consolidação da revisão 118 do dicionário (documento 423; D-N1058, D-N1060 e D-N1061): sem entidade nova. O lote guarda a origem da mercadoria e o número da ficha de importação. A alíquota de 4% entra no limite do crédito da transferência (TF4).*
+
+*Revisão 27 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): **6 entidades novas**: transferência entre filiais, com a escolha do ICMS por ano, e remessa que precisa voltar, com o prazo por Estado. Reserva e sugestão de compra para o conserto. Inventário por lote.*
+
+*Revisão 26 --- consolidação da revisão 115 do dicionário (documentos 410 a 416; D-N1035 a D-N1051): **11 entidades novas**: análise e mistura de lote, ficha do produto químico, resíduos com manifesto e produto vencido. O local diz se conta no disponível. A sugestão de compra passa a ser uma por produto **e data de necessidade** (LG7, muda a R9 do documento 251). Regras LG1 a LG9 e VC1 a VC10.*
+
+*Revisão 25 --- consolidação da revisão 103 do dicionário (documento 375; D-N979 a D-N982): **4 entidades novas**, das normas de inventário, da perda do estoque e da requisição de material. Regras **IV1 a IV7** e **AX1 a AX3**. A lista está na seção 21.*
+
+*Revisão 24 --- consolidação da revisão 94 do dicionário (documento 351, Q351-3): **1 campo novo**, `Cad_Tipo_Movimento_Estoque.Perda_Com_Estorno_Credito`: a perda registrada no estoque sugere a nota de débito 07. A regra NF2 está no arquivo 10, anexo 70.*
+
+*Revisão 23 --- consolidação da revisão 89 do dicionário (documento 334; D-N909 a D-N911): **a reclassificação passa a abrir e montar embalagem**. A lista está no anexo, seção 20.*
+
+*Revisão 22 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Nenhuma entidade nem campo novo. A lista completa está no anexo, seção 19.*
+
+*Revisão 21 --- consolidação da revisão 86 do dicionário (documento 328; D-N897): **nenhuma entidade nem campo novo**. Entram **MG1 e MG4** no `Mov_Estoque_Movimento.Origem_Tipo`: o movimento de origem `migracao` nasce **pelo caminho de criação do Estoque** e o módulo **responde por consulta o valor em estoque por conta contábil** (Fase 0, anexo 58).*
+
 *Revisão 20 --- consolidação da revisão 77 do dicionário (documento 298 e D-N828: Q298-1 a Q298-6): um valor de enumeração novo, `migracao`, em `Mov_Estoque_Movimento.Origem_Tipo` (o saldo inicial do estoque trazido do sistema anterior, na data de corte; Fase 0, anexo 48). Nenhuma entidade nova.*
 
 *Revisão 19 --- consolidação da revisão 57 do dicionário (documento 251, versão 5 (D-N640, D-N661 e D-N662: estoque proativo, com a fila de produção, aprovado por Alberto)): 2 entidades novas (anexo, seção 18); o estoque proativo: política de reposição (`Cad_Estoque_Politica_Reposicao`) e sugestão de reposição (`Mov_Estoque_Sugestao`), com o disponível sempre derivado, FEFO e FIFO por produto e compra automática só em rascunho (documento 251).*
@@ -143,53 +163,18 @@ Um local físico onde produtos ficam guardados ou em trânsito.
 *Vigência: não --- é um cadastro simples de local; o que varia no tempo
 é o saldo nele, nunca armazenado (ver seção 5).*
 
-  ------------------------------ -------------------- ----------------------------------------
-  **Campo**                      **Tipo lógico**      **Descrição / regra**
+*Único: (ID_Filial, Nome_Local).*
 
-  **ID_Local**                   *identificador*      ---
-
-  **ID_Filial**                  *referência          ---
-                                 (Cad_Filial)*        
-
-  **Nome_Local**                 *texto*              ---
-
-  **Descricao**                  *texto, opcional*    Adicionado nesta revisão: o Nome_Local
-                                                      sozinho pode não ser suficiente para
-                                                      identificar o local, ex.: um depósito
-                                                      terceirizado (\"Openbox --- Galpão 3\").
-                                                      O endereço estruturado, quando existir,
-                                                      fica em Cad_Local_Estoque_Endereco
-                                                      (abaixo) --- este campo é só um
-                                                      complemento textual livre.
-
-  **Tipo**                       *enumeração          \"transito\" cobre mercadoria em
-                                 {deposito, loja,     deslocamento entre locais/filiais.
-                                 producao, transito,  \"terceiros\" adicionado na revisão
-                                 terceiros}*          anterior, para armazenagem em local de
-                                                      um operador logístico (ex.: Openbox) ---
-                                                      nesse caso o endereço em
-                                                      Cad_Local_Estoque_Endereco normalmente é
-                                                      obrigatório. \"producao\" é mantido como
-                                                      redundância útil para consulta --- um
-                                                      local físico dentro da área fabril que
-                                                      ainda guarda material disponível, não
-                                                      confundir com o material já consumido
-                                                      dentro de uma ordem de produção, que
-                                                      fica fora do escopo deste módulo (ver
-                                                      seção 8).
-
-  **ID_Participante_Terceiro**   *referência          Adicionado nesta revisão: obrigatório na
-                                 (Cad_Participante,   prática quando Tipo=terceiros ---
-                                 opcional)*           identifica QUEM (o operador logístico)
-                                                      está de posse do bem, informação exigida
-                                                      no SPED para mercadoria em poder de
-                                                      terceiros. Reaproveita o cadastro único
-                                                      de participante do Fase 0, sem duplicar
-                                                      dado do terceiro aqui.
-
-  **Status**                     *enumeração {ativo,  ---
-                                 inativo}*            
-  ------------------------------ -------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Local** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Nome_Local** | *texto* | --- |
+| **Descricao** | *texto, opcional* | Adicionado nesta revisão: o Nome_Local sozinho pode não ser suficiente para identificar o local, ex.: um depósito terceirizado (\"Openbox --- Galpão 3\"). O endereço estruturado, quando existir, fica em Cad_Local_Estoque_Endereco (abaixo) --- este campo é só um complemento textual livre. |
+| **Tipo** | *enumeração {deposito, loja, producao, transito, terceiros, consignacao, faccao, garantia}* | \"transito\" cobre mercadoria em deslocamento entre locais/filiais. \"terceiros\" adicionado na revisão anterior, para armazenagem em local de um operador logístico (ex.: Openbox) --- nesse caso o endereço em Cad_Local_Estoque_Endereco normalmente é obrigatório. \"producao\" é mantido como redundância útil para consulta --- um local físico dentro da área fabril que ainda guarda material disponível, não confundir com o material já consumido dentro de uma ordem de produção, que fica fora do escopo deste módulo (ver seção 8). Revisão 115 (documento 415): `consignacao`: o que é nosso e está na loja do cliente. `faccao`: o que está na oficina. |
+| **Conta_No_Disponivel** | *booleano* | Revisão 115 (documento 415): se o que está aqui pode ser prometido a um cliente. Verdadeiro no depósito, na loja própria e no armazém contratado. Falso no trânsito, na facção e na loja do consignatário (LG1). |
+| **ID_Participante_Terceiro** | *referência (Cad_Participante, opcional)* | Adicionado nesta revisão: obrigatório na prática quando Tipo=terceiros --- identifica QUEM (o operador logístico) está de posse do bem, informação exigida no SPED para mercadoria em poder de terceiros. Reaproveita o cadastro único de participante do Fase 0, sem duplicar dado do terceiro aqui. |
+| **Status** | *enumeração {ativo, inativo}* | --- |
 
 Cad_Local_Estoque_Endereco
 
@@ -343,14 +328,19 @@ fizer sentido para sua operação.
 *Vigência: não --- parametrização de configuração, não histórico de
 valor.*
 
+*Único: (ID_Empresa_Criadora, Nome).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Tipo_Movimento** | *identificador* | --- |
 | **ID_Empresa_Criadora** | *referência (Cad_Empresa, Fase 0)* | Adicionado nesta revisão: a empresa onde este tipo foi criado --- dona por padrão. Um tipo pode valer só para ela ou ser estendido a outras empresas do mesmo grupo societário, via Cad_Tipo_Movimento_Estoque_Empresa, abaixo. |
 | **Nome** | *texto* | Ex.: \"Envio para Produção\", \"Entrada por Compras\", \"Devolução de Produção\", \"Devolução de Compra\", \"Devolução de Cliente\", \"Entrada por Bonificação\" --- nomes livres, definidos pela empresa. |
 | **Direcao** | *enumeração {entrada, saida, transferencia, ajuste_positivo, ajuste_negativo}* | O efeito estrutural sobre o saldo --- mesmo enum que era fixo em Mov_Estoque_Movimento na Revisão 1, agora parametrizado por tipo em vez de fixo no cabeçalho do movimento: entrada soma; saída subtrai; transferência subtrai de um local/posição e soma em outro. Alterado nesta revisão: o valor único \"ajuste\" foi desmembrado em ajuste_positivo (sobra apurada em inventário, seção 10) e ajuste_negativo (falta apurada) --- cada um pode ter Método de Valorização próprio, já que a natureza econômica de um ganho e de uma perda/quebra costuma ser diferente. |
+| **Operacao_Mapa_Quimico** | *enumeração {EC, ET, ED, EA, EP, EI, ER, SV, ST, SA, SI, SD, SR, SP, SO}, opcional* | Revisão 115 (documento 412): a operação deste movimento no mapa da Polícia Federal (manual técnico do Siproquim 2, versão 1.1, seção 6.1). Vazio: o movimento não vai como movimentação nacional. |
+| **Consumo_Mapa_Quimico** | *enumeração {limpeza_manutencao, analise_laboratorial, outros, processo_produtivo, tratamento_efluente}, opcional* | Revisão 115 (documento 412): o código 1 a 5 do consumo no mesmo mapa (seção 6.3). |
 | **Metodo_Valoracao** | *enumeração {custo_medio, valor_documento_origem, valor_movimento_origem, informado_manualmente, sem_valor}* | Define de onde vem o valor do movimento. \"custo_medio\": a saída é valorizada pelo custo médio vigente da filial (ex.: Envio para Produção). \"valor_documento_origem\": o valor vem de um documento externo, via ID_Valor_Referencia (ex.: Entrada por Compras → Mov_Nota_Fiscal_Entrada_Item.Valor_Total; Entrada por Bonificação → Mov_Nota_Fiscal_Entrada_Item.Valor_Credito_Tributario, não o Valor_Total do item). \"valor_movimento_origem\": o valor é o mesmo pelo qual o material tinha saído/entrado antes, via ID_Valor_Referencia apontando para o movimento original --- cobre as três devoluções (Produção, Compra, Cliente) com a MESMA regra, não três regras distintas: nenhuma delas recalcula, todas reusam o valor do movimento de origem. \"informado_manualmente\": o usuário digita o valor no lançamento --- cobre casos residuais de ajuste avulso. Revisão 30 (documento 168, seção 3.10, G10; Q167-3, opção a): "sem_valor": o movimento não tem valor (Valor_Total é zero) e não entra no custo médio, no saldo de valor nem na contabilidade; só para os tipos de material de terceiros. |
 | **Propriedade_Movimento** | *enumeração {proprio, de_terceiros_em_poder_da_empresa}* | Revisão 30 (documento 168, seção 3.10, G10; D-N460 e D-N461): De quem é o material que o tipo movimenta. A carga dos tipos existentes é proprio. A remessa da Mlegate para terceiros continua sendo transferência para um local Tipo = terceiros (que já tem o participante do operador), e o saldo dela é derivado do local, sem tipo próprio. Tipos novos de carga (nomes livres): "Entrada de material de terceiros (remessa para industrialização)", "Consumo de material de terceiros" e "Retorno de material de terceiros". |
+| **Perda_Com_Estorno_Credito** | *booleano* | Revisão 94 (documento 351): verdadeiro nos tipos de perecimento, perda, roubo ou furto. O movimento faz o ERP montar a nota de débito 07 e pôr na fila do Fiscal (regra NF2). Padrão falso. |
 
 *Revisão 30 --- campos novos: Propriedade_Movimento; valores de enumeração novos: Metodo_Valoracao (+sem_valor).*
 
@@ -366,6 +356,8 @@ adicionar novas linhas aqui.
 *Vigência: sim --- uma empresa pode ganhar ou perder acesso a um tipo de
 movimento ao longo do tempo, sem apagar o histórico de movimentos já
 lançados com ele.*
+
+*Único: (ID_Tipo_Movimento, ID_Empresa, Vigencia_Inicio).*
 
   ------------------------------- ------------------------------- ----------------------------------------
   **Campo**                       **Tipo lógico**                 **Descrição / regra**
@@ -432,8 +424,9 @@ tipo e de onde veio.
 | **ID_Filial** | *referência (Cad_Filial)* | --- |
 | **Data_Hora_Movimento** | *data/hora* | Passou de \"data\" para \"data/hora\" nesta revisão --- necessário para sequenciar corretamente múltiplos movimentos no mesmo dia, crítico no modo de custo médio diário (ver seção 7). |
 | **ID_Tipo_Movimento** | *referência (Cad_Tipo_Movimento_Estoque)* | Substituiu o enum fixo \"Tipo_Movimento\" da Revisão 1 --- Direção e Método de Valorização agora vêm do cadastro do tipo (seção 4), não são mais definidos aqui. |
-| **Origem_Tipo** | *enumeração {recebimento_fisico, requisicao_interna, transferencia, inventario, movimento_estoque, pedido_venda, venda_avulsa, ordem_producao, outro, consumo_servico, migracao}* | Referência genérica --- mesmo padrão já usado em Mov_Aprovacao_Instancia.Origem_Tipo/ID_Origem (Fase 0). \"requisicao_interna\" é só o gancho de origem --- o processo formal de requisição (quem pediu, aprovação) ainda não foi modelado (ver Notas). \"movimento_estoque\" foi adicionado na Revisão 4: usado nas devoluções (Produção, Compra, Cliente), que precisam estar amarradas na saída original sendo revertida, não só num documento externo --- o próprio Mov_Estoque_Movimento vira sua própria origem (self-reference). \"pedido_venda\" foi adicionado na revisão anterior, pedido pela especificação do módulo Fase 1 CRM & Vendas: a baixa física gerada pela nota fiscal de saída referencia o item do pedido de venda sendo atendido, não a nota em si --- a nota pode agrupar itens de mais de um pedido. \"venda_avulsa\" foi adicionado na revisão 7, pedido pela mesma especificação: cobre a venda balcão/avulsa, emitida sem pedido prévio --- não existe item de pedido para referenciar, então a baixa aponta direto para o item da nota fiscal de saída. \"ordem_producao\" foi adicionado nesta revisão (8), pedido pela especificação do módulo Fase 1 Produção: cobre tanto o ENVIO de matéria-prima/componente para uma ordem de produção (saída, Tipo_Movimento \"Envio para Produção\") quanto o RETORNO do produto acabado (entrada, Tipo_Movimento \"Entrada de Produção\") --- os dois pontos de fronteira que a seção 8 deste documento já reservava para um futuro módulo de Produção, agora especificado. Revisão 27 (documento 148, Q148-12): consumo_servico é o consumo de estoque incluso no preço de um serviço (por exemplo, a refeição incluída na diária do hotel); ID_Origem aponta o item da nota que cobra o serviço, e o consumo vira custo daquele item. A nota traz só o valor do serviço, sem rateio. **Revisão 20 (documento 298; D-N828):** migracao é o **saldo inicial** do estoque trazido do sistema anterior na data de corte (um movimento de entrada por produto, local e lote, com a quantidade, o valor e o custo médio de partida); `ID_Origem` aponta o item do lote de migração (`Mov_Migracao_Lote_Item`). |
-| **ID_Origem** | *identificador do registro de origem* | Conforme Origem_Tipo --- ex.: o ID_Recebimento quando Origem_Tipo=recebimento_fisico, o ID_Movimento da saída original sendo devolvida quando Origem_Tipo=movimento_estoque, o ID_Item do pedido de venda (Mov_Pedido_Venda_Item, Fase 1 --- CRM & Vendas) quando Origem_Tipo=pedido_venda, o ID_Item da nota fiscal de saída (Mov_Nota_Fiscal_Saida_Item, Fase 1 --- CRM & Vendas) quando Origem_Tipo=venda_avulsa, ou o ID_Item de Mov_Ordem_Producao_Item (Fase 1 --- Produção) quando Origem_Tipo=ordem_producao. |
+| **Origem_Tipo** | *enumeração {recebimento_fisico, requisicao_interna, transferencia, inventario, movimento_estoque, pedido_venda, venda_avulsa, ordem_producao, outro, consumo_servico, migracao, consignacao, ordem_corte, residuo}* | Referência genérica --- mesmo padrão já usado em Mov_Aprovacao_Instancia.Origem_Tipo/ID_Origem (Fase 0). \"requisicao_interna\" é só o gancho de origem --- o processo formal de requisição (quem pediu, aprovação) ainda não foi modelado (ver Notas). \"movimento_estoque\" foi adicionado na Revisão 4: usado nas devoluções (Produção, Compra, Cliente), que precisam estar amarradas na saída original sendo revertida, não só num documento externo --- o próprio Mov_Estoque_Movimento vira sua própria origem (self-reference). \"pedido_venda\" foi adicionado na revisão anterior, pedido pela especificação do módulo Fase 1 CRM & Vendas: a baixa física gerada pela nota fiscal de saída referencia o item do pedido de venda sendo atendido, não a nota em si --- a nota pode agrupar itens de mais de um pedido. \"venda_avulsa\" foi adicionado na revisão 7, pedido pela mesma especificação: cobre a venda balcão/avulsa, emitida sem pedido prévio --- não existe item de pedido para referenciar, então a baixa aponta direto para o item da nota fiscal de saída. \"ordem_producao\" foi adicionado nesta revisão (8), pedido pela especificação do módulo Fase 1 Produção: cobre tanto o ENVIO de matéria-prima/componente para uma ordem de produção (saída, Tipo_Movimento \"Envio para Produção\") quanto o RETORNO do produto acabado (entrada, Tipo_Movimento \"Entrada de Produção\") --- os dois pontos de fronteira que a seção 8 deste documento já reservava para um futuro módulo de Produção, agora especificado. Revisão 27 (documento 148, Q148-12): consumo_servico é o consumo de estoque incluso no preço de um serviço (por exemplo, a refeição incluída na diária do hotel); ID_Origem aponta o item da nota que cobra o serviço, e o consumo vira custo daquele item. A nota traz só o valor do serviço, sem rateio. **Revisão 20 (documento 298; D-N828):** migracao é o **saldo inicial** do estoque trazido do sistema anterior na data de corte (um movimento de entrada por produto, local e lote, com a quantidade, o valor e o custo médio de partida); `ID_Origem` aponta o item do lote de migração (`Mov_Migracao_Lote_Item`). Revisão 86 (documento 328; D-N897: MG1 e MG4): o movimento de origem `migracao` nasce **pelo caminho de criação do Estoque** (as mesmas validações de produto, local e lote; a recusa vira `erro` do item da migração, com a mensagem do módulo). O módulo **responde por consulta o valor em estoque por conta contábil**; a migração compara com o saldo da conta. **Sem campo novo.** Revisão 115 (documento 415): a remessa e o acerto da consignação; o tecido que sai para um corte de várias ordens; a saída de resíduo. |
+| **ID_Origem** | *identificador do registro de origem, opcional* | Conforme Origem_Tipo --- ex.: o ID_Recebimento quando Origem_Tipo=recebimento_fisico, o ID_Movimento da saída original sendo devolvida quando Origem_Tipo=movimento_estoque, o ID_Item do pedido de venda (Mov_Pedido_Venda_Item, Fase 1 --- CRM & Vendas) quando Origem_Tipo=pedido_venda, o ID_Item da nota fiscal de saída (Mov_Nota_Fiscal_Saida_Item, Fase 1 --- CRM & Vendas) quando Origem_Tipo=venda_avulsa, ou o ID_Item de Mov_Ordem_Producao_Item (Fase 1 --- Produção) quando Origem_Tipo=ordem_producao. Revisão 88 (documento 332; D-N907; F3): passa a **opcional**: vazio quando a origem não é um registro do ERP (Origem_Tipo = outro). |
+| **ID_Liquidacao** | *referência (Mov_Liquidacao), opcional* | Revisão 103 (documento 375): só no setor público: a liquidação que pagou a entrada no almoxarifado. |
 
 *Revisão 27 --- valores de enumeração novos: Origem_Tipo (+consumo_servico).*
 
@@ -499,22 +492,25 @@ custo médio apurado por lote (seção 7), não só por produto+filial.
 *Vigência: não --- assumido estável; um lote não muda de identidade ao
 longo do tempo.*
 
-  ------------------------ ------------------------ ----------------------------------------
-  **Campo**                **Tipo lógico**          **Descrição / regra**
+*Único: (ID_Produto_Servico, Numero_Lote, ID_Participante_Origem).*
 
-  **ID_Lote**              *identificador*          ---
-
-  **ID_Produto_Servico**   *referência              ---
-                           (Cad_Produto_Servico)*   
-
-  **Numero_Lote**          *texto*                  Identificação do lote, normalmente a
-                                                    mesma que consta na nota
-                                                    fiscal/documento de origem.
-
-  **Data_Fabricacao**      *data, opcional*         ---
-
-  **Data_Validade**        *data, opcional*         ---
-  ------------------------ ------------------------ ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lote** | *identificador* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Numero_Lote** | *texto (60)* | Identificação do lote, normalmente a mesma que consta na nota fiscal/documento de origem. |
+| **ID_Participante_Origem** | *referência (Cad_Participante), opcional* | Revisão 117 (documento 421): quem fez o lote. Dois fornecedores podem usar o mesmo número. Vazio: nós. |
+| **ID_Origem_Mercadoria** | *referência (Cad_Classe_Sistema, domínio = origem_mercadoria), opcional* | Revisão 118 (documento 423): a origem com que o lote entrou. O mesmo produto pode ter lote nacional e importado (FI12). |
+| **Numero_Fci** | *código (36), opcional* | Revisão 118 (documento 423): a ficha do fabricante, copiada da nota de compra (FI11). |
+| **Data_Fabricacao** | *data, opcional* | --- |
+| **Data_Validade** | *data, opcional* | --- |
+| **Situacao** | *enumeração {quarentena, liberado, reprovado, bloqueado}, opcional* | Revisão 115 (documento 411): só o lote `liberado` sai do estoque. Vazio vale `liberado`, para quem não analisa lote (LQ1). |
+| **Data_Hora_Liberacao** | *data/hora, opcional* | Revisão 115 (documento 411): quando foi liberado. |
+| **ID_Usuario_Liberacao** | *referência (Cad_Usuario), opcional* | Revisão 115 (documento 411): quem liberou. |
+| **Densidade** | *número, opcional* | Revisão 115 (documento 411): quilos por litro, medida neste lote. Converte quilo em litro sem depender de um fator fixo do produto (LQ3). |
+| **Percentual_Teor** | *número, opcional* | Revisão 115 (documento 411): quanto do lote é o princípio ativo ou a substância. Corrige a quantidade da receita (LQ4). |
+| **Lote_Tingimento** | *código (30), opcional* | Revisão 115 (documento 413): a tonalidade. Dois rolos da mesma cor e de tingimentos diferentes não vão na mesma peça (CF4). |
+| **Largura_Util** | *número, opcional* | Revisão 115 (documento 413): em metros. Cada rolo de tecido é um lote. |
 
 *Nem todo produto usa controle por lote --- fica a critério de cada
 empresa/produto, tipicamente produtos perecíveis, farmacêuticos, ou os
@@ -536,6 +532,8 @@ Uma posição física específica dentro de um local de estoque.
 *Vigência: não --- assumido estável; ver Notas se for necessário
 histórico de mudança de identificação.*
 
+*Único: (ID_Local_Estoque, Identificacao).*
+
   ---------------------- ---------------------- ----------------------------------------
   **Campo**              **Tipo lógico**        **Descrição / regra**
 
@@ -544,7 +542,7 @@ histórico de mudança de identificação.*
   **ID_Local_Estoque**   *referência            ---
                          (Cad_Local_Estoque)*   
 
-  **Identificacao**      *texto*                Ex.: \"Estante Z / Prateleira W\".
+  **Identificacao**      *texto (60)*           Ex.: \"Estante Z / Prateleira W\".
   ---------------------- ---------------------- ----------------------------------------
 
 *Livre/ocupada nunca é um campo armazenado --- é sempre derivado do
@@ -744,6 +742,8 @@ fechamento. Nunca digitada nem editada.
 
 *Vigência: não --- retrato de um período fechado.*
 
+*Único: (ID_Local_Estoque, ID_Posicao_Estoque, ID_Produto_Servico, ID_Lote, Competencia, Propriedade, ID_Participante_Proprietario).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Saldo_Estoque** | *identificador* | --- |
@@ -775,6 +775,8 @@ que tem de bater com a conta de estoque na contabilidade. Alimenta os
 Blocos H (inventário) e K do SPED.
 
 *Vigência: não --- retrato de um período fechado.*
+
+*Único: (ID_Filial, ID_Produto_Servico, ID_Lote, Competencia).*
 
   ---------------------------- --------------------------------------- --------------------------------------------
   **Campo**                    **Tipo lógico**                         **Descrição / regra**
@@ -954,15 +956,22 @@ O cabeçalho de um processo de contagem física.
 
 *Vigência: não.*
 
+*Único: (ID_Filial, Numero).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Inventario** | *identificador* | --- |
 | **ID_Local_Estoque** | *referência (Cad_Local_Estoque)* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | Revisão 117 (documento 421): a filial do local. Dá o número e o acesso. |
+| **Numero** | *código (20)* | Revisão 117 (documento 421): o número que a pessoa vê, sem buraco e por filial. Sai de `Cad_Numerador`. O identificador do banco é um só para todas as empresas e não serve para isso (NR1). |
 | **Data_Hora_Inventario** | *data/hora* | Passou de \"data\" para \"data/hora\" na Revisão 4, mesmo motivo das demais datas do módulo. |
 | **Status** | *enumeração {aberto, encerrado}* | \"encerrado\" dispara os ajustes (ver abaixo). Enquanto Status=aberto, um Mov_Estoque_Bloqueio (seção 12) normalmente cobre o local, impedindo movimentação concorrente durante a contagem. |
 | **Numero_Contagens_Planejadas** | *número* | Quantas contagens o gestor do inventário decidiu fazer (ex.: até 3, sendo a 3ª um desempate). |
 | **Numero_Contagens_Necessarias_Bater** | *número* | Quantas contagens, entre as feitas, precisam coincidir entre si para o resultado ser aceito (ex.: 2 contagens que precisam bater) --- pode ser igual ou menor que Numero_Contagens_Planejadas. |
 | **ID_Motivo_Inventario** | *referência (Cad_Classe_Sistema, domínio = motivo_inventario)* | Novo na revisão 3 (documento 33). Motivo do inventário (MOT_INV do registro H005 da EFD ICMS/IPI): final do período, mudança de tributação, baixa cadastral, mudança de regime de pagamento, determinação do fisco ou controle de mercadoria sujeita à ST. |
+| **ID_Inventario_Obrigacao** | *referência (Cad_Inventario_Obrigacao), opcional* | Revisão 103 (documento 375): a norma que pede este inventário. |
+| **Data_Base** | *data, opcional* | Revisão 103 (documento 375): a data do saldo que vai ao livro. Vazia é o dia da contagem. Diferente dele, o ERP soma e tira os movimentos do intervalo. |
+| **ID_Documento_Relatorio** | *referência (Cad_Documento), opcional* | Revisão 103 (documento 375): folhas de contagem e relatório assinados. |
 
 *Revisão 3 --- campos novos (documento 33): ID_Motivo_Inventario.*
 
@@ -1013,15 +1022,19 @@ indicavam no momento da contagem.
 
 *Vigência: não.*
 
+*Único: (ID_Inventario, ID_Produto_Servico, ID_Lote, ID_Posicao_Estoque, Propriedade, ID_Participante_Proprietario).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Item** | *identificador* | --- |
 | **ID_Inventario** | *referência (Mov_Inventario)* | --- |
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | Revisão 117 (documento 421): a contagem era só por produto. Quem controla lote não sabia qual lote faltou. |
+| **ID_Posicao_Estoque** | *referência (Cad_Posicao_Estoque), opcional* | Revisão 117 (documento 421): quando a contagem é por posição. |
 | **Quantidade_Sistema** | *número* | O saldo derivado dos movimentos (seção 5) no momento da contagem --- guardado aqui como registro histórico da divergência, já que o saldo em si nunca é armazenado. |
 | **Propriedade** | *enumeração {proprio, de_terceiros_em_poder_da_empresa, da_empresa_em_poder_de_terceiros}* | Novo na revisão 3 (documento 33). Indicador de propriedade e de posse do item (IND_PROP do H010). |
 | **ID_Participante_Proprietario** | *referência (Cad_Participante, opcional)* | Novo na revisão 3 (documento 33). O proprietário ou possuidor do item quando não é próprio em poder da empresa (COD_PART). |
-| **Valor_Unitario** | *número* | Novo na revisão 3 (documento 33). Valor unitário do item no inventário (VL_UNIT). |
+| **Valor_Unitario** | *número (21,10)* | Novo na revisão 3 (documento 33). Valor unitário do item no inventário (VL_UNIT). Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Valor_Item** | *número* | Novo na revisão 3 (documento 33). Valor do item (VL_ITEM = quantidade x valor unitário). |
 | **Valor_Item_Ir** | *número, opcional* | Novo na revisão 3 (documento 33). Valor do item para efeito do Imposto de Renda (VL_ITEM_IR). |
 | **Texto_Complementar** | *texto, opcional* | Revisão 32 (documento 175, seção 8.2; D-N480; Q175-1 a Q175-9 pela recomendação): TXT_COMPL do H010. |
@@ -1038,6 +1051,8 @@ Quantidade_Contada (Revisão 2, um valor único por item) para suportar
 múltiplas contagens.
 
 *Vigência: não.*
+
+*Único: (ID_Item, Numero_Contagem).*
 
   ------------------------------ ------------------------ ---------------------------------------------
   **Campo**                      **Tipo lógico**          **Descrição / regra**
@@ -1099,63 +1114,21 @@ disponível, rejeitada, em reparo, ou descartada.
 produto+lote(+posição) é sempre a Condicao do registro mais recente para
 aquela combinação, nunca reescrita.*
 
-  ------------------------------- ------------------------------- ----------------------------------------
-  **Campo**                       **Tipo lógico**                 **Descrição / regra**
-
-  **ID_Condicao**                 *identificador*                 ---
-
-  **ID_Produto_Servico**          *referência                     ---
-                                  (Cad_Produto_Servico)*          
-
-  **ID_Lote**                     *referência (Cad_Lote_Produto,  Preenchido quando o produto usa controle
-                                  opcional)*                      de lote (seção 5); quando não usa, a
-                                                                  classificação vale por produto+posição
-                                                                  (abaixo), sem nível de lote.
-
-  **ID_Posicao_Estoque**          *referência                     Refinamento físico --- em qual posição a
-                                  (Cad_Posicao_Estoque,           quantidade classificada está (ou para
-                                  opcional)*                      onde vai, no caso de descarte; ver
-                                                                  comportamento de aplicação, abaixo).
-
-  **Quantidade**                  *número*                        A fração do saldo sendo classificada ---
-                                                                  pode ser menor que o saldo total do
-                                                                  lote/posição (ex.: só 2 das 10 unidades
-                                                                  recebidas foram reprovadas na inspeção).
-
-  **Condicao**                    *enumeração {rejeitado,         O novo estado. Um produto sem nenhum
-                                  em_reparo, disponivel,          registro aqui é, por definição,
-                                  descarte}*                      disponível --- mesmo princípio de nunca
-                                                                  guardar o padrão já usado em todo o
-                                                                  dicionário.
-
-  **Origem_Tipo**                 *enumeração                     Referência genérica de quem disparou
-                                  {mov_expedicao_item_inspecao,   esta classificação --- mesmo padrão já
-                                  mov_pedido_item_inspecao,       usado em
-                                  outro}*                         Mov_Estoque_Bloqueio.Origem_Tipo (seção
-                                                                  12) e Mov_Aprovacao_Instancia (Fase 0).
-                                                                  \"outro\" cobre qualquer avaliação
-                                                                  manual, inclusive a Produção reavaliando
-                                                                  um item fabricado (Alberto: \"se for um
-                                                                  produto produzido a produção pode
-                                                                  avaliar\") --- sem inspeção dedicada
-                                                                  modelada ainda naquele módulo (Fase 1
-                                                                  --- Produção).
-
-  **ID_Origem**                   *identificador do registro de   O ID_Inspecao de
-                                  origem, opcional*               Mov_Expedicao_Item_Inspecao (Fase 1 ---
-                                                                  Expedição) ou de
-                                                                  Mov_Pedido_Item_Inspecao (Fase 1 ---
-                                                                  Compras), conforme Origem_Tipo; vazio
-                                                                  quando Origem_Tipo=outro e não há
-                                                                  registro estruturado de origem.
-
-  **Data_Hora**                   *data/hora*                     ---
-
-  **ID_Participante_Avaliador**   *referência (Cad_Participante)* Quem avaliou/decidiu --- mesmo cadastro
-                                                                  único do Fase 0.
-
-  **Observacao**                  *texto, opcional*               ---
-  ------------------------------- ------------------------------- ----------------------------------------
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Condicao** | *identificador* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto, opcional)* | Preenchido quando o produto usa controle de lote (seção 5); quando não usa, a classificação vale por produto+posição (abaixo), sem nível de lote. |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque), opcional* | Revisão 115 (documento 415): o local da quantidade classificada, quando não há posição. Sem ele não se sabia de que filial descontar. |
+| **ID_Posicao_Estoque** | *referência (Cad_Posicao_Estoque, opcional)* | Refinamento físico --- em qual posição a quantidade classificada está (ou para onde vai, no caso de descarte; ver comportamento de aplicação, abaixo). |
+| **Quantidade** | *número* | A fração do saldo sendo classificada --- pode ser menor que o saldo total do lote/posição (ex.: só 2 das 10 unidades recebidas foram reprovadas na inspeção). |
+| **Condicao** | *enumeração {rejeitado, em_reparo, disponivel, descarte}* | O novo estado. Um produto sem nenhum registro aqui é, por definição, disponível --- mesmo princípio de nunca guardar o padrão já usado em todo o dicionário. |
+| **Origem_Tipo** | *enumeração {mov_expedicao_item_inspecao, mov_pedido_item_inspecao, outro, devolucao_venda, analise_lote, nao_conformidade}* | Referência genérica de quem disparou esta classificação --- mesmo padrão já usado em Mov_Estoque_Bloqueio.Origem_Tipo (seção 12) e Mov_Aprovacao_Instancia (Fase 0). \"outro\" cobre qualquer avaliação manual, inclusive a Produção reavaliando um item fabricado (Alberto: \"se for um produto produzido a produção pode avaliar\") --- sem inspeção dedicada modelada ainda naquele módulo (Fase 1 --- Produção). Revisão 115 (documento 415): a devolução que chegou com defeito e o lote reprovado no laboratório. |
+| **ID_Nao_Conformidade** | *referência (Mov_Nao_Conformidade), opcional* | Revisão 119 (documento 425): cada não conformidade conta à parte. Antes, a segunda rejeição do mesmo produto no mesmo local apagava a primeira (QL5). |
+| **ID_Origem** | *identificador do registro de origem, opcional* | O ID_Inspecao de Mov_Expedicao_Item_Inspecao (Fase 1 --- Expedição) ou de Mov_Pedido_Item_Inspecao (Fase 1 --- Compras), conforme Origem_Tipo; vazio quando Origem_Tipo=outro e não há registro estruturado de origem. |
+| **Data_Hora** | *data/hora* | --- |
+| **ID_Participante_Avaliador** | *referência (Cad_Participante)* | Quem avaliou/decidiu --- mesmo cadastro único do Fase 0. |
+| **Observacao** | *texto, opcional* | --- |
 
 *Comportamento de aplicação --- classificação: uma reprovação em
 Mov_Expedicao_Item_Inspecao (Resultado=reprovado, Fase 1 --- Expedição,
@@ -1212,6 +1185,9 @@ bloqueio é um novo registro.*
   **Campo**                **Tipo lógico**         **Descrição / regra**
 
   **ID_Bloqueio**          *identificador*         ---
+
+  **ID_Filial**            *referência             Revisão 117 (documento 421): bloqueio só por
+                           (Cad_Filial)*           produto, sem local, valia para todas as empresas.
 
   **ID_Local_Estoque**     *referência             Preenchido para bloquear o local inteiro.
                            (Cad_Local_Estoque,     
@@ -1667,7 +1643,7 @@ Revisão 3 do dicionário: este anexo reúne 1 entidades novas de Estoque, vinda
 
 Mov_Estoque_Reclassificacao
 
-Reclassificação de item em estoque, quando o código muda por pedido do cliente ou por controle de qualidade (K220). Hoje só existe transferência entre locais, que não troca o item.
+Reclassificação de item em estoque, quando o código muda por pedido do cliente ou por controle de qualidade (K220). Hoje só existe transferência entre locais, que não troca o item. **Revisão 89 (documento 334; D-N911: Q334-7):** é também o caminho para **abrir e montar embalagem** (EB3, arquivo 01, anexo 61): abrir uma caixa com 12 tira 1 caixa e põe 12 unidades, com o **mesmo valor total**. A quantidade de destino é conferida com `Cad_Produto_Servico_Atomico.Quantidade_Contida`.
 
 *Vigência: não.*
 
@@ -1680,7 +1656,7 @@ Reclassificação de item em estoque, quando o código muda por pedido do client
 | **ID_Produto_Servico_Destino** | *referência (Cad_Produto_Servico)* | COD_ITEM_DEST: item que entra no estoque, diferente do de origem. |
 | **Quantidade_Origem** | *número* | QTD_ORI: quantidade do item de origem, maior que zero. |
 | **Quantidade_Destino** | *número* | QTD_DEST: quantidade do item de destino, maior que zero. |
-| **Motivo_Reclassificacao** | *enumeração {solicitacao_cliente, controle_qualidade, outro, deterioracao, obsolescencia_reaproveitamento, estoque_por_cliente, aglutinacao_insumo}* | Por que o código mudou, conforme o Guia. Revisão 32 (documento 176, seção 7.2, Q176-9; D-N482): deterioracao (item deteriorado que passa a subproduto vendável, FAQ 16.4.1.21), obsolescencia_reaproveitamento (16.4.1.15), estoque_por_cliente (estoque segregado por cliente com código próprio, 16.4.1.20) e aglutinacao_insumo (insumos de cores diferentes num código único, 16.4.1.18). O campo é interno (não vai ao arquivo); outro continua para o que não couber. |
+| **Motivo_Reclassificacao** | *enumeração {solicitacao_cliente, controle_qualidade, outro, deterioracao, obsolescencia_reaproveitamento, estoque_por_cliente, aglutinacao_insumo, abertura_embalagem, montagem_embalagem}* | Por que o código mudou, conforme o Guia. Revisão 32 (documento 176, seção 7.2, Q176-9; D-N482): deterioracao (item deteriorado que passa a subproduto vendável, FAQ 16.4.1.21), obsolescencia_reaproveitamento (16.4.1.15), estoque_por_cliente (estoque segregado por cliente com código próprio, 16.4.1.20) e aglutinacao_insumo (insumos de cores diferentes num código único, 16.4.1.18). O campo é interno (não vai ao arquivo); outro continua para o que não couber. Revisão 89 (documento 334; D-N911: Q334-7): abertura_embalagem (a caixa vira unidades soltas) e montagem_embalagem (o contrário). |
 | **ID_Movimento_Estoque_Item_Saida** | *referência (Mov_Estoque_Movimento_Item, opcional)* | Saída do item de origem. |
 | **ID_Movimento_Estoque_Item_Entrada** | *referência (Mov_Estoque_Movimento_Item, opcional)* | Entrada do item de destino. |
 
@@ -1713,7 +1689,7 @@ Revisão 57 (documento 251; D-N640, D-N661 e D-N662): **A política de reposiç�
 | **Lote_Minimo_Reposicao** | *número, opcional* | Arredondamento da quantidade proposta: nunca abaixo deste lote (R6). |
 | **Multiplo_Reposicao** | *número, opcional* | A quantidade proposta é arredondada para cima a um múltiplo deste valor (R6). |
 | **Lead_Time_Dias** | *número, opcional* | Prazo de reposição informado à mão; se vazio, vale a média real lida do histórico de pedidos e recebimentos (janela de 12 meses, a ajustar) (R7). |
-| **Origem_Reposicao** | *enumeração {compra, producao, transferencia}* | Como o produto é reposto: compra (rascunho de pedido), produção (OP) ou transferência entre filiais (movimento com o local "transito", R13). |
+| **Origem_Reposicao** | *enumeração {compra, producao, transferencia, consignacao}* | Como o produto é reposto: compra (rascunho de pedido), produção (OP) ou transferência entre filiais (movimento com o local "transito", R13). Revisão 115 (documento 415): repor a loja do cliente. Vale só com `ID_Local_Estoque` de um local de consignação (LG8). |
 | **ID_Participante_Fornecedor_Padrao** | *referência (Cad_Participante), opcional* | Fornecedor sugerido no rascunho de compra. |
 | **ID_Filial_Origem_Transferencia** | *referência (Cad_Filial), opcional* | Filial que abastece, quando a origem é transferência. |
 | **Regra_Saida_Lote** | *enumeração {fefo, fifo, manual}* | Como o ERP escolhe o lote ao reservar: FEFO (vence primeiro, sai primeiro) para quem tem validade, FIFO para o resto, manual quando o operador escolhe. |
@@ -1725,7 +1701,7 @@ Revisão 57 (documento 251; D-N640, D-N661 e D-N662): **A política de reposiç�
 
 Mov_Estoque_Sugestao
 
-Revisão 57 (documento 251; D-N640, D-N661 e D-N662): **A sugestão de reposição.** O registro do evento: cada vez que o ERP propõe uma reposição, nasce uma linha que guarda por que, quanto, para quando, o que o usuário decidiu e qual documento saiu dali. Nunca é saldo: o disponível é sempre derivado (R1). No máximo uma sugestão pendente por produto, filial e tipo (R9).
+Revisão 57 (documento 251; D-N640, D-N661 e D-N662): **A sugestão de reposição.** O registro do evento: cada vez que o ERP propõe uma reposição, nasce uma linha que guarda por que, quanto, para quando, o que o usuário decidiu e qual documento saiu dali. Nunca é saldo: o disponível é sempre derivado (R1). No máximo uma sugestão pendente por produto, filial, tipo **e data de necessidade** (R9, mudada pela LG7 na revisão 115).
 
 *Vigência: não.*
 
@@ -1736,17 +1712,937 @@ Revisão 57 (documento 251; D-N640, D-N661 e D-N662): **A sugestão de reposiç�
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | O produto a repor. |
 | **ID_Filial** | *referência (Cad_Filial)* | A filial. |
 | **ID_Local_Estoque** | *referência (Cad_Local_Estoque), opcional* | O local, quando a política é por local. |
-| **Tipo_Sugestao** | *enumeração {compra, producao, transferencia}* | O que o ERP propõe fazer. |
+| **ID_Item_Ordem_Producao** | *referência (Mov_Ordem_Producao_Item), opcional* | Revisão 115 (documento 410): o item da ordem que ficou sem material. A `Data_Necessidade` vem do início programado da fase dele (AG7). |
+| **ID_Ordem_Servico_Item** | *referência (Mov_Ordem_Servico_Item), opcional* | Revisão 117 (documento 420): a peça que falta para um conserto (GA13). |
+| **ID_Plano_Producao_Item** | *referência (Mov_Plano_Producao_Item), opcional* | Revisão 115 (documento 415): a linha do plano que pediu este material (LG7). |
+| **Tipo_Sugestao** | *enumeração {compra, producao, transferencia, remessa_consignacao}* | O que o ERP propõe fazer. Revisão 115 (documento 415): mandar mais para a loja. |
 | **Quantidade_Sugerida** | *número* | Já com mínimo, máximo, lote mínimo e múltiplo aplicados (R6). |
 | **Data_Necessidade** | *data* | Quando o material faz falta. |
 | **Data_Limite_Pedido** | *data* | Data de necessidade menos o prazo de reposição: o último dia para pedir (R7). |
-| **Motivo** | *enumeração {abaixo_minimo, abaixo_seguranca, necessidade_producao, necessidade_venda}* | O gatilho da sugestão (R5 e R10). |
+| **Motivo** | *enumeração {abaixo_minimo, abaixo_seguranca, necessidade_producao, necessidade_venda, plano_producao, reposicao_loja, garantia}* | O gatilho da sugestão (R5 e R10). Revisão 115 (documento 415): a necessidade do plano aprovado; o mínimo da loja. |
 | **Disponivel_No_Calculo** | *número* | O disponível usado na conta, **congelado como evidência do evento**: não é saldo, ninguém lê o disponível daqui; serve para o usuário ver "por que o ERP sugeriu isso" mesmo depois de o saldo mudar. |
 | **A_Receber_No_Calculo** | *número* | O "a receber" (pedidos de compra abertos, OPs abertas e transferências em trânsito) usado na conta, congelado como evidência. |
+| **Vencido_No_Calculo** | *número, opcional* | Revisão 115 (documento 416): quanto havia vencido na filial quando o ERP sugeriu. Não entra na conta. Serve para a pessoa pensar em reaproveitar antes de comprar (VC8). |
+| **Conteudo_Importacao_Previsto** | *número (6,2), opcional* | Revisão 118 (documento 423): o conteúdo do produto fabricado, se o insumo for comprado do fornecedor sugerido. Só informa (FI14). |
+| **ID_Participante_Fornecedor** | *referência (Cad_Participante), opcional* | Revisão 119 (documento 425): de quem o ERP sugere comprar (QL17). |
+| **Motivo_Fornecedor** | *enumeração {padrao, homologado, sem_fornecedor}, opcional* | Revisão 119 (documento 425): `padrao`: o da política de reposição. `homologado`: o padrão está suspenso, ou não há. `sem_fornecedor`: nenhum serve, e alguém precisa escolher (QL17). |
 | **Status** | *enumeração {pendente, aceita, descartada, expirada}* | Pendente que perde a condição (chegou mercadoria, o saldo subiu) vira expirada sozinha (R9). |
-| **Tipo_Documento_Gerado** | *enumeração {pedido_compra, ordem_producao, movimento_transferencia}, opcional* | O tipo do documento que saiu da sugestão (sempre em rascunho ou pendente, R8). |
+| **Tipo_Documento_Gerado** | *enumeração {pedido_compra, ordem_producao, movimento_transferencia, pedido_venda, requisicao_compra}, opcional* | O tipo do documento que saiu da sugestão (sempre em rascunho ou pendente, R8). Revisão 115 (documento 415): o pedido de consignação em rascunho. |
 | **ID_Documento_Gerado** | *identificador do registro de origem, opcional* | Referência genérica ao pedido em rascunho, à OP ou ao movimento de transferência, conforme Tipo_Documento_Gerado. |
 | **ID_Usuario_Decisao** | *referência (Cad_Usuario), opcional* | Quem aceitou ou descartou. |
 | **Data_Hora_Decisao** | *data/hora, opcional* | Quando decidiu. |
 | **Motivo_Decisao** | *texto, opcional* | Obrigatório ao descartar (R9). |
 | **Data_Hora_Geracao** | *data/hora* | Quando o ERP gerou a sugestão. |
+
+
+19\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+19.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Estoque_Movimento.ID_Origem` | passa a **opcional** (F3) |
+| `Cad_Tipo_Movimento_Estoque_Empresa` | único: (ID_Tipo_Movimento, ID_Empresa, Vigencia_Inicio) |
+| `Mov_Saldo_Estoque_Valor` | único: (ID_Filial, ID_Produto_Servico, ID_Lote, Competencia) |
+| `Mov_Saldo_Estoque` | único: (ID_Local_Estoque, ID_Posicao_Estoque, ID_Produto_Servico, ID_Lote, Competencia, Propriedade, ID_Participante_Proprietario) |
+| `Mov_Inventario_Item.Valor_Unitario` | tamanho **21,10** (F10) |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).
+
+
+20\. Anexo --- Documento 334: abertura e montagem de embalagem (revisão 89)
+
+Revisão 89 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N909 a D-N911; documento 334).
+
+20.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Estoque_Reclassificacao.Motivo_Reclassificacao` | valores novos `abertura_embalagem` e `montagem_embalagem` (EB3) |
+
+A convenção da linha «Único» com período está no arquivo 01, seção 2.2; as regras EB1 a EB6, no anexo 61 dele.
+
+21\. Anexo --- Documento 375: normas de inventário, perda do estoque e almoxarifado (revisão 103)
+
+Cad_Inventario_Obrigacao
+
+Cada norma que manda contar ou registrar: o que contar, em que data, até quando e onde escriturar.
+
+*Vigência: sim.*
+
+*Único: (Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Inventario_Obrigacao** | *identificador* | --- |
+| **Codigo** | *código (40)* | --- |
+| **Nome** | *texto (200)* | --- |
+| **Objeto** | *enumeração {estoque, estoque_controlado, combustivel, almoxarifado_publico, bens_moveis, bens_imoveis}* | --- |
+| **Esfera** | *enumeração {federal, estadual, municipal, contabil, setorial, escolha_empresa}* | --- |
+| **ID_Estado** | *referência (Cad_Estado), opcional* | Regra de ICMS é sempre por Estado. |
+| **Gatilho** | *enumeração {data_fixa, fim_periodo_apuracao, evento, mensal, diario}* | --- |
+| **Mes_Base** | *número, opcional* | Só em data_fixa. |
+| **Dia_Base** | *número, opcional* | Só em data_fixa. |
+| **Descricao_Evento** | *texto (200), opcional* | Só em evento: mudança de tributação, troca de responsável, encerramento. |
+| **Prazo_Dias** | *número, opcional* | Dias, depois da data-base, para escriturar ou entregar. |
+| **Meses_Apos_Base** | *número, opcional* | Na EFD: quantos meses depois da data-base o Bloco H vai. |
+| **ID_Motivo_Inventario** | *referência (Cad_Classe_Sistema, domínio = motivo_inventario), opcional* | O MOT_INV do registro H005. |
+| **Contagem_Fisica** | *enumeração {obrigatoria, livro_de_saldos}* | livro_de_saldos: a norma pede o registro, e não diz como contar. |
+| **Fundamento** | *texto (300)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Estoque_Perda_Estimada
+
+A perda do estoque que vale menos do que custou (CPC 16, itens 28 a 33).
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Produto_Servico, Data_Base).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Perda_Estimada** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | Item a item. |
+| **Data_Base** | *data* | --- |
+| **Quantidade** | *número* | --- |
+| **Custo_Unitario** | *número* | --- |
+| **Preco_Venda_Estimado** | *número* | --- |
+| **Custo_Para_Vender** | *número* | Inclui o que falta para terminar o produto. |
+| **Valor_Realizavel** | *número* | Preço menos custo para vender. |
+| **Valor_Perda** | *número* | Zero quando o realizável é maior que o custo. |
+| **Motivo** | *enumeração {dano, obsolescencia, queda_preco, validade, custo_maior}, opcional* | --- |
+| **ID_Lancamento** | *referência (Mov_Lancamento), opcional* | --- |
+
+Mov_Requisicao_Material
+
+O pedido de material ao almoxarifado.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Requisicao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Numero** | *código (30)* | --- |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque)* | O almoxarifado que atende. |
+| **ID_Unidade_Orcamentaria** | *referência (Cad_Unidade_Orcamentaria), opcional* | Só no setor público: quem consome. |
+| **ID_Centro_Custo** | *referência (Cad_Dimensao_Contabil_Valor), opcional* | --- |
+| **ID_Participante_Requisitante** | *referência (Cad_Participante)* | --- |
+| **Data_Requisicao** | *data* | --- |
+| **Finalidade** | *texto (300), opcional* | --- |
+| **Status** | *enumeração {rascunho, enviada, autorizada, atendida_parcial, atendida, recusada, cancelada}* | --- |
+| **ID_Participante_Autorizador** | *referência (Cad_Participante), opcional* | --- |
+| **ID_Movimento** | *referência (Mov_Estoque_Movimento), opcional* | A saída que atendeu. |
+
+Mov_Requisicao_Material_Item
+
+Cada material pedido.
+
+*Vigência: não.*
+
+*Único: (ID_Requisicao, ID_Produto_Servico).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Requisicao_Item** | *identificador* | --- |
+| **ID_Requisicao** | *referência (Mov_Requisicao_Material)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Quantidade_Pedida** | *número* | --- |
+| **Quantidade_Autorizada** | *número, opcional* | --- |
+| **Quantidade_Atendida** | *número* | --- |
+| **ID_Requisicao_Compra_Item** | *referência (Mov_Requisicao_Compra_Item), opcional* | Revisão 120 (documento 427): quando o almoxarifado não tem e pede a compra do que faltou (RQ3). |
+
+21.1. Regras
+
+| **Nº** | **Regra** |
+|---|---|
+| **IV1** | Em janeiro, o ERP monta o calendário de inventários de cada filial, pelas normas do Estado, do regime e do ramo |
+| **IV2** | Mudança de tributação, de responsável ou encerramento cria o inventário sozinho, com a data que a norma manda |
+| **IV3** | Contou fora da data-base: o ERP soma e tira os movimentos do intervalo e guarda os dois saldos |
+| **IV4** | Diferença só vira ajuste depois de aprovada, com motivo |
+| **IV5** | Estoque de terceiro é contado à parte e não entra no valor |
+| **IV6** | A perda do estoque é calculada item a item, vai ao resultado e volta como adição no lucro real |
+| **IV7** | Se a norma da CBS mudar a data, o ERP usa a posição de 28/02/2027 guardada |
+| **AX1** | A saída do almoxarifado sai pelo preço médio, na data da entrega |
+| **AX2** | Requisição acima do autorizado: o ERP impede |
+| **AX3** | Material para distribuir de graça que ficou mais barato de repor gera ajuste |
+
+21.2. Carga (`Carga103`)
+
+`Cad_Inventario_Obrigacao`: 20 linhas, na pasta `carga_inventario`. Regra de ICMS sem Estado é só o padrão; a linha do Estado vale mais que ela. O prazo e a comissão do órgão público são de cada cliente.
+
+22\. Anexo --- Documento 411: análise e mistura de lote (revisão 115)
+
+
+Cad_Produto_Especificacao
+
+O que se mede em cada lote do produto e os limites aceitos.
+
+*Vigência: sim.*
+
+*Único: (ID_Produto_Servico, Codigo_Ensaio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Produto_Especificacao** | *identificador* | --- |
+| **ID_Produto_Especificacao_Versao** | *identificador da versão* | Revisão 115 (documento 416): chave primária da versão (tabela física Cad_Produto_Especificacao_Versao). ID_Produto_Especificacao é a identidade, e é ela que as outras tabelas apontam. Sem isto, mudar uma data deixava os registros antigos presos à versão velha. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Codigo_Ensaio** | *código (30)* | ex.: ph, viscosidade, densidade, gramatura. |
+| **Descricao** | *texto (150)* | --- |
+| **Metodo** | *texto (150), opcional* | A norma ou o método do laboratório. |
+| **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida), opcional* | --- |
+| **Valor_Minimo** | *número, opcional* | Vazio: sem limite de baixo. |
+| **Valor_Maximo** | *número, opcional* | Vazio: sem limite de cima. |
+| **Obrigatorio_Para_Liberar** | *booleano* | Verdadeiro: sem este resultado o lote não é liberado. |
+| **Critica** | *booleano, opcional* | Revisão 119 (documento 425): uma peça fora reprova o lote inteiro (QL4). |
+| **Confere_Entrada** | *booleano, opcional* | Revisão 119 (documento 425): medida na chegada. |
+| **Confere_Producao** | *booleano, opcional* | Revisão 119 (documento 425): medida na fase. |
+| **Confere_Saida** | *booleano, opcional* | Revisão 119 (documento 425): medida antes do embarque. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Lote_Analise
+
+O resultado de cada ensaio de um lote. É a base do certificado de análise.
+
+*Vigência: não.*
+
+*Único: (ID_Lote, ID_Produto_Especificacao, Data_Hora_Analise).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lote_Analise** | *identificador* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto)* | --- |
+| **ID_Produto_Especificacao** | *referência (Cad_Produto_Especificacao)* | --- |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase), opcional* | Quando a amostra saiu no meio do processo. |
+| **Data_Hora_Analise** | *data/hora* | --- |
+| **Valor_Medido** | *número, opcional* | --- |
+| **Resultado_Texto** | *texto (200), opcional* | Ensaio que não é número, como cor ou aspecto. |
+| **Aprovado** | *booleano* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | Quem lançou. |
+| **ID_Instrumento** | *referência (Cad_Instrumento_Medicao), opcional* | Revisão 119 (documento 425): com que foi medido (QL14). |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O laudo, quando vem de fora. |
+
+Mov_Lote_Mistura
+
+De que lotes um tanque foi formado. Sem isto, misturar dois lotes apaga a origem dos dois.
+
+*Vigência: não.*
+
+*Único: (ID_Lote_Destino, ID_Lote_Origem, Data_Hora).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Lote_Mistura** | *identificador* | --- |
+| **ID_Lote_Destino** | *referência (Cad_Lote_Produto)* | --- |
+| **ID_Lote_Origem** | *referência (Cad_Lote_Produto)* | --- |
+| **Quantidade** | *número* | Quanto do lote de origem entrou. |
+| **Data_Hora** | *data/hora* | --- |
+| **ID_Movimento_Estoque_Item** | *referência (Mov_Estoque_Movimento_Item), opcional* | --- |
+
+Cad_Produto_Quimico
+
+A ficha do produto químico: perigo, controle e ficha de segurança.
+
+*Vigência: sim.*
+
+*Único: (ID_Produto_Servico, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Produto_Quimico** | *identificador* | --- |
+| **ID_Produto_Quimico_Versao** | *identificador da versão* | Revisão 115 (documento 416): chave primária da versão (tabela física Cad_Produto_Quimico_Versao). ID_Produto_Quimico é a identidade, e é ela que as outras tabelas apontam. Sem isto, mudar uma data deixava os registros antigos presos à versão velha. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **Numero_Cas** | *código (20), opcional* | Da substância. A mistura fica vazia. |
+| **Numero_Onu** | *código (4), opcional* | Vai sozinho para o MDF-e. |
+| **Nome_Apropriado_Embarque** | *texto (150), opcional* | --- |
+| **Classe_Risco** | *código (40), opcional* | --- |
+| **Grupo_Embalagem** | *código (6), opcional* | --- |
+| **Classificacao_Perigo** | *texto (500), opcional* | Pelo sistema GHS. |
+| **Controlado_Policia_Federal** | *booleano* | Verdadeiro: entra no mapa mensal (IN DG/PF 338/2026, art. 8º). |
+| **Codigo_Produto_Pf** | *código (11), opcional* | Revisão 115 (documento 412): o código do produto na tabela oficial do Siproquim. Vazio no produto composto, que vai pela NCM. |
+| **Eh_Composto** | *booleano, opcional* | Revisão 115 (documento 412): verdadeiro: mistura com uma ou mais substâncias controladas. Cada uma vai em `Cad_Produto_Quimico_Composicao`. |
+| **Percentual_Concentracao** | *número, opcional* | A IN 338/2026, art. 25, IV, pune quem não informa. |
+| **Numero_Revisao_Fds** | *código (10), opcional* | --- |
+| **Data_Fds** | *data, opcional* | --- |
+| **ID_Documento_Fds** | *referência (Cad_Documento), opcional* | A ficha com dados de segurança, que substituiu a FISPQ. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+23\. Anexo --- Documento 412: composição do produto químico e resíduos (revisão 115)
+
+
+Cad_Produto_Quimico_Composicao
+
+As substâncias controladas dentro de um produto composto.
+
+*Vigência: não.*
+
+*Único: (ID_Produto_Quimico, Codigo_Produto_Pf).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Quimico_Composicao** | *identificador* | --- |
+| **ID_Produto_Quimico** | *referência (Cad_Produto_Quimico)* | --- |
+| **Codigo_Produto_Pf** | *código (11)* | --- |
+| **Descricao** | *texto (150)* | --- |
+| **Percentual_Concentracao** | *número* | De 1 a 99. |
+
+Cad_Residuo
+
+Os resíduos que a empresa gera.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Residuo** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (200)* | --- |
+| **Codigo_Lista_Ibama** | *código (10), opcional* | O código do resíduo no manifesto. |
+| **Classe** | *enumeração {perigoso, nao_perigoso}* | --- |
+| **Estado_Fisico** | *enumeração {solido, liquido, pastoso, gasoso}* | --- |
+| **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida)* | --- |
+| **Destinacao** | *enumeração {reciclagem, reuso, aterro, incineracao, coprocessamento, tratamento, outro}, opcional* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | Quando também é vendido, como a apara. |
+| **Ativo** | *booleano* | --- |
+
+Mov_Residuo_Geracao
+
+Quanto de resíduo cada ordem ou área gerou.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Residuo_Geracao** | *identificador* | --- |
+| **ID_Residuo** | *referência (Cad_Residuo)* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Data** | *data* | --- |
+| **Quantidade** | *número* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao), opcional* | --- |
+| **ID_Area_Producao** | *referência (Cad_Area_Producao), opcional* | --- |
+
+Mov_Residuo_Manifesto
+
+Cada carga de resíduo que sai, com o manifesto (MTR) e o certificado de destinação (CDF).
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Sistema, Numero_Manifesto).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Residuo_Manifesto** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | Quem gerou. Só o gerador emite (Portaria MMA 280/2020, art. 7º). |
+| **Sistema** | *enumeração {sinir, estadual}* | SP, RJ, SC, MG, RS, ES e GO têm sistema próprio. |
+| **Numero_Manifesto** | *código (40)* | --- |
+| **Data_Emissao** | *data* | Vale por 90 dias. |
+| **ID_Participante_Transportador** | *referência (Cad_Participante)* | --- |
+| **ID_Participante_Destinador** | *referência (Cad_Participante)* | --- |
+| **ID_Participante_Armazenador** | *referência (Cad_Participante), opcional* | Quando a carga para no caminho. |
+| **Data_Saida** | *data, opcional* | --- |
+| **Placa** | *código (10), opcional* | --- |
+| **Data_Recebimento** | *data, opcional* | --- |
+| **Numero_Cdf** | *código (40), opcional* | Só o destinador emite (art. 14). |
+| **Data_Cdf** | *data, opcional* | --- |
+| **ID_Documento_Cdf** | *referência (Cad_Documento), opcional* | --- |
+| **ID_Nota_Fiscal_Saida** | *referência (Mov_Nota_Fiscal_Saida), opcional* | --- |
+| **Status** | *enumeração {emitido, em_transito, recebido, certificado, cancelado}* | --- |
+
+Mov_Residuo_Manifesto_Item
+
+O que vai em cada manifesto.
+
+*Vigência: não.*
+
+*Único: (ID_Residuo_Manifesto, ID_Residuo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Residuo_Manifesto_Item** | *identificador* | --- |
+| **ID_Residuo_Manifesto** | *referência (Mov_Residuo_Manifesto)* | --- |
+| **ID_Residuo** | *referência (Cad_Residuo)* | --- |
+| **Quantidade** | *número* | --- |
+| **Quantidade_Recebida** | *número, opcional* | O que o destinador pesou. |
+
+24\. Anexo --- Documento 415: ligações com o estoque, a expedição e a sugestão de compra (revisão 115)
+
+| **Nº** | **Regra** |
+|---|---|
+| **LG1** | **Disponível** = o que está em local que conta no disponível, em lote liberado e dentro da validade (VC1), em condição boa e que é nosso, menos as reservas ativas. Material de terceiro só conta quando somos o consignatário. Completa a R1 do documento 251 |
+| **LG2** | **A receber** = cada entrega **firme** da compra ainda não recebida (ou o item inteiro, quando não há programa), as ordens de produção **própria** e o que está em trânsito. Ordem de facção para terceiro não conta |
+| **LG3** | A devolução que ainda pode vir **não** conta como a receber. O ERP mostra ao lado, como informação |
+| **LG4** | **Volta de mercadoria.** O que volta entra em condição a avaliar e não é prometido a ninguém antes da avaliação. Na confecção, a peça de segunda entra no produto de segunda |
+| **LG5** | **Corte.** O tecido sai uma vez, por rolo, com origem na ordem de corte. No mesmo momento baixa o empenho de todas as ordens daquele corte, cada uma com os seus metros |
+| **LG6** | Lote em quarentena, reprovado ou bloqueado não é reservado. Se já estava, a reserva fica sem cobertura e o ERP procura outro lote |
+| **LG7** | **Sugestão por necessidade.** Uma pendente por produto, filial, tipo **e data de necessidade**. Muda a R9, que aceitava uma só: a safra compra o mesmo papel em vários meses. Quando a ordem abre, o empenho dela substitui a necessidade do plano. As duas não somam |
+| **LG8** | **Loja em consignação.** A política com o local da loja compara o saldo **na loja** com o mínimo dela, e sugere remessa. Antes de sugerir a remessa, o ERP confere o disponível da filial |
+| **LG9** | **Condição que já saiu.** Quando a quantidade rejeitada, em reparo ou descartada deixa o local, o ERP grava a classificação de novo, com o que sobrou lá. Sem isso, ela continuaria descontando do disponível para sempre. O desconto nunca passa do que há no local |
+
+25\. Anexo --- Documento 416: produto vencido (revisão 115)
+
+
+Cad_Produto_Uso_Vencido
+
+O que pode e o que não pode ser feito com um produto depois de vencido. A tinta pode virar zarcão; a mesma tinta pode ser proibida em outro produto. É a ajuda para quem vai decidir.
+
+*Vigência: sim.*
+
+*Único: (ID_Produto_Servico, ID_Produto_Servico_Destino, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Uso_Vencido** | *identificador* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | O produto que vence. |
+| **ID_Produto_Servico_Destino** | *referência (Cad_Produto_Servico), opcional* | O produto que se quer fazer com ele. Vazio: vale para qualquer destino. A linha com destino vence a linha sem destino (VC3). |
+| **Situacao** | *enumeração {permitido, proibido}* | --- |
+| **Exige_Analise** | *booleano* | Verdadeiro: só com laudo do lote feito depois do vencimento. |
+| **Dias_Maximo_Apos_Vencimento** | *número, opcional* | Até quantos dias depois de vencido ainda serve. Vazio: sem limite. |
+| **Percentual_Maximo** | *número, opcional* | Quanto do produto novo pode ser feito com o vencido. Vazio: sem limite. |
+| **Motivo** | *texto (300)* | A lei, a norma técnica ou a experiência da fábrica. É o que a pessoa lê antes de decidir. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Lote_Vencido_Decisao
+
+O que alguém decidiu fazer com um lote vencido, por quê e até quando. Sem decisão, o lote fica parado e à vista.
+
+*Vigência: não.*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Decisao_Vencido** | *identificador* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto)* | --- |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | Onde está a mercadoria. Vazio só em `revalidar`, que vale para o lote todo. |
+| **Decisao** | *enumeração {reprocessar, revalidar, vender_como_outro, devolver_fornecedor, descartar}* | `reprocessar`: usar numa ordem de produção. `revalidar`: o laudo dá nova validade. `vender_como_outro`: trocar de código e vender como outra coisa. |
+| **Quantidade** | *número, opcional* | Obrigatória, salvo em `revalidar`. Um lote pode ter mais de uma decisão. |
+| **ID_Produto_Servico_Destino** | *referência (Cad_Produto_Servico), opcional* | O produto que vai nascer. Obrigatório em `reprocessar` e em `vender_como_outro`. Pode ser o mesmo produto. |
+| **ID_Uso_Vencido** | *referência (Cad_Produto_Uso_Vencido), opcional* | A regra que estava valendo. Vazio: não havia regra, e a pessoa assumiu a decisão. |
+| **Nova_Data_Validade** | *data, opcional* | Só em `revalidar`. A data original do lote não é apagada (VC5). |
+| **Data_Limite_Uso** | *data, opcional* | Até quando a decisão vale. |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | O laudo ou o parecer. |
+| **Justificativa** | *texto (500)* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | Quem pediu. Em geral, a produção. |
+| **Data_Hora** | *data/hora* | Quando pediu. |
+| **ID_Usuario_Aprovacao** | *referência (Cad_Usuario), opcional* | Quem aprovou ou recusou. Em geral, a qualidade. |
+| **Data_Hora_Aprovacao** | *data/hora, opcional* | --- |
+| **Status** | *enumeração {solicitada, ativa, recusada, concluida, cancelada}* | Só `ativa` e `concluida` valem. `solicitada` espera a aprovação (VC10). |
+
+25.1. Regras VC1 a VC10
+
+| **Nº** | **Regra** |
+|---|---|
+| **VC1** | **Vencido** é conta, e não campo: a validade do lote é antes de hoje. Vale a validade nova quando o lote foi revalidado. O vencido sai do disponível e **aparece em coluna própria**, com o que já tem decisão e o que falta decidir |
+| **VC2** | **Ninguém é obrigado a baixar.** O lote vencido fica no estoque, com o seu custo, até alguém decidir. O ERP mostra e avisa, e não decide |
+| **VC3** | **A tela da decisão** mostra os dias de vencido, os ensaios do lote, para que produtos pode ir, para quais é proibido e o motivo. A regra com destino vence a regra sem destino. A **proibida** trava. **Sem regra**, só decide quem tem a permissão, com justificativa |
+| **VC4** | **Usar na produção.** A ordem só reserva e consome lote vencido com decisão ativa de `reprocessar` para o produto dela, dentro da quantidade e do prazo. Essa reserva não desconta do disponível bom |
+| **VC5** | **Revalidar** pede laudo feito depois do vencimento, ou reteste previsto pelo fabricante. O que a norma do setor não deixa revalidar fica proibido em `Cad_Produto_Uso_Vencido` |
+| **VC6** | **O produto novo tem o seu próprio lote e a sua própria validade**, vinda da fórmula dele. A origem fica em `Mov_Ordem_Producao_Consumo_Lote`, e o recall encontra os dois lados. Completa a LQ5, que vale só para mistura do mesmo produto |
+| **VC7** | **Venda.** O lote vencido não sai com o código original. Para vender como outra coisa, troca de código antes (`Mov_Estoque_Reclassificacao`, motivo `deterioracao`) |
+| **VC8** | **Compra e expedição.** O vencido não conta como estoque na sugestão, e o painel não manda separar. As duas telas mostram ao lado quanto há de vencido |
+| **VC9** | **Imposto.** Quem descarta estorna o crédito: ICMS pela regra do Estado, e CBS e IBS. Quem reaproveita numa saída tributada não teve perda (leitura, a confirmar) |
+| **VC10** | **Quem decide.** A produção pede e a qualidade aprova, e as duas são pessoas diferentes. A permissão é por perfil, e cada empresa muda. Com o parâmetro `vencido_exige_aprovacao` em falso, o pedido já nasce `ativa` |
+
+26\. Anexo --- Documento 421: transferência entre filiais e remessa com volta (revisão 117)
+
+
+Mov_Transferencia_Filial
+
+A mercadoria que vai de uma filial para outra da mesma empresa.
+
+*Vigência: não.*
+
+*Único: (ID_Filial_Origem, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Transferencia** | *identificador* | --- |
+| **Numero** | *código (20)* | --- |
+| **ID_Filial_Origem** | *referência (Cad_Filial)* | --- |
+| **ID_Filial_Destino** | *referência (Cad_Filial)* | Da mesma empresa. Entre empresas diferentes é venda. |
+| **ID_Local_Origem** | *referência (Cad_Local_Estoque)* | --- |
+| **ID_Local_Destino** | *referência (Cad_Local_Estoque)* | --- |
+| **Data** | *data* | --- |
+| **Regime_Icms** | *enumeração {transfere_credito, equiparada, sem_icms}* | Vem da opção do ano (TF3). |
+| **ID_Nota_Fiscal_Saida** | *referência (Mov_Nota_Fiscal_Saida), opcional* | --- |
+| **ID_Nota_Fiscal_Entrada** | *referência (Mov_Nota_Fiscal_Entrada), opcional* | A mesma nota, na filial que recebe. |
+| **ID_Estoque_Sugestao** | *referência (Mov_Estoque_Sugestao), opcional* | Quando nasceu da sugestão. |
+| **Situacao** | *enumeração {rascunho, reservada, em_transito, recebida, recebida_com_diferenca, cancelada}* | --- |
+| **Motivo_Diferenca** | *texto (300), opcional* | O que explica a falta ou a sobra na chegada. Preenchido, o aviso TF03 some. |
+
+Mov_Transferencia_Filial_Item
+
+Cada produto da transferência.
+
+*Vigência: não.*
+
+*Único: (ID_Transferencia, ID_Produto_Servico, ID_Lote).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Transferencia_Item** | *identificador* | --- |
+| **ID_Transferencia** | *referência (Mov_Transferencia_Filial)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | --- |
+| **Quantidade** | *número* | --- |
+| **Quantidade_Recebida** | *número, opcional* | --- |
+| **Valor_Custo** | *número* | O custo sai de uma filial e entra na outra igual. Não há lucro. |
+| **Base_Icms** | *número, opcional* | Custo médio, ou custo de produção (Convênio ICMS 109/24, cláusula quarta). |
+| **Aliquota_Interestadual** | *número, opcional* | --- |
+| **Icms_Anterior** | *número, opcional* | O crédito que a origem tomou nestas unidades. |
+| **Icms_Transferido** | *número, opcional* | O menor entre o anterior e o teto (TF4). |
+| **ID_Movimento_Item_Saida** | *referência (Mov_Estoque_Movimento_Item), opcional* | --- |
+| **ID_Movimento_Item_Entrada** | *referência (Mov_Estoque_Movimento_Item), opcional* | --- |
+
+Cad_Transferencia_Icms_Opcao
+
+A escolha do ano: transferir o crédito, ou tratar a transferência como operação tributada.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Ano, ID_Estado).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Transferencia_Opcao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Ano** | *número* | --- |
+| **ID_Estado** | *referência (Cad_Estado)* | Onde foi registrada. A escolha é a mesma em todo o país, e cada Estado tem o seu lugar de registro. |
+| **Opcao** | *enumeração {transfere_credito, equiparada}* | --- |
+| **Data_Registro** | *data, opcional* | Até 31 de dezembro do ano anterior. |
+| **Protocolo** | *código (50), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Cad_Remessa_Prazo
+
+Em quantos dias tem de voltar o que saiu sem venda. Cada Estado tem o seu.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Estado, Motivo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Remessa_Prazo** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazia: vale para todas. |
+| **ID_Estado** | *referência (Cad_Estado), opcional* | --- |
+| **Motivo** | *enumeração {conserto, demonstracao, mostruario, exposicao, comodato, locacao, armazenagem, molde, teste, outro}* | A industrialização fica em `Cad_Icms_Industrializacao_Prazo`. |
+| **Dias** | *número, opcional* | Vazio: o Estado não fixa prazo. |
+| **Dias_Prorrogacao** | *número, opcional* | --- |
+| **Numero_Prorrogacoes** | *número, opcional* | --- |
+| **Consequencia** | *texto (300), opcional* | O que a norma diz para quem passa do prazo. |
+| **Fundamento** | *texto (300)* | --- |
+| **Situacao_Dado** | *enumeração {provisorio, validado}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Remessa_Retorno
+
+O que saiu e tem de voltar, ou o que recebemos e temos de devolver.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Remessa_Retorno** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Numero** | *código (20)* | --- |
+| **Sentido** | *enumeração {enviado, recebido}* | --- |
+| **Motivo** | *enumeração {industrializacao, conserto, demonstracao, mostruario, exposicao, comodato, locacao, armazenagem, molde, teste, outro}* | A consignação tem controle próprio (CG15). |
+| **ID_Participante** | *referência (Cad_Participante)* | Com quem está, ou de quem é. |
+| **ID_Nota_Item_Saida** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | --- |
+| **ID_Nota_Item_Entrada** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | --- |
+| **ID_Ativo** | *referência (Cad_Ativo_Imobilizado), opcional* | Quando é um bem da empresa. |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | --- |
+| **Quantidade** | *número* | --- |
+| **Data_Saida** | *data* | --- |
+| **ID_Remessa_Prazo** | *referência (Cad_Remessa_Prazo), opcional* | --- |
+| **ID_Industrializacao_Prazo** | *referência (Cad_Icms_Industrializacao_Prazo), opcional* | Só em `industrializacao`. A facção segue em `Mov_Faccao_Acerto`. |
+| **Data_Limite** | *data, opcional* | A partir daqui o Estado pode cobrar o imposto da saída. |
+| **Situacao** | *enumeração {aberta, parcial, encerrada, vencida}* | --- |
+
+Mov_Remessa_Retorno_Baixa
+
+Cada volta, ou outro fim: venda, perda, prorrogação.
+
+*Vigência: não.*
+
+*Único: (ID_Remessa_Retorno, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Remessa_Baixa** | *identificador* | --- |
+| **ID_Remessa_Retorno** | *referência (Mov_Remessa_Retorno)* | --- |
+| **Sequencia** | *número* | --- |
+| **Tipo** | *enumeração {retorno, venda, perda, prorrogacao}* | --- |
+| **Data** | *data* | --- |
+| **Quantidade** | *número, opcional* | --- |
+| **Nova_Data_Limite** | *data, opcional* | Só na prorrogação. |
+| **ID_Nota_Item_Saida** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | --- |
+| **ID_Nota_Item_Entrada** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | --- |
+
+26.1. Regras TF1 a TF7 e RM1 a RM4
+
+| **Nº** | **Regra** |
+|---|---|
+| **TF1** | Entre filiais da mesma empresa, a transferência sai com nota, passa pelo **painel da expedição** e fica **em trânsito** até alguém contar na chegada. Diferença gera aviso até alguém escrever o motivo, e não acerta sozinha |
+| **TF2** | Em trânsito, a mercadoria não está no disponível de ninguém. Na sugestão de compra do destino, ela já conta como a receber |
+| **TF3** | **ICMS:** não há imposto na transferência (LC 87, art. 12, § 4º). A empresa manda o crédito junto, ou escolhe tratar como operação tributada. A escolha vale o ano inteiro, no país todo, e se registra até 31 de dezembro do ano anterior |
+| **TF4** | Entre Estados, o crédito que vai é o **menor** entre o que a origem tomou e a alíquota interestadual sobre o valor (4% quando a origem da mercadoria é 1, 2, 3 ou 8; revisão 118, FI13), com o imposto dentro dele. O resto fica na origem. Dentro do Estado, vale a regra dele |
+| **TF5** | **CBS e IBS:** não incidem entre estabelecimentos do mesmo contribuinte, com nota emitida (LC 214, art. 6º, II) |
+| **TF6** | O custo sai de uma filial e entra na outra igual, sem lucro |
+| **TF7** | Entre empresas diferentes do grupo, é venda |
+| **RM1** | Toda nota com CFOP de remessa (`Indicador_Remessa`) abre um controle com prazo. A de retorno fecha |
+| **RM2** | O ERP avisa antes do prazo. Vencido, mostra o imposto que pode ser cobrado e não emite nada sozinho |
+| **RM3** | O que está com outros continua no nosso estoque e fora do disponível. O que é de outros não entra no valor |
+| **RM4** | Estado sem linha cadastrada: o ERP avisa. Não supõe o de outro. Linha com o prazo vazio quer dizer que o Estado não fixa prazo |
+
+27\. Anexo --- Documento 425: qualidade (revisão 119)
+
+
+Cad_Inspecao_Plano
+
+Quanto olhar de cada lote. Vale a linha mais específica: produto com fornecedor, produto, fornecedor, geral.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Momento, ID_Produto_Servico, ID_Participante, ID_Fase, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Inspecao_Plano** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: vale para todas. A linha da empresa manda. |
+| **Momento** | *enumeração {entrada, producao, saida, devolucao}* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | --- |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | O fornecedor, na entrada; o cliente, na saída. |
+| **ID_Fase** | *referência (Cad_Estrutura_Producao_Fase), opcional* | Só em `producao`. |
+| **Tipo** | *enumeração {total, amostra, isento}* | --- |
+| **Lotes_Aprovados_Para_Isentar** | *inteiro, opcional* | Depois de tantos seguidos sem defeito, o lote passa sem inspeção. Um reprovado volta ao começo. Vazio: nunca isenta (QL3). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Inspecao_Plano_Faixa
+
+A amostra de cada tamanho de lote.
+
+*Vigência: não.*
+
+*Único: (ID_Inspecao_Plano, Quantidade_De).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Inspecao_Plano_Faixa** | *identificador* | --- |
+| **ID_Inspecao_Plano** | *referência (Cad_Inspecao_Plano)* | --- |
+| **Quantidade_De** | *número* | --- |
+| **Quantidade_Ate** | *número, opcional* | Vazio: sem fim. |
+| **Amostra** | *número* | Quantas peças olhar. |
+| **Aceita** | *inteiro* | Até quantas ruins o lote passa. |
+
+Mov_Inspecao
+
+Uma inspeção: na chegada, na produção, na saída ou na devolução.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Inspecao_Qualidade** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Numero** | *código (20)* | De `Cad_Numerador`. |
+| **Momento** | *enumeração {entrada, producao, saida, devolucao, reverificacao}* | --- |
+| **ID_Nota_Fiscal_Entrada_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | Só uma das origens é preenchida. |
+| **ID_Recebimento_Fisico** | *referência (Mov_Recebimento_Fisico), opcional* | Quando a mercadoria chega antes da nota. |
+| **ID_Fase_OP** | *referência (Mov_Ordem_Producao_Fase), opcional* | --- |
+| **ID_Expedicao_Saida_Item** | *referência (Mov_Expedicao_Saida_Item), opcional* | --- |
+| **ID_Devolucao_Venda_Item** | *referência (Mov_Devolucao_Venda_Item), opcional* | --- |
+| **ID_Nao_Conformidade_Destino** | *referência (Mov_Nao_Conformidade_Destino), opcional* | Só em `reverificacao`: o retrabalho conferido de novo. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | --- |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque), opcional* | Onde a mercadoria espera. Enquanto `pendente`, não está disponível (QL2). |
+| **ID_Inspecao_Plano** | *referência (Cad_Inspecao_Plano), opcional* | --- |
+| **Quantidade_Lote** | *número* | --- |
+| **Quantidade_Amostra** | *número* | A do plano, copiada. |
+| **Aceita** | *inteiro* | A do plano, copiada. |
+| **Quantidade_Ruim** | *número, opcional* | --- |
+| **Resultado** | *enumeração {pendente, aprovada, reprovada, isenta, cancelada}* | --- |
+| **Data_Hora_Abertura** | *data/hora* | --- |
+| **Data_Hora_Resultado** | *data/hora, opcional* | --- |
+| **ID_Participante_Inspetor** | *referência (Cad_Participante), opcional* | --- |
+| **Observacao** | *texto (500), opcional* | --- |
+
+Mov_Inspecao_Medida
+
+O que se mediu em cada peça da amostra.
+
+*Vigência: não.*
+
+*Único: (ID_Inspecao_Qualidade, Numero_Peca, ID_Produto_Especificacao).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Inspecao_Medida** | *identificador* | --- |
+| **ID_Inspecao_Qualidade** | *referência (Mov_Inspecao)* | --- |
+| **Numero_Peca** | *inteiro* | --- |
+| **ID_Produto_Especificacao** | *referência (Cad_Produto_Especificacao)* | --- |
+| **Valor_Medido** | *número, opcional* | --- |
+| **Resultado_Texto** | *texto (200), opcional* | Quando não é número. |
+| **Aprovado** | *booleano* | --- |
+| **ID_Instrumento** | *referência (Cad_Instrumento_Medicao), opcional* | --- |
+
+Mov_Nao_Conformidade
+
+Um problema achado num produto, de qualquer origem. É uma folha só para a empresa inteira.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nao_Conformidade** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Numero** | *código (20)* | De `Cad_Numerador`. |
+| **Data_Hora_Abertura** | *data/hora* | --- |
+| **ID_Usuario_Abertura** | *referência (Cad_Usuario)* | --- |
+| **Origem** | *enumeração {entrada, producao, saida, devolucao, garantia, analise_lote, estoque, instrumento}* | --- |
+| **ID_Inspecao_Qualidade** | *referência (Mov_Inspecao), opcional* | Quando nasceu de uma inspeção. |
+| **ID_Nota_Fiscal_Entrada_Item** | *referência (Mov_Nota_Fiscal_Entrada_Item), opcional* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao), opcional* | --- |
+| **ID_Nota_Fiscal_Saida_Item** | *referência (Mov_Nota_Fiscal_Saida_Item), opcional* | --- |
+| **ID_Devolucao_Venda_Item** | *referência (Mov_Devolucao_Venda_Item), opcional* | --- |
+| **ID_OS** | *referência (Mov_Ordem_Servico), opcional* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | --- |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque), opcional* | Onde está separada. Vazio: já está com o cliente. |
+| **Quantidade** | *número* | --- |
+| **ID_Defeito** | *referência (Cad_Classe_Sistema, domínio = defeito_qualidade)* | --- |
+| **Descricao** | *texto (1000)* | --- |
+| **Gravidade** | *enumeração {critica, maior, menor}* | --- |
+| **Responsavel** | *enumeração {fornecedor, producao, projeto, transporte, cliente, nao_definido}* | De quem é a causa. Só `fornecedor` entra na nota dele (QL15). |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | O fornecedor ou o cliente envolvido. |
+| **Data_Aviso_Participante** | *data, opcional* | Quando ele foi avisado. |
+| **Motivo_Sem_Acao** | *texto (500), opcional* | Obrigatório para fechar sem ação corretiva (QL9). |
+| **Custo** | *número (15,2), opcional* | Refugo, retrabalho e frete, somados pelo ERP. |
+| **Status** | *enumeração {aberta, decidida, fechada, cancelada}* | --- |
+| **Data_Hora_Fechamento** | *data/hora, opcional* | --- |
+| **ID_Usuario_Fechamento** | *referência (Cad_Usuario), opcional* | --- |
+
+Mov_Nao_Conformidade_Destino
+
+O que se fez com cada parte da quantidade.
+
+*Vigência: não.*
+
+*Único: (ID_Nao_Conformidade, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nao_Conformidade_Destino** | *identificador* | --- |
+| **ID_Nao_Conformidade** | *referência (Mov_Nao_Conformidade)* | --- |
+| **Sequencia** | *inteiro* | --- |
+| **Quantidade** | *número* | --- |
+| **Destino** | *enumeração {retrabalho, concessao, reclassificacao, devolucao_fornecedor, refugo, liberada}* | `liberada`: a conferência mostrou que estava boa. |
+| **ID_Concessao** | *referência (Mov_Concessao), opcional* | Só em `concessao`. |
+| **ID_Producao_Reprocesso** | *referência (Mov_Producao_Reprocesso), opcional* | Só em `retrabalho`. |
+| **ID_Devolucao** | *referência (Mov_Devolucao_Compra), opcional* | Só em `devolucao_fornecedor`. |
+| **ID_Produto_Servico_Novo** | *referência (Cad_Produto_Servico), opcional* | Só em `reclassificacao`: a segunda linha. |
+| **ID_Movimento_Estoque_Item** | *referência (Mov_Estoque_Movimento_Item), opcional* | A baixa do refugo. |
+| **Data_Hora_Decisao** | *data/hora* | --- |
+| **ID_Usuario_Decisao** | *referência (Cad_Usuario)* | --- |
+| **Data_Hora_Conclusao** | *data/hora, opcional* | No retrabalho, só depois da nova conferência (QL7). |
+
+Mov_Concessao
+
+Licença para usar ou vender algo fora do especificado, por quantidade ou por prazo.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Concessao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Numero** | *código (20)* | De `Cad_Numerador`. |
+| **Quem_Pede** | *enumeração {interna, fornecedor, para_cliente}* | `para_cliente`: nós pedimos, e ele autoriza. |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
+| **ID_Lote** | *referência (Cad_Lote_Produto), opcional* | --- |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | --- |
+| **Desvio** | *texto (1000)* | O que está fora. |
+| **Quantidade_Maxima** | *número, opcional* | Vazio: só o prazo limita. |
+| **Data_Inicio** | *data* | --- |
+| **Data_Fim** | *data* | --- |
+| **Status** | *enumeração {pedida, aprovada, negada, encerrada}* | --- |
+| **ID_Usuario_Aprovacao** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Hora_Aprovacao** | *data/hora, opcional* | --- |
+| **Exige_Cliente** | *booleano* | Se o cliente também precisa autorizar. |
+| **Data_Aprovacao_Cliente** | *data, opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Cad_Qualidade_Prazo
+
+Quantos dias cada etapa tem. O cliente ou o fornecedor pode ter prazo próprio.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Participante, Gravidade, Etapa, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Qualidade_Prazo** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: vale para todas. A linha da empresa manda. |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | Vazio: o prazo da casa. |
+| **Gravidade** | *enumeração {critica, maior, menor}, opcional* | Vazio: todas. |
+| **Etapa** | *enumeração {contencao, causa, plano, implantacao, eficacia}* | --- |
+| **Dias** | *inteiro* | --- |
+| **Conta** | *enumeração {corridos, uteis}* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Acao_Corretiva
+
+O trabalho para o problema não voltar. Serve a uma ou a várias não conformidades.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acao_Corretiva** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Numero** | *código (20)* | De `Cad_Numerador`. |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | Quando quem responde é o fornecedor, ou quem cobra é o cliente. |
+| **Titulo** | *texto (200)* | --- |
+| **ID_Usuario_Responsavel** | *referência (Cad_Usuario)* | --- |
+| **Data_Abertura** | *data* | --- |
+| **Causa_Raiz** | *texto (2000), opcional* | --- |
+| **Alcanca_Outros** | *booleano, opcional* | Se o mesmo pode estar em outros produtos ou lotes. |
+| **Eficaz** | *booleano, opcional* | Vazio: ainda não conferida. |
+| **ID_Acao_Anterior** | *referência (Mov_Acao_Corretiva), opcional* | Quando a primeira não resolveu. |
+| **Status** | *enumeração {aberta, concluida, cancelada}* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+Mov_Acao_Corretiva_Etapa
+
+As etapas, com prazo e responsável.
+
+*Vigência: não.*
+
+*Único: (ID_Acao_Corretiva, Etapa).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acao_Corretiva_Etapa** | *identificador* | --- |
+| **ID_Acao_Corretiva** | *referência (Mov_Acao_Corretiva)* | --- |
+| **Etapa** | *enumeração {contencao, causa, plano, implantacao, eficacia}* | --- |
+| **Descricao** | *texto (2000), opcional* | --- |
+| **ID_Usuario_Responsavel** | *referência (Cad_Usuario), opcional* | --- |
+| **Data_Limite** | *data* | --- |
+| **Data_Conclusao** | *data, opcional* | --- |
+
+Mov_Acao_Corretiva_Nao_Conformidade
+
+Que não conformidades a ação trata.
+
+*Vigência: não.*
+
+*Único: (ID_Acao_Corretiva, ID_Nao_Conformidade).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Acao_Corretiva_Nc** | *identificador* | --- |
+| **ID_Acao_Corretiva** | *referência (Mov_Acao_Corretiva)* | --- |
+| **ID_Nao_Conformidade** | *referência (Mov_Nao_Conformidade)* | --- |
+
+Cad_Instrumento_Medicao
+
+Paquímetro, balança, termômetro: tudo que mede e decide se o produto está bom.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, Codigo).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Instrumento** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **Codigo** | *código (30)* | --- |
+| **Descricao** | *texto (150)* | --- |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | --- |
+| **Numero_Serie** | *código (50), opcional* | --- |
+| **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida), opcional* | --- |
+| **Dias_Entre_Calibracoes** | *inteiro, opcional* | Vazio: a validade vem do certificado. |
+| **Usado_Em_Venda** | *booleano* | Balança que pesa para vender passa também pela verificação do Inmetro (QL13). |
+| **ID_Ativo_Imobilizado** | *referência (Cad_Ativo_Imobilizado), opcional* | --- |
+| **Status** | *enumeração {em_uso, fora_de_uso, baixado}* | --- |
+
+Mov_Instrumento_Calibracao
+
+Cada calibração ou verificação, com o resultado.
+
+*Vigência: não.*
+
+*Único: (ID_Instrumento, Tipo, Data).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Instrumento_Calibracao** | *identificador* | --- |
+| **ID_Instrumento** | *referência (Cad_Instrumento_Medicao)* | --- |
+| **Tipo** | *enumeração {calibracao, verificacao_inmetro, conferencia_interna}* | --- |
+| **Data** | *data* | --- |
+| **Data_Validade** | *data* | --- |
+| **Dentro** | *booleano* | Falso: o que ele mediu desde a última boa entra na lista de suspeitos (QL14). |
+| **ID_Participante** | *referência (Cad_Participante), opcional* | O laboratório ou o órgão. |
+| **Numero_Certificado** | *código (50), opcional* | --- |
+| **Erro_Encontrado** | *número, opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+
+27.1. Regras QL1 a QL21
+
+| **Nº** | **Regra** |
+|---|---|
+| **QL1** | A **não conformidade** vale para toda empresa, porque é ela que tira do disponível a quantidade certa. Planos, ação corretiva, nota do fornecedor e instrumentos nascem **desligados**: módulo `qualidade`, por empresa |
+| **QL2** | **Inspeção:** produto com `Requer_Inspecao` abre uma inspeção `pendente` na chegada, e a quantidade **não está disponível** até o resultado. Na saída, vale `Requer_Inspecao_Saida`. As inspeções simples de compra e de expedição continuam; com plano, elas copiam o resultado |
+| **QL3** | **Quanto olhar** sai do plano: tudo, amostra ou nada. Lote maior que as faixas cadastradas: olha tudo. Depois de tantos lotes bons seguidos, o fornecedor pode ficar isento; um reprovado volta ao começo. Característica crítica nunca fica isenta |
+| **QL4** | O lote passa se as peças ruins não passam do número aceito. Uma característica **crítica** ruim reprova o lote inteiro |
+| **QL5** | Reprovou, o ERP abre a não conformidade e **separa a quantidade**. Cada não conformidade conta à parte no estoque |
+| **QL6** | Toda a quantidade precisa de destino: retrabalho, concessão, segunda linha, volta ao fornecedor, refugo ou liberada. Pode dividir. A soma não passa da quantidade |
+| **QL7** | **Retrabalho só volta** ao disponível depois de conferido de novo. O custo e o Bloco K seguem o reprocesso que já existe |
+| **QL8** | **Concessão** tem quem autorizou, prazo e, se quiser, quantidade. Vencida ou esgotada, não vale mais. Se o cliente exige, ele também autoriza. Exigência de lei ou de segurança não se dispensa por concessão |
+| **QL9** | Nem todo problema pede ação corretiva, mas a pessoa **escreve por quê**. O mesmo defeito repetido faz o ERP sugerir uma |
+| **QL10** | **Ação corretiva** tem cinco etapas: conter, achar a causa, planejar, implantar e conferir. Os prazos são cadastrados, por gravidade, e cada cliente ou fornecedor pode ter os seus |
+| **QL11** | A ação só fecha depois de **conferir que resolveu**. Se não resolveu, abre outra, ligada à primeira |
+| **QL12** | Quem fecha a não conformidade crítica não é quem a abriu |
+| **QL13** | **Instrumento** tem calibração com validade. Balança que pesa para vender tem também a verificação do Inmetro. Vencido, o ERP avisa, pede justificativa ou impede, por parâmetro |
+| **QL14** | Instrumento achado **fora**: o ERP lista tudo o que ele mediu desde a última calibração boa, com o lote e a venda, para alguém decidir |
+| **QL15** | **Nota do fornecedor**, por mês, sobre os últimos meses: peças ruins por milhão, entrega no prazo, quantidade certa e resposta no prazo. Critério sem movimento sai da conta, e os outros crescem na proporção. Sem movimento nenhum, não há nota. Só conta contra ele o que é causa dele |
+| **QL16** | A classe que sai da nota muda a compra: livre, avisa, pede justificativa ou não sugere. **Ninguém é bloqueado sozinho:** a pessoa pode comprar, com justificativa |
+| **QL17** | **Homologação** por produto ou geral. A sugestão usa o fornecedor da política de reposição. Se ele está suspenso, ou a classe dele é `nao_sugere`, passa ao homologado do produto com a melhor nota, ou diz que não há |
+| **QL18** | A quantidade reprovada na chegada **volta a ser necessidade** na sugestão de compra, até o destino mostrar que ela volta ao estoque |
+| **QL19** | No **painel da expedição**, a entrega que espera inspeção aparece com o motivo. Lote com não conformidade ainda sem destino não é oferecido para separar |
+| **QL20** | Problema achado depois da venda: o ERP mostra os clientes que receberam o mesmo lote. Se há risco à segurança, sugere abrir o recall, que já existe |
+| **QL21** | O retrabalho e o refugo causados pelo fornecedor podem virar **cobrança** dele, em `Mov_Garantia_Reembolso`. O ERP soma o custo, e uma pessoa aprova antes de mandar |

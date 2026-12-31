@@ -2,6 +2,8 @@
 
 *Mlegate · ERP · Dicionário de dados · 09/12/2026*
 
+**ARQUIVADO em 30/12/2026 (Q421-8, D-N1057). Não usar.** Este quadro parou em 09/12/2026. As pendências em dia estão no **documento 38** (Alberto e equipe) e no **documento 188** (contador).
+
 *Alberto pediu: «revise todas as perguntas pendentes e deixe elas separadas por responsável». Este documento é o **quadro por responsável**: cada item traz o número da pergunta, uma linha do que é e **onde está o texto completo**. O texto e a recomendação continuam **só** nos documentos 38 (de Alberto e da equipe) e 188 (do contador), como manda a regra de arquivo único; aqui não há pergunta nova nem resposta copiada. Nada foi aplicado ao dicionário.*
 
 # 1. Resumo
@@ -15,7 +17,7 @@ Conferi o documento 38 inteiro e o índice do 188 em 09/12/2026. **Quem tem de a
 | **Alberto: decidir ou responder** | Perguntas com recomendação minha, esperando um sim, um não ou outra escolha | 55 itens (seção 2) |
 | **Alberto: enviar** | Perguntas prontas para a Receita e o Comitê Gestor, e materiais oficiais que só ele consegue mandar | 5 envios e 10 grupos de material (seção 3) |
 | **Alberto: informar fatos da Mlegate** | «A Mlegate ou algum cliente tem isto?»: define o que se desenha ou se carrega | 29 itens (seção 4) |
-| **Contador** | Documento 188: **383 perguntas**, das quais **336 abertas** | seção 5 |
+| **Contador** | Documento 188: **385 perguntas**, das quais **338 abertas** | seção 5 |
 | **Gerente de cada banco, XP, Nubank e Celcoin** (por Alberto) | Contrato, produto, canal, limites e manual: o motor de envio bancário (nº 35) | 33 itens, em 8 bancos e provedores (seção 6; algumas perguntas se repetem em mais de um banco) |
 | **Equipe (desenvolvimento, RH e implantação)** | Conferências em fonte oficial e no sistema, e a primeira execução do T-SQL | 7 blocos (seção 7) |
 | **Claude (meu lado)** | O que eu faço sem depender de ninguém, ou assim que Alberto liberar | 10 itens (seção 8) |
@@ -92,7 +94,7 @@ São perguntas de **sim ou não, ou de quais clientes**. Sem a resposta, o desen
 
 # 5. Contador (documento 188)
 
-**Todas as perguntas do contador ficam só no documento 188** (regra de 09/11/2026, D-N501). Estado medido hoje: **383 perguntas, em 38 partes**. **336 estão abertas**, 16 respondidas em parte, 13 respondidas, 10 respondidas por Alberto (a confirmar com o contador), 3 com resposta recebida e 5 com situação própria (procedimento confirmado, decidida e aprovada por Alberto e outras).
+**Todas as perguntas do contador ficam só no documento 188** (regra de 09/11/2026, D-N501). Estado medido hoje: **385 perguntas, em 39 partes**. **338 estão abertas**, 16 respondidas em parte, 13 respondidas, 10 respondidas por Alberto (a confirmar com o contador), 3 com resposta recebida e 5 com situação própria (procedimento confirmado, decidida e aprovada por Alberto e outras).
 
 **As mais recentes, que dependem de o contador responder para os valores deixarem de ser provisórios:**
 
@@ -104,6 +106,8 @@ São perguntas de **sim ou não, ou de quais clientes**. Sem a resposta, o desen
 | C385 | Custo de projeto por entregável: imobilizado em andamento, custo diferido, serviço em elaboração, CIAP | 37 |
 | C386 | Gestão de caixa: datas da folha, do 13º, das férias e da rescisão; se o sábado conta no quinto dia útil | 38 |
 | C387 | Gestão de caixa: retenção de cliente privado, split payment e apuração prévia dos tributos sobre vendas | 38 |
+| C388 | Preço de gôndola da NF-e e da NFC-e: a fórmula que a Receita espera (ordem das bases, ICMS por dentro, o que é «líquido»), arredondamento e conferência do pagamento com o `vNFTot` (ampliada em 11/12/2026) | 39 |
+| C389 | NFC-e em contingência: guarda eletrônica do XML no lugar da segunda via (termo no livro modelo 6) | 39 |
 
 **Do documento 38 que apontam para o 188:** Q93-7 (C8), Q118-2 (C9), Q122-1 (C11), Q130-4 (C12), Q140-6a a 6e (C212) e Q179-2 (C215). **Ainda não escritas no 188**, à espera de você: a **C377** (PIS/Pasep sobre a folha), a dúvida da DIMOB e as dúvidas do documento 43 (seção 2, Q-N12-2 e Q-N7-1). **A C375, a C378 e a C379 estão reservadas** a propostas de documentos.
 
@@ -150,7 +154,7 @@ Itens do documento 38, seção 3, que a equipe confere **no sistema ou em fonte 
 | **Cargas das revisões 72 e 73** | Tabelas 12 e 22 do eSocial (124 e 269 pares), janelas e fusos de envio, códigos de retorno do provedor de loja, linha de WhatsApp da LGPD, conferência da Tabela 04 | O Anexo I do MOS e dados que faltam |
 | **Cargas do documento 284** | Catálogo de relações do grafo e famílias de transmissão e mapa de resultados | Quando você pedir; sem bloqueio |
 | **Documento 271** | Alocação temporária de colaborador e projeto em obra (Q267-5) | Quando você pedir |
-| **Respostas do contador** | Atualizar o 188 e o dicionário a cada resposta | O contador, nas C385, C386 e C387 em especial |
+| **Respostas do contador** | Atualizar o 188 e o dicionário a cada resposta | O contador, nas C385 a C389 em especial |
 | **Gestão de caixa e PCP** | As leituras minhas das revisões 78 e 79 (documento 305, seção 4) | Sua correção |
 | **A construção** | Cálculos, telas e relatórios de todos os motores | Fim do roteiro e a D-12 |
 

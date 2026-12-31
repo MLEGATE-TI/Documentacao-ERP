@@ -7,6 +7,20 @@ contrato de fornecimento contínuo, aprovação, vínculo com o orçamento,
 nota fiscal de entrada via Motor de Regras, devolução e recusa de
 recebimento*
 
+*Revisão 40 --- consolidação da revisão 120 do dicionário (documento 427; D-N1065 e D-N1066): **5 entidades novas**: requisição, itens, atendimento, política por faixa de valor e carteira do comprador. Regras RQ1 a RQ18.*
+
+*Revisão 39 --- consolidação da revisão 119 do dicionário (documento 425; D-N1062 e D-N1064): **5 entidades novas**: critério, classe, nota e homologação do fornecedor.*
+
+*Revisão 38 --- consolidação da revisão 117 do dicionário (documentos 420 e 421; D-N1055 a D-N1057): **1 entidade nova**, `Mov_Nota_Fiscal_Entrada_Parcela`: as duplicatas da nota do fornecedor. Número no pedido e na cotação.*
+
+*Revisão 37 --- consolidação da revisão 115 do dicionário (documentos 410 a 416; D-N1035 a D-N1051): **1 entidade nova**, `Mov_Pedido_Item_Entrega_Programada`: as entregas programadas da compra (anexo, seção 15).*
+
+*Revisão 36 --- consolidação da revisão 113 do dicionário (documento 405; D-N1027 e D-N1028): nenhum campo novo. Texto: a orientação do FAQ da EFD sobre o valor bruto (item 19.2) foi retirada pela Receita em 24/11/2026.*
+
+*Revisão 35 --- consolidação da revisão 94 do dicionário (documento 351; D-N943 e D-N944): **1 campo novo** na nota recebida (`Numero_Dpi`); `Indicador_Bem_Movel_Usado` passa de sim ou não a uma lista de três valores.*
+
+*Revisão 34 --- consolidação da revisão 88 do dicionário (documento 332; D-N903 a D-N907): **correção das definições** (identidades, obrigatoriedade, tamanhos e unicidades). Nenhuma entidade nem campo novo. A lista completa está no anexo, seção 14.*
+
 *Revisão 33 --- consolidação da revisão 50 do dicionário (documento 234 (D-N604: Q231-2, o desenho do emitente sem IE, da NA01-20 e 3BA02, do DFeReferenciado na devolução e do fim da denegação do emitente)): 1 entidades existentes alteradas; devolução de compra e o DFeReferenciado (Q231-2 c).*
 
 *Revisão 32 --- consolidação da revisão 49 do dicionário (documentos 226 e 229 (D-N600: Q226-1 a Q226-5 e Q229-1) e documento 232 revisão 2 (Q232-1 a Q232-11 lidas como Sim; D-N602 e D-N603)): 1 entidades existentes alteradas; código de barras comercial e tributável no item da nota de entrada (Q229-1).*
@@ -186,12 +200,21 @@ referenciado em cada linha).
 *Vigência: não --- é o registro de um evento (o pedido); Status é o
 próprio ciclo de vida, não uma nova vigência.*
 
+*Único: (ID_Filial, Numero).*
+
   -------------------------------- --------------------------- ----------------------------------------
   **Campo**                        **Tipo lógico**             **Descrição / regra**
 
   **ID_Pedido**                    *identificador*             ---
 
   **ID_Filial**                    *referência (Cad_Filial)*   A filial que está comprando.
+
+  **Numero**                       *código (20)*               Revisão 117 (documento 421): o número
+                                                               que a pessoa vê, sem buraco e por
+                                                               filial. Sai de `Cad_Numerador`. O
+                                                               identificador do banco é um só para
+                                                               todas as empresas e não serve para isso
+                                                               (NR1).
 
   **ID_Participante_Fornecedor**   *referência                 O fornecedor --- mesmo cadastro único do
                                    (Cad_Participante)*         Fase 0, sem nenhuma tabela nova.
@@ -219,6 +242,14 @@ próprio ciclo de vida, não uma nova vigência.*
   **ID_Instancia_Aprovacao**       *referência                 A instância de aprovação do pedido ---
                                    (Mov_Aprovacao_Instancia,   reaproveitando a régua do Fase 0 (ver
                                    opcional)*                  seção 5).
+
+  **Motivo_Poucas_Cotacoes**       *texto (500), opcional*     Revisão 120 (documento 427): obrigatório
+                                                               quando houve menos cotações que a
+                                                               política pede (RQ8).
+
+  **Motivo_Sem_Requisicao**        *texto (500), opcional*     Revisão 120 (documento 427): obrigatório
+                                                               quando a política exige requisição e o
+                                                               pedido nasceu sem ela (RQ2).
 
   **ID_Condicao_Pagamento**        *referência                 Adicionado nesta revisão (6), pedido
                                    (Cad_Condicao_Pagamento,    para manter simetria com o módulo Fase 1
@@ -260,6 +291,8 @@ percentual do template.
 liquidação sobrescrevem o próprio registro, sem histórico de
 renegociação nesta v1 (mesmo tratamento dado a outros campos livremente
 editáveis antes da conclusão do pedido).*
+
+*Único: (ID_Pedido, Numero_Parcela).*
 
   --------------------- ----------------- --------------------------------------------
   **Campo**             **Tipo lógico**   **Descrição / regra**
@@ -319,7 +352,8 @@ Aquisição contínua --- contrato de serviço ou fornecimento recorrente
                                                                    pontual costuma ser o período de
                                                                    execução, não uma entrega física.
 
-  **Valor_Unitario**            *número*                           ---
+  **Valor_Unitario**            *número (21,10)*                   Revisão 88 (F10): 10 decimais, como na
+                                                                   NF-e.
 
   **Valor_Total**               *número*                           Campo próprio, não recalculado a partir
                                                                    de Quantidade × Valor_Unitario (mesmo
@@ -451,6 +485,8 @@ O cabeçalho do processo de cotação --- pode envolver um ou vários itens
 
 *Vigência: não.*
 
+*Único: (ID_Filial, Numero).*
+
   ------------------ ----------------- ----------------------------------------
   **Campo**          **Tipo lógico**   **Descrição / regra**
 
@@ -458,6 +494,13 @@ O cabeçalho do processo de cotação --- pode envolver um ou vários itens
 
   **ID_Filial**      *referência       ---
                      (Cad_Filial)*     
+
+  **Numero**         *código (20)*     Revisão 117 (documento 421): o número
+                                       que a pessoa vê, sem buraco e por
+                                       filial. Sai de `Cad_Numerador`. O
+                                       identificador do banco é um só para
+                                       todas as empresas e não serve para isso
+                                       (NR1).
 
   **Data_Cotacao**   *data*            ---
 
@@ -684,6 +727,8 @@ O cabeçalho da nota fiscal de entrada.
 
 *Vigência: não.*
 
+*Único: (Chave_Acesso) quando preenchido e Status diferente de cancelada.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Nota** | *identificador* | --- |
@@ -712,7 +757,7 @@ O cabeçalho da nota fiscal de entrada.
 | **Data_Hora_Saida_Entrada** | *data/hora* | Adicionado na revisão 17 (Bloco 2). Prazo de escrituração e DIFAL. |
 | **ID_Documento_Fiscal** | *referência (Mov_Documento_Fiscal, opcional)* | Novo na revisão 3 (documento 33). O documento fiscal (chave, protocolo, status, XML) desta nota recebida; vazio na nota não eletrônica. D-N1: Chave_Acesso, Protocolo_Autorizacao e Data_Hora_Autorizacao continuam aqui como cópia gravada. Revisão 16 (documento 80, D-N240): quando a nota de entrada nasce de uma NFTS emitida pela Mlegate (Mov_Nfts), aponta o documento fiscal da NFTS (Papel = emitido). Numero recebe o Numero_Nfts, Data_Emissao a data de emissão da NFTS e Serie, quando o leiaute da NFTS a tem, a série informada, ou 0 se não tem. Provisório até a confirmação do contador (Q80-1). |
 | **Data_Previsao_Entrega** | *data, opcional* | Novo na revisão 3 (documento 34). ide/dPrevEntrega: data de previsão de entrega ou disponibilização do bem (RTC); o evento 112150 a atualiza. |
-| **ID_Tipo_Nota_Debito** | *referência (Cad_Classe_Sistema, domínio = tipo_nota_debito), opcional* | Novo na revisão 3 (documento 34). ide/tpNFDebito: tipo da nota de débito (finalidade 6), 8 tipos na NF-e; na NFS-e valem só 01 a 06. |
+| **ID_Tipo_Nota_Debito** | *referência (Cad_Classe_Sistema, domínio = tipo_nota_debito), opcional* | Novo na revisão 3 (documento 34). ide/tpNFDebito: tipo da nota de débito (finalidade 6), 9 tipos na NF-e (revisão 94: entra o 09, recusa parcial na entrega); na NFS-e valem só 01 a 06. |
 | **ID_Tipo_Nota_Credito** | *referência (Cad_Classe_Sistema, domínio = tipo_nota_credito), opcional* | Novo na revisão 3 (documento 34). ide/tpNFCredito: tipo da nota de crédito (finalidade 5), 6 tipos na NF-e; na NFS-e valem só 01 e 05. |
 | **Escriturada_Como_Saida** | *booleano, opcional* | Revisão 30 (documento 168, seção 3.2, G2, Q168-1; D-N460 e D-N461): Verdadeiro na nota de crédito de redução emitida por terceiro: a EFD a registra com IND_OPER 1 (saída) e IND_EMIT 1. Só preenchido na finalidade credito. |
 | **Indicador_Intermediador** | *enumeração {sem_intermediador, plataforma_terceiros}, opcional* | Novo na revisão 3 (documento 34). ide/indIntermed: operação sem intermediador (site ou plataforma própria) ou em site ou plataforma de terceiros (marketplace, delivery). |
@@ -788,6 +833,8 @@ Motor de Regras e o CFOP tratado por conversão.
 
 *Vigência: não.*
 
+*Único: (ID_Nota, Numero_Item).*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Item** | *identificador* | --- |
@@ -795,7 +842,7 @@ Motor de Regras e o CFOP tratado por conversão.
 | **ID_Pedido_Item** | *referência (Mov_Pedido_Item, opcional)* | Casamento com a linha do pedido, quando existir --- usado para baixar o Mov_Compromisso_Orcamentario correspondente (seção 5) e para o alerta de divergência acumulada acima. |
 | **ID_Produto_Servico** | *referência (Cad_Produto_Servico)* | --- |
 | **Quantidade** | *número* | Revisão 30 (documento 168, seção 3.2, G2): a quantidade zero é aceita na nota de crédito de redução (2026; Ajuste SINIEF 49/2025); o aviso de "quantidade maior que zero" não dispara nessa finalidade. |
-| **Valor_Unitario** | *número* | --- |
+| **Valor_Unitario** | *número (21,10)* | Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Valor_Total** | *número* | O valor do item tal como está na nota --- não recalculado a partir de Quantidade × Valor_Unitario, que pode divergir por dízimas/arredondamento do emissor. |
 | **ID_CFOP_Origem** | *referência (Cad_CFOP, Fase 0)* | O CFOP tal como veio na nota do fornecedor (a saída dele). |
 | **ID_CFOP_Entrada** | *referência (Cad_CFOP, Fase 0)* | O CFOP efetivamente usado na entrada da empresa --- pode ser diferente do de origem. Sugerido pelo Motor de Regras (critério=CFOP_Origem, podendo considerar também fornecedor/produto/destinação; resultado=CFOP_Entrada sugerido), mas sempre confirmável/ajustável pelo usuário. |
@@ -803,7 +850,8 @@ Motor de Regras e o CFOP tratado por conversão.
 | **ID_Cclasstrib** | *referência (Cad_Cclasstrib, Fase 2 --- Contabilidade & Fiscal, opcional)* | Renomeado/redirecionado na revisão 7 --- antes ID_ClassTrib, apontando para a extinta Cad_ClassTrib (Fase 0). Idem, decidido pelo Motor de Regras pelos mesmos três critérios; só preenchido quando ID_Cst for de CBS/IBS. |
 | **Valor_Credito_Tributario** | *número, opcional* | Adicionado pedido pela especificação do módulo Fase 1 --- Estoque: o valor do crédito de imposto destacado na nota quando o item é recebido em bonificação/amostra grátis --- o produto em si não é pago (o Valor_Total acima reflete a operação sem cobrança), mas o imposto que o emitente pagou na saída pode ser creditado por quem recebe. É este valor, não o Valor_Total do item, que o Estoque usa como referência de valor na entrada por bonificação (Mov_Estoque_Movimento_Item.ID_Valor_Referencia apontando para este campo). |
 | **Numero_Processo_Suframa** | *código (até 20), opcional* | Adicionado nesta revisão (7), pedido pela consolidação da Fase 2 Contabilidade & Fiscal (seção 9): a partir de agosto de 2026, a NF-e passa a exigir o número do processo Suframa por item quando a operação envolve a Zona Franca de Manaus/Área de Livre Comércio --- preenchido quando este item entra por remessa nacional com o benefício, ou quando o próprio fornecedor está estabelecido na ZFM/ALC. |
-| **ID_Classificacao_NCM** | *referência (Cad_Classificacao_Mercadoria, opcional)* | Renomeado na revisão 42 (antes ID_NCM, para o extinto Cad_NCM) --- código analítico da nomenclatura NCM. Adicionado nesta revisão (6): o NCM tal como veio na nota do fornecedor, congelado no momento da entrada --- não deriva de Cad_Produto_Servico_Dados_Produto.ID_NCM (que tem vigência própria), porque o que o fornecedor declarou na nota pode diferir do NCM do nosso próprio cadastro, e uma correção posterior do cadastro não pode alterar retroativamente o que já foi lançado. |
+| **Numero_Dpi** | *código (15), opcional* | Revisão 94 (documento 351): nDPI: o número do Demonstrativo de Produto Internado, na saída de mercadoria da Zona Franca para o resto do país. Exige o grupo do Imposto de Importação. |
+| **ID_Classificacao_NCM** | *referência (Cad_Classificacao_Mercadoria, opcional)* | Renomeado na revisão 42 (antes ID_NCM, para o extinto Cad_NCM) --- código analítico da nomenclatura NCM. Adicionado nesta revisão (6): o NCM tal como veio na nota do fornecedor, congelado no momento da entrada --- não deriva de Cad_Produto_Servico_Dados_Produto.ID_Classificacao_NCM (que tem vigência própria), porque o que o fornecedor declarou na nota pode diferir do NCM do nosso próprio cadastro, e uma correção posterior do cadastro não pode alterar retroativamente o que já foi lançado. |
 | **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida, opcional)* | Idem, congelado no momento da entrada. |
 | **ID_NBS** | *referência (Cad_NBS, opcional)* | Preenchido quando o item é serviço --- mesma lógica de snapshot do NCM, aplicada ao NBS. |
 | **Codigo_Servico_Municipal** | *código (até 20), opcional* | Preenchido quando o item é serviço --- snapshot do código municipal usado na entrada; Cad_Produto_Servico_Codigo_Municipal (Fase 0) pode mudar por atualização da lista do município, sem afetar notas já lançadas. |
@@ -830,11 +878,11 @@ Motor de Regras e o CFOP tratado por conversão.
 | **ID_Empreendimento** | *referência (Cad_Empreendimento_Imobiliario, opcional)* | Adicionado na revisão 17 (Bloco 2). O empreendimento a que a compra, a venda ou o crédito pertence. Vazio na maior parte das empresas, que não têm empreendimento. |
 | **ID_Unidade_Tributavel** | *referência (Cad_Unidade_Medida, opcional)* | Novo na revisão 3 (documento 34). det/prod/uTrib: unidade tributável, que pode diferir da comercial (NCM com unidade de medida própria). |
 | **Quantidade_Tributavel** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/qTrib: quantidade tributável (0 a 4 decimais). |
-| **Valor_Unitario_Tributavel** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/vUnTrib: valor unitário de tributação (até 10 decimais). |
+| **Valor_Unitario_Tributavel** | *número (21,10), opcional* | Novo na revisão 3 (documento 34). det/prod/vUnTrib: valor unitário de tributação (até 10 decimais). Revisão 88 (F10): 10 decimais, como na NF-e. |
 | **Gtin_Tributavel** | *código (até 14), opcional* | Novo na revisão 3 (documento 34). det/prod/cEANTrib: GTIN da unidade tributável, diferente de Gtin (cEAN); a NT 2021.003 valida os dois contra o Cadastro Centralizado (grupo V a partir de 01/09/2027). |
 | **Codigo_Barras_Comercial** | *código (até 30), opcional* | Revisão 49 (documento 229; D-N600): Q229-1: cBarra (NT 2020.005 v1.20): código de barras da unidade comercial que **não é GTIN**, de 3 a 30 caracteres, sem validação de dígito. `Gtin` guarda só o GTIN. Segue o campo de mesmo nome de `Mov_Nota_Fiscal_Saida_Item` (revisão 47). |
 | **Codigo_Barras_Tributavel** | *código (até 30), opcional* | Revisão 49 (documento 229; D-N600): Q229-1: cBarraTrib (NT 2020.005 v1.20): código de barras da unidade tributável que não é GTIN, de 3 a 30 caracteres, sem validação de dígito. `Gtin_Tributavel` guarda só o GTIN. |
-| **Indicador_Bem_Movel_Usado** | *booleano, opcional* | Novo na revisão 3 (documento 34). det/prod/indBemMovelUsado: fornecimento de bem móvel usado (RTC). |
+| **Indicador_Bem_Movel_Usado** | *enumeração {bem_movel_usado, venda_bem_capital, revenda_bem_capital}, opcional* | Novo na revisão 3 (documento 34). det/prod/indBemMovelUsado: fornecimento de bem móvel usado (RTC). Revisão 94 (documento 351): deixa de ser sim ou não. bem_movel_usado (1): comprado de pessoa física ou de MEI (LC 214, art. 171); venda_bem_capital (2): venda do imobilizado usado (art. 406); revenda_bem_capital (3): revenda de máquina, veículo ou equipamento usado (art. 407). O antigo verdadeiro vira bem_movel_usado. |
 | **Numero_Pedido_Cliente** | *código (até 15), opcional* | Novo na revisão 3 (documento 34). det/prod/xPed: pedido de compra do cliente, para controle do B2B. |
 | **Item_Pedido_Cliente** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/nItemPed: número do item do pedido de compra do cliente. |
 | **Numero_Fci** | *código (até 36), opcional* | Novo na revisão 3 (documento 34). det/prod/nFCI: número de controle da Ficha de Conteúdo de Importação. |
@@ -842,8 +890,8 @@ Motor de Regras e o CFOP tratado por conversão.
 | **Informacoes_Adicionais_Item** | *texto, opcional* | Novo na revisão 3 (documento 34). det/infAdProd: informações adicionais do produto (até 500 posições). |
 | **Percentual_Devolvido** | *número, opcional* | Novo na revisão 3 (documento 34). det/impostoDevol/pDevol: percentual da mercadoria devolvida. |
 | **Valor_Ipi_Devolvido** | *número, opcional* | Novo na revisão 3 (documento 34). det/impostoDevol/IPI/vIPIDevol: valor do IPI devolvido. |
-| **Valor_Unitario_Liquido** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/vUnComLiq (NT 2026.008): valor unitário líquido, sem IBS, CBS e Imposto Seletivo. Produção em 03/11/2026. Revisão 32 (documento 176, seção 6; Q176-10): não vai para a EFD-ICMS/IPI: o arquivo usa o valor bruto (vUnCom), FAQ 19.2. |
-| **Valor_Total_Liquido** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/vProdLiq (NT 2026.008): valor total líquido do item; o total da nota (vProdLiqTot) é derivado. Revisão 32 (documento 176, seção 6; Q176-10): não vai para a EFD-ICMS/IPI: o arquivo usa o valor bruto (vProd), FAQ 19.2. |
+| **Valor_Unitario_Liquido** | *número (21,10), opcional* | Novo na revisão 3 (documento 34). det/prod/vUnComLiq (NT 2026.008): valor unitário líquido, sem IBS, CBS e Imposto Seletivo. Produção em 03/11/2026. Revisão 32 (documento 176, seção 6; Q176-10): não vai para a EFD-ICMS/IPI: o arquivo usa o valor bruto (vUnCom), FAQ 7.8, item 19.2 (retirado na 7.9; vale até o contador confirmar por Estado, C421). Revisão 88 (F10): 10 decimais, como na NF-e. |
+| **Valor_Total_Liquido** | *número, opcional* | Novo na revisão 3 (documento 34). det/prod/vProdLiq (NT 2026.008): valor total líquido do item; o total da nota (vProdLiqTot) é derivado. Revisão 32 (documento 176, seção 6; Q176-10): não vai para a EFD-ICMS/IPI: o arquivo usa o valor bruto (vProd), FAQ 7.8, item 19.2 (retirado na 7.9; vale até o contador confirmar por Estado, C421). |
 | **ID_Indicador_Operacao** | *referência (Cad_Indicador_Operacao, opcional)* | Novo na revisão 3 (documento 34). IBSCBS/cIndOp: indicador da operação de fornecimento (6 dígitos; tabela do Anexo C, 27 códigos); o critério de local de operação passa a derivado dele. |
 | **Codigo_Tipo_Credito_Presumido_Zfm** | *código (1), opcional* | Novo na revisão 3 (documento 34). det/prod/tpCredPresIBSZFM: classificação para subapuração do IBS na ZFM (0 a 4, NT 2025.002). |
 | **Numero_Recopi** | *código (20), opcional* | Novo na revisão 3 (documento 34). det/prod/nRECOPI: número do RECOPI (papel imprensa) (D-N12). |
@@ -899,7 +947,7 @@ Motor de Regras e o CFOP tratado por conversão.
 | **Natureza_Operacao** | *texto, opcional* | Novo na revisão 3 (documento 44). Natureza da operação do item (C170.COD_NAT); o 0400 sai dos textos distintos. Substitui o ID_Natureza_Operacao do doc 44 (ver notes). |
 | **ID_Conta_Contabil** | *referência (Cad_Conta_Contabil, opcional)* | Novo na revisão 3 (documento 44). Conta contábil analítica do item (COD_CTA), obrigatória na EFD desde 11/2017. |
 | **ID_Natureza_Frete_Efd** | *referência (Cad_Classe_Sistema, domínio = natureza_frete_efd, opcional)* | Novo na revisão 3 (documento 44). Natureza do frete (D101 e D105.IND_NAT_FRT). |
-| **Chave_Dfe_Pagamento_Antecipado** | *código (44), opcional* | Revisão 29 (documento 165, seção 7, Q165-7): gPagAntecipado/chDFePagAnt: a chave do DF-e do pagamento antecipado citado pelo item; vale para NFGas, NF3e, NFAg e NFCom. Conferido no dicionário da revisão 28: o campo não existia (Q165-E1). |
+| **Chave_Dfe_Pagamento_Antecipado** | *código (44), opcional* | Revisão 29 (documento 165, seção 7, Q165-7): gPagAntecipado/chDFePagAnt: a chave do DF-e do pagamento antecipado citado pelo item; vale para NFGas, NF3e, NFAg e NFCom. Conferido no dicionário da revisão 28: o campo não existia (Q165-E1). Revisão 94 (documento 351): na NF-e o adiantamento do item vem em `Mov_Nota_Fiscal_Saida_Item_Referencia`, com `Tipo_Referencia` = `pagamento_antecipado`, porque pode ter até 99 notas. |
 | **Numero_Item_Pagamento_Antecipado** | *número, opcional* | Revisão 29 (documento 165, seção 7, Q165-7): nItemPagAnt: o número do item do DF-e do pagamento antecipado. |
 | **Data_Fato_Gerador** | *data, opcional* | Revisão 31 (documento 157, seção 3.3, Q157-1; D-N466 e D-N469): A data que o ERP usou. Vazia quando não há linha de regra vigente (e então há aviso). |
 | **Criterio_Data_Fato_Gerador** | *enumeração {data_previsao_entrega, data_emissao_documento, data_entrega_comprovada, data_inicio_transporte, data_termino_transporte, data_termino_servico, data_ato, data_pagamento, data_emissao_fatura, data_liberacao_aduaneira, data_constatacao, data_aquisicao}, opcional* | Revisão 31 (documento 157, seção 3.3, Q157-1; D-N466 e D-N469): De onde a data veio. Com prova em contrário da data prevista (Decreto, art. 11, § 8º), passa a data_entrega_comprovada e o usuário informa a data. |
@@ -1047,6 +1095,10 @@ recebida.
                                  {aprovado,            
                                  reprovado}*           
 
+  **ID_Inspecao_Qualidade**      *referência           Revisão 119 (documento 425): a inspeção
+                                 (Mov_Inspecao),       com amostra e medidas. Com ela, o
+                                 opcional*             resultado aqui é copiado (QL2).
+
   **Observacao**                 *texto, opcional*     ---
   ------------------------------ --------------------- ----------------------------------------
 
@@ -1163,6 +1215,8 @@ O cabeçalho de uma devolução.
 
 *Vigência: não.*
 
+*Único: (Chave_Acesso_Devolucao) quando preenchido.*
+
 | **Campo** | **Tipo lógico** | **Descrição / regra** |
 |--------------------|----------------------------|----------------------------------------|
 | **ID_Devolucao** | *identificador* | --- |
@@ -1173,6 +1227,7 @@ O cabeçalho de uma devolução.
 | **Numero_Nota_Devolucao** | *código (até 15), opcional* | A nota fiscal de devolução que a própria empresa emite de volta ao fornecedor --- documento fiscal de saída, fora do escopo deste dicionário além desta referência. Desmembrado na revisão 15. |
 | **Serie_Nota_Devolucao** | *código (até 3), opcional* | --- |
 | **Chave_Acesso_Devolucao** | *código (44), opcional* | Adicionado nesta revisão: a nota de devolução é ela mesma uma NFe própria, também precisa da chave de acesso. |
+| **ID_Nota_Fiscal_Saida** | *referência (Mov_Nota_Fiscal_Saida), opcional* | Revisão 117 (documento 421): a nota da devolução, que é nossa. Antes só havia o número digitado. |
 | **ID_Cbs_Ajuste_Operacao** | *referência (Mov_Cbs_Ajuste_Operacao), opcional* | Revisão 31 (documento 157, seção 4.6, Q157-2; D-N466 e D-N469): A devolução física liga ao ajuste fiscal. O documento de devolução pode vir do cliente (nota de entrada) ou ser emitido por nós; quem emite está em Mov_Cbs_Ajuste_Operacao.Papel_Emitente_Documento. |
 
 *Revisão 31 --- campos novos: ID_Cbs_Ajuste_Operacao.*
@@ -1516,3 +1571,316 @@ Revisão 45 (documento 222; D-N588: Q221-12): A origem do combustível do item d
 | **Indicador_Importado** | *booleano --- identidade* | indImport: falso = nacional, verdadeiro = importado. |
 | **ID_Estado_Origem** | *referência (Cad_Estado) --- identidade* | cUFOrig: a UF de origem do produtor ou do importador. |
 | **Percentual_Origem** | *número* | pOrig: o percentual originário da UF. A soma dos registros do item é 100% (no GLP e no GLGN, 100% para o nacional e 100% para o importado, em separado; NT 2023.01, perguntas 6 e 16); o ERP avisa quando não fecha. |
+
+
+14\. Anexo --- Documento 332: as definições corrigidas (revisão 88)
+
+Revisão 88 do dicionário (consolidação de «consolidar» de Alberto, depois das D-N903 a D-N907; documento 332).
+
+14.1. O que mudou neste arquivo
+
+| **Onde** | **O que mudou** |
+|---|---|
+| `Mov_Nota_Fiscal_Entrada` | único: (Chave_Acesso) quando preenchido e Status diferente de cancelada |
+| `Mov_Pedido_Item.Valor_Unitario`, `Mov_Nota_Fiscal_Entrada_Item.Valor_Unitario`, `Mov_Nota_Fiscal_Entrada_Item.Valor_Unitario_Tributavel`, `Mov_Nota_Fiscal_Entrada_Item.Valor_Unitario_Liquido` | tamanho **21,10** (F10) |
+
+As regras de troca de vigência (VG1 a VG7), a convenção da linha «Único» e a do tamanho do número estão no arquivo 01 (seção 2 e anexo 60).
+
+15\. Anexo --- Documento 411: programa de entregas do fornecedor (revisão 115)
+
+
+Mov_Pedido_Item_Entrega_Programada
+
+As entregas combinadas dentro de um pedido de compra. O pedido só tinha uma data por item. A linha de montagem recebe a mesma peça todo dia.
+
+*Vigência: não.*
+
+*Único: (ID_Item, Data_Entrega_Programada, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Pedido_Entrega_Programada** | *identificador* | --- |
+| **ID_Item** | *referência (Mov_Pedido_Item)* | --- |
+| **Data_Entrega_Programada** | *data* | --- |
+| **Sequencia** | *número* | 1, 2, 3 no mesmo dia. |
+| **Hora_Entrega** | *hora, opcional* | --- |
+| **Quantidade** | *número* | --- |
+| **Quantidade_Recebida** | *número, opcional* | --- |
+| **Situacao** | *enumeração {prevista, firme, recebida, cancelada}* | `prevista` o fornecedor usa para se preparar. Só a `firme` obriga a comprar. |
+
+16\. Anexo --- Documento 421: parcelas da nota de compra (revisão 117)
+
+
+Mov_Nota_Fiscal_Entrada_Parcela
+
+As duplicatas que vieram na nota do fornecedor. O título a pagar nasce delas.
+
+*Vigência: não.*
+
+*Único: (ID_Nota, Numero_Parcela).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Nota_Parcela** | *identificador* | --- |
+| **ID_Nota** | *referência (Mov_Nota_Fiscal_Entrada)* | --- |
+| **Numero_Parcela** | *código (3)* | nDup. |
+| **Data_Vencimento** | *data* | dVenc. |
+| **Valor** | *número* | vDup. |
+| **ID_Pedido_Parcela** | *referência (Mov_Pedido_Parcela), opcional* | O que foi combinado. Data ou valor diferente: o ERP avisa antes de gerar o título. |
+
+17\. Anexo --- Documento 425: nota e homologação do fornecedor (revisão 119)
+
+
+Cad_Fornecedor_Criterio
+
+O que conta na nota do fornecedor, e quanto.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Criterio, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fornecedor_Criterio** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: vale para todas. A linha da empresa manda. |
+| **Criterio** | *enumeração {pecas_ruins, entrega_no_prazo, quantidade_certa, resposta_no_prazo}* | Peças ruins por milhão; as outras, em percentual. |
+| **Peso** | *número (5,2)* | Os pesos não precisam somar 100. |
+| **Meta** | *número (15,4)* | Daqui para melhor, 100 pontos. |
+| **Limite** | *número (15,4)* | Daqui para pior, zero. No meio, proporcional. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Fornecedor_Classe
+
+A classe que sai da nota, e o que ela muda na compra.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, Codigo, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fornecedor_Classe** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: vale para todas. A linha da empresa manda. |
+| **Codigo** | *código (10)* | --- |
+| **Nota_Minima** | *número (5,2)* | --- |
+| **Efeito_Compra** | *enumeração {livre, avisa, justifica, nao_sugere}* | `nao_sugere`: a sugestão de compra não escolhe este fornecedor (QL16). |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Fornecedor_Nota
+
+A nota do fornecedor no mês.
+
+*Vigência: não.*
+
+*Único: (ID_Empresa, ID_Participante, Competencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fornecedor_Nota** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **Competencia** | *competência* | --- |
+| **Data_Inicio** | *data* | Primeiro dia considerado. |
+| **Nota** | *número (5,2), opcional* | Vazio: sem movimento no período. Não é zero (QL15). |
+| **ID_Fornecedor_Classe** | *referência (Cad_Fornecedor_Classe), opcional* | --- |
+| **Data_Hora_Calculo** | *data/hora* | --- |
+| **Data_Envio_Fornecedor** | *data, opcional* | --- |
+
+Mov_Fornecedor_Nota_Criterio
+
+A conta de cada critério, com o que foi somado.
+
+*Vigência: não.*
+
+*Único: (ID_Fornecedor_Nota, ID_Fornecedor_Criterio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fornecedor_Nota_Criterio** | *identificador* | --- |
+| **ID_Fornecedor_Nota** | *referência (Mov_Fornecedor_Nota)* | --- |
+| **ID_Fornecedor_Criterio** | *referência (Cad_Fornecedor_Criterio)* | --- |
+| **Parte** | *número (18,6)* | Peças ruins, ou entregas certas. |
+| **Total** | *número (18,6)* | Peças recebidas, ou entregas. |
+| **Valor_Medido** | *número (18,6), opcional* | Vazio: sem movimento. |
+| **Pontos** | *número (5,2), opcional* | --- |
+| **Peso** | *número (5,2)* | Como estava no mês. |
+
+Cad_Fornecedor_Homologacao
+
+De quem se pode comprar cada produto.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Participante, ID_Produto_Servico, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Fornecedor_Homologacao** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Participante** | *referência (Cad_Participante)* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | Vazio: todos os produtos dele. |
+| **Situacao** | *enumeração {homologado, em_teste, suspenso}* | `suspenso`: a sugestão de compra não escolhe (QL17). |
+| **Motivo** | *texto (300), opcional* | --- |
+| **ID_Documento** | *referência (Cad_Documento), opcional* | --- |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+18\. Anexo --- Documento 427: requisição de compra (revisão 120)
+
+
+Cad_Compra_Politica
+
+O que cada faixa de valor exige.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Filial, Valor_De, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Compra_Politica** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa), opcional* | Vazio: vale para todas. A linha da empresa manda. |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | Vazio: todas. |
+| **Valor_De** | *número (15,2)* | --- |
+| **Valor_Ate** | *número (15,2), opcional* | Vazio: sem fim. |
+| **Exige_Requisicao** | *booleano* | Falso: o comprador pode abrir o pedido direto (RQ2). |
+| **Numero_Cotacoes** | *inteiro* | Quantos preços pedir. Zero: nenhum (RQ8). |
+| **Tolerancia_Percentual** | *número (5,2)* | Quanto o pedido pode passar do estimado sem voltar à aprovação (RQ10). |
+| **Tolerancia_Valor** | *número (15,2), opcional* | O teto da folga em dinheiro. Vale o menor. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Cad_Comprador_Carteira
+
+Quem compra o quê.
+
+*Vigência: sim.*
+
+*Único: (ID_Empresa, ID_Usuario, ID_Filial, ID_Nivel, Valor_Nivel, Vigencia_Inicio).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Comprador_Carteira** | *identificador* | --- |
+| **ID_Empresa** | *referência (Cad_Empresa)* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+| **ID_Filial** | *referência (Cad_Filial), opcional* | Vazio: todas. |
+| **ID_Nivel** | *referência (Cad_Produto_Servico_Dimensao_Nivel), opcional* | O agrupamento do produto: família, classe, marca. Vazio: todos os produtos. |
+| **Valor_Nivel** | *texto (200), opcional* | Qual família. O mesmo texto de `Cad_Produto_Servico_Dimensao_Valor.Valor`. |
+| **Vigencia_Inicio** | *data* | Primeiro dia em que esta versão vale. |
+| **Vigencia_Fim** | *data* | Último dia (inclusive); 31/12/9999 quando aberta. |
+| **Motivo_Vigencia** | *texto, opcional* | Por que esta versão foi criada. |
+
+Mov_Requisicao_Compra
+
+Alguém diz do que precisa, para quando e por quê. Ainda não é compra.
+
+*Vigência: não.*
+
+*Único: (ID_Filial, Numero).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Requisicao_Compra** | *identificador* | --- |
+| **ID_Filial** | *referência (Cad_Filial)* | --- |
+| **Numero** | *código (20)* | De `Cad_Numerador`. |
+| **Tipo** | *enumeração {normal, urgente, regularizacao}* | `regularizacao`: a compra já foi feita sem pedir (RQ14). |
+| **ID_Usuario_Criador** | *referência (Cad_Usuario)* | Quem digitou. |
+| **ID_Participante_Solicitante** | *referência (Cad_Participante)* | Quem precisa. |
+| **ID_Centro_Custo** | *referência (Cad_Dimensao_Contabil_Valor), opcional* | --- |
+| **ID_OP** | *referência (Mov_Ordem_Producao), opcional* | A ordem ou o projeto. |
+| **Data_Requisicao** | *data* | --- |
+| **Justificativa** | *texto (1000)* | --- |
+| **Motivo_Urgencia** | *texto (500), opcional* | Obrigatório em `urgente` e em `regularizacao`. |
+| **Valor_Estimado** | *número (15,2)* | Soma dos itens. |
+| **Valor_Para_Alcada** | *número (15,2)* | O estimado mais os pedidos parecidos dos últimos dias (RQ6). |
+| **ID_Instancia_Aprovacao** | *referência (Mov_Aprovacao_Instancia), opcional* | --- |
+| **Data_Hora_Envio** | *data/hora, opcional* | --- |
+| **Data_Hora_Aprovacao** | *data/hora, opcional* | --- |
+| **Status** | *enumeração {rascunho, em_aprovacao, aprovada, reprovada, em_compra, comprada, atendida, cancelada}* | `em_compra`: parte já tem destino. `comprada`: tudo pedido, falta chegar. |
+| **ID_Usuario_Comprador** | *referência (Cad_Usuario), opcional* | De `Cad_Comprador_Carteira`, e pode mudar. |
+
+Mov_Requisicao_Compra_Item
+
+Cada coisa pedida.
+
+*Vigência: não.*
+
+*Único: (ID_Requisicao_Compra, Numero_Item).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Requisicao_Compra_Item** | *identificador* | --- |
+| **ID_Requisicao_Compra** | *referência (Mov_Requisicao_Compra)* | --- |
+| **Numero_Item** | *inteiro* | --- |
+| **ID_Produto_Servico** | *referência (Cad_Produto_Servico), opcional* | Vazio: ainda não cadastrado. O comprador escolhe ou cadastra antes de comprar (RQ5). |
+| **Descricao** | *texto (500)* | Obrigatória quando não há produto; nos outros, o que a pessoa quiser explicar. |
+| **Quantidade** | *número* | --- |
+| **ID_Unidade_Medida** | *referência (Cad_Unidade_Medida), opcional* | --- |
+| **Quantidade_Autorizada** | *número, opcional* | O aprovador pode diminuir, e nunca aumentar. Zero: recusado (RQ7). |
+| **Valor_Unitario_Estimado** | *número (21,10), opcional* | --- |
+| **Fonte_Estimativa** | *enumeração {contrato, ultima_compra, informado, sem_preco}* | --- |
+| **Data_Necessidade** | *data* | --- |
+| **Para_Estoque** | *booleano* | Verdadeiro: repõe o estoque comum. Falso: é de quem pediu, e chega reservado para ele (RQ12 e RQ13). |
+| **ID_Local_Estoque** | *referência (Cad_Local_Estoque), opcional* | Onde entregar. |
+| **ID_Destinacao** | *referência (Cad_Destinacao), opcional* | Para que vai servir. Define o crédito do imposto. |
+| **ID_Orcamento_Item** | *referência (Cad_Orcamento_Item), opcional* | --- |
+| **ID_Participante_Indicado** | *referência (Cad_Participante), opcional* | O fornecedor que a pessoa indicou. O comprador não é obrigado a seguir. |
+| **Motivo_Indicacao** | *texto (300), opcional* | Obrigatório com fornecedor indicado. |
+| **ID_Estoque_Sugestao** | *referência (Mov_Estoque_Sugestao), opcional* | Quando nasceu da sugestão de compra (RQ13). |
+| **Motivo_Recusa** | *texto (300), opcional* | --- |
+| **Data_Hora_Encerramento** | *data/hora, opcional* | Quando alguém desistiu do que faltava. |
+| **ID_Usuario_Encerramento** | *referência (Cad_Usuario), opcional* | --- |
+
+Mov_Requisicao_Compra_Atendimento
+
+Como cada parte foi atendida. Um pedido junta várias requisições, e uma requisição pode virar vários pedidos.
+
+*Vigência: não.*
+
+*Único: (ID_Requisicao_Compra_Item, Sequencia).*
+
+| **Campo** | **Tipo lógico** | **Descrição / regra** |
+|--------------------|----------------------------|----------------------------------------|
+| **ID_Requisicao_Atendimento** | *identificador* | --- |
+| **ID_Requisicao_Compra_Item** | *referência (Mov_Requisicao_Compra_Item)* | --- |
+| **Sequencia** | *inteiro* | --- |
+| **Tipo** | *enumeração {estoque, transferencia, cotacao, pedido}* | `cotacao` só acompanha: não atende nada. |
+| **Quantidade** | *número* | --- |
+| **ID_Requisicao_Material_Item** | *referência (Mov_Requisicao_Material_Item), opcional* | Em `estoque`. |
+| **ID_Transferencia_Item** | *referência (Mov_Transferencia_Filial_Item), opcional* | Em `transferencia`. |
+| **ID_Item_Cotacao** | *referência (Mov_Cotacao_Item), opcional* | Em `cotacao`. |
+| **ID_Pedido_Item** | *referência (Mov_Pedido_Item), opcional* | Em `pedido`. |
+| **Valor_Estimado** | *número (15,2), opcional* | A parte do estimado que este atendimento usa (RQ10). |
+| **Quantidade_Recebida** | *número, opcional* | O que chegou e ficou com quem pediu (RQ12). |
+| **Situacao** | *enumeração {ativo, cancelado}* | --- |
+| **Data_Hora** | *data/hora* | --- |
+| **ID_Usuario** | *referência (Cad_Usuario)* | --- |
+
+18.1. Regras RQ1 a RQ18
+
+| **Nº** | **Regra** |
+|---|---|
+| **RQ1** | A parte nasce **desligada**: módulo `requisicao_compra`, por empresa. Sem ela, o pedido de compra nasce direto, como hoje. O setor público segue a licitação, e não esta regra |
+| **RQ2** | A política diz, por faixa de valor, se a requisição é obrigatória e quantas cotações pedir. Faixa sem cadastro: exige requisição |
+| **RQ3** | **Antes de comprar, olhar o que já existe:** o disponível da filial, depois o que sobra nas outras. Só o que faltar vira compra. O ERP também mostra o que já está pedido do mesmo produto |
+| **RQ4** | **Preço estimado:** o do contrato vigente; sem ele, a última compra recente; sem ela, o que a pessoa informar |
+| **RQ5** | Dá para pedir coisa sem cadastro, só com a descrição. O comprador escolhe ou cadastra o produto antes do pedido |
+| **RQ6** | **Pedido fatiado:** a faixa de aprovação usa o valor da requisição mais as dos últimos dias do mesmo centro de custo, com a mesma família de produto (`requisicao_nivel_familia`) ou o mesmo fornecedor indicado |
+| **RQ7** | **Quem pede não aprova**, nem quem digitou, nem o suplente no lugar deles. O aprovador pode reduzir a quantidade ou recusar item, e nunca aumentar |
+| **RQ8** | Compra com menos cotações que a política pede justificativa. O fornecedor indicado não dispensa cotação |
+| **RQ9** | O comprador vê tudo numa fila só e **junta** o mesmo produto, da mesma filial, com datas próximas. Juntar não mistura quem pediu: cada parte continua ligada à sua requisição |
+| **RQ10** | Pedido **dentro da folga** do estimado aproveita a aprovação da requisição. Passou da folga, volta à aprovação pelo valor novo |
+| **RQ11** | Aprovação velha não vale para sempre: passado o prazo, quem pediu confirma e o preço é refeito |
+| **RQ12** | **Chegou:** o que é de quem pediu fica reservado para ele e sai do disponível; o que é para repor vai para o estoque comum. Se veio menos, atende primeiro quem precisa antes. |
+| **RQ13** | A sugestão de compra já segue uma política aprovada e vira pedido direto. Por parâmetro, vira requisição. A sugestão **desconta** a requisição aprovada que repõe estoque, para não comprar duas vezes. A que é de quem pediu **não conta** como mercadoria a receber, nem na sugestão nem no painel, porque já tem dono |
+| **RQ14** | **Compra feita sem pedir** pode ser regularizada, com motivo e aprovação, e fica marcada. O ERP conta quantas são, por centro de custo |
+| **RQ15** | **Urgente** passa na frente da fila e avisa também o suplente. Não pula a aprovação |
+| **RQ16** | **Orçamento:** a requisição aprovada reserva o valor estimado. Quando vira pedido, o valor do pedido entra no lugar da parte dele. Nunca conta duas vezes. Cancelou ou desistiu, solta |
+| **RQ17** | Ninguém apaga requisição enviada. Cancela, com motivo. O que já virou pedido precisa ser cancelado no pedido |
+| **RQ18** | Quem pediu acompanha: na aprovação, comprado, data prometida pelo fornecedor, chegou |
